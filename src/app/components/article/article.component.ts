@@ -1,4 +1,4 @@
-import { JsonPipe, NgClass, NgStyle } from '@angular/common';
+import { JsonPipe, NgClass, NgStyle, NgTemplateOutlet } from '@angular/common';
 import { Component, DestroyRef, effect, inject, Input, OnChanges } from '@angular/core';
 import { LanguageService } from '../../services/language/language.service';
 import { ContentService } from '../../services/content/content.service';
@@ -6,10 +6,11 @@ import { contentElement, r2FetchArticleImgURL } from '../../utils/constants';
 import { PopoverDirective } from '../../services/directives/popover/popover.directive';
 import { LightboxComponent } from '../shared/lightbox/lightbox.component';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { ArticleLinksPipe } from '../../utils/article-links.pipe';
 
 @Component({
   selector: 'app-article',
-  imports: [NgClass, PopoverDirective, LightboxComponent],
+  imports: [NgClass, NgTemplateOutlet, PopoverDirective, LightboxComponent, ArticleLinksPipe],
   templateUrl: './article.component.html',
   styleUrl: './article.component.scss'
 })
@@ -18,9 +19,24 @@ export class ArticleComponent implements OnChanges {
   @Input() articleId!: string;
   private destroyRef = inject(DestroyRef);
   currentLang = 'en';
-  articleContent: any;
+  private articleData: any;
+  get articleContent(): any[] | null {
+    return this.articleData?.sectionsByLanguage?.[this.currentLang]
+      ?? this.articleData?.sections
+      ?? null;
+  }
   elements = contentElement;
+  readonly boxVariantClasses: Record<string, string> = {
+    manifesto: 'newsletter-manifesto',
+    poem: 'newsletter-poem'
+  };
   imageURL = r2FetchArticleImgURL;
+
+  articleImageUrl(path: string | undefined): string {
+    if (!path) return '';
+    if (/^https?:\/\//i.test(path)) return path;
+    return `${this.imageURL}${this.articleId}/${path.replace(/^\/+/, '')}`;
+  }
 
   modalOpen: boolean = false;
   modalData!: any;
@@ -37,10 +53,10 @@ export class ArticleComponent implements OnChanges {
       takeUntilDestroyed(this.destroyRef)
     ).subscribe({
       next: (data) => {
-        this.articleContent = data.sections;
+        this.articleData = data;
       },
       error: (err) => {
-        this.articleContent = null;
+        this.articleData = null;
       }
     })
   }

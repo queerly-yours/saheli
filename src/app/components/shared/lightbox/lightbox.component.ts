@@ -1,8 +1,10 @@
 import { Component, Input, Output, EventEmitter } from '@angular/core';
 import { contentElement } from '../../../utils/constants';
+import { ArticleLinksPipe } from '../../../utils/article-links.pipe';
 
 @Component({
   selector: 'app-lightbox',
+  imports: [ArticleLinksPipe],
   templateUrl: './lightbox.component.html',
   styleUrls: ['./lightbox.component.scss'],
 })

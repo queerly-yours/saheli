@@ -1,0 +1,74 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Saheli Calendar 2000"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "A Visual History of Struggle"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "On 9 August 1981, Saheli began as an autonomous organisation independent of political parties and donor agencies. To preserve our autonomy and remain grounded in the strength of our principles, we have kept ourselves separate from the government and foreign funding organisations."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Our regular work is supported by financial contributions from individuals who agree with our approach. We also raise money through sales of Saheli's newsletter and other publications. At present we have no full-time workers, and the organisation depends on the time and support its members voluntarily contribute."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We have brought out a calendar for the year 2000, through which we hope to raise some money for our day-to-day expenses. The calendar brings together works by artists who have portrayed the essence of our work. Their generous contributions and the support of other friends have given us confidence about the future."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Contribution: Rs 50 (including postage)."
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "संघर्ष का दृश्य इतिहास"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "9 अगस्त 1981 को, 'सहेली' की, राजनीतिक दलों व दाता एजेंसियों से अलग एक स्वायत्त संगठन के रूप में शुरूआत हुई। अपनी स्वायत्तता बनाए रखने के लिए और उसूलों की ताकत पर खड़े रह सकने के लिए हमने सरकार और धन देने वाली विदेशी संस्थाओं से अपने आप को दूर रखा है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारा सामान्य कार्य उन व्यक्तियों से मिले आर्थिक सहयोग से चलता है जो हमारी विचारधारा से सहमत हैं। हम सहेली की समाचार पत्रिका और अन्य प्रकाशनों की बिक्री से भी पैसा इकट्ठा करते हैं। अभी हमारे पास कोई पूर्णकालिक कार्यकर्ता नहीं है और यह संस्था अपने सदस्यों के द्वारा स्वेच्छा से दिए गए समय व सहयोग पर निर्भर है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने वर्ष 2000 के लिए एक कैलेण्डर निकाला है जिसके माध्यम से हम अपने रोजमर्रा के खर्चों के लिए कुछ पैसा जुटाने की आशा करते हैं। कैलेण्डर में हमने ऐसे कलाकारों की कृतियों का संकलन किया है जिन्होंने हमारे कार्य के सार को चित्रित किया है। इन कलाकारों के उदार योगदान और अन्य मित्रों के सहयोग ने हमें भविष्य के बारे में आश्वस्त किया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहयोग राशि : 50रूपए (डाक खर्च सहित)"
+        }
+      }
+    ]
+  }
+}

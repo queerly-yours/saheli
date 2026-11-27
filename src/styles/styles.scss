@@ -362,3 +362,14 @@ body option {
     width: 100%;
   }
 }
+/* Links inserted into article text use the same treatment in both languages. */
+.article-content-link {
+  color: #62308a;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  overflow-wrap: anywhere;
+}
+.article-content-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

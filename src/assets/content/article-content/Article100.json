@@ -16,39 +16,81 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "paragraphCombo",
+      "class": "",
       "content": {
-        "en": "The last few months at Saheli have been a period of intense fund-raising. As most of our readers know, we work on volunteer power, individual donations and the strength of our convictions. The encouragement and criticism of our supporters has been a major source of sustenance. The recent fund raising drive has been an overwhelming demonstration of the faith of countless friends and associates. The spontaneous and generous responses and monetary contributions from friends, supporters, family, and even newer (sometimes unexpected) quarters, have been matched by offers of subsidised printing, enthusiastic distribution of passes for the concert, decoration and installation of a ramp to ensure wheelchair access to the venue, and many others served as an immense source of strength and encouragement, and an affirmation of our work and politics. A booklet giving a glimpse of our work and vision published on the occasion, encapsulates the essence of the entire process: “Because there are so many reasons to go on…”",
-        "hi": ""
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "The last few months at Saheli have been a period of intense fund-raising. As most of our readers know, we work on volunteer power, individual donations and the strength of our convictions. The encouragement and criticism of our supporters has been a major source of sustenance. The recent fund raising drive has been an overwhelming demonstration of the faith of countless friends and associates. "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "The spontaneous and generous responses and monetary contributions from friends, supporters, family, and even newer (sometimes unexpected) quarters, have been matched by offers of subsidised printing, enthusiastic distribution of passes for the concert, decoration and installation of a ramp to ensure wheelchair access to the venue, and many others served as an immense source of strength and encouragement, and an affirmation of our work and politics. A booklet giving a glimpse of our work and vision published on the occasion, encapsulates the essence of the entire process: “Because there are so many reasons to go on…”"
+            }
+          }
+        ]
       }
     },
     {
-      "type": "paragraph",
+      "type": "paragraphCombo",
+      "class": "",
       "content": {
-        "en": "The spirit of solidarity with autonomous politics was apparent too in Neela Bhagwat’s warm and enthusiastic offer to perform a benefit concert for us. For Mumbai-based Neela, senior exponent of the Gwalior gharana, Hindustani music is not only a heritage to be carried forward, but a living art form that must play its role in contemporary society. Neela is one of the rare artistes who envision music and society together - each becoming more meaningful when interwoven with the other. Challenging notions of the typical image of a woman singer, and composing feminist khayals expressing the ethos of the modern woman, Neela’s art emerges from the context of her lived experiences. The trauma of communal riots in Mumbai following the demolition of the Babri Masjid in 1992, made Neela re-look at Kabir, since the philosophy of this 5th century saint is as relevant today. In fact, Neela specially composed Kabir’s couplet, “Tu Jaag Sakey to Jaag,” from which we had drawn the title of the event.",
-        "hi": ""
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "The spirit of solidarity with autonomous politics was apparent too in Neela Bhagwat’s warm and enthusiastic offer to perform a benefit concert for us. For Mumbai-based Neela, senior exponent of the Gwalior gharana, Hindustani music is not only a heritage to be carried forward, but a living art form that must play its role in contemporary society. Neela is one of the rare artistes who envision music and society together - each becoming more meaningful when interwoven with the other. Challenging notions of the typical image of a woman singer, and composing feminist khayals expressing the ethos of the modern woman, Neela’s art emerges from the context of her lived experiences. The trauma of communal riots in Mumbai following the demolition of the Babri Masjid in 1992, made Neela re-look at Kabir, since the philosophy of this 5th century saint is as relevant today. In fact, Neela specially composed Kabir’s couplet, “"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Tu Jaag Sakey to Jaag"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ",” from which we had drawn the title of the event."
+            }
+          }
+        ]
       }
     },
     {
-      "type": "pullQuote",
-      "layout": "withImage",
-      "class": "mt-24",
-      "content": {
-        "en": "जैसे तिल में तेल है, ज्यों चकमक में आग, तेरा साईं तुझ में है, तू जाग सके तो जाग",
-        "hi": "",
-        "class": ""
-      },
-      "image": {
-        "type": "image",
-        "url": "/2.png",
-        "alt": {
-          "en": "",
-          "hi": ""
-        },
-        "credit": "",
-        "creditUrl": "",
-        "creditType": "text"
-      }
+      "type": "customYellowBox",
+      "items": [
+        {
+          "type": "paragraph",
+          "layout": "withImage",
+          "class": "mt-24 fs-italic",
+          "content": {
+            "en": "जैसे तिल में तेल है, ज्यों चकमक में आग, तेरा साईं तुझ में है, तू जाग सके तो जाग",
+            "hi": "",
+            "class": ""
+          },
+          "image": {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "",
+              "hi": ""
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -58,11 +100,94 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "paragraphCombo",
+      "class": "",
       "content": {
-        "en": "Neela’s social concerns were apparent throughout, with her compositions using Chokhamela and Mahatma Phule’s poetry. The spirit and fervour of Neela’s rendition were more inspiring than can be expressed in words. Neela’s feisty interpretation of a piece on ‘vitaal’ – the Marathi word for both, menstrual blood and ‘untouchability’, touched all the female hearts in the audience!",
-        "hi": ""
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Neela’s social concerns were apparent throughout, with her compositions using Chokhamela and Mahatma Phule’s poetry. The spirit and fervour of Neela’s rendition were more inspiring than can be expressed in words. Neela’s feisty interpretation of a piece on ‘"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "vitaal"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "’ – the Marathi word for both, menstrual blood and ‘untouchability’, touched all the female hearts in the audience!"
+            }
+          }
+        ]
       }
     }
-  ]
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "bannerImage",
+        "layout": "center",
+        "class": "mt-16",
+        "image": {
+          "url": "/1.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "जैसे तिल में तेल है, ज्यों चकमक में आग\nतेरा साईं तुझ में है, तू जाग सके तो जाग"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पिछले कुछ महीनों से सहेली जोर-शोर से फंड जमा करने में व्यस्त थी। जैसे कि हमारे ज्यादातर मित्र जानते हैं, हमारा काम अपने इरादों की मजबूती और मित्रों और साथियों के योगदान, साधनों, प्रोत्साहन और आलोचना पर टिका हुआ है। इस फंड जमा करने की प्रक्रिया के दौरान हमने यह पाया कि हमारे अनगिनत मित्रों और समर्थकों को हम पर कितना विश्वास है। मित्रों, समर्थकों, परिवार और कई ऐसे लोग जिनसे उम्मीद भी नहीं थी, ने सहज और उदार रूप से हमारी मदद की। आर्थिक सहयोग से लेकर, पुस्तिका और टिकट छापने में, टिकट बांटने में और पहियेदार कुर्सी के लिए ढलान लगवाने में मदद तक, सब रूप से हमें और हमारे काम को बहुत ताकत और प्रोत्साहन मिला। इस अवसर पर निकाली गई पुस्तिका, जो हमारे काम और सोच की झलक प्रस्तुत करती हैं, इस सारी प्रक्रिया का निचोड़ हैं: \"क्योकि मंजिले अभी और भी है.....\""
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नीला भागवत का स्नेह और उत्साह से इस संगीत समारोह के लिए हामी भरना भी स्वायत्त राजनीति के साथ एकात्मकता का सबूत है। मुम्बई की नीला ग्वालियर घराने की वरिष्ठ गायिका है और उनके लिए हिन्दुस्तानी संगीत केवल परंपरा नहीं है बल्कि एक जीवंत कला है, जिसे समकालीन समाज में एक महत्वपूर्ण भूमिका निभानी है। वह उन गिने चुने कलाकारों में से है जो संगीत और समाज को एक साथ देखते है और यह मानते हैं कि दोनों एक दूसरे को और अर्थपूर्ण बनाते है। नीला की कला उनके जीवन अनुभवों का सार है, जिसमें उन्होंने प्रारूपिक गायिका की छवि को चुनौती दी है और ऐसे नारीवादी ख्यालो की रचना की है जो आधुनिक औरत की प्रकृति को दर्शाते हैं। 1992 में बाबरी मस्जिद के गिराये जाने के बाद मुम्बई में हुए दंगों ने नीला को पांचवी सदी के संत कबीर को नए रूप से समझने के लिए मजबूर किया, जिनके विचार आज भी संगत है। वस्तुतः नीला ने कबीर के दोहे 'तू जाग सके तो जाग’ को सहेली के संगीत समारोह के लिए खासतौर पर तैयार किया। यह संगीत समारोह 5 दिसम्बर को हुआ, उस दिन की पूर्व संध्या पर जब 1992 में हिन्दू कट्टरवादियों ने बाबरी मस्जिद को तोड़ा था। यह दिन हमारी सामूहिक धर्मनिरपेक्ष विचारधारा का दावा करने के रूप में महत्वपूर्ण था। उसी दिन दलित सम्मान दिवस भी मनाया गया, ताकि उस उच्च जातीय हिन्दू कट्टरवार के खिलाफ विरोध और कड़ा किया जाए, जो हाशिए पर स्थित गुटों को तीव्र चुनौती पेश कर रहे हैं। इस चुनौती का जवाब हमने शहर और बाहर की अन्य प्रगतिशील ताकतों के साथ मिलकर बहुत फुरती और प्रबलता से दिया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नीला का सामाजिक मुद्दों से जुड़ाव उनकी चोखामेला और महात्मा फुले की कविताओं पर बनी बन्दिशों से साफ झलक रहा था। उनकी गायकी में जो उत्साह और जोश था उसे शब्दों में बयान करना कठिन है। नीला के उस गाने की व्याख्या ने सभी औरतों के दिल को छुआ, जिसमें उन्होनें 'विटाल' या अछूतता की बात की, जिसको औरतों की महावारी के दौरान 'अछूतता' के रूप में भी समझा जा सकता है।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article100 — image 2",
+              "hi": "लेख 100 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
 }

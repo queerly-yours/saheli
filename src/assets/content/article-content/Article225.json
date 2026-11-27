@@ -1,428 +1,899 @@
 {
-    "sections": [
-        {
-            "type": "pullQuote",
-            "layout": "withImage",
-            "content": {
-                "en": "All over the world, a relentless search continues for ‘appropriate sites’ within a woman’s (or a man’s) body that can be targeted by Anti-Fertility Vaccines (AFVs) for contraceptive effect. In India, as in several other countries, despite years of animal and human trials AFVs remain scientifically unsound and inherently unsafe.",
-                "hi": "",
-                "class": ""
-            },
-            "image": {
-                "type": "image",
-                "url": "/1.png",
-                "alt": {
-                    "en": "",
-                    "hi": ""
-                },
-                "credit": "",
-                "creditUrl": "",
-                "creditType": "text"
-            }
+  "sections": [
+    {
+      "type": "imageText",
+      "layout": "right",
+      "content": {
+        "en": "All over the world, a relentless search continues for ‘appropriate sites’ within a woman’s (or a man’s) body that can be targeted by Anti-Fertility Vaccines (AFVs) for contraceptive effect. In India, as in several other countries, despite years of animal and human trials AFVs remain scientifically unsound and inherently unsafe.",
+        "hi": "",
+        "class": ""
+      },
+      "image": {
+        "type": "image",
+        "url": "/1.png",
+        "alt": {
+          "en": "",
+          "hi": ""
         },
-        {
+        "credit": "",
+        "creditUrl": "",
+        "creditType": "text"
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "mt-0",
+      "content": {
+        "en": "For many years now, women’s groups have been campaigning against such hazardous contraceptives and demanding a radical reorientation of contraceptive research. We have been specifically calling for a halt to the research of AFVs because of the high potential risks they pose for women’s health.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "From 27 – 30 October 1998, New Delhi played host to the VII International Congress of Reproductive Immunology. New developments in the field of immunological contraceptives, including AFVs were also discussed in the Congress. This Congress was also a precursor to the International Immunology Congress held in Delhi from 1 – 6 November 1998.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "This was an opportune moment to draw attention to our concerns regarding the anti-woman direction of the research promoted by the scientific and medical establishment. Such a congregation of immunologists and other scientists gave us the opportunity to engage with them, critique the direction of their work and impress upon them the need to accept social responsibility for their work. In addition, this also gave us the opportunity to bring issues of undesirable and unethical contraceptive research into the public eye.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "About five years ago, women’s and health groups from various parts of the world joined together to address issues of concern surrounding the worldwide stress on population control, and the subsequent license for research into and the use of hazardous contraceptives, primarily on poor women of the Third World. We formed an International Campaign Against Population Control and Abusive, Hazardous Contraceptives, a group that both Saheli, New Delhi and the Forum For Women’s Health, Mumbai have been active in. One of the major focus areas of the campaign has been to bring a halt to research and trials of AFVs. Hence, we all joined hands to take on the scientific and population control establishment in New Delhi in October 1998.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Anti Fertility Vaccines: Another Weapon in the War for Population Control",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "mt-0",
+      "content": {
+        "en": "The world-wide obsession with ‘over population’, relentlessly propagated by the population control establishment has resulted in making women the target of coercive policies, and subjected them to the trials and use of many invasive contraceptives. In the name of ‘increasing women’s choices’, long-acting, hazardous contraceptives are dumped on women. Implants and injectables such as Norplant, Net-En and Depo Provera have been tested and used on countless women, especially in the Third World.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
             "type": "paragraph",
-            "class": "mt-0",
+            "class": "",
             "content": {
-                "en": "For many years now, women’s groups have been campaigning against such hazardous contraceptives and demanding a radical reorientation of contraceptive research. We have been specifically calling for a halt to the research of AFVs because of the high potential risks they pose for women’s health.",
-                "hi": ""
+              "en": "Scientific research to contr ol women’s fertility by causing immune reactions has been continuing for almost three decades now. This desperate search for ‘suitable targets within the body’ that has dominated the work of several scientific institutions and reproductive immunologists all over the world, has been extremely controversial. National and international action by women’s groups and health activists has opposed the development of the ‘vaccine-approach’ to contraception that treats pregnancy as a disease. It has highlighted "
             }
-        },
-        {
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "the unethical and unsound scientific basis of this research, the health hazards it poses for women and the social implications of its use."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "On one hand, this debate has forced the scientific establishment to become more accountable to health activists. But on the other hand, concerted attempts have been made to obscure the issues at hand. Changes in the nomenclature of Anti-Fertility Vaccines, from Birth Control Vaccines to Fertility Regulatory Vaccines and now, to Immunological Contraceptives reflect no real shift in the perspective of the developers of such a technology. Research and funding institutions claiming to be pro-women repeatedly reassure women’s groups that the development of Anti-Fertility Vaccines for men is also under way. Yet, serious concerns about the health risks of these vaccines on men persist. Moreover, the fact is that most of the vaccines being developed to be used on women.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Provoking an Immune Response against Pregnancy: A Problematic Premise",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "content": {
+        "en": [
+          {
             "type": "paragraph",
             "content": {
-                "en": "From 27 – 30 October 1998, New Delhi played host to the VII International Congress of Reproductive Immunology. New developments in the field of immunological contraceptives, including AFVs were also discussed in the Congress. This Congress was also a precursor to the International Immunology Congress held in Delhi from 1 – 6 November 1998.",
-                "hi": ""
+              "en": "Anti-Fertility Vaccines, or immunological contraceptives, aim to prevent conception by inducing an immune response in the body. In order to understand the basic premise of these vaccines, the way in which they are meant to work and the potential health risks they pose, we need to begin by taking a brief look at the immune system of the body. The immune system is an integrated system of vessels, organs, cells, and molecules that help protect an individual from infectious diseases. This sophisticated body system is designed to recognise micro-organisms such as viruses, parasites and bacteria as being ‘foreign’. The body then generates specific protective responses - in the form of antibodies - to combat them. Typically, the first immune response against specific micro-organisms is slow and not very effective. Over a period of time, after the primary exposure to micro-organisms, the body develops a specific immune response as a consequence of exposure to these foreign components (called ‘antigens’). This is the fundamental characteristic of the immune system used to protect the body against specific diseases by traditional disease vaccines.",
+              "hi": ""
             }
-        },
-        {
-            "type": "paragraph",
+          },
+          {
+            "type": "lightbox",
             "content": {
-                "en": "This was an opportune moment to draw attention to our concerns regarding the anti-woman direction of the research promoted by the scientific and medical establishment. Such a congregation of immunologists and other scientists gave us the opportunity to engage with them, critique the direction of their work and impress upon them the need to accept social responsibility for their work. In addition, this also gave us the opportunity to bring issues of undesirable and unethical contraceptive research into the public eye.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "About five years ago, women’s and health groups from various parts of the world joined together to address issues of concern surrounding the worldwide stress on population control, and the subsequent license for research into and the use of hazardous contraceptives, primarily on poor women of the Third World. We formed an International Campaign Against Population Control and Abusive, Hazardous Contraceptives, a group that both Saheli, New Delhi and the Forum For Women’s Health, Mumbai have been active in. One of the major focus areas of the campaign has been to bring a halt to research and trials of AFVs. Hence, we all joined hands to take on the scientific and population control establishment in New Delhi in October 1998.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "subHeading",
-            "content": {
-                "en": "Anti Fertility Vaccines: Another Weapon in the War for Population Control",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "class": "mt-0",
-            "content": {
-                "en": "The world-wide obsession with ‘over population’, relentlessly propagated by the population control establishment has resulted in making women the target of coercive policies, and subjected them to the trials and use of many invasive contraceptives. In the name of ‘increasing women’s choices’, long-acting, hazardous contraceptives are dumped on women. Implants and injectables such as Norplant, Net-En and Depo Provera have been tested and used on countless women, especially in the Third World.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Scientific research to contr ol women’s fertility by causing immune reactions has been continuing for almost three decades now. This desperate search for ‘suitable targets within the body’ that has dominated the work of several scientific institutions and reproductive immunologists all over the world, has been extremely controversial. National and international action by women’s groups and health activists has opposed the development of the ‘vaccine-approach’ to contraception that treats pregnancy as a disease. It has highlighted the unethical and unsound scientific basis of this research, the health hazards it poses for women and the social implications of its use.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "On one hand, this debate has forced the scientific establishment to become more accountable to health activists. But on the other hand, concerted attempts have been made to obscure the issues at hand. Changes in the nomenclature of Anti-Fertility Vaccines, from Birth Control Vaccines to Fertility Regulatory Vaccines and now, to Immunological Contraceptives reflect no real shift in the perspective of the developers of such a technology. Research and funding institutions claiming to be pro-women repeatedly reassure women’s groups that the development of Anti-Fertility Vaccines for men is also under way. Yet, serious concerns about the health risks of these vaccines on men persist. Moreover, the fact is that most of the vaccines being developed to be used on women.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "subHeading",
-            "content": {
-                "en": "Provoking an Immune Response against Pregnancy: A Problematic Premise",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraphCombo",
-            "content": {
+              "en": "(Read more on Traditional Vaccines vs Anti-Fertility Vaccines)",
+              "hi": "",
+              "lightboxContent": {
                 "en": [
-                    {
-                        "type": "paragraph",
-                        "content": {
-                            "en": "Anti-Fertility Vaccines, or immunological contraceptives, aim to prevent conception by inducing an immune response in the body. In order to understand the basic premise of these vaccines, the way in which they are meant to work and the potential health risks they pose, we need to begin by taking a brief look at the immune system of the body. The immune system is an integrated system of vessels, organs, cells, and molecules that help protect an individual from infectious diseases. This sophisticated body system is designed to recognise micro-organisms such as viruses, parasites and bacteria as being ‘foreign’. The body then generates specific protective responses - in the form of antibodies - to combat them. Typically, the first immune response against specific micro-organisms is slow and not very effective. Over a period of time, after the primary exposure to micro-organisms, the body develops a specific immune response as a consequence of exposure to these foreign components (called ‘antigens’). This is the fundamental characteristic of the immune system used to protect the body against specific diseases by traditional disease vaccines.",
-                            "hi": ""
-                        }
-                    },
-                    {
-                        "type": "lightbox",
-                        "content": {
-                            "en": "(Read more on Traditional Vaccines vs Anti-Fertility Vaccines)",
-                            "hi": "",
-                            "lightboxContent": {
-                                "en": [
-                                    {
-                                        "title": "Traditional Vaccines vs. Anti-Fertility Vaccines : A Critical Difference"
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "The difference between vaccines for infectious disease control and Anti-Fertility Vaccines can be discussed within several frameworks. e.g. biological bases, immunological targets, recipient population etc. Other grounds include differing perspectives of developers, providers and users and the right of the state to impose programmes of control."
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "Almost all of these differences are grounded in the social, economic and gendered aspects of societies. Traditional vaccines aim to provide protection against debilitating or life-threatening diseases, while Anti-Fertility Vaccines aim to prevent conception, which is a normal physiological process, and not a disease. Hence, traditional vaccines are generally administered to susceptible individuals, whether men, women or children, while Anti-Fertility Vaccines are meant for use on healthy persons of reproductive ages. Moreover, while Anti-Fertility Vaccines can theoretically be given to both men and women, most of them are designed to be administered to women."
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "Furthermore, traditional vaccines, usually aided by a booster, aim to confer long-term/lifelong protective immunity. The ‘memory’ of the immune system continues to protect the body against re-infection. On the other hand, Anti-Fertility Vaccines are ideally meant to act only for a short, well-defined time period, and to be reversible in their effect."
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "Additionally, in the case of disease control, traditional vaccines may often be the only means of prevention available. However, while understanding and evaluating the risks and benefits of Anti-Fertility Vaccines, it is important to remember that numerous safe and effective alternate methods of contraception are already available to women all over the world."
-                                    }
-                                ],
-                                "hi": [
-                                    {
-                                        "title": ""
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": ""
-                                    }
-                                ]
-                            }
-                        }
-                    }
+                  {
+                    "title": "Traditional Vaccines vs. Anti-Fertility Vaccines : A Critical Difference"
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "The difference between vaccines for infectious disease control and Anti-Fertility Vaccines can be discussed within several frameworks. e.g. biological bases, immunological targets, recipient population etc. Other grounds include differing perspectives of developers, providers and users and the right of the state to impose programmes of control."
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "Almost all of these differences are grounded in the social, economic and gendered aspects of societies. Traditional vaccines aim to provide protection against debilitating or life-threatening diseases, while Anti-Fertility Vaccines aim to prevent conception, which is a normal physiological process, and not a disease. Hence, traditional vaccines are generally administered to susceptible individuals, whether men, women or children, while Anti-Fertility Vaccines are meant for use on healthy persons of reproductive ages. Moreover, while Anti-Fertility Vaccines can theoretically be given to both men and women, most of them are designed to be administered to women."
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "Furthermore, traditional vaccines, usually aided by a booster, aim to confer long-term/lifelong protective immunity. The ‘memory’ of the immune system continues to protect the body against re-infection. On the other hand, Anti-Fertility Vaccines are ideally meant to act only for a short, well-defined time period, and to be reversible in their effect."
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "Additionally, in the case of disease control, traditional vaccines may often be the only means of prevention available. However, while understanding and evaluating the risks and benefits of Anti-Fertility Vaccines, it is important to remember that numerous safe and effective alternate methods of contraception are already available to women all over the world."
+                  }
+                ],
+                "hi": [
+                  {
+                    "title": ""
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": ""
+                  }
                 ]
+              }
             }
-        },
-        {
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "However, it is essential that any vaccine must not disturb the delicate balance of the immune system and impact its overall functioning. This also applies to the development of Anti-Fertility Vaccines that aim to intervene in the immune system to disrupt the human reproductive process.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "In medical terms, the potential risks that all subjects of human trials have been exposed to range from allergies and hypersensitivities to auto-immune diseases and permanent infertility. "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Almost three decades after the research on Anti-Fertility Vaccines began, the method still has an efficacy rate that is at best is an unacceptable 80%, its safety is not yet conclusively established; its long term toxicity and teratological effects have not been ruled out and its effect on pregnant women or children born during or after the trial not conclusive."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Moreover, reversibility of the method, a key factor in any spacing method of contraception, has also not been proven. And the impact of AFVs on the risk of HIV infection has also not been systematically studied. While scientists and institutions engaged in the pursuit of Anti-Fertility Vaccines cite lack of data as the very reason for continuing this line of research, women and health groups have consistently contested this argument on several grounds.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Opposition has been raised against the very principle of ‘treating pregnancy as a disease’ and causing an immune response against it. Other characteristics of Anti-Fertility Vaccines like the long duration of effect, and the fact that they can be used on a mass scale, and administered to people without their knowledge, open up another critical area of concern: their "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "inherent potential for abuse"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ". Experiences of women all over the world have highlighted the numerous situations in which such long-acting, invasive and provider-controlled methods of contraception are abused. This is of particular significance in a country like India where the ‘population control’ agenda of the state, has already cost countless women their health and well-being."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Research into AFVs: Unethical all the way",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "content": {
+        "en": [
+          {
             "type": "paragraph",
             "content": {
-                "en": "",
-                "hi": ""
+              "en": "The unethical research carried out so far on AFVs has further substantiated these apprehensions.",
+              "hi": ""
             }
-        },
-        {
-            "type": "paragraph",
+          },
+          {
+            "type": "lightbox",
             "content": {
-                "en": "However, it is essential that any vaccine must not disturb the delicate balance of the immune system and impact its overall functioning. This also applies to the development of Anti-Fertility Vaccines that aim to intervene in the immune system to disrupt the human reproductive process.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "In medical terms, the potential risks that all subjects of human trials have been exposed to range from allergies and hypersensitivities to auto-immune diseases and permanent infertility. Almost three decades after the research on Anti-Fertility Vaccines began, the method still has an efficacy rate that is at best is an unacceptable 80%, its safety is not yet conclusively established; its long term toxicity and teratological effects have not been ruled out and its effect on pregnant women or children born during or after the trial not conclusive.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Moreover, reversibility of the method, a key factor in any spacing method of contraception, has also not been proven. And the impact of AFVs on the risk of HIV infection has also not been systematically studied. While scientists and institutions engaged in the pursuit of Anti-Fertility Vaccines cite lack of data as the very reason for continuing this line of research, women and health groups have consistently contested this argument on several grounds.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Opposition has been raised against the very principle of ‘treating pregnancy as a disease’ and causing an immune response against it. Other characteristics of Anti-Fertility Vaccines like the long duration of effect, and the fact that they can be used on a mass scale, and administered to people without their knowledge, open up another critical area of concern: their inherent potential for abuse. Experiences of women all over the world have highlighted the numerous situations in which such long-acting, invasive and provider-controlled methods of contraception are abused. This is of particular significance in a country like India where the ‘population control’ agenda of the state, has already cost countless women their health and well-being.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "subHeading",
-            "content": {
-                "en": "Research into AFVs: Unethical all the way",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraphCombo",
-            "content": {
+              "en": "(Read more on Worldwide Research on AFVs: Who foots the bill?)",
+              "hi": "",
+              "lightboxContent": {
                 "en": [
-                    {
-                        "type": "paragraph",
-                        "content": {
-                            "en": "The unethical research carried out so far on AFVs has further substantiated these apprehensions.",
-                            "hi": ""
-                        }
-                    },
-                    {
-                        "type": "lightbox",
-                        "content": {
-                            "en": "(Read more on Worldwide Research on AFVs: Who foots the bill?)",
-                            "hi": "",
-                            "lightboxContent": {
-                                "en": [
-                                    {
-                                        "title": "Worldwide Research on AFVs: Who foots the bill?"
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "The five major institutions involved in AFV research and development are : the World Health Organisation, Switzerland; the National Institute of Immunology, New Delhi; the Contraceptive Research and Development Programme (CONRAD) of the USAID, USA; the Population Council, USA; and the Center for population Research of the National Institute for Child Health and Human Development, National Institutes of Health(NIH), USA. Among other smaller agencies involved in the development of various AFVs, are the Centre for Reproductive Biology and Molecular Endocrinology at the Indian Institute of Science, Bangalore, the International Centre for Genetic Engineering and Bio-technology, New Delhi and the University of Strathclyde, Britain."
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "WHO through its Special Programme in Research (WHO-HRP), CONRAD, NIH, Population Council, USAID, the Medical Research Council, UK and the International Development and Research Centre, Canada have also played a key role in funding AFV research worldwide. In addition, numerous private trusts in the US that view rapid population growth as a threat to world security, like the George J Hecht Fund, the Andrew W Mellon Foundation, the Rockefeller Foundation, the Dodge Foundation and the Ford Foundation have been more than willing to fund AFV research; while pharmaceutical companies like Johnson & Johnson, Sandoz, Organon pharmaceutical, Ortho Pharma, Zonagen Inc., and Reproductive Biotechnologies Ltd. have considered AFV research a suitable area to make an investment in."
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "Currently, research is being conducted on more than 27 vaccines, including anti-hCG vaccines, anti-FSH vaccines, anti-GnRH vaccines, anti-sperm vaccines and anti-egg vaccines. While most of the other Anti-Fertility Vaccines are still at the animal testing or Phase I trial stage, the anti-hCG vaccine has entered Phase II human trials."
-                                    }
-                                ],
-                                "hi": [
-                                    {
-                                        "title": ""
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": ""
-                                    }
-                                ]
-                            }
-                        }
-                    },
-                    {
-                        "type": "paragraph",
-                        "content": {
-                            "en": "Human trials have been initiated without adequate or conclusive animal studies. Contrary to all ethical norms of scientific practice, the interests of science and society have taken precedence over the interests or well-being of trial subjects.",
-                            "hi": ""
-                        }
-                    }
+                  {
+                    "title": "Worldwide Research on AFVs: Who foots the bill?"
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "The five major institutions involved in AFV research and development are : the World Health Organisation, Switzerland; the National Institute of Immunology, New Delhi; the Contraceptive Research and Development Programme (CONRAD) of the USAID, USA; the Population Council, USA; and the Center for population Research of the National Institute for Child Health and Human Development, National Institutes of Health(NIH), USA. Among other smaller agencies involved in the development of various AFVs, are the Centre for Reproductive Biology and Molecular Endocrinology at the Indian Institute of Science, Bangalore, the International Centre for Genetic Engineering and Bio-technology, New Delhi and the University of Strathclyde, Britain."
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "WHO through its Special Programme in Research (WHO-HRP), CONRAD, NIH, Population Council, USAID, the Medical Research Council, UK and the International Development and Research Centre, Canada have also played a key role in funding AFV research worldwide. In addition, numerous private trusts in the US that view rapid population growth as a threat to world security, like the George J Hecht Fund, the Andrew W Mellon Foundation, the Rockefeller Foundation, the Dodge Foundation and the Ford Foundation have been more than willing to fund AFV research; while pharmaceutical companies like Johnson & Johnson, Sandoz, Organon pharmaceutical, Ortho Pharma, Zonagen Inc., and Reproductive Biotechnologies Ltd. have considered AFV research a suitable area to make an investment in."
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "Currently, research is being conducted on more than 27 vaccines, including anti-hCG vaccines, anti-FSH vaccines, anti-GnRH vaccines, anti-sperm vaccines and anti-egg vaccines. While most of the other Anti-Fertility Vaccines are still at the animal testing or Phase I trial stage, the anti-hCG vaccine has entered Phase II human trials."
+                  }
+                ],
+                "hi": [
+                  {
+                    "title": ""
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": ""
+                  }
                 ]
+              }
             }
-        },
-        {
+          },
+          {
             "type": "paragraph",
             "content": {
-                "en": "India has the dubious distinction of “pioneering” this research, with the anti-hCG vaccines having entered Phase II clinical trials on women. The trials in Delhi, Mumbai and Chandigarh, were initiated in the early 1990s without adequate or conclusive animal studies. Internationally accepted requirements for ‘informed consent’ have been flouted and long term follow-up remains, till date, completely unsatisfactory. In another blatant contravention of internationally accepted norms of research on human beings, the ‘father of AFVs, Prof. GP Talwar even conducted trials on lactating women! It is clear that contrary to all ethical norms of scientific practice, the interests of science and society have taken precedence over the interests and well-being of trial subjects. It is clear that such contraceptive research is guided by the imperatives of population control.",
-                "hi": ""
+              "en": "Human trials have been initiated without adequate or conclusive animal studies. Contrary to all ethical norms of scientific practice, the interests of science and society have taken precedence over the interests or well-being of trial subjects.",
+              "hi": ""
             }
-        },
-        {
-            "type": "subHeading",
-            "content": {
-                "en": "The Proceedings of the Congress of Reproductive Immunology: Insufficient Concern for Social Implications",
-                "hi": ""
-            }
-        },
-        {
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "India has the dubious distinction of “pioneering” this research, with the anti-hCG vaccines having entered Phase II clinical trials on women. The trials in Delhi, Mumbai and Chandigarh, were initiated in the early 1990s without adequate or conclusive animal studies. Internationally accepted requirements for ‘informed consent’ have been flouted and long term follow-up remains, till date, completely unsatisfactory. In another blatant contravention of internationally accepted norms of research on human beings, the ‘father of AFVs, Prof. GP Talwar even conducted trials on lactating women! It is clear that contrary to all ethical norms of scientific practice, the interests of science and society have taken precedence over the interests and well-being of trial subjects. It is clear that such contraceptive research is guided by the imperatives of population control.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "The Proceedings of the Congress of Reproductive Immunology: Insufficient Concern for Social Implications",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "mt-0",
+      "content": {
+        "en": "In order to confront the scientific community and force to address these and many other issues of concern, several members of the International Campaign Against Population Control and Abusive, Hazardous Contraceptives (from Canada, Germany, Nigeria and India) attended the Congress on Reproductive Immunology, and made relevant interventions. At the inaugural session, we heard Prof. Talwar blatantly state the ‘population control agenda’ of AFV research when he stated, “What can be a more fitting justification for research on an Anti-Fertility Vaccine? Since the inauguration of this Congress, 2054 people have been added to the Indian population.”",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "But during the entire Congress, crucial issues of ethics and social applicability of this research were conspicuously absent from their deliberations. Hence, on the last day of the Congress, we read out a joint statement on behalf of the campaign, outlining the major problems with AFVs, the hazards they pose for women’s health and the futility and dangers of pursuing this line of research. Needless to say, even this mild intervention was met with a lot of hostility from scientists, who felt it was not the ‘right forum’ to raise questions of ethics. We also distributed copies of the Statement, and discussed issues of ethics and the social context of medical research with the scientists present, a few of whom were fairly receptive to our ideas and concerns.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Strengthening the Campaign: Giving Voice to Our Protest",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "content": {
+        "en": [
+          {
             "type": "paragraph",
-            "class": "mt-0",
             "content": {
-                "en": "In order to confront the scientific community and force to address these and many other issues of concern, several members of the International Campaign Against Population Control and Abusive, Hazardous Contraceptives (from Canada, Germany, Nigeria and India) attended the Congress on Reproductive Immunology, and made relevant interventions. At the inaugural session, we heard Prof. Talwar blatantly state the ‘population control agenda’ of AFV research when he stated, “What can be a more fitting justification for research on an Anti-Fertility Vaccine? Since the inauguration of this Congress, 2054 people have been added to the Indian population.”",
-                "hi": ""
+              "en": "On the afternoon of the 30th, we also held a Press Conference jointly organised by Saheli and Forum for Women’s Health. Members of the International Campaign also addressed the journalists. Although AFVs and contraceptive research are not a “burning issue” in the Indian context, it is clear that over the years, our work has managed to generate considerable concern on the issue. This groundwork helped us mobilise a wide cross section of the press, and we were encouraged by the fact that several newspapers covered the event, and featured stories on the issue. On this occasion, Saheli also released a detailed report on the issue titled, ",
+              "hi": ""
             }
-        },
-        {
-            "type": "paragraph",
+          },
+          {
+            "type": "lightbox",
             "content": {
-                "en": "But during the entire Congress, crucial issues of ethics and social applicability of this research were conspicuously absent from their deliberations. Hence, on the last day of the Congress, we read out a joint statement on behalf of the campaign, outlining the major problems with AFVs, the hazards they pose for women’s health and the futility and dangers of pursuing this line of research. Needless to say, even this mild intervention was met with a lot of hostility from scientists, who felt it was not the ‘right forum’ to raise questions of ethics. We also distributed copies of the Statement, and discussed issues of ethics and the social context of medical research with the scientists present, a few of whom were fairly receptive to our ideas and concerns.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "subHeading",
-            "content": {
-                "en": "Strengthening the Campaign: Giving Voice to Our Protest",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraphCombo",
-            "content": {
+              "en": "Target Practice: Anti-Fertility Vaccine Research and Women’s Health.",
+              "hi": "",
+              "lightboxContent": {
                 "en": [
-                    {
-                        "type": "paragraph",
-                        "content": {
-                            "en": "On the afternoon of the 30th, we also held a Press Conference jointly organised by Saheli and Forum for Women’s Health. Members of the International Campaign also addressed the journalists. Although AFVs and contraceptive research are not a “burning issue” in the Indian context, it is clear that over the years, our work has managed to generate considerable concern on the issue. This groundwork helped us mobilise a wide cross section of the press, and we were encouraged by the fact that several newspapers covered the event, and featured stories on the issue. On this occasion, Saheli also released a detailed report on the issue titled, ",
-                            "hi": ""
-                        }
-                    },
-                    {
-                        "type": "lightbox",
-                        "content": {
-                            "en": "Target Practice: Anti-Fertility Vaccine Research and Women’s Health.",
-                            "hi": "",
-                            "lightboxContent": {
-                                "en": [
-                                    {
-                                        "title": "Target Practice: Anti-Fertility Vaccine Research and Women’s Health"
-                                    },
-                                    {
-                                        "type": "imageCombo",
-                                        "content": [
-                                            {
-                                                "type": "image",
-                                                "url": "/3.png",
-                                                "alt": {
-                                                    "en": "",
-                                                    "hi": ""
-                                                },
-                                                "credit": "A Saheli Report",
-                                                "creditUrl": "",
-                                                "creditType": "text",
-                                                "class": "light-img-border light-img-border-radius"
-                                            }
-                                        ]
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "This Saheli report attempts to trace a history of the development of various Anti-Fertility Vaccines all over the world; elucidate the problems inherent in the immunological approach to contraception; discuss the hazards it poses for women’s health; deliberate its immense potential for abuse, and expose the population control agenda of scientific and research institutions."
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "The women’s movement has for long questioned the proclaimed ‘neutrality’ of science and exposed its patriarchal and class bias. We have placed the Anti-Fertility Vaccine debate in the context of its use in society where women are neither in a position of equality nor have equal access to resources. This problem is further compounded by the misplaced emphasis on ‘population control’ over women’s health needs. In terms of the social implications of the use of these vaccines, we have located our arguments within the Indian context. Finally, we have stressed upon the urgency to redefine priorities for women’s health."
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": "The report is available from Saheli for Rs.25/- (plus Rs.8 for mailing). For a copy, or for more details, please do write to us."
-                                    }
-                                ],
-                                "hi": [
-                                    {
-                                        "title": ""
-                                    },
-                                    {
-                                        "type": "paragraph",
-                                        "content": ""
-                                    }
-                                ]
-                            }
-                        }
-                    }
+                  {
+                    "title": "Target Practice: Anti-Fertility Vaccine Research and Women’s Health"
+                  },
+                  {
+                    "type": "imageCombo",
+                    "content": [
+                      {
+                        "type": "image",
+                        "url": "/2.png",
+                        "alt": {
+                          "en": "",
+                          "hi": ""
+                        },
+                        "credit": "A Saheli Report",
+                        "creditUrl": "",
+                        "creditType": "text",
+                        "class": "light-img-border light-img-border-radius"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "This Saheli report attempts to trace a history of the development of various Anti-Fertility Vaccines all over the world; elucidate the problems inherent in the immunological approach to contraception; discuss the hazards it poses for women’s health; deliberate its immense potential for abuse, and expose the population control agenda of scientific and research institutions."
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "The women’s movement has for long questioned the proclaimed ‘neutrality’ of science and exposed its patriarchal and class bias. We have placed the Anti-Fertility Vaccine debate in the context of its use in society where women are neither in a position of equality nor have equal access to resources. This problem is further compounded by the misplaced emphasis on ‘population control’ over women’s health needs. In terms of the social implications of the use of these vaccines, we have located our arguments within the Indian context. Finally, we have stressed upon the urgency to redefine priorities for women’s health."
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": "The report is available from Saheli for Rs.25/- (plus Rs.8 for mailing). For a copy, or for more details, please do write to us."
+                  }
+                ],
+                "hi": [
+                  {
+                    "title": ""
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": ""
+                  }
                 ]
+              }
             }
+          }
+        ]
+      }
+    },
+    {
+      "type": "imageText",
+      "layout": "right",
+      "content": {
+        "en": "STOP research on anti-fertility vaccines!",
+        "hi": "",
+        "class": ""
+      },
+      "image": {
+        "type": "image",
+        "url": "/3.png",
+        "alt": {
+          "en": "",
+          "hi": ""
         },
-        {
-            "type": "pullQuote",
-            "layout": "withImage",
-            "content": {
-                "en": "STOP research on anti-fertility vaccines!",
-                "hi": "",
-                "class": ""
-            },
-            "image": {
-                "type": "image",
-                "url": "/2.png",
-                "alt": {
-                    "en": "",
-                    "hi": ""
-                },
-                "credit": "",
-                "creditUrl": "",
-                "creditType": "text"
-            }
-        },
-        {
+        "credit": "",
+        "creditUrl": "",
+        "creditType": "text"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Then, on the 31st of October, we also had a full day campaign meeting, co-organised by Saheli and the Forum for Women’s Health. While there were a few groups from outside Delhi, the majority were local groups. The morning session of this meeting focussed on an overview of health policy in India, and the shifts in the Reproductive Health Policy. This was followed by a presentation on the direction and politics of Contraceptive Research and the challenges ahead of the women’s movement. The afternoon session was on the International Campaign. This was followed by a discussion on social responsibilities of scientists. Finally, we had a strategy planning session where the discussion, covered important issues of co-option of the agenda of the women’s movement by the population control establishment, and the role of advocacy groups in this context.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "On the 1st of November, the International Immunology Congress was inaugurated by the President, Mr KR Narayanan. On this occasion, we held a protest demonstration that aimed at conscientising the entire scientific community to the unethical and undesirable quest for AFVs, and making them aware of our objections to them. In this protest we were joined by women’s groups like Sabla Sangh, students groups like Democratic Student’s Union, and democratic groups like Peoples’ Union for Democratic Rights, among others. We managed to hand out leaflets to hundreds of scientists who were attending the event, and shouted slogans, sang songs and displayed placards to highlight our concerns.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Redefining Priorities for Women’s Health: Many challenges still ahead",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "mt-0",
+      "content": {
+        "en": "While the development of Anti-Fertility Vaccines has broadly followed the pattern of other invasive, provider-controlled contraceptives, certain new elements have characterised it. The media has been consistently used to garner support against, mounting protests from the women’s health movement. Many of the criticisms of the women’s movement about long-acting, provider controlled contraceptives are also sought to be turned on their heads. Researchers claim that Anti-Fertility Vaccines do not cause hormonal disturbances and disruption of the menstrual cycle like other long-acting hormonal methods. Such a claim masks the fact that these vaccines do interfere with the entire body system, including the hormonal balance, and have serious potential heath risks. Researchers claim that they are in agreement that long-acting duration are not in women’s interests, and that these vaccines are not ‘provider controlled’ because a woman can ‘choose’ whether or not to get a booster shot and continue with the vaccine. And so, while these hazardous Anti-Fertility Vaccines work to control women’s fertility by any means, we are told that women’s choices are being widened by the development of these vaccines.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
             "type": "paragraph",
+            "class": "fw-bold",
             "content": {
-                "en": "Then, on the 31st of October, we also had a full day campaign meeting, co-organised by Saheli and the Forum for Women’s Health. While there were a few groups from outside Delhi, the majority were local groups. The morning session of this meeting focussed on an overview of health policy in India, and the shifts in the Reproductive Health Policy. This was followed by a presentation on the direction and politics of Contraceptive Research and the challenges ahead of the women’s movement. The afternoon session was on the International Campaign. This was followed by a discussion on social responsibilities of scientists. Finally, we had a strategy planning session where the discussion, covered important issues of co-option of the agenda of the women’s movement by the population control establishment, and the role of advocacy groups in this context.",
-                "hi": ""
+              "en": "It is clear that most contraceptive research, like that of AFVs, ignores the reality of the vast majority of women in India. "
             }
-        },
-        {
+          },
+          {
             "type": "paragraph",
+            "class": "",
             "content": {
-                "en": "On the 1st of November, the International Immunology Congress was inaugurated by the President, Mr KR Narayanan. On this occasion, we held a protest demonstration that aimed at conscientising the entire scientific community to the unethical and undesirable quest for AFVs, and making them aware of our objections to them. In this protest we were joined by women’s groups like Sabla Sangh, students groups like Democratic Student’s Union, and democratic groups like Peoples’ Union for Democratic Rights, among others. We managed to hand out leaflets to hundreds of scientists who were attending the event, and shouted slogans, sang songs and displayed placards to highlight our concerns.",
-                "hi": ""
+              "en": "Ninety percent women in the reproductive age are anaemic and malnourished and do not have access to adequate food, drinking water and primary health care. Women’s real need for contraception is exploited by the population control establishment which imposes methods which pose serious health risks, and over which women have no control."
             }
-        },
-        {
-            "type": "subHeading",
-            "content": {
-                "en": "Redefining Priorities for Women’s Health: Many challenges still ahead",
-                "hi": ""
-            }
-        },
-        {
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
             "type": "paragraph",
-            "class": "mt-0",
+            "class": "fw-bold fs-italic",
             "content": {
-                "en": "While the development of Anti-Fertility Vaccines has broadly followed the pattern of other invasive, provider-controlled contraceptives, certain new elements have characterised it. The media has been consistently used to garner support against, mounting protests from the women’s health movement. Many of the criticisms of the women’s movement about long-acting, provider controlled contraceptives are also sought to be turned on their heads. Researchers claim that Anti-Fertility Vaccines do not cause hormonal disturbances and disruption of the menstrual cycle like other long-acting hormonal methods. Such a claim masks the fact that these vaccines do interfere with the entire body system, including the hormonal balance, and have serious potential heath risks. Researchers claim that they are in agreement that long-acting duration are not in women’s interests, and that these vaccines are not ‘provider controlled’ because a woman can ‘choose’ whether or not to get a booster shot and continue with the vaccine. And so, while these hazardous Anti-Fertility Vaccines work to control women’s fertility by any means, we are told that women’s choices are being widened by the development of these vaccines.",
-                "hi": ""
+              "en": "We would like to reassert that women do need contraception – safe, effective methods which are within the woman’s control. "
             }
-        },
-        {
+          },
+          {
             "type": "paragraph",
+            "class": "",
             "content": {
-                "en": "It is clear that most contraceptive research, like that of AFVs, ignores the reality of the vast majority of women in India. Ninety percent women in the reproductive age are anaemic and malnourished and do not have access to adequate food, drinking water and primary health care. Women’s real need for contraception is exploited by the population control establishment which imposes methods which pose serious health risks, and over which women have no control.",
-                "hi": ""
+              "en": "Top-down, resource-intensive research and planning can only serve the interests of the dominant in any society. A radical reorientation of contraceptive research will of necessity have to encompass women’s need for safe and effective barrier methods, which are within the control of women and help to promote better negotiation between couples. Male responsibility for contraception is another crucial area of concern. Scientific research must take into account the real needs of people, and patriarchal and class biases have to be challenged. Tackling the inequalities between men and women and addressing women’s needs would contribute to overall change."
             }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "We would like to reassert that women do need contraception – safe, effective methods which are within the woman’s control. Top-down, resource-intensive research and planning can only serve the interests of the dominant in any society. A radical reorientation of contraceptive research will of necessity have to encompass women’s need for safe and effective barrier methods, which are within the control of women and help to promote better negotiation between couples. Male responsibility for contraception is another crucial area of concern. Scientific research must take into account the real needs of people, and patriarchal and class biases have to be challenged. Tackling the inequalities between men and women and addressing women’s needs would contribute to overall change.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "We need to question why there is a need for a population policy at all, and change the terms of the debate. Land reforms, provision of basic needs, ensuring equitable access to food, housing, health, education and other necessities will contribute to moving towards a more humane society.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "We call for an immediate halt to the research and development of immunological contraceptives because of health risks, the potential for abuse, unethical research, and the anti-people assumptions underlying this direction of contraceptive research. The wellbeing of every woman and man must take precedence over scientific goals.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "pullQuote",
-            "layout": "left",
-            "content": {
-                "en": "Population policies and profiteering have no place in contraceptive research!",
-                "hi": "",
-                "class": ""
-            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We need to question why there is a need for a population policy at all, and change the terms of the debate. Land reforms, provision of basic needs, ensuring equitable access to food, housing, health, education and other necessities will contribute to moving towards a more humane society.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We call for an immediate halt to the research and development of immunological contraceptives because of health risks, the potential for abuse, unethical research, and the anti-people assumptions underlying this direction of contraceptive research. The wellbeing of every woman and man must take precedence over scientific goals.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "Population policies and profiteering have no place in contraceptive research!",
+        "hi": "",
+        "class": ""
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दुनिया भर में स्त्री या पुरुष शरीर में ऐसे उपयुक्त स्थानों की खोज के अथक प्रयास जारी हैं जो गर्भ निरोधक प्रक्रिया हेतु गर्भ निरोध टीकों (ग०नि०टी०) के लिए उपयोगी सिद्ध होगे। भारत में विश्व भर की तरह वर्षों से चल रहे मानव एवं पशुओं पर प्रयोगों के बावजूद ग० नि० टी० आज भी वैज्ञानिक स्तर पर जोखिमपूर्ण और असुरक्षित हैं।"
         }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "गत कई वर्षों से महिला संगठन इन खतरनाक गर्भ निरोधकों के विरूद्ध अपनी मुहिम चलाते आ रहें हैं। हमारी मांग है कि इस क्षेत्र में बुनियादी फेर-बदल की आवश्यकता है। हम विशेष रूप से महिला स्वास्थ्य के प्रति जोखिम भरे इन शोध कार्यों पर फौरी तौर पर पांबदी लगाए जाने के हक में है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "27-30 अक्टूबर 1998 में दिल्ली में सातवीं अंतर्राष्ट्रीय प्रजनन प्रतिरक्षण विज्ञान कांग्रेस का आयोजन किया गया। इस कांग्रेस मे प्रतिरक्षण गर्भ निरोधक से सम्बन्धित ताज़ा-तरीन संवृद्धियों पर भी विचार किया गया। यह बैठक 1-6 नवम्बर 1998 में चलने वाले अतंर्राष्ट्रीय प्रतिरक्षण कांग्रेस की पूर्व सूचक मानी जा सकती हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "विभिन्न वैज्ञानिक तथा आर्युवैज्ञानिक अमलों द्वारा इन महिला विरोधी शोध परियोजनाओं की मुखालफत दर्ज करने के लिए यह सुनहरा मौका था। एक स्थान पर इकट्ठे हुए इतने वैज्ञानिकों और शोध कर्त्ताओं से हमने बातचीत की और उनके कार्य की दिशा की आलोचना प्रस्तुत की। साथ ही उनके सामाजिक दायित्वों का एहसास भी कराया गया। इस प्रकार गर्भ निरोधक से सम्बन्धित अवांछनीय और अनैतिक शोध कार्यो को जन दृष्टि मे लाया जा सका।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लगभग पांच वर्ष पूर्व संसार भर से महिला एवं स्वास्थ्य गुटों ने एक पहल के तहत जनसंख्या नियन्त्रण और उससे उपजी निरोधन गतिविधियों मे शोध कार्यों हेतु बेबाक छूट, तीसरी दुनिया की महिलाओं पर जोखिम पूर्ण गर्भ निरोधकों का प्रयोग जैसे गम्भीर मुददों पर अपना ध्यान केन्द्रित किया। हमने जनसंख्या नियन्त्रण, हानिकारक और खतरनाक गर्भ निरोधन प्रक्रिया के खिलाफ अंतराष्ट्रीय मुहिम का गठन किया। क्रमश: नई दिल्ली स्थित 'सहेली' और मुंबई स्थित फोरम फौर विमेन्स हैल्थ इस पहल मे काफी सक्रिय हैं। इस मुहिम के तहत ग० नि० टी० प्रयोगों पर रोक लगाए जाने पर विशेष ध्यान दिया गया है।  इसी वजह से अक्तूबर 1998 में मुख्तलिफ गुटों ने एक साथ मिल कर वैज्ञानिक और जनसंख्या नियन्त्रण तंत्र की मुखालफत करने का फैसला किया।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "गर्भ निरोधक टीके"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "जनसंख्या नियन्त्रण हेतु एक और हथियार"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बढ़ती आबादी को लेकर, हुक्काम द्वारा पैदा तथा प्रोत्साहित की जा रही जनसंख्या नियन्त्रण की सनक के कारण महिलाओं को दमनकारी नीतियों का शिकार बनाया जा रहा है। ऐसी नीतियों के चलते महिलाओं पर आक्रमणशील गर्भ निरोधकों की आज़माइश की जा रही है। और अधिक विकल्प मुहैय्या कराए जाने के नाम पर देर तक असरदार तथा जोखिमपूर्ण निरोधकों को महिला शरीर में प्रविष्ट किया जाता है| नॉरप्लांट, और इन्जेक्शन रूप में नेट-एन और डेपो प्रोवेरा को विकासशील देशों की न जाने कितनी महिलाओं पर परीक्षण और इस्तेमाल किया जा चुका है। लगभग तीन दशकों से प्रतिरक्षण प्रतिक्रियाओं को वजूद में ला कर महिला जनन क्षमता को नियन्त्रित करने हेतु वैज्ञानिक कोशिशें जारी हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिला शरीर में ग० नि० टी० के लिए उपयुक्त स्थानों की यह बेपरवाह खोज काफी विवादास्पद रही है। महिला एवं स्वास्थ्य गुटों की राष्ट्रीय तथा अंतर्राष्ट्रीय कार्यवाही ने गर्भ निरोधन की दिशा में टीकाई रुख - जिसके तहत गर्भ धारण को एक रोग माना जाता है, अपनाए जाने का विरोध किया है। इन गुटों ने ऐसे शोध कार्यों के अनैतिक और गलत साईन्सी बुनियादों को उभारा है। साथ ही महिला स्वास्थ्य और उनसे पनपे सामाजिक दुष्प्रभावों को भी परिपेक्ष में लाया गया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक ओर तो इस विवाद ने वैज्ञानिक तन्त्र को स्वास्थ्य कर्मियों के प्रति और अधिक जवाबदेह बना दिया है, दूसरी ओर ऐसी कोशिशें भी जारी हैं जिनके अन्तर्गत असली तथा बुनियादी मुददों पर पर्दा किया जा रहा है। ग० नि० टी० के केवल नाम बदले जाने से - उदाहरणत: 'जन्म नियन्त्रण टीके'  के स्थान पर 'प्रजनन विनियमन टीका' तथा 'प्रतिरक्षणात्मक गर्भ निरोधन' आदि। ऐसा नहीं हुआ है कि इन अविष्कारकों के नजरिए में कोई बुनियादी फेर-बदल आया हो।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "स्वयं को महिला समर्थक बताने वाले शोध संस्थान तथा पैसा मुहैय्या कराने वाली संस्थाऐं, यह जोर से कहने में नहीं चूकते कि पुरुषों पर प्रयोग में लाए जाने वाले ग० नि० टी० टीकों पर भी शोध जारी है। किन्तु पुरूष स्वास्थ्य को ले कर जोखिमों पर भी ध्यान दिया जाना जरूरी है। साथ ही साथ, बुनियादी असलियत यह है कि ऐसे अधिकांश टीके महिलाओं पर प्रयोग करने हेतु विकसित हो रहे हैं।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "गर्भाधान के विरूद्ध प्रतिरक्षण प्रतिक्रिया"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "एक जोखिमपूर्ण सिद्धान्त"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्रजनन प्रतिरक्षण या ग० नि० टी० का तात्पर्य यही है कि शरीर में गर्भाधान के विरूद्ध एक प्रतिरक्षण प्रतिक्रिया पैदा की जा सके। ऐसे टीकों में निहित मूल अवधारणा, को समझने के लिए व ये टीके किस प्रकार से असर करते है और इन से स्वास्थ्य को क्या खतरे हो सकते है, यह सब जानने के लिए शरीर की प्राकृतिक प्रतिरक्षण व्यवस्था पर एक संक्षिप्त दृष्टि डालना आवश्यक है।  यह व्यवस्था नासिकाओं, इन्द्रियों, कोष्ठिकाओं तथा अणुओं की एकीकृत व्यवस्था है। इसकी सहायता से मानव शरीर संक्रामक रोगों से सुरक्षित रहता है। यह जटिल शारीरिक व्यवस्था इस प्रकार से बनी है जिससे रोगजनक कीटाणु, परजीवनी कीटाणु तथा जीवाणुओं की फौरी पहचान होती है, जिसके फलस्वरूप शरीर में सुरक्षात्मक प्रतिक्रियाएं उत्पन्न होती हैं जो इन बाहरी तत्वों से लड़ती हैं। किसी भी ऐसे बाहरी तत्व के विरूद्ध शरीर की ऐसी पहली प्रतिरक्षात्मक प्रतिक्रिया धीमी रहती है तथा प्रभावशाली नहीं हो पाती है। किन्तु एक बार ऐसा होने से क्रमश: शरीर उस विशेष बाहरी तत्व के विरूद्ध अपनी प्रतिरक्षण व्यवस्था सुगठित करता चला जाता है। पारम्परिक प्रतिरक्षण टीके इसी सिद्धान्त पर रोग विशेष के विरूद्ध शरीर की प्रतिरक्षण क्षमता बढ़ाते हैं ('पारम्परिक टीके बनाम ग० नि० टी०: समीक्षात्मक विभेद' पर बाक्स देखें )।"
+        }
+      },
+      {
+        "type": "customYellowBox",
+        "items": [
+          {
+            "type": "subHeading",
+            "content": {
+              "hi": "पारम्परिक टीके बनाम ग० नि० टी० समीक्षात्मक विभेद"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "ग० नि० टी० तथा संक्रामक रोग रोकथाम के टीकों को ले कर कई रूपरेखाओं में चर्चा की जा सकती है। उदाहरणतः जीव-वैज्ञानिक रूपरेखा, प्रतिरक्षणात्मक उददेश्य, लाभार्थी वर्ग आदि। अन्य स्तरों पर भी यह चर्चा हो सकती हैं जैसे, उन्हें विकसित करने वालों, उपलब्ध कराने वालों तथा इस्तेमाल करने वालों के परिपेक्ष्य एवं समझ में भिन्नता: तथा नियन्त्रण की ऐसी योजनाओं और कार्यक्रमों को जनता पर थोपने का राज्य का तथा कथित अधिकार।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "ऐसी भिन्नताएं सामाजिक, आर्थिक तथा लिंग-भेद आधारित वास्तविकताओं में निहित हैं। पारम्परिक टीके अशक्तता तथा जानलेवा रोगों की रोकथाम हेतु हैं। ग० नि० टी० का उददेश्य गर्भाधान रोकना है, जो कि एक सहज शारीरिक क्रिया हैं, कोई रोग नहीं। इसलिए पारम्परिक टीकों का प्रयोग केवल रोग ग्रस्त व्यक्तियों तक सीमित है जबकि ग० नि० टी० का प्रयोग स्वस्थ एवं प्रजनन-आयु के प्रत्येक व्यक्ति पर लक्षित है। साथ ही साथ, हालांकि सैद्धान्तिक तौर पर कहा जाता है कि ग० नि० टी० का प्रयोग स्त्री एवं पुरूष दोनों के लिए है, किन्तु असलियत यह है कि इनको इस प्रकार से विकसित किया जा रहा है कि इन का प्रयोग केवल महिलाओं पर ही हो सकेगा।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "इसके अलावा, पारम्परिक टीकाकरण, साधारणतः 'बूस्टर' की सहायता से, आजीवन प्रतिरक्षण प्रदान करने पर लक्षित है। पुनः संक्रमण से शरीर का बचाव होता रहता है। दूसरी ओर, ग० नि० टी० केवल एक सीमित और निश्चित अवधि के लिए ऐसा करते हैं। पुनः प्रतिरक्षण के लिए उनका बार-बार उपयोग की आवश्यकता है।"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "किन्तु यह महत्वपूर्ण है कि ऐसे किसी भी टीके से शरीर की प्रतिरक्षण व्यवस्था के संतुलन पर कोई आंच नहीं आनी चाहिए, तथा न ही उसकी प्रभावकारी क्षमता में कोई कमी। शरीर की प्रतिरक्षण क्षमता का यह सिद्धान्त अन्य टीकों के साथ ग० नि० टी०, जो प्रतिरक्षण व्यवस्था में दखल कर प्रजनन प्रक्रिया को विघटित करने पर लक्षित हैं, पर उतना ही लागू होता है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मानवों पर किए गए परीक्षणों में जो जोखिम सामने आए हैं वे हैं, एलर्जी, हाइपरसेन्सटिविटी, प्रतिरक्षण संबंधित रोग तथा प्रजनन क्षमता का विघटन। ग० नि० टी० पर शोध आरम्भ होने के लगभग तीन दशकं बाद आज भी इस अनुक्रम की प्रभावकारी दर 80% से अधिक नहीं है, इसकी सुरक्षापूर्णता सन्देहास्पद हैं, इसके दीर्घकालीन प्रभावों में विषाक्तता तथा वैरूपकीयता आदि संभावनाएं ज्यों-की-त्यों बनी हैं। किसी भी गर्भनिरोधन के तरीके का प्रत्यावर्तन उसका महत्वपूर्ण आयाम होता है। उपरोक्त अनुक्रम में यह भी संदेहास्पद है। एच० आई० वी० संक्रामकता पर ग० नि० टी० के क्या प्रभाव हो सकते हैं इस पर भी पर्याप्त अध्ययन नहीं हुए हैं। ग० नि० टी० को बढ़ावा देने वाले वैज्ञानिकों और शोध संस्थानो का कहना है कि जानकारी के अभाव में ग० नि० टी० शोध आगे नहीं बढ़ सकती, लेकिन महिला गुटों और स्वास्थ संस्थाओं ने इसी दलील का क्रमबद्ध प्रतिरोध किया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "गर्भाधान को एक रोग या विकार मानना तथा उसके प्रतिरोध रूप शरीर में प्रतिरक्षण प्रतिक्रिया उत्पन्न करना, इस मूल सिद्धान्त की सर्वथा मुखालफत की गई है।  ग० नि० टी० की अन्य विशेषताएं उदाहरणत: प्रभाव की दीर्घकालीनता, व्यापक स्तर पर उपयोग, बिना स्वीकृति या जानकारी के लोगों पर प्रयोग किया जाना, चिन्ता का विषय है क्योंकि यह इन्हीं के दुर्पयोग का सम्भावना पैदा करता है। संसार भर में महिलाओं के अनुभव उपरोक्त प्रयोग के साक्षी हैं। भारत के सन्दर्भ में यह बात और भी प्रासांगिक है क्योंकि यहां राज्य द्वारा चलाए जा रहे 'जनसंख्या नियन्त्रण' प्रयासों का अनुभव महिलाओं के लिए अकल्याणकारी सिद्ध हुआ है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "शोध एवं ग० नि० टी०"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "अनैतिकता का इतिहास"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ग० नि० टी० को ले कर अब तक किए गए शोध से ऐसी आशंकाएं और सम्भावनाएं और भी प्रबल हो जाती हैं. (देखें बाक्स : ग० नि० टी० पर विश्वव्यापक शोध: पैसा कहाँ से आता है? ) पशुओं पर बिना पर्याप्त अध्ययन किये, मानवों पर परीक्षण शुरू कर दिए गए। विज्ञान की व्यवहारिकता की नैतिकता की तमाम कसौटियों को ताक पर रख तथा प्रयोगार्थी के हितों के ऊपर विज्ञान और समाज के हितों को महत्व दिया गया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "भारत में तो यह शर्मनाक पहल एच० सी० जी० - प्रतिरोधी टीकों के महिलाओं पर प्रयोग के दूसरे चरण में ही प्रारम्भ हो गई थी। दिल्ली, मुम्बई एवं चण्डीगढ़ में पशुओं पर बिना पर्याप्त अध्ययन किए नौवें दशक के प्रारम्भ में इनके प्रयोग शुरू हो गए थे। ग० नि० टी० के जनक प्रो० जी० पी० तलवार ने स्तनपान कराती महिलाओं पर परीक्षण किए। स्पष्ट है कि विज्ञान और समाज के तथाकथित कल्याण हेतु प्रयोगार्थी के हित और कल्याण को ताक पर रख दिया गया।  इस तथ्य पर भी ध्यान देना जरूरी है कि गर्भ निरोधन शोध के प्रयास जनसंख्या नियन्त्रण की अनिवार्यता द्वारा निर्धारित होते रहे हैं।"
+        }
+      },
+      {
+        "type": "customYellowBox",
+        "items": [
+          {
+            "type": "subHeading",
+            "content": {
+              "hi": "ग० नि० टी० पर विश्व व्यापी"
+            }
+          },
+          {
+            "type": "subHeading",
+            "content": {
+              "hi": "शोध पैसा कौन देता है ?"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "निम्नलिखित पांच प्रमुख संस्थान ग० नि० टी० पर शोध एवं विकास कार्य कर रहे हैं: वर्ल्ड हेल्थ आर्गेनाईजेशन, स्विटजरलैंड, नेशनल इंस्टीट्यूट ऑफ इम्युनालाजी, दिल्ली, कान्ट्रसैप्टिव रिसर्च एण्ड डिवलपमेंट प्रोग्राम (कौनराड), यू० एस० एड०, पापुलेशन काउन्सिल तथा नेशनल इंस्टीट्यूट ऑफ चाइल्ड हेल्थ एण्ड ह्यूमन डेवलप्मेंट द्वारा संचालित सैंटर ऑफ पापुलेशन रिसर्च यू० एस० ए०। इस प्रयास में सम्मिलित अन्य संस्थाएं हैं: नेशनल इंस्टीट्यूट ऑफ साइन्स, बैगंलौर स्थित सैन्टर फॉर रिप्रोडक्टिव बायलजी एण्ड मॉलीक्यूलर एण्डिक्रोनोलजी, इन्टरनेशनल सैन्टर फॉर जैनेटिक इन्जिनीयरिंग एण्ड बायोटेक्नोलजी, दिल्ली तथा स्टैन्थीक्लाईड यूनिवर्सिटी, यू० के०।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "डब्लयू० एच० ओ० कौनराड, एन० आई० एच०, पापुलेशन काउन्स्लि, यू० एस० ऐड०, मैडिकल रिसर्च कॉउन्सिल (यू० के०) तथा इन्टरनेशनल डेवलपमेन्ट एण्ड रिसर्च सेन्टर, कैनेडा ने भी इस विश्व व्यापी शोध के लिए आर्थिक सहायता प्रदान की है। अमरीका स्थित कुछ निजी न्यास, जिनकी सोच में बढ़ती आबादी विश्व सुरक्षा के लिए खतरा है, ने भी शोध के ऐसी इमदाद मुहय्या कराई है। ये हैं जॉर्ज जो० हैंश्ट फन्ड, एन्ड्रयू डब्लू मेल्लन फांउन्डेशन, राकॅफैलर फाउन्डेशन आदि। औषधि उत्पादक कम्पनियों जैसे सैन्डोज, जानसन एण्ड जानसन, ऑर्गेनॉन फार्मेस्पुटिकल, आर्थो फार्मा, जॉनेजन इनकार्पोरेटड आदि तथा रिप्रोडक्टिव बायोटेक्लानाजीज लिमिटेड ने मुनाफे की दृष्टि से इस शोध में अपनी पूंजी लगाई है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "वर्तमान में 27 से अधिक टीकों पर शोध कार्य चल रहा है। इनमें से एच० सी० जी० विरोधी टीके, जी० आर० एच० विरोधी टीके, शुक्राणु विरोधी तथा अण्डाणु टीके शामिल हैं। यद्यपि अधिकांश टीके अभी पशु-परीक्षण या प्रथम चरण में हैं, वही एच० सी० जी० विरोधी टीके दूसरे चरण यानि मानव परीक्षण में आ चुके हैं।"
+            }
+          }
+        ]
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "प्रजनन प्रतिरक्षण कांग्रेस की कार्यवाही"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "समाजिक दुष्प्रभावों की नजरअंदाजी"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'जनसंख्या नियन्त्रण, अनुचित तथा जोखिमपूर्ण गर्भनिरोधन के विरूद्ध अर्न्तराष्ट्रीय अभियान' के कई सदस्यों ने (कनाडा, जर्मनी, नाईजीरिया तथा भारत से) 'प्रजनन प्रतिरक्षण कांग्रेस' की बैठक में हिस्सा लेते हुए कई प्रासंगिक विषय उभारे। उदघाटन सत्र में हमने प्रो० तलवार का यह निन्दनीय कथन सुना, \"ग० नि० टी० पर शोध के औचित्य का और क्या प्रमाण हो सकता है, जब से यह सत्र प्रारम्भ हुआ है भारत की जनसंख्या में 2054 की और वृद्धि हो चुकी है\"।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बैठक के पूरे काल में इस शोध की नैतिकता तथा सामाजिक प्रयोज्यता से सम्बन्धित विषयों का कोई जिक्र नहीं हुआ। फलस्वरूप, बैठक के अन्तिम दिन 'अभियान' की ओर से एक संयुक्त वक्तव्य में हमने ग० नि० टी० से जुड़े मुख्य प्रश्न, महिला स्वास्थ्य के लिए उनकी जोखिमता तथा शोध की ऐसी दिशा में निहित खतरों को उजागर किया। उपस्थित वैज्ञानिकों तथा शोधकर्ताओं की प्रतिक्रिया काफी उग्र रही। उनकी राय थी कि इस बैठक में यह विषय प्रासंगिक नहीं हैं। उपस्थित लोगों से हमने आर्युर्विज्ञान शोध के सामाजिक संदर्भ के बारे में बातचीत की। कुछ ने हमारी बात ध्यान से सुनी।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "अभियान प्रबल करने की आवश्यकता"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "प्रतिवाद को स्वर"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "30 तारीख की दोपहर को सहेली तथा फोरम फार विमेन्स हेल्थ द्वारा संयुक्त रूप से एक संवाददाता सम्मेलन का आयोजन किया गया। अंतर्राष्ट्रीय अभियान के सदस्यों ने भी संवाददाताओं से बातचीत की। यद्यपि भारत के संदर्भ में ग० नि० टी० तथा गर्भनिरोधन-शोध ज्वलंत विषय नहीं हैं, यह स्पष्ट है कि विगत वर्षो में हमारे प्रयासों द्वारा ये प्रकाश में आए हैं। इन पर लोगों का ध्यान गया है। प्रेस भी इस विषय पर सचेत हुई तथा इस विषय पर रिपोर्टिंग की।  सहेली ने 'ग० नि० टी० शोध तथा महिला स्वास्थ्य' नाम से एक विस्तृत रिपोर्ट जारी की, ( बाक्स देखिये)।"
+        }
+      },
+      {
+        "type": "customYellowBox",
+        "items": [
+          {
+            "type": "subHeading",
+            "content": {
+              "hi": "गर्भ निरोधक टीके के शोध पर रोक लगाओ!"
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "31अक्तूबर को सहेली तथा फोरम फॉर विमेन्स हेल्थ द्वारा एक बैठक का समायोजन किया गया। यद्यपि दिल्ली के बाहर से कुछ समूह इसमें उपस्थित थे परन्तु अधिकांश स्थानीय थे। बैठक के पूर्वान्ह सत्र में भारत की स्वास्थ्य नीति का जायजा लिया गया। साथ ही साथ, प्रजनन स्वास्थ्य नीति में हो रहे परिवर्तनों पर दृष्टि डाली गई। तदोपरान्त, गर्भ निरोधक की दिशा तथा राजनीति तथा महिला आन्दोलन के समक्ष उपस्थित चुनौतियों पर एक प्रस्तुतिकरण किया गया। अपरान्ह सत्र अर्न्तराष्ट्रीय अभियान पर रहा। तदोपरान्त, वैज्ञानिकों के सामाजिक दायित्व को ले कर चर्चा हुई। अन्त में रणनीति योजन को लेकर एक सत्र हुआ जिसमें जनसंख्या नियन्त्रण अमलों द्वारा महिला आन्दोलन के महत्वपूर्ण मुद्दों के सहयोजन को लेकर चर्चा हुई।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "1 नवम्बर को राष्ट्रपति श्री के० आर० नारायणन ने अन्तर्राष्ट्रीय प्रतिरक्षण कांग्रेस का उदघाटन किया। इस अवसर पर हमने एक विरोध प्रदर्शन किया। इसका आयोजन तमाम वैज्ञानिक समुदाय को ग० नि० टी० के अनैतिक तथा अवांछनीय आयामों तथा हमारी तत्सम्बन्धी आपत्तियों से अवगत कराने के उद्देश्य से किया गया था। इस प्रदर्शन में सबला संघ, डैमोक्रैटिक स्टूडेन्टस यूनियन तथा पीपल्स यूनियन फार डैमोक्रेटिक राइटस आदि समूहों ने हमारा साथ दिया। हमने"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सैकड़ों उपस्थित वैज्ञानिकों में सम्बद्ध विषयों पर पर्चे बांटें, नारे लगाये तथा गीत आदि गाये।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "महिला स्वास्थ्य की प्राथमिकताओं को पुनर्भाषित करना"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "अभी चुनौतियां और भी हैं"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जहां ग० नि० टी० के विकास ने वही दिशा अपनाई है जो अन्य आक्रामक तथा उपलब्धकर्ता-नियन्त्रित गर्भ निरोधकों की रही है, वहीं दूसरी ओर इसके कुछ अन्य पहलू भी हैं। इन अमलों ने महिला स्वास्थ्य आन्दोलन के खिलाफ मीडिया को निरन्तर अपने साथ लिया है। आन्दोलन की दीर्घकालीन प्रभावकारी तथा उपलब्धकर्ता नियन्त्रित गर्भनिरोधन पर आपत्तियों का उल्टा अर्थ निकालने के प्रयास किये गए हैं। शोधकर्ता दावा करते हैं कि ग० नि० टी० हॉरमोनल संतुलन तथा मासिक धर्म चक्र में अविरोध नहीं करते। यह दावा इस तथ्य को छिपाने का प्रयास है क्योंकि ग० नि० टी० द्वारा पूरी शरीर व्यवस्था में हस्तक्षेप होता है, हार्मोनल सन्तुलन बिगड़ता है तथा स्वास्थ्य के जोखिम उत्पन्न होते हैं। शोधकर्ता यह भी दावा करते हैं कि इनकी दीर्घकालीन प्रभावशीलता महिला के अहित में है, कि ये उपलब्धकर्ता - नियन्त्रित नहीं हैं क्योंकि महिला के समक्ष ग० नि० टी० को चालू न रखने का विकल्प है। एक ओर तो ग० नि० टी० द्वारा महिला गर्भाधान क्षमता को किसी भी प्रकार से विघटित करने के प्रयास हो रहे हैं वहीं दूसरी ओर इनके विकास द्वारा महिलाओं को और अधिक विकल्प मुहैय्या कराये जाने की बात कही जा रही है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह स्पष्ट है कि ग० नि० टी० जैसी गर्भनिरोधन शोध अधिकांश महिलाओं के यथार्थ से हट कर की जा रही है। प्रजनन आयु वाली 90% महिलाओं में रक्त की कमी तथा कुपोषण हैं: पर्याप्त भोजन, पानी एवं बुनियादी स्वास्थ्य रक्षा उनकी पहुंच के बाहर हैं। जनसंख्या नियंत्रण तंत्र द्वारा महिलाओं की गर्भनिरोधन सम्बन्धित जरूरतों का गलत फायदा उठाया जा रहा है। उन पर ऐसी निरोधन विधियां थोपी जा रही हैं जिन पर उनका कोई नियन्त्रण नहीं है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम यह बात पुनः जोर दे कर कहना चाहते हैं कि महिलाओं को गर्भ निरोधन की आवश्यकता है किन्तु सुरक्षित और असरदार तथा जिन पर उनका नियन्त्रण हो। इस प्रकार के ऊपर से थोपे गए और बहुत पैसा लगाकरं किए जाने वाले शोध समाज में प्रभुत्वशाली ताकतों के हित में ही हो सकते हैं।  गर्भ निरोधन शोध में एक बुनियादी फेरबदल हेतु आवश्यक है ताकि महिलाओं के लिए सुरक्षापूर्ण एवं प्रभावकारी विधियां विकसित की जाएं जो कि न केवल महिलाओं के नियन्त्रण में हो बल्कि दम्पत्तियों में बेहतर समझ बनाने में भी मददगार हो। गर्भ निरोध में पुरूषों की जिम्मेवारी के सवाल पर भी ध्यान दिया जाना जरूरी है। वैज्ञानिक शोध को चाहिए कि वह लोगों की वास्तविक आवश्यकताओं को निगाह में रखे। इस सन्दर्भ में अति-आवश्यक है कि पैतृकवाद तथा वर्ग सम्बन्धित पूर्वाग्रहों को चुनौती दी जाये। पुरूष और महिलाओं के बीच असमानता ओर महिलाओं की जरूरतों की तरफ ध्यान देना ही परिवर्तन की दिशा में लाभकारी होगा।"
+        }
+      },
+      {
+        "type": "customYellowBox",
+        "items": [
+          {
+            "type": "subHeading",
+            "content": {
+              "hi": "टार्गेट प्रैक्टिस: गर्भ निरोधक टीके शोध एवं महिला स्वास्थ \nसहेली द्वारा प्रस्तुत रिपोर्ट"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "सहेली द्वारा तैयार की गई यह (अंग्रेजी) रिपोर्ट गर्भ निरोधक टीके के विकास को रेखांकित करने का प्रयास है। यह रिपोर्ट प्रतिरक्षण सम्बन्धी सोच में निहित खामियों को उजागर करती तथा महिला स्वास्थ के प्रति जोखिमों को प्रकाश में लाती है। साथ साथ इनके सम्भावित कुप्रयोग पर चर्चा करती है एवं वैज्ञानिक तथा शोध अमलों के जनसंख्या नियन्त्रण कार्यक्रम का भण्डाफोड़ करती है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "बहुत लम्बे समय से महिला आन्दोलन ने विज्ञान की घोषित तटस्थता पर सवाल खड़े किए हैं तथा उसके पैतृक्त्व एवं वर्ग से मुताल्लिक पूर्वाग्रहों को भी उजागर किया है। हमने ग० नि० टी० पर चल रही बहस को मौजूदा समाज की वास्तविकताओं में ला खड़ा किया है जहां न तो महिला को समता प्राप्त है और न ही संसाधनों तक उसे बराबरी की पहुंच हासिल है। यह समस्या इस बात से और गहरा जाती है कि बजाय महिला स्वास्थ को प्राथमिकता दिये जाने के जनसंख्या नियन्त्रण पर सर्वाधिक बल दिया जा रहा है। इन टीकों के सामाजिक असरात को देखते हुए हमने इन्हें भारतीय परिपेक्ष में जांचा है। अन्ततः हमने महिला स्वास्थय की प्राथमिकताओं को पुनः परिभाषित करने पर जोर दिया है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "यह रिपोर्ट रू० 25/- सहयोग राशि में सहेली से उपलब्ध है।  डाक हेतु रू० 8/- अतिरिक्त. अन्य जानकारी के लिए कृप्या हमें लिखें।"
+            },
+            "class": "fs-italic"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जनसंख्या नीति की आवश्यकता पर प्रश्न खड़े किए जाने चाहिएं और सामाजिक बहस की शर्तें एवं मुददे बदलने चाहिएं। भूमि सुधार कानून, मूलभूत आवश्यकताओं की पूर्ति तथा सभी के लिए भोजन, मकान, स्वास्थ्य एंव शिक्षा का बराबर तौर पर मुहैय्या कराया जाना, एक समता आधारित एवं सुदृढ़ समाज की दिशा में महत्वपूर्ण कदम होना।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारा आहवान है कि गर्भ निरोधन प्रतिरक्षण की शोध एवं दिशा पर फौरी पाबन्दी लगाई जाए। इसमें निहित स्वास्थ्य जोखिम, संभावित कुप्रयोग अ-सामाजिक तथा लोक-विरोधी हैं।  प्रत्येक स्त्री और पुरुष का कल्याण वैज्ञानिक उददेश्यों से परे है।"
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "जनसंख्या नीति एवं मुनाफाखोरी का गर्भ निरोधन शोध में कोई स्थान नहीं है !"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article225 — image 1",
+              "hi": "लेख 225 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article225 — image 2",
+              "hi": "लेख 225 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article225 — image 3",
+              "hi": "लेख 225 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
     ]
+  }
 }

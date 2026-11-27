@@ -1,0 +1,73 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "BINDU"
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "It is with great sadness that we inform our readers of the sudden passing away of one of our volunteers, "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Bindoo Pandhi"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " in March this year."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Bindoo was an earnest person, who felt very strongly about under-privileged people who were being exploited by the rich. She felt so strongly about this that her choice of job or current work depended on whether the work met with her high standards of ethics. In this we see that she placed a lot of value on issues that are passed over as trivial by most people."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We particularly feel for her family in their tremendous loss and we share their grief."
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमें अत्यंत दुःख के साथ अपने पाठकों को यह सूचित करना पड़ रहा है कि हमारी वालंटियर बिंदू पांधी का इस वर्ष मार्च 1989 में अचानक निधन हो गया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बिंदू एक अत्यंत ईमानदार, संवेदनशील और समर्पित व्यक्तित्व थीं। वे समाज के वंचित और शोषित लोगों के प्रति गहरी संवेदना रखती थीं जिन का अमीर और शक्तिशाली वर्गों के द्वारा शोषण किया जाता था। उनकी सामाजिक प्रतिबद्धता इतनी गहरी थी कि वे किसी भी नौकरी या कार्य को तभी स्वीकार करती थीं, जब वह उनके उच्च नैतिक मूल्यों और सिद्धांतों के अनुरूप होता था। इससे स्पष्ट होता है कि वे उन सामाजिक और नैतिक मुद्दों को अत्यधिक महत्व देती थीं, जिन्हें अधिकांश लोग सामान्य या महत्वहीन समझकर अनदेखा कर देते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम उनके परिवार की इस अपूरणीय क्षति पर गहरा दुःख व्यक्त करते हैं और इस कठिन समय में उनके शोक में सहभागी हैं।"
+        }
+      }
+    ]
+  }
+}

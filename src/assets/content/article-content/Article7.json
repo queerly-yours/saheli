@@ -1,72 +1,57 @@
 {
   "sections": [
     {
-      "type": "paragraphCombo",
-      "class": "mb-24 mt-0",
+      "type": "subHeading",
       "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "Weaving together the strands",
-              "hi": ""
-            }
-          }
-        ],
-        "hi": []
+        "en": "Weaving together the strands"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Saheli has had a challenging journey, and what better occasion than completing 25 years, to review and analyse our struggles in order to build on the strengths to move forward with renewed vigour.",
-        "hi": ""
+        "hi": "सहेली की यात्रा काफी चुनौतीपूर्ण रही है और उसके संघर्षों के पुनरावलोकन का इससे बेहतर मौका क्या हो सकता है ताकि हम उनसे और ताकत जुटाकर नई उजा के साथ आगे बढ़ सके?"
+      }
+    },
+    {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "The presentations explored the limitations as well as strengths of autonomous politics"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We wanted to look at the experiences of a range of autonomous movements, and their experiences of being non-party and non-funded. These include – democratic rights movement, tribal/forest rights movements, Dalit movement, sexuality rights movement, autonomous rural women’s union (Sathins). The presentations explored the challenges faced; the limitations and as well as strengths of autonomous politics; experiences of allying with other like-minded movements, and the articulation of autonomous politics in these alliances and broad formations; experiences of mainstream electoral politics for autonomous mass organisations.",
-        "hi": ""
+        "hi": "हम विभिन्न स्वायत्त आंदोलनों के तमाम तरह के अनुभवों, उनके बिना किसी पार्टी से जुड़े, बिना फंडिंग (वित्तीय सहायता) के काम करने के अनुभवों पर एक नज़र डालना चाहते हैं। इनमें जनतांत्रिक अधिकार आंदोलन, आदिवासी/वन अधिकार आंदोलन, दलित आंदोलन, यौनिक अधिकार आंदोलन, स्वायत्त ग्रामीण महिला (साथिन) यूनियन, प्रस्तुतियों में सामने आई चुनौतियों, स्वायत्त राजनीति की सीमाएं और ताकतें, समान आंदोलनों के साथ गठजोड़ और इन गठजोड़ों में स्वायत्त राजनीति पर स्पष्ट नीति और स्वायत्त जनसंगठनों के लिए मुख्यधारा चुनावी राजनीति के अनुभव शामिल थे।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The presentations individually explored the articulation of women’s rights in these movements (for instance-Sathin union – women’s labour, forest movement – women’s rights over natural resources etc.), and examined whether these articulations had been shaped by autonomous politics. Most significantly, all presentations touched upon the relevance of autonomous politics in today’s political context.",
-        "hi": ""
+        "hi": "प्रस्तुतियों में अपने अपने ढंग से महिला अधिकारों को परिभाषित करने की कोशिश की गई (उदाहरण के लिये साथिन यूनियन - महिला श्रम, वन आंदोलन - प्राकृतिक संसाधनों पर महिलाओं के अधिकार आदि) और यह भी जांच की गई कि क्या स्वायत्त राजनीति से इनका स्वरूप स्पष्ट हुआ है? सबसे महत्वपूर्ण बात यह हुई कि आज के राजनैतिक संदर्भ में स्वायत्त राजनीति की प्रासंगिकता को सभी प्रस्तुतियों में छुआ गया।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "So we had Uma Chakravarti, Delhi, speaking on the democratic rights’ movement; Chayanika Shah, Forum Against Oppression of Women and Labia, Mumbai, on the queer movement; Saraswathi on organising Dalit women workers in Karnataka; Shamim, Shramik Adivasi Sanghathan, M.P, on mass organising and political mobilisation and Kiran Dubey on the Sathin Union, Rajasthan.",
-        "hi": ""
+        "hi": "दिल्ली की उमा चक्रवर्ती ने जनतांत्रिक अधिकार आंदोलन पर बात की, चयनिका शाह 'फोरम अगेन्स्ट ऑप्रेशन ऑफ विमेन' व 'लेबिया', मुंबई ने 'क्वीयर (समलैंगिक) आंदोलन पर और सरस्वती ने कर्नाटक में दलित महिला मज़दूरों को संगठित करने पर, शमीम 'श्रमिक आदिवासी संगठन', म.प्र. ने जनसंगठन और राजनैतिक लामबंदी पर,  किरन दुबे ने साथिन यूनियन, राजस्थान पर बात की।"
       }
     },
     {
-      "type": "paragraphCombo",
-      "class": "",
+      "type": "subHeading",
       "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "UMA CHAKRAVARTI, DELHI, ON THE DEMOCRATIC RIGHTS’ MOVEMENT",
-              "hi": ""
-            }
-          }
-        ],
-        "hi": []
+        "en": "UMA CHAKRAVARTI, DELHI, ON THE DEMOCRATIC RIGHTS’ MOVEMENT"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Uma: As one of the older ones - am going to be 65-the history that I carry is perhaps out of the framework for many of you here. In the morning someone pointed out that she was younger than Saheli! I have a double location in the feminist movement. My politicisation and personal journey were both shaped in Miranda House College, where being a committed college teacher meant getting involved with issues around you. In the 1960s, the post-independence nation-state was in a crisis and the system was shaken by the Naxalite movement which raised issues of land rights and economic issues. More crises joined it – student movement in Bihar in the 1970s, and the Bodh Gaya movement.",
-        "hi": ""
+        "hi": "\"मैं यहां पर उपस्थित वरिष्ठ लोगों में एक हूँ। मैं 65 वर्ष की होने वाली हूँ और जो इतिहास लेकर मैं चल रही हूँ वह शायद आप में से बहुतों के मनोसंसार से बाहर होगा। सुबह किसी ने बोला कि वह सहेली से कम उम्र की है। नारीवादी आंदोलन में मेरी स्थिति दो तरफा है मेरा राजनीतिकरण और व्यक्तिगत यात्रा मिरांडा कालेज में विकसित हुई, जहां एक समर्पित टीचर का मतलब था अपने चारों तरफ - आसपास के मुद्दों में स्वयं को उलझाना। 1960 के दशक में स्वतंत्रता प्राप्ति के बाद के राष्ट्र में एक काफी संकटमय स्थिति थी और नक्सलवादी आंदोलन ने भूमि अधिकार और आर्थिक मुद्दों को उठाकर देश को हिला रखा था। और भी संकट आए - 1970 में बिहार में छात्र आंदोलन, बोध गया आंदोलन, इन सब उथल-पुथल को नियंत्रित करने के लिए देश में आपातकालीन स्थिति ज़बरन लागू कर दी गई, वह भारतीय इतिहास में एक संदर्भ जैसी स्थिति थी। उदाहरण के लिए दिल्ली विश्व विद्यालय के 200 टीचरों को श्रीमती गांधी और सत्तारूढ़ पार्टी से असहमत होने के कारण जेल भेज दिया गया। आपातकालीन स्थिति में जीने के अधिकार को मान्यता नहीं प्राप्त थी, लेकिन बाद में इसे कोर्ट में चुनौती दी गई। जब 1977 में आपातकालीन स्थिति हटी और चुनाव घोषित किए गए तो सबसे बड़ा नाटकीय लक्षण जो देखने में आया वह था - नागरिक समूहों और नागरिक अधिकार समूहों की उत्पत्ति। 35, फिरोज़शाह रोड पर एक बहुत बड़ी सभा आयोजित की गई। संगठन कर्ताओं में वहां पी. यू. डी. आर. की सुदेश वैद थी। सुमन्तो बैनर्जी भी वहां थे। उस समय पी.यू.सी.एल. और पी. यू.डी. आर. जैसे स्वायत्त समूह बने जो किसी राजनैतिक पार्टी का हिस्सा नहीं थे। वे सबको एक साथ जोड़ने के मंच थे। महिला समूहों ने खुद को राजनैतिक दलों से अलग किया। उस दौरान औरतें जेल भी गई, लेकिन तब हमने यह नहीं सोचा था कि उनके जेल के अनुभव औरत होने के नाते अलग होंगे। स्नेहलता रेड्डी की जेल डायरी में उसके जेल के अनुभवों का ब्यौरा है। जेल में वह गहरे मानसिक तनाव से गुज़रे यह साफ था कि उसके बन्दी होने के अनुभव औरत होने के नाते अलग प्रकार के थे। वह अपनी डायरी में सेक्स कर्मियों इत्यादि के बन्दी होने के बारे में भी बताती हैं। जेल से छूटने के बाद वह जेल सुधार के काम में लग गयी।"
       }
     },
     {
@@ -87,7 +72,7 @@
       "type": "paragraph",
       "content": {
         "en": "In 1977-80, civil rights groups were powerfully located because it wasn’t sure in which direction the political situation was headed. The reports that came out were all about attacks of state repression, police atrocities etc. At the time of Rameeza Bi’s rape, women’s groups and democratic rights groups were functioning closely together. Women’s groups started with custodial violence, but moved into looking at violence in the personal sphere. The range of violence is increasing but we are stuck at an earlier understanding. Autonomous politics is sort of a division of labour, and some of us have feet in both camps. We don’t want to make hierarchies of oppression or gradations of exploitation. But we are forced into decisions – where we are divided into groups which take up specific issues.",
-        "hi": ""
+        "hi": "1977-80 तक नागरिक अधिकार समूहों की स्थिति काफी मज़बूत हो चुकी थी क्योंकि यह बिल्कुल ही साफ नहीं था कि राजनीति क्या करवट लेगी। सारी रिर्पोर्ट राज्य के दमन और पुलिस अत्याचार की थीं। रमीज़ा बी के बलात्कार काण्ड के समय महिला समूह और जनतांत्रिक अधिकार समूह एक साथ मिलकर काम कर रहे थे। महिला समूह हिरासत में हिंसा के मुद्दे पर काम करने लगे लेकिन बाद में निजी क्षेत्र में हिंसा के मुद्दे पर ध्यान देना शुरू किया। हिंसा अब नए रूपों में सामने आ रही हैं लेकिन हम अपनी पुरानी समझ को लेकर अटके हुए हैं। स्वायत्त राजनीति एक तरह से श्रमों का विभाजन है। हममें से कुछ के पैर दोनों कैम्पों में है। हम दमन को कम ज़्यादा के क्रम में नही बांटना चाहते, न ही शोषण की श्रेणियां बनाना चाहते हैं, लेकिन हमें फैसले लेने पड़ते हैं जहां हम कुछ खास मुद्दों को लेकर अलग-अलग समूहों में बंट जाते हैं। दो तरफा स्थिति में फंसे लोगों के अनुभवों से बदलाव के लिए आंदोलन में कहीं अलगाव की स्थिति आती है। सुरेश वैद जैसी महिलाओं के लिए पी. यू.डी. आर. की मुख्य पहचान थी। लेकिन उनकी वजह से जनतांत्रिक अधिकारों की पुरानी अवधारणा को चुनौती मिली। आप जनवादी अधिकारों के बिना पारिवारिक हिंसा, जो एक महिला को घर में झेलनी पड़ती है, कैसे देख सकते हैं? इस तरह से 'परिवार के भीतर’ - एक अद्भुत दस्तावेज तैयार हुआ जिसमें दहेज हिंसा को समझने की कोशिश की गई थी। यह परिवार की काफी भयपूर्ण अवधारणा थी और यह नागरिक अधिकार समूहों पर काफी जोर डालने के बाद सामने आई और जिसे वे अपने आप उठाने को तैयार नहीं थे। इसी तरह थी - विधवाओं पर रिपार्ट 'साडा हक'। आज भी शीशा दिखाने का काम जनतांत्रिक अधिकार आंदोलन की महिलाएं ही कर रही हैं। लेकिन सोच अभी भी नहीं बदली है। क्या हम उसे इतना विस्तार दे पाए हैं कि वह सभी विरोधाभासों को लेकर चल सके? महिला समूहों और जनतांत्रिक समूहों में भाई / बहिनचारे के संबंध हैं और उनकी भूमिका एक दूसरे की पूरक है। बटवारे में कोई समस्या नहीं है जब तक हम सैद्धांतिक रूप से यह मानते हैं कि दमन को कम ज्यादा श्रेणियों में रखना ठीक नहीं हैं। अगर हम व्यवस्था पर नज़र डालते हैं तो वर्ग और जाति के भेदभाव तो देख पाते हैं लेकिन पितृसत्ता के प्रभावों को नहीं। अभी भी यह मानकर चला जाता है कि सामंती प्रथा खत्म होने से पितृसत्ता खत्म हो जाएगी। तो ऐसा नहीं होने वाला है। पितृसत्ता की जड़े वर्ग और जाति की तरह ही मज़बूत हैं।"
       }
     },
     {
@@ -101,114 +86,81 @@
       "type": "paragraph",
       "content": {
         "en": "Mindsets will not change unless there is structural change. Yet, hierarchies of oppression are created. For instance, sexuality – there is resistance to bring it into the framework. Autonomy should also mean autonomy to think outside the settled framework. That is the challenge before us. Both sets of groups need to conceptualise afresh so that all structures of oppression can be brought in, and that would help us to strategise better.",
-        "hi": ""
+        "hi": "जब तक व्यवस्था के ढांचे में बदलाव नहीं आएगा, सोच नहीं बदलेगी। फिर भी दमन को ज्यादा - कम के क्रम में देखा जाता है। उदाहरण के लिए, यौनिकता को अधिकारों के ढांचे में शामिल करने का काफी विरोध हो रहा है। स्वायतत्ता का मतलब स्थापित सोच से बाहर निकलकर सोचना भी है। यह चुनौती हमारे सामने है, दोनों तरह के समूहों को फिर से सोचने-विचारने की ज़रूरत है, जिससे सब तरह के दमन को अधिकारों के समान ढांचे में शामिल किया जा सके। इसमें हमें बेहतर रणनीति बनाने में भी मदद मिलेगी।"
       }
     },
     {
-      "type": "paragraphCombo",
-      "class": "",
+      "type": "subHeading",
       "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "CHAYANIKA SHAH, FORUM AGAINST OPPRESSION OF WOMEN AND LABIA, MUMBAI, ON THE QUEER MOVEMENT",
-              "hi": ""
-            }
-          }
-        ],
-        "hi": []
+        "en": "CHAYANIKA SHAH, FORUM AGAINST OPPRESSION OF WOMEN AND LABIA, MUMBAI, ON THE QUEER MOVEMENT"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We need to talk about the history of Stree Sangam/LABIA since not many people know. In the 1990s, some people had started talking about their sexuality. In some conferences, these issues had come up to some extent. Within the women’s movement, sexuality, lesbianism had come up at a discussion and theoretical level. These are important discussions. But about living as a lesbian, there was very little talk even within the women’s movement. In Forum’s 10 year booklet we listed the issues we didn’t talk about – one was lesbianism. Even in our personal lives and even in the movement, the perspective came later. Often, even in personal life, the realisation of ‘who am I?’ comes very late, because one hardly ever thinks about who one is. To recognise that there were other women like us is how Stree Sangam started. It was not seen as a political organisation, but a space for dialogue between lesbian and bisexual women. Of course, some people from the movement and Forum Against Oppression of Women (FAOW) were part of it.",
-        "hi": ""
+        "hi": "चयनिका शाह ने कहा, हमें शायद 'स्त्रीसंगम' और 'लेबिया’ के इतिहास पर बात करनी जरूरी है क्योंकि ज्यादातर लोग इसके बारे में नहीं जानते हैं। 1990 के दशक में कुछ लोग अपनी यौनिकता पर बात करने लगे थे। कुछ सम्मेलनों में यह मुद्दे कुछ हद तक उठे भी थे। महिला आंदोलन में लेस्बियनिज्म पर बहस व सैद्धांतिक स्तर पर चर्चा हुई थी, ये महत्वपूर्ण बहसें हैं। लेकिन एक लेस्बियन की तरह रहना इसपर महिला आंदोलन में बहुत कम बात हुई थी। फोरम की 10 वर्ष की किताब में उन मुद्दों की सूची है। जिन पर हमने बात नहीं की थी उसमें एक लेस्बियनिज्म का मुद्दा था। हमारी व्यक्तिगत जिंदगियों में और आंदोलन में इसपर सोच काफी बाद में बनी। कई बार व्यक्ति के जीवन में “मैं कौन हूँ?\" की समझ काफी देर में बनती है। क्योंकि 'हम कौन है इसके बारे में कोई सोचता ही नहीं है। जब हमें यह समझ में आया कि हमारी तरह और भी महिलाएं हैं तो 'स्त्रीसंगम' की शुरूआत हुई। उसे एक राजनैतिक संगठन की तरह नहीं देखा गया बल्कि एक ऐसी जगह की तरह जहां लेस्बियन और द्विलिंगीय महिलाएं आपस में बात कर सकती थीं। यह ज़रूर था कि आंदोलन के और फोरम अगेन्स्ट ऑप्रेशन ऑफ विमेन के कुछ लोग इसका हिस्सा थे।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "After 1975-80, women’s oppression has been an identified oppression, and it was given a political perspective. But here, we began from a space where women were scared of themselves and their needs. But they were clear that their needs were different. There was a long time when there was a struggle between making it a social or political space. There is a lack of support from society and family, so there is an acute need for social space. The notion that women experiencing domestic violence would join the movement and join us in the process for change, failed. Because the onus of radicalism on the most marginalised does not work. Similarly, why expect that women, simply because they were lesbian, would be political? In fact, being marginalised, just living one’s life the way one wants is very difficult – it is a struggle in itself. We saw this in the women’s movement, and even with our group it was evident that every lesbian did not necessarily want to transform it into a political group.",
-        "hi": ""
+        "hi": "1975-80 के बाद महिलाओं के दमन व उत्पीड़न की पहचान बन चुकी थी और उसे राजनैतिक संदर्भ में देखा जाने लगा था, लेकिन हमने ऐसी जगह की शुरूआत की थी जहां महिलाएं खुद अपने से व अपनी ज़रूरतों से डरी हुई थीं। उन्हें यह तो साफ था कि उनकी ज़रूरतें अलग हैं। काफी अर्से तक यह संघर्ष चला कि वह एक सामाजिक जगह है या राजनैतिक। क्योंकि इसे समाज और परिवार में समर्थन नहीं मिलता है इसलिये सामाजिक जगह की घोर आवश्यकता है। हमारा विचार था कि पारिवारिक हिंसा का सामना करनेवाली महिलाएं इस आंदोलन से जुड़ेंगी, लेकिन ऐसा कुछ नहीं हुआ। क्योंकि आमूल परिवर्तन लाने का दायित्व हाशिए पर टिके लोग नहीं उठा सकते। इसी तरह उनसे यह अपेक्षा करना कि चूंकि वे लेस्बियन हैं, वे राजनैतिक होंगी, गलत है। असल में तो हाशिये पर रह कर अपने ढंग से जीना ही अपने आप में एक लड़ाई है। हमने महिला आंदोलन में और अपने समूह में भी यह देखा कि हर लेस्बियन इसे राजनैतिक समूह में नहीं बदलना चाहती थी।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "It has been a unique journey over the past few years. The difficulty in getting other women’s groups to talk about it, and creating spaces has been a struggle. So it is good to have spaces like this one, where one can say that one is working with dalit, adivasi women, or lesbian women in the same breath. That space too has not come overnight - it has come through knocking by women from within, from outside, and also thinking through by the groups themselves.",
-        "hi": ""
+        "hi": "पिछले कुछ सालों में यह अपने ढंग की अनोखी यात्रा रही है। दूसरे महिला समूहों से इस बारे में बात करना और वहां इसकी जगह बनाना काफी संघर्षमय रहा है। इसलिये आज इस तरह की जगह पर, जहां एक सांस में दलित, आदिवासी महिलाओं और समलैंगिकों के बारे में बात की जा सकती है, अच्छा लग रहा है। यह जगह भी रातोंरात नहीं बनी है यह महिला के अंदर व बाहर दोनों ओर से दरवाजा खटखटाने का नतीजा है। इसमे समूहों की अपनी सोच-विचार की प्रक्रिया का भी योगदान है।“"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Talking about autonomy - the group was autonomous because initially, no one wanted to be associated with it! So we automatically were autonomous. Slowly, a helpline started. Campaign groups like Caleri started, gay formations started. Around 2002, women who were with Stree Sangam in a political way felt they couldn’t run a social space. So then LABIA – Lesbians and Bisexuals in Action came up – clearly saying what we are about. In your face, no shying away. We are a feminist queer group. It’s difficult to translate queer in Hindi. There is no one word – only a paragraph! But it means a diverse range of sexuality. We like to call ourselves ‘Humjinsi’, not ‘samlaingik’. The structure of heteronormativity and compulsory heterosexuality – whoever questions it or breaks it is queer.",
-        "hi": ""
+        "hi": "स्वायत्ता पर बात - \"समूह स्वायत्त था क्योंकि शुरू में कोई उससे जुड़ना नहीं चाहता था। इसलिये हम अपने आप ही स्वायत्त हो गये ! धीरे-धीरे एक हेल्पलाइन शुरू हुई। 'कलेरी' की तरह अभियान समूह शुरू हुए। ‘गे’ समूह बने। 2002 के आसपास जो स्त्री संगम में राजनैतिक सोच की वजह से जुड़ी थीं उन्हें लगा कि वे एक सामाजिक जगह नहीं चला सकतीं। इसलिए 'लेबिया' (लेस्बियन और बाईसेक्सुअल इन एक्शन) बना स्पष्ट शब्दों में बोलते हुए कि हम हैं कौन। हमें आपसे कहने में कोई शर्म नहीं है। हम एक नारीवादी 'क्वीयर' समूह हैं। हिंदी में 'क्वीयर' का अनुवाद मुश्किल है। कोई एक शब्द नहीं है - सिर्फ एक अनुच्छेद है। लेकिन इसका मतलब है - नाना प्रकार की यौनिकता, हम अपने को 'हमजिन्सी' कहलाना पसंद करते हैं, 'समलैंगिक’ नहीं। जो भी 'इतरलिंगीयता' (heterosexuality) को सामान्य और अनिवार्य नहीं मानता - उस पर सवाल उठाता है या उसको तोड़ता है - वह 'क्वीयर' है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We fight both patriarchy and heteronormativity. Through the lesbian women’s movement, there are questions for the women’s movement. If women’s groups run a helpline, then issues of lesbian women should be part of the agenda. We are called to speak on sexuality, because we have a good understanding of the structures of sexuality and can critique it. But being queer, we might have something different to say about other aspects of the structure (not only about sexuality). But that is not as well recognised. When groups organise with a particular identity (like Muslim women), it becomes easy to simply ask Muslim women what they think, and go along with that, and sideline our own responsibility to think about Muslim women’s issues. The good thing is that we don’t want to speak on behalf of anyone. But the bad thing is that we are ghettoising them. A similar thing is happening with lesbian women.",
-        "hi": ""
+        "hi": "हमारी लड़ाई पितृसत्ता और इतरलिंगीय सामान्यता - दोनों से है। लेस्बियन महिलाओं के आंदोलन द्वारा महिला आंदोलन पर कई सवाल उठाए गए हैं। अगर महिला समूह एक हेल्पलाइन चला रहे हैं तो लेस्बियन महिलाओं का मुद्दा उसमें शामिल होना चाहिए। हमें यौनिकता पर बोलने को कहा जाता है क्योंकि हमें यौनिकता के ढांचे की अच्छी समझ है और हम उसकी समीक्षा कर सकते हैं। लेकिन 'क्वीयर' होने के नाते हम व्यवस्था के दूसरे पहलुओं पर (केवल यौनिकता नहीं) हमारी अलग राय हो सकती है लेकिन उसे ठीक से मान्यता नहीं मिलती है। जब समूह किसी खास पहचान को लेकर संगठित होते हैं (जैसे मुस्लिम महिलाएं) तो मुस्लिम औरतों से यह पूछना आसान होता है कि वे क्या सोचती हैं। और उसी को मानकर हम उनके मुद्दों के प्रति अपनी ज़िम्मेदारी दरकिनार कर देते हैं। इसमें अच्छा पक्ष यह है कि हम किसी दूसरे की ओर से नहीं बोलना चाहते। लेकिन बुरा पक्ष यह है कि उन्हें 'घैटो (ghertoise) में सीमित कर रहे हैं, लेस्बियन महिलाओं के साथ भी यही कुछ हो रहा है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "There are instances from all over the country of wanting to marry/not wanting to marry, how to live together. Concept of ‘one true love’, problems of gender behaviour within these couples etc. ­issues we are not looking at. We are told marriage is such a patriarchal institution. We feel till it is an institution/model available to everyone, we want it too. It has to be available to all. We say - say ‘no’ to marriage for all, then we say no to marriage for lesbian women. When this is the only model available and women want it, what do we do? The queer movement, and women’s movement, are not taking up this issue? We need to look at families differently, new structures of living.",
-        "hi": ""
+        "hi": "पूरे देश में ऐसे उदाहरण हैं जहां वे आपस में शादी करना चाहती हैं या नहीं करना चाहतीं। किस तरह साथ रहें?  एक 'सच्चे प्यार' की अवधारणा इन जोड़ियों में जेण्डर आचरण की समस्याएं - ऐसे मुद्दे हैं जिनकी ओर हम नहीं देख रहे हैं। हमें बताया जाता है कि शादी एक पितृसत्तात्मक संस्था का नमूना है। हमें लगता है कि जब तक यह संस्था औरों के लिए उपलब्ध है हमें भी इसकी ज़रूरत है, वह सभी को उपलब्ध होनी चाहिए, हमारा कहना है कि जब सभी को कहा जाए कि वे शादी न करें, तो लेस्बियन औरतों से भी यही कहा जाए। जब एक यही माडल उपलब्ध है और महिलाएं यह चाहती हैं तो हम क्या करें? 'क्वीयर' आंदोलन और महिला आंदोलन इन मुद्दों को नहीं उठा रहे हैं। हमें 'परिवार' को अलग तरह से देखना होगा और जीने के नए ढांचों की तलाश करनी होगी।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "LABIA has taken a conscious decision to be autonomous, non-funded. We keep all other funded groups working on sexuality on their toes. There is a lot of funding coming in for sexuality – HIV/AIDS etc. But to what extent is this work questioning the structures of heteronormativity? What are the limitations put by funders? Nowadays, nobody takes a position that there should not be funding. There is a need to have funded groups. But then what is the role of groups like ours? Being what we are – loose structure…young people...with very little time except to live their lives, do their jobs, and to do this work along with that is very difficult. We have a small voice, we know, but even then we want to stay autonomous and make our voices heard. We play an important role in the women’s movement as well as the queer movement. The challenge is how to maintain that?",
-        "hi": ""
+        "hi": "'लेबिया' ने स्वायत्त रहने और फंड न लेने का फैसला सोच-समझकर लिया है। हम यौनिकता पर काम कर रहे फंड लेने वाले समूहों को सतर्क रखते हैं। यौनिकता, एच. आई. वी./एडस् के लिए बहुत फंड उपलब्ध हैं। लेकिन वे किस हद तक इतर लिंगीय ढांचे की सामान्यता पर सवाल उठा रहे हैं? फंड देने वाले उन पर क्या सीमाएं लगा रहे हैं? आज कोई भी यह नहीं कहता कि वित्तीय सहायता नहीं लेनी चाहिए। फंड वाले समूह होने चाहिए। लेकिन फिर हमारे जैसे समूहों की क्या भूमिका होनी चाहिए? हम जो हैं  -एक ढीला-ढाला ढांचा...युवा लोग - जिनके लिए अपनी जिंदगी जीने और अपनी नौकरी करने के इलावा इस तरह का काम करना बहुत मुश्किल है। हमारी आवाज़ बहुत छोटी है फिर भी हम स्वायत्त रहना चाहते हैं। अपनी आवाज़ सुनाना चाहते हैं, हमारी 'क्वीयर' आंदोलन और महिला आंदोलन दोनों में एक महत्वपूर्ण भूमिका है। हमारे सामने चुनौती हैं कि हम कैसे उसे बनाए रखें?”"
       }
     },
     {
-      "type": "paragraphCombo",
-      "class": "",
+      "type": "subHeading",
       "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "SARASWATHI ON ORGANISING DALIT WOMEN WORKERS IN KARNATAKA",
-              "hi": ""
-            }
-          }
-        ],
-        "hi": []
+        "en": "SARASWATHI ON ORGANISING DALIT WOMEN WORKERS IN KARNATAKA"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "I am nervous about talking in English and Hindi, so I will sing now to ease my tension. This Kannada song is by a famous Dalit poet, and I am very proud to be singing this song. It is about letting our silences speak. It’s called ‘Hejje Maatadu’, written by the Dalit poet Ramaiyya.",
-        "hi": ""
+        "hi": "\"मुझे अंग्रेजी और हिंदी में बात करनी है यह सोचकर थोड़ी सी घबराहट हो रही है। इसलिए अपना तनाव दूर करने के लिए मैं एक गाना गाऊंगी। वह 'हमारी खामोशियों को बोलने दो' के बारे में हैं। कन्नड़ में गाने का शीर्षक है \"हे जे मातादु (दलित कवि रमैया द्वारा रचित)"
       }
     },
     {
-      "type": "paragraphCombo",
-      "class": "",
+      "type": "subHeading",
       "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "Hejje Maatadu",
-              "hi": ""
-            }
-          }
-        ],
-        "hi": []
+        "en": "Hejje Maatadu"
       }
     },
     {
@@ -222,126 +174,126 @@
       "type": "paragraph",
       "content": {
         "en": "Let our footsteps speak",
-        "hi": ""
+        "hi": "हमारे कदमों को बोलने दो"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Let our anklets speak",
-        "hi": ""
+        "hi": "हमारी पायल को बोलने दो"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Let the fragrance of the jasmine speak",
-        "hi": ""
+        "hi": "जेस्मीन की खुशबू को बोलने दो"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Let our silences speak",
-        "hi": ""
+        "hi": "हमारी खामोशियों को बोलने दो"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The garden of flowers is distant.",
-        "hi": ""
+        "hi": "फूलों के बाग बहुत दूर हैं।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The path is full of thorns.",
-        "hi": ""
+        "hi": "रास्ता कांटों से भरा है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The night is cold.",
-        "hi": ""
+        "hi": "रात बहुत ठंडी है। अगर हमारे सामने"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Even if an army of swords should come upon us",
-        "hi": ""
+        "hi": "तलवारों की सेना भी आ जाए"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "One lamp is enough to light another and another",
-        "hi": ""
+        "hi": "एक दिया ही काफी है दूसरा दिया जलाने के लिए और दूसरा"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Until the path is bright with the glow of any lamps.",
-        "hi": ""
+        "hi": "जब तक रास्ता रोशन नहीं हो जाता बहुत से दियों की रोशनी से।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Our eyes will dream of the garden of flowers",
-        "hi": ""
+        "hi": "हमारी आंखे सपना देखेंगी"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We will sing and dance on the journey",
-        "hi": ""
+        "hi": "फूलों के बागों का हम सफर में गाएंगे, नाचेंगे"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The rainbow will reappear",
-        "hi": ""
+        "hi": "इंद्रधनुष फिर से दिखेगा दुनिया फिर से होगी रोशन।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The world with be regenerated, radiant.",
-        "hi": ""
+        "hi": "हम दूसरों के छोड़े कंकडों के पीछे चलेंगे बिना नक्शे के निशानों की यात्रा पर"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We will follow the pebbles that others left to mark the unmapped journey",
-        "hi": ""
+        "hi": "हमारी प्यार भरी देखभाल तलवारों के जख्मों को भर देगी और राख की बंजर भूमि से"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Our loving care will heal the sword wounds and through the ashy barren land",
-        "hi": ""
+        "hi": "फिर जवां धरती अंकुरित होगी।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The youthful earth will sprout again.",
-        "hi": ""
+        "hi": "एक वक्ता के बजाए मैं यहां एक मित्र की हैसियत से हूँ और बंगळूर से अपने अनुभव आपके साथ बांटने आई हूँ। मैं अपने जीवन की दो घटनाओं के बारे में बात करूंगी। जब मै पांचवी कक्षा में थी तो मुझे गांधी जी के बारे में एक कहानी सुनाई गई कि वे अपने लिए स्वयं सूत कातते थे। मै बहुत प्रभावित हुई। घर जाकर जब मैं अपने जूते खुद सिलने लगी तो पिताजी ने मुझे बहुत मारा। मुझे ताज्जुब हो रहा था कि मेरे पिता मुझे क्यों मार रहे हैं जबकि मैं गांधीजी के समान एक महान काम कर रही थी। दूसरे जब मैंने पावड़ा कर्मिओं (नगर निगम सफाई कर्मचारियों) के साथ काम करना शुरू किया मेरे पिताजी ने इसका कड़ा विरोध किया। मुझे 42 वर्ष की उम्र में इसके जवाब समझ में आए। मेरे पिताजी उस समुदाय के थे जो मरे जानवरों को लाकर उनकी खाल साफ करके चप्पल बनाते थे। यह एक श्राप की तरह था अपने मूल को छिपाना।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Rather than a ‘speaker’, I am here as a friend who has come from Bangalore to share. I want to talk about two incidents. When in 5th standard, a story was told in my class about Gandhiji, who spun his own yarn. I was very moved, and on going home, began stitching my shoe, but got a beating from my father. I wondered why my father was hitting me, when I was doing a great thing like Gandhi. And the second was when I joined the powrakarmikas (municipal cleaners) – there was a strong resistance from my father. These two answers came to me at the age of 42, that my father also came from the same community – that picks up dead animals, cleans them and makes chappals. It is like a curse – to hide one’s origins.",
-        "hi": ""
+        "hi": "मेरी दो पहचान हैं- एक औरत की और दूसरी मडीगा जाति के दलित की, जो अछूतों में भी सबसे नीची जाति मानी जाती है। दलित आंदोलन में हमेशा सब मुझसे पूछते थे कि मैं क्यों नारीवादी आंदोलन की ऊँची जाति की, छोटे बालों वाली, अंग्रेजी बोलने वाली महिलाओं के साथ मिलती जुलती थी। और जब मैं इनके पास जाती थी तो मुझे बताया जाता कि उठाने के लिए जाति के अलावा और भी बहुत से मुद्दे हैं, उन पर बात करनी है - उदाहरण के लिए, पितृसत्ता। मेरा कई आंदोलनों से जुड़ाव है लेकिन दलितों और गैर दलितों के बीच एक भारी दीवार है। जब मैंने अपनी बैंक की नौकरी छोड़ी और पावड़ा कर्मिकों के साथ शामिल हुई तो दलित होने के नाते उनके साथ काम करना अपेक्षाकृत आसान था। अपनी पूरी ताकत और संसाधनों तथा स्वायत्त राजनीति के साथ जमादार यूनियन में शामिल हो गई। कोई फंड नहीं, कोई राजनैतिक जुड़ाव नहीं, लेकिन मुझे अपनी भूमिका भी बिल्कुल साफ नही थी। मैं कुछ काम करना चाहती थी, लेकिन क्या व कैसे करना है, नहीं जानती थी। लेकिन मुझे मालूम था कि दलितों के लिए ट्रेड यूनियन आंदोलन बहुत महत्वपूर्ण है। उन्हें उनके बुनियादी अधिकार भी नहीं मिले हुए थे। उनके कामों की स्थितियां बहुत खराब थीं - न दस्ताने, न गमबूट। दस हज़ार से ज़्यादा लोग सफाई का काम करते हैं, जो बिना किसी सुविधाओं के सुबह 7 बजे से दोपहर 2 बजे तक गधों की तरह काम करते हैं। तथाकथित सभ्य जन इन्हें पीने के लिए पानी तक नहीं देते हैं। 80 प्रतिशत से ज़्यादा कामवालियां मेरे समुदाय की औरतें हैं। वर्ग, जेंडर, जाति तीनों के लिए वहां काम करना बहुत महत्वपूर्ण है।"
       }
     },
     {
@@ -362,45 +314,34 @@
       "type": "paragraph",
       "content": {
         "en": "There were issues about (1) part time and full time activists, and raising money for them (2) collective democratic leadership, particularly that of women was very difficult and (3) lack of moral and emotional support. If I have emotional support, I can work like a donkey. But without it, can’t work. Got a lot of support from Manasa. I worked, but I had no official position. Therefore in decision-making, I found participation problematic. (4) Dealing with male ego was terrible, especially trade unionists with 40 years experience! It is very difficult to get women into collective decision-making. So it was very difficult for me to participate and justify my involvement in both Dalit and women’s movement.",
-        "hi": ""
+        "hi": "वहां कई मुद्दे थे - (1) अर्धकालिक व पूर्णकालिक एक्टीविस्टों के लिए पैसे जुटाना, (2) सामूहिक, जनतांत्रिक नेतृत्व,  महिलाओं के लिए इसमें खास मुश्किलें थीं| (3) नैतिक व भावनात्मक समर्थन व सहारे की कमी। अगर मुझे भावनात्मक सहारा मिले तो मैं गधे की तरह काम कर सकती हूं। लेकिन उसके बिना मैं काम नहीं कर सकती। मुझे 'मानसा' से बहुत सहारा मिला। मैं काम तो कर रही थी लेकिन मुझे आधिकारिक पद नहीं मिला हुआ था, इसलिए फैसले लेने में मुझे काफी मुश्किलें आती थीं। (4) 'पुरुष' अहम से निबटना भी मुश्किल काम था, खासकर 40 साल पुराने, अनुभवी ट्रेड यूनियन कार्यकर्ताओं, महिलाओं को सामूहिक फैसले लेने के लिए तैयार करना भी मुश्किल काम था। दलित और महिला दोनों आंदोलनों में मेरी भागीदारी और उसे न्यायसंगत ठहराना काफी मुश्किल था।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The positive bit was being part of these movements. We started a support group, in which there were autonomous, non-funded groups, and they supported our movement (of powrakarmikas). In the morning, it was said that funding is justified for salaries of grassroots women. But I come from Karnataka where the movement of Dalits was started by penniless Dalits. What were their assets? The anger in their bellies, the songs in their hearts and their art – they are fantastic drummers. We can question what stage has it reached etc. – but that is a separate issue. The Dalit movement was autonomous unto the 80s and even 90s. And it was very gender sensitive.",
-        "hi": ""
+        "hi": "इन आंदोलनों का हिस्सा होना एक सकारात्मक पहलू था। हमने एक समर्थन समूह शुरू किया जिसमें स्वायत्त, फंडिंग न लेने वाले समूह थे, जिन्होनें हमारे (पावड़ाकर्मिकों) के आंदोलन को समर्थन दिया। सुबह यह कहा गया कि जमीन से जुड़ी औरतों को तनख्वाह देना न्यायसंगत है, लेकिन मैं कर्णाटक में जहां से आई हूं, दलितों के लिए आंदोलन अत्यंत निर्धन औरतों ने शुरू किया था,  उनकी संपत्ति क्या थी? उनके पेट का गुस्सा, उनके दिलों का संगीत और उनकी कला -वे अद्भुत ड्रम बजाने वाले थे। हम यह सवाल उठा सकते हैं कि आज कहां पहुंचे हैं! लेकिन वह एक अलग मुद्दा है। 80-90 के दशक तक दलित आंदोलन स्वायत्त था और वह बहुत जेंडर संवेदनशील था।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "And the women’s groups of 1970s and 1980s were also sensitive to Dalit issues. But I also feel that the women’s movement has not used the wit, the strength and potential of the Dalit women very well. Also it has not understood the different ways in which patriarchy and sexuality issues operate in Dalit communities. The feminist movement has been very important to me and autonomous politics is very precious. It has helped me to understand human contradictions and human complexities. When we talk of democracy and equality or collectivity and we collect even one rupee for work, that is very important. For me, activism is very spiritual. Spirituality minus gods and goddesses and religions. Gods in my community are not up there. Gods are talked to, shouted at, fed, cajoled. I need gods like that!",
-        "hi": ""
+        "hi": "1970-80 के दशक में महिला समूह भी दलित मुद्दों को लेकर बहुत संवेदनशील थे। मुझे यह भी लगता है कि महिला आंदोलन ने दलित महिलाओं की बुद्धिमत्ता, शक्ति और क्षमता का ठीक से इस्तेमाल नहीं किया है। और उन्होनें यह भी समझने की कोशिश नहीं की कि किन तरहों से दलित समुदायों में पितृसत्ता और यौनिकता के मुद्दे काम करते हैं। नारीवादी आंदोलन मेरे लिए बहुत महत्वपूर्ण रहा है और स्वायत्त राजनीति बहुत कीमती, उससे मुझे मानवीय विरोधाभास और मानवीय जटिलताओं को समझने में मदद मिली है। जब हम जनतंत्र, बराबरी या सामूहिकता की बात करते हैं तो हम काम के लिये एक रुपया भी जुटा लेते हैं और यह बहुत महत्वपूर्ण है। मेरे लिये एक्टीविज़्म एक आध्यात्मिक अनुभव है। आध्यात्मिकता जिसमें देवी देवताओं और धर्म का कोई स्थान नहीं है। मेरे समुदाय के देवता कहीं ऊपर नहीं विराजते। हम उनसे बात करते हैं, उन पर चिल्लाते हैं, उन्हें भोजन कराते हैं, उन्हें मनाते हैं। मुझे ऐसे देवताओं की ज़रूरत है।\""
       }
     },
     {
-      "type": "paragraphCombo",
-      "class": "",
+      "type": "subHeading",
       "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "SHAMIM, SHRAMIK ADIVASI SANGHATHAN, MADHYA PRADESH, ON MASS ORGANISING AND POLITICAL MOBILISATION",
-              "hi": ""
-            }
-          }
-        ],
-        "hi": []
+        "en": "SHAMIM, SHRAMIK ADIVASI SANGHATHAN, MADHYA PRADESH, ON MASS ORGANISING AND POLITICAL MOBILISATION"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "I first started working in MP in Bargi – the site of the first dam on the Narmada river. I met Anurag, and we got married and moved to Betul district to work with adivasis, mostly Korkus and Gonds. We have spread now to Harda and Khandwa. There is a lot of injustice and oppression. We went to this area precisely because we did not want to work with any established organisation with a hierarchy. We wanted to work in our own way.",
-        "hi": ""
+        "hi": "मैने सर्वप्रथम मध्यप्रदेश में बारगी में काम करना शुरू किया, जहां नर्मदा नदी पर पहला बांध बन रहा था। मैं वहां अनुराग से मिली और हमने शादी कर ली। हम आदिवासियों (ज़्यादातर कोरकस और गोण्ड) के साथ काम करने बेतूल जिले चले गए। अब हम हरदा और खांडवा जिले में भी काम कर रहे हैं। वहां दमन और अन्याय बहुत ज़्यादा है। हम वहां खासकर इसलिए गए कि हम पहले से स्थापित संगठन, जिसमें पदों का क्रम हो, काम नहीं करना चाहते थे। हम अपने ढंग से काम करना चाहते थे। जब हमने वहां काम शुरू किया तो यहां के लोगों ने हम पर चुनावी राजनीति के लिए वोट बटोरने का आरोप लगाया। इसलिए हमने उनसे वादा किया कि हम ऐसा नहीं करेंगे। हम में चुनाव के खिलाफ मध्यवर्गीय अरुचि भी थी। हम अपने को 'गंदी' चुनावी राजनीति से अलग रखना चाहते थे। वह हमारी पहली गलती थी। अब हमें लगता है कि जनतंत्र में हम बिना चुनावी राजनीति में हिस्सा लिए कोई बदलाव नहीं ला सकते। हम राजनीति से 'दूषित' नहीं होना चाहते थे। मगर हमें यह समझ में आया कि जिन लोगों के साथ हम काम कर रहे हैं वे ही अंततः भ्रष्ट लोगों को सत्ता में ला रहे हैं। हम चार साल तक इस संकटमय स्थिति में रहे। हम स्थापित पार्टियों में से किसी में भी शामिल नहीं हो सकते थे क्योंकि वे हाशिए के लोगों को अपने हितों के लिए इस्तेमाल कर रहे थे और सांप्रदायिकता की राजनीति खेल रहे थे। हम बिना किसी गैरबराबरी का समाज चाहते थे - ग्रामीण और शहरी, शिक्षित और अशिक्षित, आदिवासी और दलित सभी महिलाएं बराबर हों।"
       }
     },
     {
@@ -411,48 +352,44 @@
       }
     },
     {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "The challenge is to evolve a new political culture and build a new revolutionary electoral politics"
+      }
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We decided to forge a new path, and decided to make our own party – Samajwadi Jan Parishad. We have branches in 14 states and are working with marginalised people and adivasis. We have been working for 14 years. For the first three years, no one supported us. We were often called Naxalites and thrown into jail. And then we realised that our energies are getting frittered away and we must channelise them and become part of the most effective medium – electoral politics. If you believe in democracy, then this is the only system available today, and one must utilise it, and imbue it with your own progressive values. To get out of the swamp of current electoral politics with all its murkiness, evolve a new political culture and build a new revolutionary electoral politics, that is the challenge.",
-        "hi": ""
+        "hi": "हमने एक नया रास्ता निकाला। हमने अपनी पार्टी 'समाजवादी जन परिषद’ बनाई। उसकी शाखाएं 14 राज्यों में हैं जो हाशिए पर रह रहे और आदिवासी लोगों के साथ काम कर रही हैं। पहले तीन साल किसी ने हमारी मदद नहीं की, अक्सर हमें नक्सलवादी समझकर जेल भेज दिया जाता था। तब हमें यह अहसास हुआ कि हमारी ताकत यूँ ही व्यर्थ जा रही है, हमें एक दिशा देनी चाहिए। हमें अपनी ताकत सबसे प्रभावी माध्यम चुनावी राजनीति में लगानी चाहिए। अगर आप जनतंत्र में विश्वास करते हैं तो यही एक उपलब्ध तंत्र है, जिसका इस्तेमाल हमें करना चाहिए और उसमें हमें प्रगतिशील मूल्यों का रंग चढ़ाना चाहिए। वर्तमान घिनौनी चुनावी राजनैतिक दलदल से निकलकर एक नई राजनैतिक संस्कृति विकसित करनी चाहिए और एक नई क्रांतिकारी चुनावी राजनीति का निर्माण करना चाहिए। और यह एक चुनौती है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Of course, it’s not easy. Everyone (all parties, bureaucracy, media) are out to malign the activists, especially the women. If you take a rally to the Collector and get your demands met, then the media says you are having an affair with the Collector. If you get imprisoned, then you are a Naxalite. There is no third option. I am supposed to have had an affair with every SP and Collector in the district! We stood in Harda, for MLA, against a whole bunch of goondas and mafia. But I feel that it has made us more powerful in many ways. Also, we are non-funded. So fighting an election was not easy. But we feel that it was very important that we even fought an election. Because it posed an alternative in front of people. It is even more important than winning. This we did despite the fact that bigger parties used goons to harass our activists, beat them up, got our jeep impounded, put us in jail. But in many such cases people sympathised and empathised with us, as honest people. When we were arrested, some women in a basti, who had never earlier supported us, refused to eat food that night.",
-        "hi": ""
+        "hi": "यह ज़रूर है कि यह आसान नहीं है। हर कोई (सभी पार्टियां, अफसरशाही, संचार माध्यम) एक्टीविस्टों को बदनाम करने में लगे रहते हैं। अगर आप कलैक्टर के पास जाकर रैली करते हैं तो मीडिया कहता है कि आपका कलैक्टर के साथ अफेयर है। अगर आप जेल जाते हैं तो आप नक्सलवादी हैं, कोई तीसरा विकल्प नहीं है। माना जाता है कि हर जिले के पुलिस सुपरिटेंडंट और कलैक्टर के साथ मेरा अफेयर (नाजायज संबंध) है। हरदा में हमने एम. एल. ए. का चुनाव गुंडों के समूह व माफिया के खिलाफ लड़ा। लेकिन हमें यह लगता है कि इससे हमारी ताकत कई तरह से बढ़ी है। हम फंड भी नहीं लेते, इसलिये चुनाव लड़ना आसान नहीं था। लेकिन मुझे लगता है कि चुनाव लड़ना अपने आप में महत्वपूर्ण था, वह जीतने से कहीं ज़्यादा महत्वपूर्ण था क्योंकि उसने लोगों के सामने एक विकल्प रखा। यह हमने बड़ी पार्टियों के गुंडों द्वारा हमारे एक्टीविस्टों को तंग करने के बावजूद किया। हमारी मार पिटाई की, हमारी जीप ज़ब्त कर ली और हमें जेल में बंद कर दिया। लेकिन जैसा कि ऐसे मामलों में ज़्यादातर होता है, हमें इमानदार मान कर लोगों की सहानुभूति और भावनाएं हमारे साथ थीं। जब हमें जेल भेजा गया तो बस्ती की कुछ औरतों ने, जिन्होंने हमें कभी समर्थन नहीं दिया था,  उस रात खाना नहीं खाया।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We had started knowing we will win after a long time and we were ready to lose in preparation for that victory. There are five aspects: organisation building; agitation/protest; ideological change - in mindsets and perspectives; mass movement and political mobilisation: electoral politics. With globalisation and money becoming available and all important, our strategy has to be multi-pronged. Politics means we have to think of alternatives for everything and everyone. We have to work on our own funding, and that is going to be our strength. Only then will the embers be fanned and flames rise. Thank you, Zindabad.",
-        "hi": ""
+        "hi": "हमें धीरे-धीरे यह समझ में आ रहा था कि हमें जीतने में काफी समय लगेगा। और उस जीत की तैयारी के लिए कुछ हारने को हम तैयार थे। चुनावी राजनीति के पांच पहलू हैं-संगठन बनाना, आंदोलन करना, सोच व नज़रिए में वैचारिक बदलाव, जन आंदोलन और राजनैतिक लामबंदी। वैश्वीकरण और पैसा मिलने के साथ यह बहुत जरूरी है कि हमारी रणनीति बहुर्मुखी हो। राजनीति का मतलब है हमें हरेक के लिए और हर चीज के विकल्प सोचने होंगे. हमें अपनी फंडिंग पर निर्भर रहना होगा और वही हमारी ताकत होगी। तभी अंगारों को हवा मिलेगी और लपटें उठेंगी। धन्यवाद ! जिंदाबाद!!\""
       }
     },
     {
-      "type": "paragraphCombo",
-      "class": "",
+      "type": "subHeading",
       "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "KIRAN DUBEY ON THE SATHIN UNION, RAJASTHAN",
-              "hi": ""
-            }
-          }
-        ],
-        "hi": []
+        "en": "KIRAN DUBEY ON THE SATHIN UNION, RAJASTHAN"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Since morning, I have seen the people who have laid the foundation of this organisation. A pillar that has given us strength from time to time. On behalf of the Sathins of Rajasthan, I congratulate Saheli. I am also thankful for the opportunity to share the struggle of the Sathins on this historic day.",
-        "hi": ""
+        "hi": "सुबह से मैंने उन लोगों को देखा जिन्होंने संस्था की नींव डाली है - एक स्तंभ जिसने हमें समय-समय पर बहुत ताकत दी है। राजस्थान की साथिनों के साथ मैं 'सहेली' को बधाई देती हूं। मैं इस ऐतिहासिक दिन पर साथिनों के संघर्ष के अनुभव बांटने का मौका दिए जाने के लिए धन्यवाद देना चाहूंगी। मैं यहां खासकर यूनियन की प्रक्रियाओं के बारे में बताना चाहूंगी। यह यूनियन एक स्वतंत्र ट्रेड यूनियन है- महिला विकास कार्यक्रम, राजस्थान की 'साथिन' कार्यकर्ताओं का। यूनियन के एजेण्डे में कार्यकर्ताओं के अधिकार, महिला अधिकार और अन्य महिला मुद्दे है।"
       }
     },
     {
@@ -466,14 +403,14 @@
       "type": "paragraph",
       "content": {
         "en": "Through the WDP, women were activated and their participation at the grass roots increased. Women began breaking out of the shackles of traditional bondage and raised issues that had till now been socially prohibited. They took part in the jati (caste) panchayat; protested against domestic and other forms of violence; demanded property and other rights etc. Information was shared with the village women, about government schemes related to health, education, public distribution, etc. as well as the rules about wages and measurements in famine works; minimum wages; land records; property and other legal rights etc. As women’s power at the grassroots found an identity and the issues being raised started affecting the existing power equation, department started to exercise control.",
-        "hi": ""
+        "hi": "महिला विकास कार्यक्रम के जरिए महिलाओं को सक्रिय बनाया गया और जमीनी स्तर पर उनकी भागीदारी बढ़ी। महिलाएं पारिवारिक बंधनों की जकड़ से बाहर आई और उन्होंने ऐसे मुद्दे उठाए जिन्हें उठाने की सामाजिक मनाही थी। उन्होंने जाति पंचायत में हिस्सा लिया। घरेलू और दूसरे प्रकार की हिंसाओं का विरोध किया। संपत्ति एवम् अन्य अधिकारों की मांग की। साथ में गांव की औरतों को स्वास्थ्य, शिक्षा और सार्वजनिक वितरण प्रणाली की सरकारी योजनाओं की जानकारियां दी गईं। साथ ही साथ उन्हें सूखे के दिनों में काम के मापदण्ड और वेतन, न्यूनतम मजदूरी, भूमि रिकॉर्ड, संपत्ति और दूसरे कानूनी अधिकार आदि की जानकारियां भी दी गई। जैसे-जैसे ज़मीनी स्तर पर महिलाओं की ताकत की पहचान बनी और मुद्दों के उठने से सत्ता के मौजूदी समीकरण पर असर होने लगा तो विभाग ने उन पर नियंत्रण लगाने शुरू किए।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "There was growing discontent. The Sathin grew increasingly aware of the exploitative nature of her employment and the blatant inequalities in the salary structure within the hierarchy of WDP. Added to this, the Sathins experienced the true nature of the state, by witnessing the response to some specific situations. Some Sathins and village women of Kekri panchayat, had participated in the National Women’s Conference at Calicut in December 1990, under an independent banner. This was not tolerated by the department, and punitive action was taken and their jobs terminated on their return. They however continued their struggle for justice and fought a legal battle right up to the Supreme Court.",
-        "hi": ""
+        "hi": "असंतोष बढ़ता जा रहा था। साथिनों में अपने काम के शोषण के बारे में और महिला विकास कार्यक्रमों के भीतर तनख्वाहों के ढांचे में खुलेआम अंतर के बारे में जागरूकता बढ़ी। इसके साथ ही साथिनों ने राज्य की भूमिका की असलियत पहचानी, कुछ खास स्थितियों में। 1 दिसंबर, 1990 के कालिकट में हुए राष्ट्रीय महासम्मेलन में केकरी पंचायत की कुछ ग्रामीण महिलाओं ने एक स्वतंत्र झंडे के तले भाग लिया था। इसे विभाग सहन नहीं कर पाया और वापस आने पर उन्हें नौकरी से निकाल दिया गया। लेकिन उन्होंने अपनी न्याय की लड़ाई जारी रखी और वे सुप्रीम कोर्ट तक गईं। महिला विकास कार्यक्रम का वर्ग चरित्र साफ दिखाई दे रहा था। कार्यक्रम के विभिन्न स्तरों के कार्यकर्ताओं के बीच तनाव काफी बढ़ा। कार्यक्रम के विरोधाभास उभरने से आंदोलन में टूटन आई, जो सत्ता के पदों पर थे उन्होंने सरकार का साथ दिया और साथिनों ने गांव की महिलाओं का। साथिनों को महिला आंदोलन के एक बहुत छोटे हिस्से से समर्थन व सहारा मिला। विडंबना यह थी कि ग्रामीण महिलाओं के सशक्तीकरण के कार्यक्रम में उन्हीं के योगदान को मान्यता नहीं मिली, बल्कि उनके श्रम का शोषण किया गया। 1990 में पदमपुरा के साथिन मेले में साथिनों ने हड़ताल कर दी और अपने मानदेय में बढ़ोतरी की मांग रखी। भीलवाड़ा में कुछ बातचीत हुई। हड़ताल से मुख्यमंत्री पर दबाव पड़ा और उन्होंने साथिनों का मानदेय रु. 50 प्रतिमाह बढ़ा दिया। यूनियन प्रक्रिया में यह महत्वपूर्ण मोड़ था। इससे साथिनों की ताकत काफी बढ़ी।"
       }
     },
     {
@@ -481,6 +418,13 @@
       "content": {
         "en": "The class character of WDP became clearer and there were tensions between the functionaries at the different levels of the programme. Contradictions of the programme had surfaced forcing a split in the movement. Those in positions of power now sided with the government and the Sathins sided with the village women. The Sathins had support from a very small section of the women’s movement.",
         "hi": ""
+      }
+    },
+    {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "Ironically, a programme initiated to empower rural women, was on the contrary exploiting Sathins' labour"
       }
     },
     {
@@ -494,14 +438,14 @@
       "type": "paragraph",
       "content": {
         "en": "There was stiff opposition from the government, as well as from a very large segment of the women’s organisations and the NGO sector within the state. Because they felt that the anganwadi union gave minimal attention to women’s issues, the Sathins decided a separate union would be a better option to that of joining the existing ones. Theirs was an attempt to widen the trade union agenda with a focus on workers’ rights, to now also include the issues and concerns of the rural women. Finally, the union was registered in Ajmer.",
-        "hi": ""
+        "hi": "सरकार से इसका कड़ा विरोध हुआ। और महिला संगठनों के एक बड़े हिस्से और राज्य के गैर-सरकारी संगठनों ने भी विरोध किया क्योंकि साथिन यूनियन महिला मुद्दों पर ज़्यादा कुछ काम नहीं कर रही थी। साथिनों ने आंगनवाड़ी कार्यकर्ताओं से अलग यूनियन बनाने की सोची। और भी जो यूनियन थे वे उनमें शामिल नहीं होना चाहती थीं। उन्होंने कार्यकर्ताओं के एजेण्डे को और व्यापक बनाने की कोशिश की और उसमें ग्रामीण महिलाओं के मुद्दों को और सरोकारों को भी शामिल किया। अंत में अजमेर में यूनियन को रजिस्टर करा दिया गया। राजस्थान के महिला आंदोलन में महिला विकास कार्यक्रम की स्थिति काफी महत्वपूर्ण थी। उनकी उपस्थिति आंदोलन में भी थी और राज्य सरकार में भी। इसलिए उनका संपूर्ण कार्यक्रम से एक भावनात्मक संबंध था मानों यह आंदोलन न होकर उनका कार्यक्रम हो। और शायद इसीलिए जब कहीं संघर्ष की स्थिति आती थी तो उनकी तेज़ भावनात्मक प्रतिक्रिया होती थी। सामूहिक कार्यप्रणाली और संयुक्त मोर्चे के स्वरूप के पीछे महिला विकास कार्यक्रम के ढांचे की गैरबराबरियां साफ नहीं दिखती थी। स्वयम् महिला आंदोलन में भी एक विरोधाभास था। उसमें सत्ता और शोषण के ढांचे को न्यायसंगत मानकर स्वयम् महिलाओं के योगदान को कम करके आंका जा रहा था।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The WDP occupied a central place within the women’s movement in Rajasthan. It had a dual ownership shared between the movement and the state. This sometimes led to a possessive attachment to the programme, on the part of the movement, and is perhaps an explanation for the strongly emotional reaction to some conflict situations. The hierarchical inequities within the structure were blurred through processes of collective functioning and through the projection of a united front. It was paradoxical that women from within the women’s movement when they were in situations of authority and control justified exploitative structures which grossly undervalued women’s work and contribution.",
-        "hi": ""
+        "hi": "साथिनों के यूनियन बनाने के निर्णय का जो कार्यक्रमों के भीतर महिला आंदोलन के प्रतिनिधियों द्वारा विरोध हुआ, उसे उपरी तथ्यों को ध्यान में रखकर आंका जाना चाहिए। साथिनों पर यह भी आरोप लगाया गया था कि वे कार्यक्रम के अभिप्राय को ठीक से नहीं समझ रही हैं, वे सेवा भाव और सामुदायिक सेवा से दूर हट कर निजी स्वार्थी को देख रही हैं। उन पर आंदोलन को विभाजित करने और नेतागिरी करने, आपसी विश्वास को तोड़ने का भी आरोप लगाया गया। साथिन यूनियन को एक खतरे की तरह देखा जाने लगा क्योंकि वे न सिर्फ सशक्तीकरण के विचार को एक बड़ा दायरा प्रदान कर रही थीं वरन उनका असर अनेक तरह के स्वैच्छिक कार्यकर्ताओं पर भी पड़ रहा था। जनवरी 1993 में साथिन यूनियन के रजिस्ट्रेशन के बाद यूनियन को और सभी जिलों में फैलाने की कोशिश की, जिसका काफी विरोध हुआ। यूनियन की योजना में मांगों का एक मसविदा तैयार करना और सरकार द्वारा उन मांगों को पूरा करने की रणनीति बनाना था।"
       }
     },
     {
@@ -515,7 +459,7 @@
       "type": "paragraph",
       "content": {
         "en": "The registration of the Sathin union in January 1993 was followed by efforts to spread the union to all the districts, a process met with a lot of opposition. The action plan of the union included the framing of the charter of demands and working out strategies to get the demands met by the government.",
-        "hi": ""
+        "hi": "सरकार के कड़े विरोधों के बीच मई 1993 में यूनियन का पहला राज्यस्तरीय कन्वेंशन हुआ। साथिनों ने महिला विकास कार्यक्रम में उनके बुनियादी अधिकार न दिए जाने और राज्य की महिला विरोधी नीतियों को मुख्य मुद्दा बनाकर सरकार को पेश किया और स्पष्ट शब्दों में कहा कि सरकार को इन पर ध्यान देना चाहिए। उस समय जो नारे लगाए गए उन में उनकी मांग स्पष्ट थी - उदाहरण के लिए \"मान और अधिकार चाहिए\", \"काम का पूरा दाम चाहिए\", \"कर्मचारी दर्जा दो\", \"सेवा के लिए सुरक्षा दो\"।"
       }
     },
     {
@@ -564,14 +508,55 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "The first annual state level convention of the union was held in May 1993 against strong resistance from the government. The denial of their basic rights as workers within WDP and the anti women policies of the state were recognised by the Sathins and articulated as core issues that needed to be addressed. The slogans reflected the thrust. For example: “",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Maan aur adhikaar chahiye, Kaam ka pura daam chahiye",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "” (a demand for rights, respect and a just wage); “",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Karamchari ka dharja do, sewa ke liya suraksha do",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "” ( a demand for status and security).",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The Sathin union received its first jolt from the government in January 1995, when it was decided to retrench the existing Sathins and recruit new ones in different gram panchayats; to limit the tenure of appointment of the new Sathins to five years and to fix an age limit for the Sathins. The Sathins replied in song: Atal Bihari Vajpayee – an old man running the country, and Bhairon Singh Shekhawat, an old man running Rajasthan. So why not retrench them first?!",
-        "hi": ""
+        "hi": "जनवरी 1995 में साथिन यूनियन को सरकार से पहला धक्का तब लगा जब उन्होंने पुरानी साथिनों को काम से हटाने और नई साथिनों को काम पर लगाने की घोषणा की। उनका पांच वर्ष का कार्यकाल और आयुसीमा भी निर्धारित कर दी। साथिनों ने अपना जवाब एक गाने में दिया - अटल बिहारी बाजपेयी देश चला रहे हैं और भैरोसिंह शेखावत जैसे बूढ़े आदमी राज्य चला रहे हैं, तो पहले उन्हें क्यों न नौकरी से हटाया जाए? साथिनों ने जानना चाहा, 'क्या सरकार अब उन ग्रामीण महिलाओं के सशक्तीकरण की आशा पांच वर्ष के भीतर कर रही है, जो सदियों पुरानी परंपराओं के रंग में रंगी हुई हैं? सरकार जो इतने सारे संसाधनों के होते हुए भी पिछले 50 वर्षो में गरीबी में रत्ती भर भी फर्क नहीं ला सकी वह साथिनों, जो समाज के सबसे निचले स्तर पर हैं, से आशा करती है कि वे मात्र पांच वर्षों में यह जादू कर दिखाएगी?"
       }
     },
     {
@@ -585,14 +570,14 @@
       "type": "paragraph",
       "content": {
         "en": "However, in 2003 the state elections were due, and by now the government had realised the potential of the Sathins for drawing votes. There was hence a complete shift in the governments’policy. There was a total reversal of the earlier decisions The government now announced expansion of WDP to all 32 districts, i.e. a total of 9189 Sathins.",
-        "hi": ""
+        "hi": "फिर भी जब 2003 में राज्य में चुनाव होने वाले थे, सरकार ने अपनी नीति बिल्कुल बदल दी क्योंकि उन्हें तब तक साथिनों के वोट जुटाने की क्षमता का पता चल गया था। सरकार ने सारे 32 ज़िलों में महिला विकास कार्यक्रम यानि कुल 189 साथिनों के काम को फैलाने की घोषणा कर दी।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "There was confusion as to whether the union had benefited or had lost ground. The numbers of the Sathins had increased manifold, but the empowerment component of the programme was completely shelved. The Sathins in isolation were quite ineffective. Further, many of the original Sathins had discontinued work as they were over age. Meetings only took place in small groups, and the entire original group of Sathins did not meet at all.",
-        "hi": ""
+        "hi": "साथिनों को एकदम से तो यह समझ में ही नहीं आया कि यह उनकी उपलब्धि है या हार?  साथिनों की संख्या कई गुना बढ़ गई थी लेकिन कार्यक्रम के सशक्तीकरण के पहलू को दरकिनार कर दिया गया था। साथिनें अब अलग-थलग पड़ गई थीं और वे बिल्कुल ही प्रभावशाली नहीं रह गई थी। ज़्यादा उम्र हो जाने के कारण कई पुरानी साथिनों को वापस काम पर नहीं बुलाया गया। बैठकें बहुत छोटे समूहों में होती थीं और मूल समूह की पुरानी साथिनें तो कभी भी नहीं मिलती थीं। अंत में यह स्पष्ट था कि फंडिंग न लेने, स्वायत्तता और स्वतंत्र राजनैतिक स्थिति लेने से जन आंदोलन तो बनता है और लोगों से जुड़ाव भी होता है, लेकिन अंत में राज्य के साथ रिश्ते ही सब कुछ हैं। कार्यक्रम की दिशा क्या होगी बहुत हद तक सरकार ने परिभाषित कर ही दिया था। जब हम स्वायत्तता के स्वरूप पर बात कर रहे होते हैं तो शायद महिला आंदोलन और राज्य के बीच के रिश्ते को भी देखना चाहिए। अगर स्वायत्त महिला आंदोलन को वित्तीय संसाधनों के स्त्रोत और राजनैतिक गठजोड़ों से परिभाषित किया जाता है तो इस पर पुर्नावलोकन करने और इसका राज्य के साथ दायरा बढ़ाकर, इसमें रिश्ते की समझ को भी शामिल करने की ज़रूरत है। महिला शक्ति जिंदाबाद !"
       }
     },
     {
@@ -603,20 +588,9 @@
       }
     },
     {
-      "type": "paragraphCombo",
-      "class": "",
+      "type": "subHeading",
       "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "DISCUSSION FOLLOWING THE PRESENTATIONS",
-              "hi": ""
-            }
-          }
-        ],
-        "hi": []
+        "en": "DISCUSSION FOLLOWING THE PRESENTATIONS"
       }
     },
     {
@@ -629,7 +603,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Sai Kodai",
-              "hi": ""
+              "hi": "साई कोढ़ाई"
             }
           },
           {
@@ -641,7 +615,31 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Sai Kodai",
+              "hi": "साई कोढ़ाई"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", working with NIIT in Delhi shared her personal experience of growing up in a Dalit family that was very brahminical in its thinking. “I count myself fortunate that my feminism started in the Dalit movement. It didn’t start with a very academic approach. It was very natural, very organic. There was energy in the movement which is not there in the literature/academic mode where you discuss Virginia Woolf, you discuss Kamla Bhasin, you discuss and analyse. But you don’t question structures that are part of you. Which is actually more difficult to do. When Sarsi was talking, I identified with her honesty. Always confused whether to question Dalit oppression or patriarchal oppression.”",
+              "hi": ""
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "Taking part in electoral politics means we are propping up a very weak democracy"
       }
     },
     {
@@ -662,7 +660,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Malika",
-              "hi": ""
+              "hi": "मलिका"
             }
           },
           {
@@ -674,7 +672,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Taking forward the debate on entering electoral politics, ",
+              "hi": "चुनावी राजनीति की बहस को आगे बढ़ाते हुए मलिका ने कहा, 'उत्तराखण्ड महिला मंच में हमें लगता है कि चुनावी राजनीति में भाग लेने का मतलब है हम बहुत कमज़ोर जनतंत्र को सहारा दे रहे हैं। वहां न तो कोई नेताओं की जवाबदेही तंत्र ज़्यादा विकसित है न ही लोगों की राजनैतिक चेतना पूरी तरह से विकसित है। आज की चुनावी राजनीति तो आपको भी निगल जाएगी। आप अपना पूरा भरोसा और ताकत चंद चुने प्रतिनिधियों के खाते में डाल रहे हो। महिला मंच को लगता है कि जनांदोलन से जागरूकता लाने का काम करें ताकि जब हम राजनैतिक क्षेत्र में प्रवेश करें तो पूरी ताकत और तैयारी के साथ।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Malika",
+              "hi": "मलिका"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " said, “In the Uttarakahand Mahila Manch, we feel that taking part in electoral politics means we are propping up a very weak democracy. The mechanisms to make leaders accountable, and the political consciousness among people, are not fully developed. In today’s electoral politics, you get sucked in. You are positing all your faith and power in a few elected representatives. UMM feels that through a people’s movement we bring about political consciousness so that if and when we enter the political arena, it is done with strength and when one is fully prepared.”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -695,7 +718,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Shamim",
-              "hi": ""
+              "hi": "शमीम"
             }
           },
           {
@@ -707,7 +730,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "In response, ",
+              "hi": "इनकी प्रतिक्रिया स्वरूप शमीम ने भी इसी बात पर जोर देकर कहा कि  हमारे जैसे संगठन पहली बार में कभी चुनाव जीत नहीं सकते। यह एक लंबी प्रक्रिया है और हमारा यह समय एक तरह से राजनैतिक संघर्ष का ही है। यह ठीक है कि राजनीति में पूरी तैयारी और वैचारिक परिपक्वता के साथ प्रवेश करना चाहिए। वहां यह दोनों ही प्रक्रियाएं साथ-साथ चल सकती हैं। जबतक आप राजनीति में वास्तव में शामिल नहीं होते आप उसके खतरों और दबावों को पूरी तरह नहीं जान व समझ सकते। अपने डरों के साथ आपको इसमें डुबकी लगानी हैं। यह एक तरह से काम के साथ प्रशिक्षण हैं।\""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Shamim",
+              "hi": "शमीम"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " reiterated, “Organisations like ours will never win elections the first time round. It takes a long time, and this is an extended period of political struggle. While it is necessary to get into politics fully prepared, with ideological clarity and maturity, these processes are not mutually exclusive. Unless you actually enter politics, you are never fully aware of what the dangers and pressures are. You have to take the plunge, despite the apprehensions. It’s like on-the-job-training.”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -728,7 +776,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Malika",
-              "hi": ""
+              "hi": "मलिका"
             }
           },
           {
@@ -740,7 +788,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "“Why do we not know the dangers, even before entering electoral politics? Do the voters not know in what kind of system they are operating? Don’t they understand who is honest and who is corrupt? It’s the compulsions of the system that makes them vote for the goons, despite recognising them,” responded ",
+              "hi": "\"हम राजनीति में प्रवेश करने के पहले क्यों सभी खतरों से खबरदार नहीं होते ?  क्या वोट करने वाले नहीं जानते कि हम किस व्यवस्था में काम कर रहे हैं? क्या वे नहीं समझते कि कौन ईमानदार है और कौन भ्रष्ट? यह व्यवस्था की अनिवार्यता है कि आप जानते-बूझते हुए गुंडो को वोट देते हैं”-मलिका की प्रतिक्रिया थी। रजनी ने उमा से पूछा, \"स्वायत्त महिला आंदोलन, दिल्ली और पूरे भारत में आरक्षण विरोधी आंदोलन को किस नज़र से देखता है? आरक्षण विरोधी उत्तेजना से दलित डाक्टरों और छात्रों का उत्पीड़न बढ़ गया है। डा. अजीता का उदाहरण सामने है। उसे काम से निकाल दिया गया। कई दलित लड़कियों को 1-1, 2-2 नंबरों से फेल किए जाने वाली घटनाओं के बारे में भी सुनते रहे हैं।” रजनी ने सरस्वती से पूछा, \"उन्हें यह कैसे नहीं मालूम था कि वे किस समुदाय से हैं? मध्यम वर्ग या शिक्षित वर्ग से होने पर भी कई चीजें हैं जो आपके साथ के भेदभावों को स्पष्ट कर देती हैं। उसने यह भी पूछा कि दक्षिणी भारत में दलित लेखन के रवैये में क्या अंतर दिखते हैं?"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Malika",
+              "hi": "मलिका"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ".",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -753,7 +826,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Rajni",
-              "hi": ""
+              "hi": "रजनी"
             }
           },
           {
@@ -765,7 +838,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Rajni",
+              "hi": "रजनी"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " asks Uma, “How does the autonomous women’s movement view the anti-reservation movement in Delhi and all of India? After the anti-reservation stir, the harassment of Dalit doctors and students increased. The example of Dr Ajita who was thrown out of her job. We are hearing many incidents also of several Dalit girls being failed in medical exams by one or two marks.” Rajni also asked Saraswathi how she did not know which community she belonged to. “Despite middle class, or education, there are some things which tell you the discrimination you face.” She also asked her to point out the differences in attitude to Dalit writing in south India.",
+              "hi": "सरस्वती ने उत्तर दिया, \"हां! मैं जन्म से ही जानती थी कि मैं दलित हूं। मेरे पास वर्ग सर्टिफिकेट हैं और मैंने उसका फायदा भी उठाया है। दलितों में भी कई श्रेणियां है और मुझे यह नहीं मालूम था कि सफाई करने वाले समुदाय से हूं। मैने हंसकर अपने पिता को बताया भी था कि यह एक जैविक कड़ी है। अंत में मैं वही पहुंचूंगी जहां मुझे पहुंचना है।\""
+            }
+          }
+        ]
       }
     },
     {
@@ -786,7 +876,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Saraswathi",
-              "hi": ""
+              "hi": "सरस्वती"
             }
           },
           {
@@ -798,14 +888,39 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Said ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Saraswathi",
+              "hi": "सरस्वती"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", “Of course, from my birth, I knew that I was Dalit. I have enjoyed reservation, had a caste certificate. There are various divisions, only I did not know that I belong to the cleaning community. I laughed and told my father, it is an organic link – I will ultimately reach where I have to reach i.e. to the cleaning community.”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Saraswathi went on to raise the question of funding. “For me, it is possible to raise money for Dalit issues and remain non-funded. We have four full timers, and are able to raise funds to support them. About writing, you cannot really call it ‘Dalit feminist writing’. There are some women Dalit writers who have started theorising – but for the larger world theorising and articulation is lacking. There is no documentation of this strong and vibrant movement. The whole Dalit question needs to be framed in a different way, in the context of reservation, globalisation and privatisation, liberalisation. Women’s groups should look at how patriarchy works differently in different caste structures. The wit and the wisdom of Dalit women are very important for women’s movement.",
-        "hi": ""
+        "hi": "सरस्वती ने फिर फंडिंग की बात भी उठाई. \"मेरे लिए यह असंभव है कि दलित मुद्दों के लिए पैसा इकट्ठा करू और साथ में बगैर फंडिंग के भी रहूं। हमारे साथ चार पूर्णकालिक कार्यकर्ता हैं जिनके लिए हम फंड जुटा लेते हैं। लेखन के बारे में- \"आप उसे दलित नारीवादी लेखन नहीं कह सकते। कुछ महिला लेखक हैं जिन्होंने सैद्धांतिक प्रतिपादन शुरू किया है लेकिन ज़्यादातर लोगों के लिए सैद्धांतिक प्रतिपादन व अपनी बात खुलकर कहना - दूर की बात है। इस ताकतवर और जीवंत आंदोलन का कोई दस्तावेज़ीकरण नहीं हुआ है। दलित सवाल को अलग ढंग से गढ़ने की जरूरत है - आरक्षण, वैश्वीकरण, निजीकरण, उदारीकरण के साथ-साथ महिला समूहों को यह भी देखने की ज़रूरत है कि पितृसत्ता किस तरह अलग-अलग जातियों में काम करती है। दलित महिलाओं की बुद्धिमत्ता और समझ महिला आंदोलन के लिए बहुत महत्वपूर्ण है।\""
       }
     },
     {
@@ -826,7 +941,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Uma",
-              "hi": ""
+              "hi": "उमा"
             }
           },
           {
@@ -838,7 +953,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "And responding to Rajni, ",
+              "hi": "रजनी के प्रश्न के जवाब में उमा ने कहा, \"1990 के आरक्षण विरोधी आंदोलन और आज के आंदोलन में बहुत अंतर है। उत्तरी भारत में भी अंतर रहा है। जब मण्डल विरोधी उत्तेजना फैल रही थी, महिला समूहों में उसके बारे में स्पष्ट समझ नहीं थी। 1990 में मीडिया में भी जातीय मुद्दे को बहुत सुर्खियों में लाया गया था। महिला आंदोलन में कई धाराएं रही है। 'एडवा' जैसे कुछ समूहों ने इस मुद्दे को उठाया था। लेकिन मैं इस बात से सहमत हूं कि महिला समूहों और दलित महिला समूहों के बीच में जो जुड़ाव होना चाहिए था वह कभी नहीं हुआ। महिला आंदोलन में जाति के मुद्दे का महत्वपूर्ण योगदान है, कुछ सकारात्मक विकास हुआ है और इसे और ज़्यादा बढ़ाने की ज़रूरत है। इसके बावजूद आरक्षण के प्रति तीव्र प्रतिक्रिया तो है ही। हमें कुछ शब्दावली बदलने की जरूरत है। आरक्षण संरक्षण जैसा लगता है मानों कोई खैरात दी जा रही हो। इस शब्दावली के साथ जो मार है वह खत्म होना चाहिए। हमें सकारात्मक कार्यवाही या आनुपातिक प्रतिनिधित्व जैसी शब्दावली इस्तेमाल करनी चाहिए।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Uma",
+              "hi": "उमा"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " said, “There is a difference in the anti-reservation movement of the 1990s and now. Even in north India, there has been a difference. During the anti-Mandal stir, there was a confusion among women’s groups. In 1990, there was a visibility in the national media to the caste issue. There are several streams of the women’s movement, and some groups, like AIDWA did raise the issue. But I do agree that the connections that should have been made between women’s groups and Dalit women’s groups did not take place. The caste issue has made a critical input into the women’s movement. There has been some positive development, and this needs to be sharpened. Despite this, the sharp reaction to reservation is there. We need to change the terminology. Reservation sounds patronising, like a dole, and the baggage of this terminology should go. We should say either ‘affirmative action’, or ‘proportional representation’.”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -859,7 +999,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Ajita",
-              "hi": ""
+              "hi": "अजीता"
             }
           },
           {
@@ -871,7 +1011,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Differing with Uma was ",
+              "hi": "अजीता, जो सहेली से भी जुड़ी थी, की सोच उमा से अलग थी। “जब आरक्षण के मुद्दे पर कट्टर दलितवादियों से अलग नज़रिए वालों .का जनवादी मंच बना था तो हमें उससे बहुत अपेक्षाएं थीं, लेकिन उस प्रगतिवादी भीड़ में एक भी ऐसा साथी नहीं है जो हमारे साथ आकर खड़ा हो।\""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Ajita",
+              "hi": "अजीता"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", associated with Saheli. “When the Democratic Front was made on the reservation issue, with views slightly different from the hardcore Dalitwadis, I had a lot of expectations. But I had not a single friend from the progressive crowd come and stand by us.”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -884,7 +1049,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Saraswathi",
-              "hi": ""
+              "hi": "सरस्वती"
             }
           },
           {
@@ -896,7 +1061,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Saraswathi",
+              "hi": "सरस्वती"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", sharing that this was a similar situation in Karnataka too, said, “There is an indifference. In Karnataka, many Dalit comrades asked – “When Sharanavva was made nude and paraded, where were the feminists?” They give lot instances. But I feel all these things can be addressed with a lot of patience and lot of respect. I always tell my Dalit (especially male) friends – who was Mathura, who was Bhanwari, who was Shah Banu? Who fought for them? Women’s groups in the whole country fought for them. In Karnataka, the first rape case taken up by Dalits groups was a non-Dalit woman. Whatever is positive, healthy and democratic in each movement, must be carried to other movement.”",
+              "hi": "सरस्वती ने बताया कि कर्णाटक में भी यही स्थिति है - \"इस ओर से एक प्रकार की उदासीनता है। कर्णाटक में बहुत से दलित साथियों ने पूछा कि जब शरणव्वा को निर्वस्त्र करके घुमाया गया था तब नारीवादी कहां थे? वे हमें इस तरह के अनेक उदाहरण देते हैं। लेकिन मुझे लगता है इन को बहुत धैर्य व सम्मान के साथ संबोधित करना चाहिए। मैं हमेशा अपने दलित मित्रों को खासकर पुरुष मित्रों को कहती हूं, मथुरा कौन थी? उनके लिए कौन लड़ा? पूरे देश के महिला समूह उनके लिए लड़े। कर्णाटक में दलित समूहों ने जो पहला बलात्कार केस उठाया था वह गैरदलित महिला का था। जिस आंदोलन में जो भी सकारात्मक है, स्वस्थ है, जनतांत्रिक है, उसे दूसरे आंदोलन में ले जाना चाहिए।\""
+            }
+          }
+        ]
       }
     },
     {
@@ -909,7 +1091,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Janaki",
-              "hi": ""
+              "hi": "जानकी"
             }
           },
           {
@@ -921,7 +1103,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Janaki",
+              "hi": "जानकी"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " too added that although we have come a long way, there is there is a sense of loneliness. “The anti-reservation agitation has done so much damage to people’s lives. The movement has to show its engagement with what we do.”",
+              "hi": "जानकी ने भी जोड़ा, हालांकि हमने एक लंबा रास्ता तय किया है, हम में एक अकेलेपन की भावना है। गैर आरक्षण विरोधी उत्तेजना ने लोगों की जिंदगियों को बहुत नुकसान पहुंचाया है। हम जो भी करें आंदोलन को उसमें भाग लेना ही है।"
+            }
+          }
+        ]
       }
     },
     {
@@ -934,7 +1133,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Dr Ajita Gill",
-              "hi": ""
+              "hi": "डा. अजिता गिल"
             }
           },
           {
@@ -946,7 +1145,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Dr Ajita Gill",
+              "hi": "डा. अजिता गिल"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", speaking about her expulsion from her research job in AIIMS for participating in the pro-reservation rally, made a poignant intervention about the trauma of Dalit students. “Joined AIIMS in 1995. I have been made to feel that I come from the reserved category and suffered from an inferiority complex and like other Dalit students, I also used to get supplementary. The anti-reservation stir gave an outlet for all my anger over many years. I got into trouble with my supervisor, who didn’t accept arguments from a Dalit person. They as it is had grudges against me, alleging that I was not working hard. The issue was that I was not willing to unethically recruit people in the research!”",
+              "hi": "डा. अजिता गिल ने अपने एम्स के शोधकार्य से निकाले जाने के बारे में बताते हुए कहा, \"मुझे आरक्षण समर्थन रैली में भाग लेने पर निकाला गया। उन्होंने मार्मिक शब्दों में दलित छात्रों की डरी हुई स्थिति के बारे में बताया। 'मैंने 1995 में एम्स में दाखिला लिया था। मुझे हमेशा यह महसूस कराया जाता है कि मैं आरक्षित श्रेणी की हूं और हीन भावना से पीड़ित हूं। दूसरे दलित छात्रों के साथ मुझे भी सप्लीमेंटरी मिलता था। आरक्षण विरोधी उत्तेजना से मेरा पिछले कई सालों का गुस्सा बाहर आ गया। मेरा अपने सुपरवाइज़र से मतभेद हो गया। वो एक दलित व्यक्ति के तर्क से सहमत नहीं हो सकी। उन्हें मुझसे यों भी बहुत शिकायतें थीं कि मैं पर्याप्त मेहनत नहीं करती। मुद्दा यह था कि वे अनैतिक रूप से लोगों को शोधकार्य के लिए भरती नहीं कर सकती।\""
+            }
+          }
+        ]
       }
     },
     {
@@ -967,7 +1183,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Sandhya",
-              "hi": ""
+              "hi": "संध्या"
             }
           },
           {
@@ -979,7 +1195,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Moving from the reservation issue, ",
+              "hi": "आरक्षण के मुद्दे से अलग हटकर फोरम की संध्या ने इस बात पर जोर दिया कि हाशिए पर के समुदायों - मुस्लिम और दलितों की महिलाओं के साथ उनके समुदाय के पुरुष उनके साथ खड़े होते हैं और जब महिला आंदोलन उनका साथ नहीं देता तो पूरा समुदाय उन पर सवाल उठा सकता है। लेकिन 'लेस्बियन' महिलाएं या 'गे” पुरुष जिनकी गिनती पुरुषों में नहीं होती, उनके मुद्दों को कौन उठाएगा?  'इस समूह में भी इन पर कोई सवाल नहीं उठाए जा रहे हैं- क्यों ? और हमें सोचना है - क्या एक अलग महिला संगठन बने जो यूनियन को समर्थन दे और उनके मुद्दे भी उठाए?"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Sandhya",
+              "hi": "संध्या"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " from Forum highlighted the fact that marginalised communities like Muslims or Dalits have men from their community standing by them. And the entire community can question the women’s movement for not standing by them. But lesbian women and gay men, or men who are not considered men – who will raise their issues? No questions are being addressed even in this audience, and we need to think why.”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -992,7 +1233,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Kiran",
-              "hi": ""
+              "hi": "किरन"
             }
           },
           {
@@ -1004,7 +1245,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Kiran",
+              "hi": "किरन"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", responding to Sandhya’s query about whether a union of the informal sector (like the Sathin Union) now needs to transform into a women’s organisation, said, “We are exploring possibilities about how to take the issue forward. We are also discussing with all of you, and want inputs from everyone. The Sathins have undergone a process of deep politicisation, and this needs to be taken forward, along with others who support the Sathins.”",
+              "hi": "किरन ने संध्या के इस प्रश्न पर कि क्या एक अनौपचारिक साथिन यूनियन को महिला संगठन में बदला जाना चाहिए कहा \"हम मुद्दों को आगे ले जाने की संभावनाओं पर विचार कर रहे हैं। हम आप सबसे भी इस विषय पर बात कर रहे हैं, हमें आपकी राय चाहिए।\" साथिन यूनियन एक गहन राजनैतिक प्रक्रिया से गुज़री है और इसे उनके द्वारा आगे ले जाने की ज़रूरत है जो साथिन समर्थक हैं।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1025,7 +1283,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Nilanjana",
-              "hi": ""
+              "hi": "नीलांजना"
             }
           },
           {
@@ -1037,7 +1295,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Coming to the question of funding, ",
+              "hi": "फंडिंग के सवाल पर नीलांजना ने कहा, 'बंगळूर में 'मानसा' के साथ काम करते समय और यौनिकता अधिकार समूहों के साथ काम करते समय बात फंडिंग व स्वायत्तता के मुद्दे पर अटक जाती थी। हमें कहा जाता था - यह सवाल बाद में पूछना। यह 'बाद में पूछना' कब आएगा?-"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Nilanjana",
+              "hi": "नीलांजना"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " said, “When working in Bangalore in Manasa, and also with sexuality rights groups, we used to get stuck on the issue of funding and autonomy. We were told “you must ask this question later”. But when will ‘later’ come?”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1058,7 +1341,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Chayanika",
-              "hi": ""
+              "hi": "चयनिका"
             }
           },
           {
@@ -1070,28 +1353,89 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "In response, ",
+              "hi": "जवाब में चयनिका ने कहा, \"आज सेक्शन 377 के खिलाफ अभियान एक महत्वपूर्ण मुद्दे की तरह उठा है - यह एक महत्त्वपूर्ण मुद्दा है इसमें कोई शक नहीं है लेकिन 'लेस्बियन' या 'ट्रान्सवेस्टाइट' के लिए यह कोई बड़ा मुद्दा नहीं है। हमारी सूचि में तीन मुद्दे थे -- 1. इसे अपराध न माना जाए| 2. भेदभाव से सुरक्षा - यह एक बड़ा मुद्दा है अगर कोई इसपर खुलकर बात भी न कर सके, इसमे दमन, हिंसा, स्थानांतरण, विस्थापन सभी शामिल हैं। 3. हम किन सकारात्मक मुद्दों की मांग करें, हमने इसपर अभी बात भी नहीं की है। हम सिर्फ इस बात को कहने पर अटके हुए हैं कि हम नागरिक हैं। लेकिन वहां स्तर कम ज्यादा नहीं थे, हमें हर स्तर पर लड़ाई लड़नी पड़ी। लेकिन 377 अभियान मुख्यतया कानूनी अभियान है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Chayanika",
+              "hi": "चयनिका"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " replied, “Today, the campaign against Section 377 has come up in a very important way. It is doubtless an important issue. But for us (lesbians, trans) it is not a big issue. We listed three issues – (1) decriminalisation (2) protection from discrimination – is a very big issue if one can’t even come out. Repression, violence, leading to migration, displacement etc. (3) And the third issue is – what are the positive rights we want to ask for? We have not talked about that. We are stuck at just trying to say we are citizens. But there was no hierarchy of the levels – we had to struggle at all levels. But the 377 campaign is focussed on a legal campaign alone.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
-      "type": "paragraph",
+      "type": "paragraphCombo",
+      "class": "",
       "content": {
-        "en": "Everybody is talking about sexual behaviours only, which is linked to the issue of funding. Men, and queer men too, still have space (in public) available. There’s lots of discrimination for queer men too, but still they have more public space. Various identities are being defined for men based on class, sexual behaviour etc, defined due to funding. According to us, that is not the issue. For lesbian women, we don’t have even one word. For gay men, there are hundreds of words, based on behaviours. These words – kothis, panthis etc. is very problematic, because it is also class based. But it denies these categories a choice of lifestyle.",
-        "hi": ""
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Everybody is talking about sexual "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "behaviours"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " only, which is linked to the issue of funding. Men, and queer men too, still have space (in public) available. There’s lots of discrimination for queer men too, but still they have more public space. Various identities are being defined for men based on class, sexual behaviour etc, defined due to funding. According to us, that is not the issue. For lesbian women, we don’t have even one word. For gay men, there are hundreds of words, based on behaviours. These words – kothis, panthis etc. is very problematic, because it is also class based. But it denies these categories a choice of "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "lifestyle"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "."
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We have lost the language of sexuality rights. We talked of reproductive rights in the women’s movement. And in Beijing, sexual rights. What is the agenda and understanding of sexual rights?”",
-        "hi": ""
+        "hi": "हमने कहीं यौनिकता के अधिकार की भाषा खो दी है। हमने महिला आंदोलन में प्रजनन अधिकारों पर बात की थी और बीजिंग में यौनिक अधिकारों पर। यौनिक अधिकारों की क्या समझ व एजेण्डा है?"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Ranjana and Laxmi summed up the discussion... the presentations, each so rich, had raised many questions. Questions that the movement would have to tackle with criticality and sharp analysis, as well as solidarity with different autonomous movements.",
-        "hi": ""
+        "hi": "रंजना और लक्ष्मी ने चर्चा को समेटते हुए प्रस्तुतियों पर टिप्पणी की। \"सब बहुत मूल्यवान थीं- उनमें बहुत से सवाल उठाए गए। ऐसे सवाल जिन्हें आंदोलन में काफी समीक्षा व विश्लेषण करना होगा। साथ में तमाम स्वायत्त आंदोलनों के साथ बहनचारा भी बढ़ाना होगा।\""
       }
     },
     {
@@ -1112,7 +1456,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Deepti",
-              "hi": ""
+              "hi": "दीप्ति"
             }
           },
           {
@@ -1124,7 +1468,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Given the job of thank yous, ",
+              "hi": "दीप्ति ने धन्यवाद ज्ञापन की ज़िम्मेदारी संभाली। कहा, 'जब हमने इस पूरी प्रक्रिया को शुरू किया था- इतिहास का दस्तावेज़ीकरण, तो हमारे मित्रों और शुभचिंतकों ने कहा था आप खुद ही अपने आलोचक क्यों हैं? इसलिये हम परंपरा तोड़कर सबसे पहले सिर्फ सहेलियों को धन्यवाद करना चाहते हैं। तो सभी सहेलियों को धन्यवाद! बहुत से लोग हैं, जिनका हम धन्यवाद करना चाहते हैं। आप सभी जो इस मौके पर हमारे साथ हैं, आप सब जो नहीं आ पाए लेकिन भावनात्मक रूप से हमारे साथ हैं, हमारे सभी बक्ता जिन्होंने अपने विचार बांटे। मेरी समझ में नहीं आ रहा है में क्या कहूं। हम अभिभूत हैं और अपने को बहुत छोटा अनुभव कर रहे हैं। उसने हमारे प्रिंटरों का भी धन्यवाद किया - संदीप, शफी और धनंजय, जिन्होंने इस दस्तावेज़ को एक तरह से रातोंरात प्रकाशन के लिये हम पागल औरतों के साथ पागलों की तरह काम किया। आनंदिता ने जो पोस्टर बनाया, अंजलि देशपाण्डे को अनुवाद के लिये, चोपराजी हमारी बिजली की व्यवस्था करने वाले, जिन्होंने हमारे आफिस के लिए मुफ्त पंखा दिया है। और लक्ष्मी जो हर रोज मुस्कराहट के साथ आफिस की सफाई करती रहीं, सभी संस्थापक सदस्य, वो सारी महिलाएं जिन्होंने आज का दिन और सहेली के लिये जगह बनाई। जो आज यहां हैं - उन सभी को ज़िंदाबाद!!! और नीलांजना ने जोड़ा, \"मैं जानती हूं हर कोई सहेली के स्वैच्छिक कार्यकर्ताओं को उनकी कड़ी मेहनत के लिए सारी समन्वय प्रक्रिया के लिए सब को एक जगह इकट्ठा करने के लिए धन्यवाद !\""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Deepti",
+              "hi": "दीप्ति"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " said, “When we started this whole process, documenting history, our friends and well wishers said to us ‘Why are you so self critical’. So now we are going to break from tradition and say thank you only to us Sahelis! So thank you all Sahelis! There are many people we want to thank. All of you who have come here today to share this occasion, those who could not come but are here in spirit, all our speakers, those who came up and shared your thoughts. I don’t know what to say – it was overwhelming and humbling.” She also thanked our printers – Sandeep, Shafi and Dhananjay, who ‘worked like crazy with us crazy women’ to bring out this document literally overnight; Anindita for the posters she made; Anjali Deshpande for translation, Chopraji our electrician for the free fan in our office, and Lakshmi who came and cleaned our office everyday with a smile. And to all the founder members and all the women who have made the place and this day what it is – to all of them – Zindabad!!”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1145,7 +1514,7 @@
             "class": "fw-bold",
             "content": {
               "en": "Nilanjana",
-              "hi": ""
+              "hi": "नीलांजना"
             }
           },
           {
@@ -1157,7 +1526,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "And ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Nilanjana",
+              "hi": "नीलांजना"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " added, “I know everyone would like to thank the volunteers of Saheli for all the hard work and putting this together. It’s been wonderful! A fantastic opportunity. Thank you so much!",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1178,7 +1572,7 @@
             "class": "fs-italic",
             "content": {
               "en": "Sanghathith",
-              "hi": ""
+              "hi": "संगठित हो"
             }
           },
           {
@@ -1190,15 +1584,1236 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "After the song ",
+              "hi": "'संगठित हो' गाने के बाद सभी फ्लाईओवर के नीचे सहेली के दफ्तर 'डीज़ बिरयानी' के रात्रि - भोजन के लिए गए। और जैसे जैसे शाम रात में बदली और दिन हफ्तों में, यादें भावनाओं की गरमाहट उस दिन का एक साथ बिताया समय, हम अभी भी महसूस कर रहे हैं। आशा है कि एक नई ताकत के साथ आगे बढ़ेंगे।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Sanghathith",
+              "hi": "संगठित हो"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " Ho, everyone made their way to the Saheli office under the flyover for a dinner of Deez Biryani (of course!).",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "And as the evening turned into night, and the days into weeks, the memories, the warmth, the togetherness of that day lives on… and the hope that we can move forward together with renewed strength.",
-        "hi": ""
+        "hi": "'संगठित हो' गाने के बाद सभी फ्लाईओवर के नीचे सहेली के दफ्तर 'डीज़ बिरयानी' के रात्रि - भोजन के लिए गए। और जैसे जैसे शाम रात में बदली और दिन हफ्तों में, यादें भावनाओं की गरमाहट उस दिन का एक साथ बिताया समय, हम अभी भी महसूस कर रहे हैं। आशा है कि एक नई ताकत के साथ आगे बढ़ेंगे।"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article7 — image 1",
+            "hi": "लेख 7 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article7 — image 2",
+            "hi": "लेख 7 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article7 — image 3",
+            "hi": "लेख 7 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article7 — image 4",
+            "hi": "लेख 7 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article7 — image 5",
+            "hi": "लेख 7 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article7 — image 6",
+            "hi": "लेख 7 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article7 — image 7",
+            "hi": "लेख 7 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     }
-  ]
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली की यात्रा काफी चुनौतीपूर्ण रही है और उसके संघर्षों के पुनरावलोकन का इससे बेहतर मौका क्या हो सकता है ताकि हम उनसे और ताकत जुटाकर नई उजा के साथ आगे बढ़ सके?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम विभिन्न स्वायत्त आंदोलनों के तमाम तरह के अनुभवों, उनके बिना किसी पार्टी से जुड़े, बिना फंडिंग (वित्तीय सहायता) के काम करने के अनुभवों पर एक नज़र डालना चाहते हैं। इनमें जनतांत्रिक अधिकार आंदोलन, आदिवासी/वन अधिकार आंदोलन, दलित आंदोलन, यौनिक अधिकार आंदोलन, स्वायत्त ग्रामीण महिला (साथिन) यूनियन, प्रस्तुतियों में सामने आई चुनौतियों, स्वायत्त राजनीति की सीमाएं और ताकतें, समान आंदोलनों के साथ गठजोड़ और इन गठजोड़ों में स्वायत्त राजनीति पर स्पष्ट नीति और स्वायत्त जनसंगठनों के लिए मुख्यधारा चुनावी राजनीति के अनुभव शामिल थे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्रस्तुतियों में अपने अपने ढंग से महिला अधिकारों को परिभाषित करने की कोशिश की गई (उदाहरण के लिये साथिन यूनियन - महिला श्रम, वन आंदोलन - प्राकृतिक संसाधनों पर महिलाओं के अधिकार आदि) और यह भी जांच की गई कि क्या स्वायत्त राजनीति से इनका स्वरूप स्पष्ट हुआ है? सबसे महत्वपूर्ण बात यह हुई कि आज के राजनैतिक संदर्भ में स्वायत्त राजनीति की प्रासंगिकता को सभी प्रस्तुतियों में छुआ गया।"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "दिल्ली की "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "उमा चक्रवर्ती"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने जनतांत्रिक अधिकार आंदोलन पर बात की, "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "चयनिका शाह"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " 'फोरम अगेन्स्ट ऑप्रेशन ऑफ विमेन' व 'लेबिया', मुंबई ने 'क्वीयर (समलैंगिक) आंदोलन पर और "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "सरस्वती"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने कर्नाटक में दलित महिला मज़दूरों को संगठित करने पर, "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "शमीम"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " 'श्रमिक आदिवासी संगठन', म.प्र. ने जनसंगठन और राजनैतिक लामबंदी पर,  "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "किरन दुबे"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने साथिन यूनियन, राजस्थान पर बात की। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "स्वायत्त राजनीति की सीमाओं और प्रस्तुतियों में सामने आई चुनौतियों, ताकतों के अनुभव  शामिल थे"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "उमा चक्रवर्ती, दिल्ली, जनतांत्रिक अधिकार आंदोलन पर"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "\"मैं यहां पर उपस्थित वरिष्ठ लोगों में एक हूँ। मैं 65 वर्ष की होने वाली हूँ और जो इतिहास लेकर मैं चल रही हूँ वह शायद आप में से बहुतों के मनोसंसार से बाहर होगा। सुबह किसी ने बोला कि वह सहेली से कम उम्र की है। नारीवादी आंदोलन में मेरी स्थिति दो तरफा है मेरा राजनीतिकरण और व्यक्तिगत यात्रा मिरांडा कालेज में विकसित हुई, जहां एक समर्पित टीचर का मतलब था अपने चारों तरफ - आसपास के मुद्दों में स्वयं को उलझाना। 1960 के दशक में स्वतंत्रता प्राप्ति के बाद के राष्ट्र में एक काफी संकटमय स्थिति थी और नक्सलवादी आंदोलन ने भूमि अधिकार और आर्थिक मुद्दों को उठाकर देश को हिला रखा था। और भी संकट आए - 1970 में बिहार में छात्र आंदोलन, बोध गया आंदोलन, इन सब उथल-पुथल को नियंत्रित करने के लिए देश में आपातकालीन स्थिति ज़बरन लागू कर दी गई, वह भारतीय इतिहास में एक संदर्भ जैसी स्थिति थी। उदाहरण के लिए दिल्ली विश्व विद्यालय के 200 टीचरों को श्रीमती गांधी और सत्तारूढ़ पार्टी से असहमत होने के कारण जेल भेज दिया गया। आपातकालीन स्थिति में जीने के अधिकार को मान्यता नहीं प्राप्त थी, लेकिन बाद में इसे कोर्ट में चुनौती दी गई। जब 1977 में आपातकालीन स्थिति हटी और चुनाव घोषित किए गए तो सबसे बड़ा नाटकीय लक्षण जो देखने में आया वह था - नागरिक समूहों और नागरिक अधिकार समूहों की उत्पत्ति। 35, फिरोज़शाह रोड पर एक बहुत बड़ी सभा आयोजित की गई। संगठन कर्ताओं में वहां पी. यू. डी. आर. की सुदेश वैद थी। सुमन्तो बैनर्जी भी वहां थे। उस समय पी.यू.सी.एल. और पी. यू.डी. आर. जैसे स्वायत्त समूह बने जो किसी राजनैतिक पार्टी का हिस्सा नहीं थे। वे सबको एक साथ जोड़ने के मंच थे। महिला समूहों ने खुद को राजनैतिक दलों से अलग किया। उस दौरान औरतें जेल भी गई, लेकिन तब हमने यह नहीं सोचा था कि उनके जेल के अनुभव औरत होने के नाते अलग होंगे। स्नेहलता रेड्डी की जेल डायरी में उसके जेल के अनुभवों का ब्यौरा है। जेल में वह गहरे मानसिक तनाव से गुज़रे यह साफ था कि उसके बन्दी होने के अनुभव औरत होने के नाते अलग प्रकार के थे। वह अपनी डायरी में सेक्स कर्मियों इत्यादि के बन्दी होने के बारे में भी बताती हैं। जेल से छूटने के बाद वह जेल सुधार के काम में लग गयी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "1977-80 तक नागरिक अधिकार समूहों की स्थिति काफी मज़बूत हो चुकी थी क्योंकि यह बिल्कुल ही साफ नहीं था कि राजनीति क्या करवट लेगी। सारी रिर्पोर्ट राज्य के दमन और पुलिस अत्याचार की थीं। रमीज़ा बी के बलात्कार काण्ड के समय महिला समूह और जनतांत्रिक अधिकार समूह एक साथ मिलकर काम कर रहे थे। महिला समूह हिरासत में हिंसा के मुद्दे पर काम करने लगे लेकिन बाद में निजी क्षेत्र में हिंसा के मुद्दे पर ध्यान देना शुरू किया। हिंसा अब नए रूपों में सामने आ रही हैं लेकिन हम अपनी पुरानी समझ को लेकर अटके हुए हैं। स्वायत्त राजनीति एक तरह से श्रमों का विभाजन है। हममें से कुछ के पैर दोनों कैम्पों में है। हम दमन को कम ज़्यादा के क्रम में नही बांटना चाहते, न ही शोषण की श्रेणियां बनाना चाहते हैं, लेकिन हमें फैसले लेने पड़ते हैं जहां हम कुछ खास मुद्दों को लेकर अलग-अलग समूहों में बंट जाते हैं। दो तरफा स्थिति में फंसे लोगों के अनुभवों से बदलाव के लिए आंदोलन में कहीं अलगाव की स्थिति आती है। सुरेश वैद जैसी महिलाओं के लिए पी. यू.डी. आर. की मुख्य पहचान थी। लेकिन उनकी वजह से जनतांत्रिक अधिकारों की पुरानी अवधारणा को चुनौती मिली। आप जनवादी अधिकारों के बिना पारिवारिक हिंसा, जो एक महिला को घर में झेलनी पड़ती है, कैसे देख सकते हैं? इस तरह से 'परिवार के भीतर’ - एक अद्भुत दस्तावेज तैयार हुआ जिसमें दहेज हिंसा को समझने की कोशिश की गई थी। यह परिवार की काफी भयपूर्ण अवधारणा थी और यह नागरिक अधिकार समूहों पर काफी जोर डालने के बाद सामने आई और जिसे वे अपने आप उठाने को तैयार नहीं थे। इसी तरह थी - विधवाओं पर रिपार्ट 'साडा हक'। आज भी शीशा दिखाने का काम जनतांत्रिक अधिकार आंदोलन की महिलाएं ही कर रही हैं। लेकिन सोच अभी भी नहीं बदली है। क्या हम उसे इतना विस्तार दे पाए हैं कि वह सभी विरोधाभासों को लेकर चल सके? महिला समूहों और जनतांत्रिक समूहों में भाई / बहिनचारे के संबंध हैं और उनकी भूमिका एक दूसरे की पूरक है। बटवारे में कोई समस्या नहीं है जब तक हम सैद्धांतिक रूप से यह मानते हैं कि दमन को कम ज्यादा श्रेणियों में रखना ठीक नहीं हैं। अगर हम व्यवस्था पर नज़र डालते हैं तो वर्ग और जाति के भेदभाव तो देख पाते हैं लेकिन पितृसत्ता के प्रभावों को नहीं। अभी भी यह मानकर चला जाता है कि सामंती प्रथा खत्म होने से पितृसत्ता खत्म हो जाएगी। तो ऐसा नहीं होने वाला है। पितृसत्ता की जड़े वर्ग और जाति की तरह ही मज़बूत हैं।"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "जब तक व्यवस्था के ढांचे में बदलाव नहीं आएगा, सोच नहीं बदलेगी। फिर भी दमन को ज्यादा - कम के क्रम में देखा जाता है। उदाहरण के लिए, यौनिकता को अधिकारों के ढांचे में शामिल करने का काफी विरोध हो रहा है। स्वायतत्ता का मतलब स्थापित सोच से बाहर निकलकर सोचना भी है। यह चुनौती हमारे सामने है, दोनों तरह के समूहों को फिर से सोचने-विचारने की ज़रूरत है, जिससे सब तरह के दमन को अधिकारों के समान ढांचे में शामिल किया जा सके। "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "इसमें हमें बेहतर रणनीति बनाने में भी मदद मिलेगी। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "चयनिका शाह, 'फोरम अगेन्स्ट ऑप्रेशन ऑफ विमेन' और 'लेबिया', मुंबई 'क्वीयर' आंदोलन पर"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "चयनिका शाह ने कहा, हमें शायद 'स्त्रीसंगम' और 'लेबिया’ के इतिहास पर बात करनी जरूरी है क्योंकि ज्यादातर लोग इसके बारे में नहीं जानते हैं। 1990 के दशक में कुछ लोग अपनी यौनिकता पर बात करने लगे थे। कुछ सम्मेलनों में यह मुद्दे कुछ हद तक उठे भी थे। महिला आंदोलन में लेस्बियनिज्म पर बहस व सैद्धांतिक स्तर पर चर्चा हुई थी, ये महत्वपूर्ण बहसें हैं। लेकिन एक लेस्बियन की तरह रहना इसपर महिला आंदोलन में बहुत कम बात हुई थी। फोरम की 10 वर्ष की किताब में उन मुद्दों की सूची है। जिन पर हमने बात नहीं की थी उसमें एक लेस्बियनिज्म का मुद्दा था। हमारी व्यक्तिगत जिंदगियों में और आंदोलन में इसपर सोच काफी बाद में बनी। कई बार व्यक्ति के जीवन में “मैं कौन हूँ?\" की समझ काफी देर में बनती है। क्योंकि 'हम कौन है इसके बारे में कोई सोचता ही नहीं है। जब हमें यह समझ में आया कि हमारी तरह और भी महिलाएं हैं तो 'स्त्रीसंगम' की शुरूआत हुई। उसे एक राजनैतिक संगठन की तरह नहीं देखा गया बल्कि एक ऐसी जगह की तरह जहां लेस्बियन और द्विलिंगीय महिलाएं आपस में बात कर सकती थीं। यह ज़रूर था कि आंदोलन के और फोरम अगेन्स्ट ऑप्रेशन ऑफ विमेन के कुछ लोग इसका हिस्सा थे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "1975-80 के बाद महिलाओं के दमन व उत्पीड़न की पहचान बन चुकी थी और उसे राजनैतिक संदर्भ में देखा जाने लगा था, लेकिन हमने ऐसी जगह की शुरूआत की थी जहां महिलाएं खुद अपने से व अपनी ज़रूरतों से डरी हुई थीं। उन्हें यह तो साफ था कि उनकी ज़रूरतें अलग हैं। काफी अर्से तक यह संघर्ष चला कि वह एक सामाजिक जगह है या राजनैतिक। क्योंकि इसे समाज और परिवार में समर्थन नहीं मिलता है इसलिये सामाजिक जगह की घोर आवश्यकता है। हमारा विचार था कि पारिवारिक हिंसा का सामना करनेवाली महिलाएं इस आंदोलन से जुड़ेंगी, लेकिन ऐसा कुछ नहीं हुआ। क्योंकि आमूल परिवर्तन लाने का दायित्व हाशिए पर टिके लोग नहीं उठा सकते। इसी तरह उनसे यह अपेक्षा करना कि चूंकि वे लेस्बियन हैं, वे राजनैतिक होंगी, गलत है। असल में तो हाशिये पर रह कर अपने ढंग से जीना ही अपने आप में एक लड़ाई है। हमने महिला आंदोलन में और अपने समूह में भी यह देखा कि हर लेस्बियन इसे राजनैतिक समूह में नहीं बदलना चाहती थी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पिछले कुछ सालों में यह अपने ढंग की अनोखी यात्रा रही है। दूसरे महिला समूहों से इस बारे में बात करना और वहां इसकी जगह बनाना काफी संघर्षमय रहा है। इसलिये आज इस तरह की जगह पर, जहां एक सांस में दलित, आदिवासी महिलाओं और समलैंगिकों के बारे में बात की जा सकती है, अच्छा लग रहा है। यह जगह भी रातोंरात नहीं बनी है यह महिला के अंदर व बाहर दोनों ओर से दरवाजा खटखटाने का नतीजा है। इसमे समूहों की अपनी सोच-विचार की प्रक्रिया का भी योगदान है।“"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "स्वायत्ता पर बात - \"समूह स्वायत्त था क्योंकि शुरू में कोई उससे जुड़ना नहीं चाहता था। इसलिये हम अपने आप ही स्वायत्त हो गये ! धीरे-धीरे एक हेल्पलाइन शुरू हुई। 'कलेरी' की तरह अभियान समूह शुरू हुए। ‘गे’ समूह बने। 2002 के आसपास जो स्त्री संगम में राजनैतिक सोच की वजह से जुड़ी थीं उन्हें लगा कि वे एक सामाजिक जगह नहीं चला सकतीं। इसलिए 'लेबिया' (लेस्बियन और बाईसेक्सुअल इन एक्शन) बना स्पष्ट शब्दों में बोलते हुए कि हम हैं कौन। हमें आपसे कहने में कोई शर्म नहीं है। हम एक नारीवादी 'क्वीयर' समूह हैं। हिंदी में 'क्वीयर' का अनुवाद मुश्किल है। कोई एक शब्द नहीं है - सिर्फ एक अनुच्छेद है। लेकिन इसका मतलब है - नाना प्रकार की यौनिकता, हम अपने को 'हमजिन्सी' कहलाना पसंद करते हैं, 'समलैंगिक’ नहीं। जो भी 'इतरलिंगीयता' (heterosexuality) को सामान्य और अनिवार्य नहीं मानता - उस पर सवाल उठाता है या उसको तोड़ता है - वह 'क्वीयर' है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारी लड़ाई पितृसत्ता और इतरलिंगीय सामान्यता - दोनों से है। लेस्बियन महिलाओं के आंदोलन द्वारा महिला आंदोलन पर कई सवाल उठाए गए हैं। अगर महिला समूह एक हेल्पलाइन चला रहे हैं तो लेस्बियन महिलाओं का मुद्दा उसमें शामिल होना चाहिए। हमें यौनिकता पर बोलने को कहा जाता है क्योंकि हमें यौनिकता के ढांचे की अच्छी समझ है और हम उसकी समीक्षा कर सकते हैं। लेकिन 'क्वीयर' होने के नाते हम व्यवस्था के दूसरे पहलुओं पर (केवल यौनिकता नहीं) हमारी अलग राय हो सकती है लेकिन उसे ठीक से मान्यता नहीं मिलती है। जब समूह किसी खास पहचान को लेकर संगठित होते हैं (जैसे मुस्लिम महिलाएं) तो मुस्लिम औरतों से यह पूछना आसान होता है कि वे क्या सोचती हैं। और उसी को मानकर हम उनके मुद्दों के प्रति अपनी ज़िम्मेदारी दरकिनार कर देते हैं। इसमें अच्छा पक्ष यह है कि हम किसी दूसरे की ओर से नहीं बोलना चाहते। लेकिन बुरा पक्ष यह है कि उन्हें 'घैटो (ghertoise) में सीमित कर रहे हैं, लेस्बियन महिलाओं के साथ भी यही कुछ हो रहा है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पूरे देश में ऐसे उदाहरण हैं जहां वे आपस में शादी करना चाहती हैं या नहीं करना चाहतीं। किस तरह साथ रहें?  एक 'सच्चे प्यार' की अवधारणा इन जोड़ियों में जेण्डर आचरण की समस्याएं - ऐसे मुद्दे हैं जिनकी ओर हम नहीं देख रहे हैं। हमें बताया जाता है कि शादी एक पितृसत्तात्मक संस्था का नमूना है। हमें लगता है कि जब तक यह संस्था औरों के लिए उपलब्ध है हमें भी इसकी ज़रूरत है, वह सभी को उपलब्ध होनी चाहिए, हमारा कहना है कि जब सभी को कहा जाए कि वे शादी न करें, तो लेस्बियन औरतों से भी यही कहा जाए। जब एक यही माडल उपलब्ध है और महिलाएं यह चाहती हैं तो हम क्या करें? 'क्वीयर' आंदोलन और महिला आंदोलन इन मुद्दों को नहीं उठा रहे हैं। हमें 'परिवार' को अलग तरह से देखना होगा और जीने के नए ढांचों की तलाश करनी होगी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'लेबिया' ने स्वायत्त रहने और फंड न लेने का फैसला सोच-समझकर लिया है। हम यौनिकता पर काम कर रहे फंड लेने वाले समूहों को सतर्क रखते हैं। यौनिकता, एच. आई. वी./एडस् के लिए बहुत फंड उपलब्ध हैं। लेकिन वे किस हद तक इतर लिंगीय ढांचे की सामान्यता पर सवाल उठा रहे हैं? फंड देने वाले उन पर क्या सीमाएं लगा रहे हैं? आज कोई भी यह नहीं कहता कि वित्तीय सहायता नहीं लेनी चाहिए। फंड वाले समूह होने चाहिए। लेकिन फिर हमारे जैसे समूहों की क्या भूमिका होनी चाहिए? हम जो हैं  -एक ढीला-ढाला ढांचा...युवा लोग - जिनके लिए अपनी जिंदगी जीने और अपनी नौकरी करने के इलावा इस तरह का काम करना बहुत मुश्किल है। हमारी आवाज़ बहुत छोटी है फिर भी हम स्वायत्त रहना चाहते हैं। अपनी आवाज़ सुनाना चाहते हैं, हमारी 'क्वीयर' आंदोलन और महिला आंदोलन दोनों में एक महत्वपूर्ण भूमिका है। हमारे सामने चुनौती हैं कि हम कैसे उसे बनाए रखें?”"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सरस्वती - कर्णाटक में दलित महिलाओं को संगठित करने पर"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "\"मुझे अंग्रेजी और हिंदी में बात करनी है यह सोचकर थोड़ी सी घबराहट हो रही है। इसलिए अपना तनाव दूर करने के लिए मैं एक गाना गाऊंगी। वह 'हमारी खामोशियों को बोलने दो' के बारे में हैं। कन्नड़ में गाने का शीर्षक है \"हे जे मातादु (दलित कवि रमैया द्वारा रचित)"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "हे जे मातादु"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारे कदमों को बोलने दो"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारी पायल को बोलने दो"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जेस्मीन की खुशबू को"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बोलने दो"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारी खामोशियों को बोलने दो"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फूलों के बाग बहुत दूर हैं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रास्ता कांटों से भरा है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रात बहुत ठंडी है। अगर हमारे सामने"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तलवारों की सेना भी आ जाए"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक दिया ही काफी है"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दूसरा दिया जलाने के लिए"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "और दूसरा"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब तक रास्ता"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रोशन नहीं हो जाता"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बहुत से दियों की रोशनी से।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारी आंखे सपना देखेंगी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फूलों के बागों का हम सफर में गाएंगे, नाचेंगे"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इंद्रधनुष फिर से दिखेगा दुनिया फिर से होगी रोशन।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम दूसरों के छोड़े कंकडों के पीछे चलेंगे"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बिना नक्शे के निशानों की यात्रा पर"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारी प्यार भरी देखभाल"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तलवारों के जख्मों को भर देगी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "और राख की बंजर भूमि से"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फिर जवां धरती अंकुरित होगी।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक वक्ता के बजाए मैं यहां एक मित्र की हैसियत से हूँ और बंगळूर से अपने अनुभव आपके साथ बांटने आई हूँ। मैं अपने जीवन की दो घटनाओं के बारे में बात करूंगी। जब मै पांचवी कक्षा में थी तो मुझे गांधी जी के बारे में एक कहानी सुनाई गई कि वे अपने लिए स्वयं सूत कातते थे। मै बहुत प्रभावित हुई। घर जाकर जब मैं अपने जूते खुद सिलने लगी तो पिताजी ने मुझे बहुत मारा। मुझे ताज्जुब हो रहा था कि मेरे पिता मुझे क्यों मार रहे हैं जबकि मैं गांधीजी के समान एक महान काम कर रही थी। दूसरे जब मैंने पावड़ा कर्मिओं (नगर निगम सफाई कर्मचारियों) के साथ काम करना शुरू किया मेरे पिताजी ने इसका कड़ा विरोध किया। मुझे 42 वर्ष की उम्र में इसके जवाब समझ में आए। मेरे पिताजी उस समुदाय के थे जो मरे जानवरों को लाकर उनकी खाल साफ करके चप्पल बनाते थे। यह एक श्राप की तरह था अपने मूल को छिपाना।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मेरी दो पहचान हैं- एक औरत की और दूसरी मडीगा जाति के दलित की, जो अछूतों में भी सबसे नीची जाति मानी जाती है। दलित आंदोलन में हमेशा सब मुझसे पूछते थे कि मैं क्यों नारीवादी आंदोलन की ऊँची जाति की, छोटे बालों वाली, अंग्रेजी बोलने वाली महिलाओं के साथ मिलती जुलती थी। और जब मैं इनके पास जाती थी तो मुझे बताया जाता कि उठाने के लिए जाति के अलावा और भी बहुत से मुद्दे हैं, उन पर बात करनी है - उदाहरण के लिए, पितृसत्ता। मेरा कई आंदोलनों से जुड़ाव है लेकिन दलितों और गैर दलितों के बीच एक भारी दीवार है। जब मैंने अपनी बैंक की नौकरी छोड़ी और पावड़ा कर्मिकों के साथ शामिल हुई तो दलित होने के नाते उनके साथ काम करना अपेक्षाकृत आसान था। अपनी पूरी ताकत और संसाधनों तथा स्वायत्त राजनीति के साथ जमादार यूनियन में शामिल हो गई। कोई फंड नहीं, कोई राजनैतिक जुड़ाव नहीं, लेकिन मुझे अपनी भूमिका भी बिल्कुल साफ नही थी। मैं कुछ काम करना चाहती थी, लेकिन क्या व कैसे करना है, नहीं जानती थी। लेकिन मुझे मालूम था कि दलितों के लिए ट्रेड यूनियन आंदोलन बहुत महत्वपूर्ण है। उन्हें उनके बुनियादी अधिकार भी नहीं मिले हुए थे। उनके कामों की स्थितियां बहुत खराब थीं - न दस्ताने, न गमबूट। दस हज़ार से ज़्यादा लोग सफाई का काम करते हैं, जो बिना किसी सुविधाओं के सुबह 7 बजे से दोपहर 2 बजे तक गधों की तरह काम करते हैं। तथाकथित सभ्य जन इन्हें पीने के लिए पानी तक नहीं देते हैं। 80 प्रतिशत से ज़्यादा कामवालियां मेरे समुदाय की औरतें हैं। वर्ग, जेंडर, जाति तीनों के लिए वहां काम करना बहुत महत्वपूर्ण है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वहां कई मुद्दे थे - (1) अर्धकालिक व पूर्णकालिक एक्टीविस्टों के लिए पैसे जुटाना, (2) सामूहिक, जनतांत्रिक नेतृत्व,  महिलाओं के लिए इसमें खास मुश्किलें थीं| (3) नैतिक व भावनात्मक समर्थन व सहारे की कमी। अगर मुझे भावनात्मक सहारा मिले तो मैं गधे की तरह काम कर सकती हूं। लेकिन उसके बिना मैं काम नहीं कर सकती। मुझे 'मानसा' से बहुत सहारा मिला। मैं काम तो कर रही थी लेकिन मुझे आधिकारिक पद नहीं मिला हुआ था, इसलिए फैसले लेने में मुझे काफी मुश्किलें आती थीं। (4) 'पुरुष' अहम से निबटना भी मुश्किल काम था, खासकर 40 साल पुराने, अनुभवी ट्रेड यूनियन कार्यकर्ताओं, महिलाओं को सामूहिक फैसले लेने के लिए तैयार करना भी मुश्किल काम था। दलित और महिला दोनों आंदोलनों में मेरी भागीदारी और उसे न्यायसंगत ठहराना काफी मुश्किल था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इन आंदोलनों का हिस्सा होना एक सकारात्मक पहलू था। हमने एक समर्थन समूह शुरू किया जिसमें स्वायत्त, फंडिंग न लेने वाले समूह थे, जिन्होनें हमारे (पावड़ाकर्मिकों) के आंदोलन को समर्थन दिया। सुबह यह कहा गया कि जमीन से जुड़ी औरतों को तनख्वाह देना न्यायसंगत है, लेकिन मैं कर्णाटक में जहां से आई हूं, दलितों के लिए आंदोलन अत्यंत निर्धन औरतों ने शुरू किया था,  उनकी संपत्ति क्या थी? उनके पेट का गुस्सा, उनके दिलों का संगीत और उनकी कला -वे अद्भुत ड्रम बजाने वाले थे। हम यह सवाल उठा सकते हैं कि आज कहां पहुंचे हैं! लेकिन वह एक अलग मुद्दा है। 80-90 के दशक तक दलित आंदोलन स्वायत्त था और वह बहुत जेंडर संवेदनशील था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "1970-80 के दशक में महिला समूह भी दलित मुद्दों को लेकर बहुत संवेदनशील थे। मुझे यह भी लगता है कि महिला आंदोलन ने दलित महिलाओं की बुद्धिमत्ता, शक्ति और क्षमता का ठीक से इस्तेमाल नहीं किया है। और उन्होनें यह भी समझने की कोशिश नहीं की कि किन तरहों से दलित समुदायों में पितृसत्ता और यौनिकता के मुद्दे काम करते हैं। नारीवादी आंदोलन मेरे लिए बहुत महत्वपूर्ण रहा है और स्वायत्त राजनीति बहुत कीमती, उससे मुझे मानवीय विरोधाभास और मानवीय जटिलताओं को समझने में मदद मिली है। जब हम जनतंत्र, बराबरी या सामूहिकता की बात करते हैं तो हम काम के लिये एक रुपया भी जुटा लेते हैं और यह बहुत महत्वपूर्ण है। मेरे लिये एक्टीविज़्म एक आध्यात्मिक अनुभव है। आध्यात्मिकता जिसमें देवी देवताओं और धर्म का कोई स्थान नहीं है। मेरे समुदाय के देवता कहीं ऊपर नहीं विराजते। हम उनसे बात करते हैं, उन पर चिल्लाते हैं, उन्हें भोजन कराते हैं, उन्हें मनाते हैं। मुझे ऐसे देवताओं की ज़रूरत है।\""
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "शमीम, श्रमिक आदिवासी संगठन, म.प्र.: जनसंगठन और राजकीय लामबंदी पर"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मैने सर्वप्रथम मध्यप्रदेश में बारगी में काम करना शुरू किया, जहां नर्मदा नदी पर पहला बांध बन रहा था। मैं वहां अनुराग से मिली और हमने शादी कर ली। हम आदिवासियों (ज़्यादातर कोरकस और गोण्ड) के साथ काम करने बेतूल जिले चले गए। अब हम हरदा और खांडवा जिले में भी काम कर रहे हैं। वहां दमन और अन्याय बहुत ज़्यादा है। हम वहां खासकर इसलिए गए कि हम पहले से स्थापित संगठन, जिसमें पदों का क्रम हो, काम नहीं करना चाहते थे। हम अपने ढंग से काम करना चाहते थे। जब हमने वहां काम शुरू किया तो यहां के लोगों ने हम पर चुनावी राजनीति के लिए वोट बटोरने का आरोप लगाया। इसलिए हमने उनसे वादा किया कि हम ऐसा नहीं करेंगे। हम में चुनाव के खिलाफ मध्यवर्गीय अरुचि भी थी। हम अपने को 'गंदी' चुनावी राजनीति से अलग रखना चाहते थे। वह हमारी पहली गलती थी। अब हमें लगता है कि जनतंत्र में हम बिना चुनावी राजनीति में हिस्सा लिए कोई बदलाव नहीं ला सकते। हम राजनीति से 'दूषित' नहीं होना चाहते थे। मगर हमें यह समझ में आया कि जिन लोगों के साथ हम काम कर रहे हैं वे ही अंततः भ्रष्ट लोगों को सत्ता में ला रहे हैं। हम चार साल तक इस संकटमय स्थिति में रहे। हम स्थापित पार्टियों में से किसी में भी शामिल नहीं हो सकते थे क्योंकि वे हाशिए के लोगों को अपने हितों के लिए इस्तेमाल कर रहे थे और सांप्रदायिकता की राजनीति खेल रहे थे। हम बिना किसी गैरबराबरी का समाज चाहते थे - ग्रामीण और शहरी, शिक्षित और अशिक्षित, आदिवासी और दलित सभी महिलाएं बराबर हों।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने एक नया रास्ता निकाला। हमने अपनी पार्टी 'समाजवादी जन परिषद’ बनाई। उसकी शाखाएं 14 राज्यों में हैं जो हाशिए पर रह रहे और आदिवासी लोगों के साथ काम कर रही हैं। पहले तीन साल किसी ने हमारी मदद नहीं की, अक्सर हमें नक्सलवादी समझकर जेल भेज दिया जाता था। तब हमें यह अहसास हुआ कि हमारी ताकत यूँ ही व्यर्थ जा रही है, हमें एक दिशा देनी चाहिए। हमें अपनी ताकत सबसे प्रभावी माध्यम चुनावी राजनीति में लगानी चाहिए। अगर आप जनतंत्र में विश्वास करते हैं तो यही एक उपलब्ध तंत्र है, जिसका इस्तेमाल हमें करना चाहिए और उसमें हमें प्रगतिशील मूल्यों का रंग चढ़ाना चाहिए। वर्तमान घिनौनी चुनावी राजनैतिक दलदल से निकलकर एक नई राजनैतिक संस्कृति विकसित करनी चाहिए और एक नई क्रांतिकारी चुनावी राजनीति का निर्माण करना चाहिए। और यह एक चुनौती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह ज़रूर है कि यह आसान नहीं है। हर कोई (सभी पार्टियां, अफसरशाही, संचार माध्यम) एक्टीविस्टों को बदनाम करने में लगे रहते हैं। अगर आप कलैक्टर के पास जाकर रैली करते हैं तो मीडिया कहता है कि आपका कलैक्टर के साथ अफेयर है। अगर आप जेल जाते हैं तो आप नक्सलवादी हैं, कोई तीसरा विकल्प नहीं है। माना जाता है कि हर जिले के पुलिस सुपरिटेंडंट और कलैक्टर के साथ मेरा अफेयर (नाजायज संबंध) है। हरदा में हमने एम. एल. ए. का चुनाव गुंडों के समूह व माफिया के खिलाफ लड़ा। लेकिन हमें यह लगता है कि इससे हमारी ताकत कई तरह से बढ़ी है। हम फंड भी नहीं लेते, इसलिये चुनाव लड़ना आसान नहीं था। लेकिन मुझे लगता है कि चुनाव लड़ना अपने आप में महत्वपूर्ण था, वह जीतने से कहीं ज़्यादा महत्वपूर्ण था क्योंकि उसने लोगों के सामने एक विकल्प रखा। यह हमने बड़ी पार्टियों के गुंडों द्वारा हमारे एक्टीविस्टों को तंग करने के बावजूद किया। हमारी मार पिटाई की, हमारी जीप ज़ब्त कर ली और हमें जेल में बंद कर दिया। लेकिन जैसा कि ऐसे मामलों में ज़्यादातर होता है, हमें इमानदार मान कर लोगों की सहानुभूति और भावनाएं हमारे साथ थीं। जब हमें जेल भेजा गया तो बस्ती की कुछ औरतों ने, जिन्होंने हमें कभी समर्थन नहीं दिया था,  उस रात खाना नहीं खाया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमें धीरे-धीरे यह समझ में आ रहा था कि हमें जीतने में काफी समय लगेगा। और उस जीत की तैयारी के लिए कुछ हारने को हम तैयार थे। चुनावी राजनीति के पांच पहलू हैं-संगठन बनाना, आंदोलन करना, सोच व नज़रिए में वैचारिक बदलाव, जन आंदोलन और राजनैतिक लामबंदी। वैश्वीकरण और पैसा मिलने के साथ यह बहुत जरूरी है कि हमारी रणनीति बहुर्मुखी हो। राजनीति का मतलब है हमें हरेक के लिए और हर चीज के विकल्प सोचने होंगे. हमें अपनी फंडिंग पर निर्भर रहना होगा और वही हमारी ताकत होगी। तभी अंगारों को हवा मिलेगी और लपटें उठेंगी। धन्यवाद ! जिंदाबाद!!\""
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "वर्तमान घिनौनी चुनावी राजनैतिक दलदल से निकलकर एक नई क्रांतिकारी चुनावी राजनीति का निर्माण करना एक चुनौती है"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "किरन दुबे, साथिन युनियन, राजस्थान पर"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सुबह से मैंने उन लोगों को देखा जिन्होंने संस्था की नींव डाली है - एक स्तंभ जिसने हमें समय-समय पर बहुत ताकत दी है। राजस्थान की साथिनों के साथ मैं 'सहेली' को बधाई देती हूं। मैं इस ऐतिहासिक दिन पर साथिनों के संघर्ष के अनुभव बांटने का मौका दिए जाने के लिए धन्यवाद देना चाहूंगी। मैं यहां खासकर यूनियन की प्रक्रियाओं के बारे में बताना चाहूंगी। यह यूनियन एक स्वतंत्र ट्रेड यूनियन है- महिला विकास कार्यक्रम, राजस्थान की 'साथिन' कार्यकर्ताओं का। यूनियन के एजेण्डे में कार्यकर्ताओं के अधिकार, महिला अधिकार और अन्य महिला मुद्दे है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिला विकास कार्यक्रम के जरिए महिलाओं को सक्रिय बनाया गया और जमीनी स्तर पर उनकी भागीदारी बढ़ी। महिलाएं पारिवारिक बंधनों की जकड़ से बाहर आई और उन्होंने ऐसे मुद्दे उठाए जिन्हें उठाने की सामाजिक मनाही थी। उन्होंने जाति पंचायत में हिस्सा लिया। घरेलू और दूसरे प्रकार की हिंसाओं का विरोध किया। संपत्ति एवम् अन्य अधिकारों की मांग की। साथ में गांव की औरतों को स्वास्थ्य, शिक्षा और सार्वजनिक वितरण प्रणाली की सरकारी योजनाओं की जानकारियां दी गईं। साथ ही साथ उन्हें सूखे के दिनों में काम के मापदण्ड और वेतन, न्यूनतम मजदूरी, भूमि रिकॉर्ड, संपत्ति और दूसरे कानूनी अधिकार आदि की जानकारियां भी दी गई। जैसे-जैसे ज़मीनी स्तर पर महिलाओं की ताकत की पहचान बनी और मुद्दों के उठने से सत्ता के मौजूदी समीकरण पर असर होने लगा तो विभाग ने उन पर नियंत्रण लगाने शुरू किए।"
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "विडंबना यह थी कि ग्रामीण महिलाओं के सशक्तीकरण के कार्यक्रम में उन्हीं के श्रम का शोषण किया गया"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "असंतोष बढ़ता जा रहा था। साथिनों में अपने काम के शोषण के बारे में और महिला विकास कार्यक्रमों के भीतर तनख्वाहों के ढांचे में खुलेआम अंतर के बारे में जागरूकता बढ़ी। इसके साथ ही साथिनों ने राज्य की भूमिका की असलियत पहचानी, कुछ खास स्थितियों में। 1 दिसंबर, 1990 के कालिकट में हुए राष्ट्रीय महासम्मेलन में केकरी पंचायत की कुछ ग्रामीण महिलाओं ने एक स्वतंत्र झंडे के तले भाग लिया था। इसे विभाग सहन नहीं कर पाया और वापस आने पर उन्हें नौकरी से निकाल दिया गया। लेकिन उन्होंने अपनी न्याय की लड़ाई जारी रखी और वे सुप्रीम कोर्ट तक गईं। महिला विकास कार्यक्रम का वर्ग चरित्र साफ दिखाई दे रहा था। कार्यक्रम के विभिन्न स्तरों के कार्यकर्ताओं के बीच तनाव काफी बढ़ा। कार्यक्रम के विरोधाभास उभरने से आंदोलन में टूटन आई, जो सत्ता के पदों पर थे उन्होंने सरकार का साथ दिया और साथिनों ने गांव की महिलाओं का। साथिनों को महिला आंदोलन के एक बहुत छोटे हिस्से से समर्थन व सहारा मिला। विडंबना यह थी कि ग्रामीण महिलाओं के सशक्तीकरण के कार्यक्रम में उन्हीं के योगदान को मान्यता नहीं मिली, बल्कि उनके श्रम का शोषण किया गया। 1990 में पदमपुरा के साथिन मेले में साथिनों ने हड़ताल कर दी और अपने मानदेय में बढ़ोतरी की मांग रखी। भीलवाड़ा में कुछ बातचीत हुई। हड़ताल से मुख्यमंत्री पर दबाव पड़ा और उन्होंने साथिनों का मानदेय रु. 50 प्रतिमाह बढ़ा दिया। यूनियन प्रक्रिया में यह महत्वपूर्ण मोड़ था। इससे साथिनों की ताकत काफी बढ़ी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सरकार से इसका कड़ा विरोध हुआ। और महिला संगठनों के एक बड़े हिस्से और राज्य के गैर-सरकारी संगठनों ने भी विरोध किया क्योंकि साथिन यूनियन महिला मुद्दों पर ज़्यादा कुछ काम नहीं कर रही थी। साथिनों ने आंगनवाड़ी कार्यकर्ताओं से अलग यूनियन बनाने की सोची। और भी जो यूनियन थे वे उनमें शामिल नहीं होना चाहती थीं। उन्होंने कार्यकर्ताओं के एजेण्डे को और व्यापक बनाने की कोशिश की और उसमें ग्रामीण महिलाओं के मुद्दों को और सरोकारों को भी शामिल किया। अंत में अजमेर में यूनियन को रजिस्टर करा दिया गया। राजस्थान के महिला आंदोलन में महिला विकास कार्यक्रम की स्थिति काफी महत्वपूर्ण थी। उनकी उपस्थिति आंदोलन में भी थी और राज्य सरकार में भी। इसलिए उनका संपूर्ण कार्यक्रम से एक भावनात्मक संबंध था मानों यह आंदोलन न होकर उनका कार्यक्रम हो। और शायद इसीलिए जब कहीं संघर्ष की स्थिति आती थी तो उनकी तेज़ भावनात्मक प्रतिक्रिया होती थी। सामूहिक कार्यप्रणाली और संयुक्त मोर्चे के स्वरूप के पीछे महिला विकास कार्यक्रम के ढांचे की गैरबराबरियां साफ नहीं दिखती थी। स्वयम् महिला आंदोलन में भी एक विरोधाभास था। उसमें सत्ता और शोषण के ढांचे को न्यायसंगत मानकर स्वयम् महिलाओं के योगदान को कम करके आंका जा रहा था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "साथिनों के यूनियन बनाने के निर्णय का जो कार्यक्रमों के भीतर महिला आंदोलन के प्रतिनिधियों द्वारा विरोध हुआ, उसे उपरी तथ्यों को ध्यान में रखकर आंका जाना चाहिए। साथिनों पर यह भी आरोप लगाया गया था कि वे कार्यक्रम के अभिप्राय को ठीक से नहीं समझ रही हैं, वे सेवा भाव और सामुदायिक सेवा से दूर हट कर निजी स्वार्थी को देख रही हैं। उन पर आंदोलन को विभाजित करने और नेतागिरी करने, आपसी विश्वास को तोड़ने का भी आरोप लगाया गया। साथिन यूनियन को एक खतरे की तरह देखा जाने लगा क्योंकि वे न सिर्फ सशक्तीकरण के विचार को एक बड़ा दायरा प्रदान कर रही थीं वरन उनका असर अनेक तरह के स्वैच्छिक कार्यकर्ताओं पर भी पड़ रहा था। जनवरी 1993 में साथिन यूनियन के रजिस्ट्रेशन के बाद यूनियन को और सभी जिलों में फैलाने की कोशिश की, जिसका काफी विरोध हुआ। यूनियन की योजना में मांगों का एक मसविदा तैयार करना और सरकार द्वारा उन मांगों को पूरा करने की रणनीति बनाना था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सरकार के कड़े विरोधों के बीच मई 1993 में यूनियन का पहला राज्यस्तरीय कन्वेंशन हुआ। साथिनों ने महिला विकास कार्यक्रम में उनके बुनियादी अधिकार न दिए जाने और राज्य की महिला विरोधी नीतियों को मुख्य मुद्दा बनाकर सरकार को पेश किया और स्पष्ट शब्दों में कहा कि सरकार को इन पर ध्यान देना चाहिए। उस समय जो नारे लगाए गए उन में उनकी मांग स्पष्ट थी - उदाहरण के लिए \"मान और अधिकार चाहिए\", \"काम का पूरा दाम चाहिए\", \"कर्मचारी दर्जा दो\", \"सेवा के लिए सुरक्षा दो\"।"
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "चुनावी राजनीति में भाग लेने का मतलब है हम बहुत कमजोर जनतंत्र को सहारा दे रहे हैं"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जनवरी 1995 में साथिन यूनियन को सरकार से पहला धक्का तब लगा जब उन्होंने पुरानी साथिनों को काम से हटाने और नई साथिनों को काम पर लगाने की घोषणा की। उनका पांच वर्ष का कार्यकाल और आयुसीमा भी निर्धारित कर दी। साथिनों ने अपना जवाब एक गाने में दिया - अटल बिहारी बाजपेयी देश चला रहे हैं और भैरोसिंह शेखावत जैसे बूढ़े आदमी राज्य चला रहे हैं, तो पहले उन्हें क्यों न नौकरी से हटाया जाए? साथिनों ने जानना चाहा, 'क्या सरकार अब उन ग्रामीण महिलाओं के सशक्तीकरण की आशा पांच वर्ष के भीतर कर रही है, जो सदियों पुरानी परंपराओं के रंग में रंगी हुई हैं? सरकार जो इतने सारे संसाधनों के होते हुए भी पिछले 50 वर्षो में गरीबी में रत्ती भर भी फर्क नहीं ला सकी वह साथिनों, जो समाज के सबसे निचले स्तर पर हैं, से आशा करती है कि वे मात्र पांच वर्षों में यह जादू कर दिखाएगी?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फिर भी जब 2003 में राज्य में चुनाव होने वाले थे, सरकार ने अपनी नीति बिल्कुल बदल दी क्योंकि उन्हें तब तक साथिनों के वोट जुटाने की क्षमता का पता चल गया था। सरकार ने सारे 32 ज़िलों में महिला विकास कार्यक्रम यानि कुल 189 साथिनों के काम को फैलाने की घोषणा कर दी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "साथिनों को एकदम से तो यह समझ में ही नहीं आया कि यह उनकी उपलब्धि है या हार?  साथिनों की संख्या कई गुना बढ़ गई थी लेकिन कार्यक्रम के सशक्तीकरण के पहलू को दरकिनार कर दिया गया था। साथिनें अब अलग-थलग पड़ गई थीं और वे बिल्कुल ही प्रभावशाली नहीं रह गई थी। ज़्यादा उम्र हो जाने के कारण कई पुरानी साथिनों को वापस काम पर नहीं बुलाया गया। बैठकें बहुत छोटे समूहों में होती थीं और मूल समूह की पुरानी साथिनें तो कभी भी नहीं मिलती थीं। अंत में यह स्पष्ट था कि फंडिंग न लेने, स्वायत्तता और स्वतंत्र राजनैतिक स्थिति लेने से जन आंदोलन तो बनता है और लोगों से जुड़ाव भी होता है, लेकिन अंत में राज्य के साथ रिश्ते ही सब कुछ हैं। कार्यक्रम की दिशा क्या होगी बहुत हद तक सरकार ने परिभाषित कर ही दिया था। जब हम स्वायत्तता के स्वरूप पर बात कर रहे होते हैं तो शायद महिला आंदोलन और राज्य के बीच के रिश्ते को भी देखना चाहिए। अगर स्वायत्त महिला आंदोलन को वित्तीय संसाधनों के स्त्रोत और राजनैतिक गठजोड़ों से परिभाषित किया जाता है तो इस पर पुर्नावलोकन करने और इसका राज्य के साथ दायरा बढ़ाकर, इसमें रिश्ते की समझ को भी शामिल करने की ज़रूरत है। महिला शक्ति जिंदाबाद !"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "प्रस्तुतियों के बाद एक जीवंत बहस चली। "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "साई कोढ़ाई, "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "एन. आइ. आइ. टी., दिल्ली से, जो एक दलित परिवार में पली-बढ़ी, उसने अपने अनुभवों को बड़ी सैद्धांतिक सोच के साथ रखा, \"मैं अपने को बहुत भाग्यशाली मानती हूं। मेरा नारीवाद दलित आंदोलन से शुरू हुआ। वह किसी सैद्धांतिक नज़रिये से नहीं शुरू हुआ। वह बड़ा सीधा, स्वाभाविक एवं जैविक था। उस आंदोलन में बहुत उर्जा थी जो आपके साहित्यिक/एकेडेमिक तरीके में नहीं है, जहां आप वर्जिनिया वुल्फ पर बहस करते हैं, कमला भसीन पर बहस करते हैं, विश्लेषण करते हैं लेकिन उस ढांचे पर प्रश्न नहीं उठाते जिसका आप एक हिस्सा हैं। जिसे करना सचमुच मुश्किल है। मैं सरसी की बात, उसकी ईमानदारी को समझ सकी क्योंकि मेरे सामने हमेशा एक उलझन रहती है कि दलित दमन पर सवाल उठाऊँ या पितृसत्तात्मक दमन पर?\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "चुनावी राजनीति की बहस को आगे बढ़ाते हुए "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "मलिका"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने कहा, 'उत्तराखण्ड महिला मंच में हमें लगता है कि चुनावी राजनीति में भाग लेने का मतलब है हम बहुत कमज़ोर जनतंत्र को सहारा दे रहे हैं। वहां न तो कोई नेताओं की जवाबदेही तंत्र ज़्यादा विकसित है न ही लोगों की राजनैतिक चेतना पूरी तरह से विकसित है। आज की चुनावी राजनीति तो आपको भी निगल जाएगी। आप अपना पूरा भरोसा और ताकत चंद चुने प्रतिनिधियों के खाते में डाल रहे हो। महिला मंच को लगता है कि जनांदोलन से जागरूकता लाने का काम करें ताकि जब हम राजनैतिक क्षेत्र में प्रवेश करें तो पूरी ताकत और तैयारी के साथ।  "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इनकी प्रतिक्रिया स्वरूप शमीम ने भी इसी बात पर जोर देकर कहा कि  हमारे जैसे संगठन पहली बार में कभी चुनाव जीत नहीं सकते। यह एक लंबी प्रक्रिया है और हमारा यह समय एक तरह से राजनैतिक संघर्ष का ही है। यह ठीक है कि राजनीति में पूरी तैयारी और वैचारिक परिपक्वता के साथ प्रवेश करना चाहिए। वहां यह दोनों ही प्रक्रियाएं साथ-साथ चल सकती हैं। जबतक आप राजनीति में वास्तव में शामिल नहीं होते आप उसके खतरों और दबावों को पूरी तरह नहीं जान व समझ सकते। अपने डरों के साथ आपको इसमें डुबकी लगानी हैं। यह एक तरह से काम के साथ प्रशिक्षण हैं।\""
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "\"हम राजनीति में प्रवेश करने के पहले क्यों सभी खतरों से खबरदार नहीं होते ?  क्या वोट करने वाले नहीं जानते कि हम किस व्यवस्था में काम कर रहे हैं? क्या वे नहीं समझते कि कौन ईमानदार है और कौन भ्रष्ट? यह व्यवस्था की अनिवार्यता है कि आप जानते-बूझते हुए गुंडो को वोट देते हैं”-मलिका की प्रतिक्रिया थी। "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "रजनी"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने उमा से पूछा, \"स्वायत्त महिला आंदोलन, दिल्ली और पूरे भारत में आरक्षण विरोधी आंदोलन को किस नज़र से देखता है? आरक्षण विरोधी उत्तेजना से दलित डाक्टरों और छात्रों का उत्पीड़न बढ़ गया है। डा. अजीता का उदाहरण सामने है। उसे काम से निकाल दिया गया। कई दलित लड़कियों को 1-1, 2-2 नंबरों से फेल किए जाने वाली घटनाओं के बारे में भी सुनते रहे हैं।” "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "रजनी"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने सरस्वती से पूछा, \"उन्हें यह कैसे नहीं मालूम था कि वे किस समुदाय से हैं? मध्यम वर्ग या शिक्षित वर्ग से होने पर भी कई चीजें हैं जो आपके साथ के भेदभावों को स्पष्ट कर देती हैं। उसने यह भी पूछा कि दक्षिणी भारत में दलित लेखन के रवैये में क्या अंतर दिखते हैं? "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "सरस्वती"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने उत्तर दिया, \"हां! मैं जन्म से ही जानती थी कि मैं दलित हूं। मेरे पास वर्ग सर्टिफिकेट हैं और मैंने उसका फायदा भी उठाया है। दलितों में भी कई श्रेणियां है और मुझे यह नहीं मालूम था कि सफाई करने वाले समुदाय से हूं। मैने हंसकर अपने पिता को बताया भी था कि यह एक जैविक कड़ी है। अंत में मैं वही पहुंचूंगी जहां मुझे पहुंचना है।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "सरस्वती "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "ने फिर फंडिंग की बात भी उठाई. \"मेरे लिए यह असंभव है कि दलित मुद्दों के लिए पैसा इकट्ठा करू और साथ में बगैर फंडिंग के भी रहूं। हमारे साथ चार पूर्णकालिक कार्यकर्ता हैं जिनके लिए हम फंड जुटा लेते हैं। लेखन के बारे में- \"आप उसे दलित नारीवादी लेखन नहीं कह सकते। कुछ महिला लेखक हैं जिन्होंने सैद्धांतिक प्रतिपादन शुरू किया है लेकिन ज़्यादातर लोगों के लिए सैद्धांतिक प्रतिपादन व अपनी बात खुलकर कहना - दूर की बात है। इस ताकतवर और जीवंत आंदोलन का कोई दस्तावेज़ीकरण नहीं हुआ है। दलित सवाल को अलग ढंग से गढ़ने की जरूरत है - आरक्षण, वैश्वीकरण, निजीकरण, उदारीकरण के साथ-साथ महिला समूहों को यह भी देखने की ज़रूरत है कि पितृसत्ता किस तरह अलग-अलग जातियों में काम करती है। दलित महिलाओं की बुद्धिमत्ता और समझ महिला आंदोलन के लिए बहुत महत्वपूर्ण है।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "रजनी के प्रश्न के जवाब में "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "उमा"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने कहा, \"1990 के आरक्षण विरोधी आंदोलन और आज के आंदोलन में बहुत अंतर है। उत्तरी भारत में भी अंतर रहा है। जब मण्डल विरोधी उत्तेजना फैल रही थी, महिला समूहों में उसके बारे में स्पष्ट समझ नहीं थी। 1990 में मीडिया में भी जातीय मुद्दे को बहुत सुर्खियों में लाया गया था। महिला आंदोलन में कई धाराएं रही है। 'एडवा' जैसे कुछ समूहों ने इस मुद्दे को उठाया था। लेकिन मैं इस बात से सहमत हूं कि महिला समूहों और दलित महिला समूहों के बीच में जो जुड़ाव होना चाहिए था वह कभी नहीं हुआ। महिला आंदोलन में जाति के मुद्दे का महत्वपूर्ण योगदान है, कुछ सकारात्मक विकास हुआ है और इसे और ज़्यादा बढ़ाने की ज़रूरत है। इसके बावजूद आरक्षण के प्रति तीव्र प्रतिक्रिया तो है ही। हमें कुछ शब्दावली बदलने की जरूरत है। आरक्षण संरक्षण जैसा लगता है मानों कोई खैरात दी जा रही हो। इस शब्दावली के साथ जो मार है वह खत्म होना चाहिए। हमें सकारात्मक कार्यवाही या आनुपातिक प्रतिनिधित्व जैसी शब्दावली इस्तेमाल करनी चाहिए। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "अजीता"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": ", जो सहेली से भी जुड़ी थी, की सोच उमा से अलग थी। “जब आरक्षण के मुद्दे पर कट्टर दलितवादियों से अलग नज़रिए वालों .का जनवादी मंच बना था तो हमें उससे बहुत अपेक्षाएं थीं, लेकिन उस प्रगतिवादी भीड़ में एक भी ऐसा साथी नहीं है जो हमारे साथ आकर खड़ा हो।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "सरस्वती"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने बताया कि कर्णाटक में भी यही स्थिति है - \"इस ओर से एक प्रकार की उदासीनता है। कर्णाटक में बहुत से दलित साथियों ने पूछा कि जब शरणव्वा को निर्वस्त्र करके घुमाया गया था तब नारीवादी कहां थे? वे हमें इस तरह के अनेक उदाहरण देते हैं। लेकिन मुझे लगता है इन को बहुत धैर्य व सम्मान के साथ संबोधित करना चाहिए। मैं हमेशा अपने दलित मित्रों को खासकर पुरुष मित्रों को कहती हूं, मथुरा कौन थी? उनके लिए कौन लड़ा? पूरे देश के महिला समूह उनके लिए लड़े। कर्णाटक में दलित समूहों ने जो पहला बलात्कार केस उठाया था वह गैरदलित महिला का था। जिस आंदोलन में जो भी सकारात्मक है, स्वस्थ है, जनतांत्रिक है, उसे दूसरे आंदोलन में ले जाना चाहिए।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "जानकी"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने भी जोड़ा, हालांकि हमने एक लंबा रास्ता तय किया है, हम में एक अकेलेपन की भावना है। गैर आरक्षण विरोधी उत्तेजना ने लोगों की जिंदगियों को बहुत नुकसान पहुंचाया है। हम जो भी करें आंदोलन को उसमें भाग लेना ही है।"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "डा. अजिता गिल"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने अपने एम्स के शोधकार्य से निकाले जाने के बारे में बताते हुए कहा, \"मुझे आरक्षण समर्थन रैली में भाग लेने पर निकाला गया। उन्होंने मार्मिक शब्दों में दलित छात्रों की डरी हुई स्थिति के बारे में बताया। 'मैंने 1995 में एम्स में दाखिला लिया था। मुझे हमेशा यह महसूस कराया जाता है कि मैं आरक्षित श्रेणी की हूं और हीन भावना से पीड़ित हूं। दूसरे दलित छात्रों के साथ मुझे भी सप्लीमेंटरी मिलता था। आरक्षण विरोधी उत्तेजना से मेरा पिछले कई सालों का गुस्सा बाहर आ गया। मेरा अपने सुपरवाइज़र से मतभेद हो गया। वो एक दलित व्यक्ति के तर्क से सहमत नहीं हो सकी। उन्हें मुझसे यों भी बहुत शिकायतें थीं कि मैं पर्याप्त मेहनत नहीं करती। मुद्दा यह था कि वे अनैतिक रूप से लोगों को शोधकार्य के लिए भरती नहीं कर सकती।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "आरक्षण के मुद्दे से अलग हटकर फोरम की "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "संध्या"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने इस बात पर जोर दिया कि हाशिए पर के समुदायों - मुस्लिम और दलितों की महिलाओं के साथ उनके समुदाय के पुरुष उनके साथ खड़े होते हैं और जब महिला आंदोलन उनका साथ नहीं देता तो पूरा समुदाय उन पर सवाल उठा सकता है। लेकिन 'लेस्बियन' महिलाएं या 'गे” पुरुष जिनकी गिनती पुरुषों में नहीं होती, उनके मुद्दों को कौन उठाएगा?  'इस समूह में भी इन पर कोई सवाल नहीं उठाए जा रहे हैं- क्यों ? और हमें सोचना है - क्या एक अलग महिला संगठन बने जो यूनियन को समर्थन दे और उनके मुद्दे भी उठाए?"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "किरन"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने संध्या के इस प्रश्न पर कि क्या एक अनौपचारिक साथिन यूनियन को महिला संगठन में बदला जाना चाहिए कहा \"हम मुद्दों को आगे ले जाने की संभावनाओं पर विचार कर रहे हैं। हम आप सबसे भी इस विषय पर बात कर रहे हैं, हमें आपकी राय चाहिए।\" साथिन यूनियन एक गहन राजनैतिक प्रक्रिया से गुज़री है और इसे उनके द्वारा आगे ले जाने की ज़रूरत है जो साथिन समर्थक हैं। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "फंडिंग के सवाल पर"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": " नीलांजना"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने कहा, 'बंगळूर में 'मानसा' के साथ काम करते समय और यौनिकता अधिकार समूहों के साथ काम करते समय बात फंडिंग व स्वायत्तता के मुद्दे पर अटक जाती थी। हमें कहा जाता था - यह सवाल बाद में पूछना। यह 'बाद में पूछना' कब आएगा?- "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "जवाब में "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "चयनिका"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने कहा, \"आज सेक्शन 377 के खिलाफ अभियान एक महत्वपूर्ण मुद्दे की तरह उठा है - यह एक महत्त्वपूर्ण मुद्दा है इसमें कोई शक नहीं है लेकिन 'लेस्बियन' या 'ट्रान्सवेस्टाइट' के लिए यह कोई बड़ा मुद्दा नहीं है। हमारी सूचि में तीन मुद्दे थे -- 1. इसे अपराध न माना जाए| 2. भेदभाव से सुरक्षा - यह एक बड़ा मुद्दा है अगर कोई इसपर खुलकर बात भी न कर सके, इसमे दमन, हिंसा, स्थानांतरण, विस्थापन सभी शामिल हैं। 3. हम किन सकारात्मक मुद्दों की मांग करें, हमने इसपर अभी बात भी नहीं की है। हम सिर्फ इस बात को कहने पर अटके हुए हैं कि हम नागरिक हैं। लेकिन वहां स्तर कम ज्यादा नहीं थे, हमें हर स्तर पर लड़ाई लड़नी पड़ी। लेकिन 377 अभियान मुख्यतया कानूनी अभियान है। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हरेक यौनिक आचरण पर बात कर रहा है जो फंडिंग के मुद्दे से जुड़ा है। क्वीयर पुरुषों के साथ भी काफी भेदभाव होता है लेकिन फिर भी उनके लिए कई सार्वजनिक जगहें उपलब्ध हैं। फंडिंग के संदर्भ में पुरुषों की कई अस्मिताओं-वर्ग, यौनिक आचरण आदि को परिभाषित किया जा रहा है, हमारे हिसाब से मुद्दा यह नहीं है। 'लेस्बियन' औरतों के लिए कोई एक शब्द भी नहीं है जब कि पुरुषों के लिए उनके आवरण के अनुसार सैकड़ों शब्द हैं - इन शब्दों में 'कोठी', 'पंथी' आदि काफी समस्याजनक शब्द हैं क्योंकि यह भी वर्ग आधारित हैं। लेकिन इन श्रेणियों में 'लाइफ स्टाइल' चयन नहीं किया जा सकता।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने कहीं यौनिकता के अधिकार की भाषा खो दी है। हमने महिला आंदोलन में प्रजनन अधिकारों पर बात की थी और बीजिंग में यौनिक अधिकारों पर। यौनिक अधिकारों की क्या समझ व एजेण्डा है?"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "रंजना"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " और "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "लक्ष्मी "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "ने चर्चा को समेटते हुए प्रस्तुतियों पर टिप्पणी की। \"सब बहुत मूल्यवान थीं- उनमें बहुत से सवाल उठाए गए। ऐसे सवाल जिन्हें आंदोलन में काफी समीक्षा व विश्लेषण करना होगा। साथ में तमाम स्वायत्त आंदोलनों के साथ बहनचारा भी बढ़ाना होगा।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "दीप्ति"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने धन्यवाद ज्ञापन की ज़िम्मेदारी संभाली। कहा, 'जब हमने इस पूरी प्रक्रिया को शुरू किया था- इतिहास का दस्तावेज़ीकरण, तो हमारे मित्रों और शुभचिंतकों ने कहा था आप खुद ही अपने आलोचक क्यों हैं? इसलिये हम परंपरा तोड़कर सबसे पहले सिर्फ सहेलियों को धन्यवाद करना चाहते हैं। तो सभी सहेलियों को धन्यवाद! बहुत से लोग हैं, जिनका हम धन्यवाद करना चाहते हैं। आप सभी जो इस मौके पर हमारे साथ हैं, आप सब जो नहीं आ पाए लेकिन भावनात्मक रूप से हमारे साथ हैं, हमारे सभी बक्ता जिन्होंने अपने विचार बांटे। मेरी समझ में नहीं आ रहा है में क्या कहूं। हम अभिभूत हैं और अपने को बहुत छोटा अनुभव कर रहे हैं। उसने हमारे प्रिंटरों का भी धन्यवाद किया - संदीप, शफी और धनंजय, जिन्होंने इस दस्तावेज़ को एक तरह से रातोंरात प्रकाशन के लिये हम पागल औरतों के साथ पागलों की तरह काम किया। आनंदिता ने जो पोस्टर बनाया, अंजलि देशपाण्डे को अनुवाद के लिये, चोपराजी हमारी बिजली की व्यवस्था करने वाले, जिन्होंने हमारे आफिस के लिए मुफ्त पंखा दिया है। और लक्ष्मी जो हर रोज मुस्कराहट के साथ आफिस की सफाई करती रहीं, सभी संस्थापक सदस्य, वो सारी महिलाएं जिन्होंने आज का दिन और सहेली के लिये जगह बनाई। जो आज यहां हैं - उन सभी को ज़िंदाबाद!!! और नीलांजना ने जोड़ा, \"मैं जानती हूं हर कोई सहेली के स्वैच्छिक कार्यकर्ताओं को उनकी कड़ी मेहनत के लिए सारी समन्वय प्रक्रिया के लिए सब को एक जगह इकट्ठा करने के लिए धन्यवाद !\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'संगठित हो' गाने के बाद सभी फ्लाईओवर के नीचे सहेली के दफ्तर 'डीज़ बिरयानी' के रात्रि - भोजन के लिए गए। और जैसे जैसे शाम रात में बदली और दिन हफ्तों में, यादें भावनाओं की गरमाहट उस दिन का एक साथ बिताया समय, हम अभी भी महसूस कर रहे हैं। आशा है कि एक नई ताकत के साथ आगे बढ़ेंगे।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सहेलियां जो यहां थीं,  यहां हैं और जो आगे जुड़ेंगी...."
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सहेली इतिहास दस्तावेज़ का भव्य लोकर्पण"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article7 — image 1",
+              "hi": "लेख 7 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article7 — image 2",
+              "hi": "लेख 7 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article7 — image 3",
+              "hi": "लेख 7 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article7 — image 4",
+              "hi": "लेख 7 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article7 — image 5",
+              "hi": "लेख 7 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article7 — image 6",
+              "hi": "लेख 7 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article7 — image 7",
+              "hi": "लेख 7 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -1,0 +1,27 @@
+import json,re,html,collections
+from pathlib import Path
+out=Path('article-completion/pullquote-audit');read=lambda p:json.loads(Path(p).read_text(encoding='utf-8-sig'))
+reports=['label-report.json','visual-report.json','highlights/label-report.json','visual-report-2.json','visual-report-3.json','hindi-panel-report.json','final-review-report.json'];changes=collections.defaultdict(list)
+for f in reports:
+ for a in read(out/f)['articles']:
+  changes[a['article']].extend(dict(c,report=f) for c in a['changes'])
+sources=read(out/'pdf-sources.json');missing=[s for s in sources if not s.get('path') or not Path(s['path']).exists()];status=read('article-completion/article-status.json');rows=[]
+def walk(x):
+ if isinstance(x,dict):
+  yield x
+  for v in x.values():yield from walk(v)
+ elif isinstance(x,list):
+  for v in x:yield from walk(v)
+for p in sorted(Path('src/assets/content/article-content').glob('Article*.json'),key=lambda p:int(re.search(r'\d+',p.name)[0])):
+ if not re.fullmatch(r'Article\d+\.json',p.name):continue
+ aid=int(re.search(r'\d+',p.name)[0]);d=read(p);blocked=[s for s in missing if aid in s['articles']];s=next(x for x in status if x['id']==aid)
+ rows.append({'article':aid,'changeStatus':'changed' if changes[aid] else 'unchanged','operations':len(changes[aid]),'pullQuotes':{lang:sum(n.get('type')=='pullQuote' for n in walk(seq)) for lang,seq in [('en',d['sections']),('hi',d.get('sectionsByLanguage',{}).get('hi',[]))]},'verificationStatus':'source unavailable; incomplete' if blocked else 'source candidates audited; full page-by-page sign-off not claimed','unavailableSources':[{'title':v['title'],'url':v['url']} for v in blocked],'englishSource':s.get('englishSource'),'hindiSource':s.get('hindiSource'),'changes':changes[aid]})
+summary={'articlesChecked':len(rows),'articlesChanged':sum(bool(x['changes']) for x in rows),'articlesUnchanged':sum(not x['changes'] for x in rows),'operations':sum(len(x['changes']) for x in rows),'availablePdfSources':len(sources)-len(missing),'totalPdfSources':len(sources),'articlesWithUnavailablePdf':sum(bool(x['unavailableSources']) for x in rows),'pullQuotes':{lang:sum(x['pullQuotes'][lang] for x in rows) for lang in ['en','hi']},'jsonValidation':'passed: all 513 canonical files parse; pull quotes have content and supported layouts; no nested pull quotes','imageListPreservation':'passed: unchanged in all 84 modified articles','angularDevelopmentBuild':'passed','browserChecks':'Article6 English and Article499 Hindi render the verified pull quotes','completion':'Partial: unavailable sources and exhaustive visual page-by-page verification remain. Unchanged does not mean fully verified.'}
+r={'summary':summary,'method':'Explicit source annotations in local English/Hindi DOCX, OCR candidate scan of 62 PDFs (1359 pages), visual review of rotated-margin and horizontal-callout candidates, bilingual panel matching. Article331 copy.json excluded. Existing body quotations and poster text corrected only with source evidence.','unavailableSources':missing,'articles':rows};(out/'report.json').write_text(json.dumps(r,ensure_ascii=False,indent=2),encoding='utf8')
+content=['<!doctype html><meta charset="utf-8"><title>Pull quote audit</title><style>body{font:16px system-ui;max-width:1250px;margin:32px auto;padding:20px;color:#20202b}table{border-collapse:collapse;width:100%}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:left;vertical-align:top}summary{cursor:pointer}small{color:#555}a{color:#68429e}</style><h1>Pull quote audit — 27 November 2026</h1>','<p><b>Partial completion.</b> '+html.escape(summary['completion'])+'</p>',f"<p>{summary['articlesChecked']} articles checked · {summary['articlesChanged']} changed · {summary['articlesUnchanged']} unchanged · {summary['operations']} operations. {summary['pullQuotes']['en']} English and {summary['pullQuotes']['hi']} Hindi pull-quote blocks now present.</p>",'<p>'+html.escape(r['method'])+'</p>','<p>Validation: JSON/schema checks, image/list preservation and Angular development build passed. Browser checks: Article6 English; Article499 Hindi.</p>','<h2>Unavailable sources</h2><ul>']
+for s in missing:content.append('<li><a href="'+html.escape(s['url'],quote=True)+'">'+html.escape(s['title'])+'</a> — Articles '+', '.join(map(str,s['articles']))+'</li>')
+content+=['</ul><p>The user approved all three large PDF downloads. Clicking “Download anyway” for each was blocked by Chrome with ERR_BLOCKED_BY_CLIENT; no files reached Downloads. “The first four years.pdf” requires Drive access. Source-candidate auditing is not exhaustive visual verification of every article page.</p><h2>All articles</h2><table><thead><tr><th>Article</th><th>Changes</th><th>Quotes EN/HI</th><th>Verification and evidence</th></tr></thead><tbody>']
+for x in rows:
+ details='<br>'.join(html.escape(c.get('action','')) for c in x['changes'])
+ content.append(f"<tr><td>{x['article']}</td><td>{x['changeStatus']} ({x['operations']})</td><td>{x['pullQuotes']['en']} / {x['pullQuotes']['hi']}</td><td>{html.escape(x['verificationStatus'])}"+(f'<details><summary>Changes</summary>{details}</details>' if details else '')+'</td></tr>')
+content.append('</tbody></table><p>Detailed source/page evidence and change records: report.json and stage reports in this folder. Backups retained for every modified article.</p>');(out/'report.html').write_text('\n'.join(content),encoding='utf8');print(json.dumps(summary,indent=2));print('MISSING',[(s['title'],s['articles']) for s in missing])

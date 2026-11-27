@@ -1,261 +1,557 @@
 {
-    "sections": [
+  "sections": [
+    {
+      "type": "paragraph",
+      "class": "fs-italic",
+      "content": {
+        "en": "[The following is a version of a presentation that was made by Saheli at Ambedkar University, as part of the MA Gender Studies course module. The presentation started with the unmistakable 'He ji re', included video clips from performances of 'Kaun Jaat' and 'Mahaul Badalna Hai' and led to nearly three hours of wonderful discussions with students, questions and answers, and more songs!]",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "How does theatre form a text for the women's movement? Answering this question would require us to look at street plays in specific, and the ways in which street plays lend themselves to use in social movements, and the women's movement in particular. We talked briefly about some of the plays that we had used and had experiences of in Saheli, and then discussed the kind of issues they talk about, as well as the process of creating the plays and performing them actually tells us about the movements and the campaigns that they were a part of. These were 'Om Swaha', a play on dowry deaths that was part of the anti-dowry campaign of the 1980s, 'Norplant', a play on the dangers of contraceptives, part of  the health campaign, 'Mahaul Badalna Hai', a play about sexual harassment at the workplace designed to spread awareness about the Vishakha Guidelines, and 'Kaun Jaat', a play that was born out of the need to understand interconnections in the various axes of exploitation.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Street plays have long been a part of the folk culture in the Indian subcontinent, and been used by social movements in India as well to great effect. Typically loud, energetic and engaging performances given by actors, these plays seek to convey messages of critique and change in a simple way, through humour and songs. However, when it comes to the women's movement, street plays assume a greater significance. Firstly, street plays quite straightforwardly enable the aspect of accessing public space and bringing what is often considered to be private out into the public sphere, something feminist movements have always tried to do through various campaigns and issues. Most significantly, this can be seen in issues of violence against women, which has always been categorised as 'ghar ka maamla' or a private family issue, especially when ideas of shame and honour are invoked. The challenge has been to speak about it in public, in part to remove the stigma from the vich'm and also to enable the perpetrator to be punished, both in a social and legal sense.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "'Om Swaha' was a play that belonged to the strong anti-dowry campaign of the 1980s, which took up the issue of dowry deaths and forced it into the public consciousness at a time when nobody was talking about dowry violence, when it was brushed away as a private matter. The campaign was widespread all over most of North India, as well as Maharashtra, with protests and demonstrations, all driven by the need to break the silence around dowry.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "bannerImage",
+      "layout": "center",
+      "image": {
+        "url": "/1.png",
+        "alt": {
+          "en": "",
+          "hi": ""
+        },
+        "credit": "Anti-dowry placards... a sign of those times",
+        "creditUrl": "",
+        "creditType": "text"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The play begins with the auctioning of young men, a comic scene to show the humiliation and harassment that women undergo when they are placed on the \"marriage market\". It then picks up the story of a young woman, starting from her birth to her marriage, and addressing the ill treatment she receives at the hands of her in-laws for failing to bring adequate dowry. Her parents refuse to take her back. For the last scene, the performers would break the fourth wall and ask the audience to choose between two versions of the last scene - the first, where the woman dies of violence in her husband's house or the second, where she stands up for her rights and ultimately leaves the house and is able to successfully get on with her life. Both versions would then be performed in order to bring out the pathos of the first scenario. The play was interspersed with Punjabi folk songs, in order to form a connection with the audience, as the locus of the anti-dowry movement was largely around Delhi, the site of highest instances of dowry related violence. However, the play was also translated and performed in many other parts of the country as well.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "'Om Swaha' was performed over 300 times in the 1980's. It added to the urgency of the anti-dowry movement, as play performances became a way for women to speak out about the violence in their homes, and approach women groups for help. The play performed the dual purpose of not only bringing the issue into public dialogue, but also making the audience, and all of society by extension, responsible for ending the social evil of dowry.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Another significance of street plays we discussed was the effects of simply capturing a public place. Typically street plays are performed in marketplaces, on streets outside bastis or factories, on a busy lawn in a college, in a bustling street. Such places which are typically hostile to women, when playing host to a troupe of noisy, colourful women collecting an audience and performing for them, undergo a transformation - they become a space of dialogue, where women's issues are brought up into examination, where the possibility of change becomes real and shared. At the very least for the duration of the play's performance, the nature of public space itself becomes charged with a different kind of energy.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "bannerImage",
+      "layout": "center",
+      "image": {
+        "url": "/2.png",
+        "alt": {
+          "en": "",
+          "hi": ""
+        },
+        "credit": "The first ever performance of \"Mahaul Badalna Hai\"",
+        "creditUrl": "",
+        "creditType": "text"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Coming to the issues of women in the public space, the Supreme Court guidelines on the issue of sexual harassment at the workplace in 1997, which came to be known as the 'Vishakha guidelines', were the first of its kind in the country to define the ambit of sexual harassment faced by women, and marked the first time that the government acknowledged that workplaces could be hostile and discriminatory to women.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "About a year after the guidelines came out, Saheli conducted a survey of women working in various fields of employment regarding their experiences in a hostile working environment and the kinds of harassment they faced. Following the survey, Saheli released a report in 1998, titled \"Another Occupafional Hazard: Sexual Harassment at the Workplace\". The findings of the survey pointed to three important things: first, the lack of recognition and trivialisation of the problem of sexual harassment at the workplace; second, the blaming of the victim for her own harassment; and third, the fact that while almost all women in all sectors experienced sexual harassment, the extent and nature of the violence was directly linked to their class, nature of the work, location of the work, level of job security, and so on. These were serious issues that needed to be addressed along with the need to spread awareness about the guidelines. Saheli had also worked on some cases of sexual harassment, which reinforced our feeling that we needed a concerted campaign. And so the idea of doing a street play was born.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The play 'Mahaul Badalna Hai' features 5 characters, all working women, who face differing degrees of harassment in their workplaces. An important device we evolved in the play is to not show the perpetrators of the harassment, as all too often, scenes of harassment become used for a voyeuristic and titillating effect, or if acted not too well, even hilarity! So, in effect, each scene simply has one side of a conversation - showing the woman going about her daily work, experiencing escalating provocation or attacks, and her reactions to it all, yet the presence of the harassers is all too ominous.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The larger issue of women's ownership of their bodies and their right not to be harassed is conveyed through two contrasting scenes. The first is a scene of victim blaming, where the woman who is complaining of being harassed is told it is her fault for wearing certain kinds of clothes, or overreacting to simple teasing, or even merely stepping out of the house to find work. The second, an ironic parallel, has a man whose wallet is stolen on the street and faces similar taunts from the onlookers; that it is the man's fault for having done something provocative to attract the attention of a thief. The irony emerging from the interplay of these two scenes then triggers a monologue directly to the audience on the absurdity and wrongness of blaming women for crimes against them.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The second scene provides an interesting instance of how humour is used in street plays. In that particular scene, the comic effect works to not overwhelm the audience with the doubts about the guidelines themselves. It keeps the play engaging, as it serves to show the absurdity of blaming the woman victim in a situation of sexual harassment. Humour is often used as a really good way to point out certain things that ought to strike us as obvious, and like with the \"marriage auction\" and the priest in 'Om Swaha', humour also takes on a sort of sinister tone, because it points out a significant issue in a lighthearted way, even as the audience is aware that the issue at hand is not trivial at all. The scene in \"Mahaul Badalna Hai\" for example conveys important things about how we look at bodily autonomy, and forces the audience to look at the uncomfortable fact of how easily we choose to ignore the question of bodily autonomy and ownership of one's own sexuality in the case of harassment.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Further, through the conversation amongst the characters, the play also tries to bring out the idea that consent has a very important role, as one does not want to take away the element of desire or playfulness in interactions between people.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "\"Mahaul Badalna Hai\" is a play that has been performed since the early 2000's, by various groups and different casts at various times. Many of us have played multiple characters in the play at different times, with floating cast, all replaceable, people just come in and perform. Over the years, the songs, the discussions and the interactions that are part of a street play have become a good way for people to get involved in the women's movement. Some people even end up getting attached to their characters, and it's very interesting to see Sahelis across generations connecting over their shared experiences of the play! The play and its songs were written entirely by Saheli members, its episodes derived from actual narratives from the report. Today, the songs have become part of a larger women's movement songbook itself, contributing to how street plays are enmeshed within the movement as a whole.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "bannerImage",
+      "layout": "center",
+      "image": {
+        "url": "/3.png",
+        "alt": {
+          "en": "",
+          "hi": ""
+        },
+        "credit": "Performance of \"Mahaul Badalna Hai\" at Sultanpuri, Delhi, 2011",
+        "creditUrl": "",
+        "creditType": "text"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We also brought forth the point of change in reactions to the play from the audience over the years. In the early 2000's, the play was received with optimism that the proposed guidelines, the setting up of committees would lead to some advances in addressing sexual harassment at the workplace. However, audience discussions after play performances recently, in 2011-12 reveal a far greater cynicism with the workings of the law, especially as reports of threats, harassment and violence faced by women not only in their workplaces but other public spaces have become worryingly frequent. In such a milieu, in colleges especially, the talk has often turned into building solidarih'es with other women, through talking about their experiences and evolving strategies to help combat the everyday reality of sexual harassment.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The two other plays that we discussed had been part of very different kinds of campaigns. The street play titled 'Norplant' was developed and performed in 1991-92, as part of a sustained campaign against hazardous contraceptives, in particular Norplant. Introduced as part of the then government's family planning programme in the 1990's, Norplant was an alternative long acting hormonal contraceptive 'implant' that was surgically inserted in women's bodies. The campaign against Norplant was well underway, with mass protests, demonstrations and activists crashing press conferences by the time the play came about.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The campaign had an understanding of the connections that were being made between poverty and population explosion in the third world, which was driving a lot of the foreign funding behind contraceptive campaigns. Third world poor women became the easy targets of population control, and the play 'Norplant' came about with two main objectives - firstly to alert poor women, especially in urban bastis, to the trials and the contraceptive itself; and secondly to put pressure on the government to scrap the trials as they were hazardous and unethical.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "According to a Saheli who was part of creating and performing the play, \"The decision of a street play seemed the fastest way to get to the lower middle class and basti women before they became targets.\" The play sought to highlight the coercive family planning programme, the politics of multinational corporations and the role of the health ministry, by satirising key players such as ministers and doctors, renaming the Health Minister, Mr Fotedaar as Khotedaar, (meaning unreliable), recreating scenes of how decision makers make hasty decisions, take action that serves their only own/global/funding/election purposes, or simply for meeting 'population targets'. It is these very actions that adversely impact poor women who are the subjects of their trials, who are given wrong information to get their consent, and are ultimately refused medical action in the end when they need it.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The play was direct and satirical in its take on the Indian government, global governments and funding agencies. It was a well-travelled play that was performed in resettlement colonies and bastis all over the city, and always garnered a big audience of both men and women. The women in the audience were always responsive to the message, and shared their stories freely, leading to engaged discussions about reproductive health. Like 'Om Swaha', the cast included both men and women.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "While all the plays mentioned above were quite clearly campaign devices, the story of 'Kaun Jaat' has been slightly different. One of the major issues Saheli and several women's groups in the country have engaged with is the problem of growing communalism and the influence of right wing forces in the country. Post Gujarat genocide in 2002, many troubling questions about women's roles in situations of communal conflict arose. There was a need to look at connections between caste identity, religious identity and so on, and examine the various ways in which women are socialised into these and how they negotiate them in everyday life, particularly in the context of marriage and the family. A study conducted by Saheli in this context involved interviewing women in Delhi from varying backgrounds, about their lives in the context of their various identities of caste, class, religion and sexuality. When the report, titled 'Talking Marriage, Caste and Community - Voices From Within' was complete, many discussions and presentations followed. But we felt that a play would be a good way to clarify these interconnections, and trigger debates on how they impact and define women's lives.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Hence, the play 'Kaun Jaat' (Literally, \"What Caste?\", but in common parlance, also used as \"What regional, religious, linguistic and gender identity?\"). Unlike the street play on sexual harassment, a script like Kaun Jaat would not primarily be a form of informationdissemination, but would rather be an awareness-raising exercise, an attempt to build connections between women's experiences and negotiations within the family, community and society. For us, Kaun Jaat became a way to articulate how women's differing locations in hierarchies shape the specificities of their oppressions, the challenges they face, and perhaps most importantly,to find ways to build bridges across these differences.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "This was a challenging play to write and perform, since it dealt with a range of issues and did not focus on a single problem or resolufi'on. After much conversafi'on and playing around with ideas, we decided to use monologues, derived in part from the interviews we had done for the report. What was important here was to bring out the interconnections between different forms of exploitative systems, in such a way that it could shake the audience.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "There were five monologues in all. The first character is a Dalit doctor, who talks about her experience of caste discrimination and the deep impact of the vicious anti-reservation movement in Delhi, especially within India's premium medical institution. Then there is a young Muslim woman who falls in love and marries a Hindu and abides by his family's condition to convert and subsume her own religious identity - her loneliness and pain is telling. The third is a woman who, years after being in a traditional arranged marriage who realises she is not quite 'happily married' like she was deluding herself. Then, a photographer talks about coming out as a lesbian to her family, even as she discusses the difficulty of working things out with her partner. The play's last monologue talks about sexual violence in situations of conflict - between communities and even with the State - and brings out the connections between different kinds of violence and oppressions, and how women's bodies are frequently the sites of violence. The monologues are interspersed with powerful poetry and satirical songs that show the absurdity of rigid religious and community norms that control women's lives.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The subtlety and irony with which Kaun Jaat plays, within the more direct parameters of a street play, has been received very differently in different contexts. While most audiences respond knowingly to the questions being raised, there have been some memorable instances where it has come across as reinforcing hierarchies, leading to audience members questioning the play and its message itself. All in all, Kaun Jaat has led to some very thoughtful and interesting discussions.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "At the end of the presentation we once again raised the question as to why is it important for us to talk about street plays as a text for the women's movement. Street plays, both with their content and form, are important devices of individual campaigns or larger social questions that the women's movement seeks to undertake as we have seen above. The journey of a street play, from its conception to its writing to its performance, its discussions and its after life, can serve as an illustration of the life of the campaign and shed light on some facets of politics of the movement as a whole. In themselves, street plays are an important way of doing politics for the women's movement as well, in simple physical terms of gathering an audience that is mostly dominated by women, claiming a public space and turning it into a place of discussion and debate, and a creative way of reaching out to people, spreading awareness or raising concerns about issues. Street plays can thus provide us with an alternative history of the movement, embedded in the stories, reminiscences, discussions and songs that are associated with each play.The history of plays in a collective like Saheli is also one of reviving feminist energies, with new women joining in for the play performance but staying on for just about everything, and a language of protest and struggle embodied in songs and dialogues that link us across generations and groups.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "imageCombo",
+      "content": [
         {
+          "type": "image",
+          "url": "/4.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "Performance of Kaun Jaat at Hyderabad Central University, 2010",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "mb-16",
+      "content": {
+        "en": [
+          {
+            "type": "paragraph",
+            "content": {
+              "en": "The presentation took place before the students of the MA Gender Studies class, and there was an atmosphere of easy discussion wherein the audience was free to ask us questions and clarifications during our talk. After the presentation, the students had questions on many details of the campaigns and the process of writing plays, whether having a street play as a part of a campaign was seen as a kind of natural progression and so on. Us gregarious Sahelis ended up talking about movements and street plays and the stories of interactions that took place at various venues for a while longer, and we were even requested (quite persuasively!) to sing more songs, and so the day ended with the tune of ",
+              "hi": ""
+            }
+          },
+          {
             "type": "paragraph",
             "class": "fs-italic",
             "content": {
-                "en": "[The following is a version of a presentation that was made by Saheli at Ambedkar University, as part of the MA Gender Studies course module. The presentation started with the unmistakable 'He ji re', included video clips from performances of 'Kaun Jaat' and 'Mahaul Badalna Hai' and led to nearly three hours of wonderful discussions with students, questions and answers, and more songs!]",
-                "hi": ""
+              "en": "“Mashaale le kar chalna, ke ab tak raat baaki hai...”",
+              "hi": ""
             }
-        },
+          }
+        ]
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
         {
-            "type": "paragraph",
-            "content": {
-                "en": "How does theatre form a text for the women's movement? Answering this question would require us to look at street plays in specific, and the ways in which street plays lend themselves to use in social movements, and the women's movement in particular. We talked briefly about some of the plays that we had used and had experiences of in Saheli, and then discussed the kind of issues they talk about, as well as the process of creating the plays and performing them actually tells us about the movements and the campaigns that they were a part of. These were 'Om Swaha', a play on dowry deaths that was part of the anti-dowry campaign of the 1980s, 'Norplant', a play on the dangers of contraceptives, part of  the health campaign, 'Mahaul Badalna Hai', a play about sexual harassment at the workplace designed to spread awareness about the Vishakha Guidelines, and 'Kaun Jaat', a play that was born out of the need to understand interconnections in the various axes of exploitation.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Street plays have long been a part of the folk culture in the Indian subcontinent, and been used by social movements in India as well to great effect. Typically loud, energetic and engaging performances given by actors, these plays seek to convey messages of critique and change in a simple way, through humour and songs. However, when it comes to the women's movement, street plays assume a greater significance. Firstly, street plays quite straightforwardly enable the aspect of accessing public space and bringing what is often considered to be private out into the public sphere, something feminist movements have always tried to do through various campaigns and issues. Most significantly, this can be seen in issues of violence against women, which has always been categorised as 'ghar ka maamla' or a private family issue, especially when ideas of shame and honour are invoked. The challenge has been to speak about it in public, in part to remove the stigma from the vich'm and also to enable the perpetrator to be punished, both in a social and legal sense.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "'Om Swaha' was a play that belonged to the strong anti-dowry campaign of the 1980s, which took up the issue of dowry deaths and forced it into the public consciousness at a time when nobody was talking about dowry violence, when it was brushed away as a private matter. The campaign was widespread all over most of North India, as well as Maharashtra, with protests and demonstrations, all driven by the need to break the silence around dowry.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "bannerImage",
-            "layout": "center",
-            "image": {
-                "url": "/1.png",
-                "alt": {
-                    "en": "",
-                    "hi": ""
-                },
-                "credit": "Anti-dowry placards... a sign of those times",
-                "creditUrl": "",
-                "creditType": "text"
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The play begins with the auctioning of young men, a comic scene to show the humiliation and harassment that women undergo when they are placed on the \"marriage market\". It then picks up the story of a young woman, starting from her birth to her marriage, and addressing the ill treatment she receives at the hands of her in-laws for failing to bring adequate dowry. Her parents refuse to take her back. For the last scene, the performers would break the fourth wall and ask the audience to choose between two versions of the last scene - the first, where the woman dies of violence in her husband's house or the second, where she stands up for her rights and ultimately leaves the house and is able to successfully get on with her life. Both versions would then be performed in order to bring out the pathos of the first scenario. The play was interspersed with Punjabi folk songs, in order to form a connection with the audience, as the locus of the anti-dowry movement was largely around Delhi, the site of highest instances of dowry related violence. However, the play was also translated and performed in many other parts of the country as well.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "'Om Swaha' was performed over 300 times in the 1980's. It added to the urgency of the anti-dowry movement, as play performances became a way for women to speak out about the violence in their homes, and approach women groups for help. The play performed the dual purpose of not only bringing the issue into public dialogue, but also making the audience, and all of society by extension, responsible for ending the social evil of dowry.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Another significance of street plays we discussed was the effects of simply capturing a public place. Typically street plays are performed in marketplaces, on streets outside bastis or factories, on a busy lawn in a college, in a bustling street. Such places which are typically hostile to women, when playing host to a troupe of noisy, colourful women collecting an audience and performing for them, undergo a transformation - they become a space of dialogue, where women's issues are brought up into examination, where the possibility of change becomes real and shared. At the very least for the duration of the play's performance, the nature of public space itself becomes charged with a different kind of energy.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "bannerImage",
-            "layout": "center",
-            "image": {
-                "url": "/2.png",
-                "alt": {
-                    "en": "",
-                    "hi": ""
-                },
-                "credit": "The first ever performance of \"Mahaul Badalna Hai\"",
-                "creditUrl": "",
-                "creditType": "text"
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Coming to the issues of women in the public space, the Supreme Court guidelines on the issue of sexual harassment at the workplace in 1997, which came to be known as the 'Vishakha guidelines', were the first of its kind in the country to define the ambit of sexual harassment faced by women, and marked the first time that the government acknowledged that workplaces could be hostile and discriminatory to women.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "About a year after the guidelines came out, Saheli conducted a survey of women working in various fields of employment regarding their experiences in a hostile working environment and the kinds of harassment they faced. Following the survey, Saheli released a report in 1998, titled \"Another Occupafional Hazard: Sexual Harassment at the Workplace\". The findings of the survey pointed to three important things: first, the lack of recognition and trivialisation of the problem of sexual harassment at the workplace; second, the blaming of the victim for her own harassment; and third, the fact that while almost all women in all sectors experienced sexual harassment, the extent and nature of the violence was directly linked to their class, nature of the work, location of the work, level of job security, and so on. These were serious issues that needed to be addressed along with the need to spread awareness about the guidelines. Saheli had also worked on some cases of sexual harassment, which reinforced our feeling that we needed a concerted campaign. And so the idea of doing a street play was born.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The play 'Mahaul Badalna Hai' features 5 characters, all working women, who face differing degrees of harassment in their workplaces. An important device we evolved in the play is to not show the perpetrators of the harassment, as all too often, scenes of harassment become used for a voyeuristic and titillating effect, or if acted not too well, even hilarity! So, in effect, each scene simply has one side of a conversation - showing the woman going about her daily work, experiencing escalating provocation or attacks, and her reactions to it all, yet the presence of the harassers is all too ominous.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The larger issue of women's ownership of their bodies and their right not to be harassed is conveyed through two contrasting scenes. The first is a scene of victim blaming, where the woman who is complaining of being harassed is told it is her fault for wearing certain kinds of clothes, or overreacting to simple teasing, or even merely stepping out of the house to find work. The second, an ironic parallel, has a man whose wallet is stolen on the street and faces similar taunts from the onlookers; that it is the man's fault for having done something provocative to attract the attention of a thief. The irony emerging from the interplay of these two scenes then triggers a monologue directly to the audience on the absurdity and wrongness of blaming women for crimes against them.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The second scene provides an interesting instance of how humour is used in street plays. In that particular scene, the comic effect works to not overwhelm the audience with the doubts about the guidelines themselves. It keeps the play engaging, as it serves to show the absurdity of blaming the woman victim in a situation of sexual harassment. Humour is often used as a really good way to point out certain things that ought to strike us as obvious, and like with the \"marriage auction\" and the priest in 'Om Swaha', humour also takes on a sort of sinister tone, because it points out a significant issue in a lighthearted way, even as the audience is aware that the issue at hand is not trivial at all. The scene in \"Mahaul Badalna Hai\" for example conveys important things about how we look at bodily autonomy, and forces the audience to look at the uncomfortable fact of how easily we choose to ignore the question of bodily autonomy and ownership of one's own sexuality in the case of harassment.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Further, through the conversation amongst the characters, the play also tries to bring out the idea that consent has a very important role, as one does not want to take away the element of desire or playfulness in interactions between people.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "\"Mahaul Badalna Hai\" is a play that has been performed since the early 2000's, by various groups and different casts at various times. Many of us have played multiple characters in the play at different times, with floating cast, all replaceable, people just come in and perform. Over the years, the songs, the discussions and the interactions that are part of a street play have become a good way for people to get involved in the women's movement. Some people even end up getting attached to their characters, and it's very interesting to see Sahelis across generations connecting over their shared experiences of the play! The play and its songs were written entirely by Saheli members, its episodes derived from actual narratives from the report. Today, the songs have become part of a larger women's movement songbook itself, contributing to how street plays are enmeshed within the movement as a whole.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "bannerImage",
-            "layout": "center",
-            "image": {
-                "url": "/3.png",
-                "alt": {
-                    "en": "",
-                    "hi": ""
-                },
-                "credit": "Performance of \"Mahaul Badalna Hai\" at Sultanpuri, Delhi, 2011",
-                "creditUrl": "",
-                "creditType": "text"
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "We also brought forth the point of change in reactions to the play from the audience over the years. In the early 2000's, the play was received with optimism that the proposed guidelines, the setting up of committees would lead to some advances in addressing sexual harassment at the workplace. However, audience discussions after play performances recently, in 2011-12 reveal a far greater cynicism with the workings of the law, especially as reports of threats, harassment and violence faced by women not only in their workplaces but other public spaces have become worryingly frequent. In such a milieu, in colleges especially, the talk has often turned into building solidarih'es with other women, through talking about their experiences and evolving strategies to help combat the everyday reality of sexual harassment.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The two other plays that we discussed had been part of very different kinds of campaigns. The street play titled 'Norplant' was developed and performed in 1991-92, as part of a sustained campaign against hazardous contraceptives, in particular Norplant. Introduced as part of the then government's family planning programme in the 1990's, Norplant was an alternative long acting hormonal contraceptive 'implant' that was surgically inserted in women's bodies. The campaign against Norplant was well underway, with mass protests, demonstrations and activists crashing press conferences by the time the play came about.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The campaign had an understanding of the connections that were being made between poverty and population explosion in the third world, which was driving a lot of the foreign funding behind contraceptive campaigns. Third world poor women became the easy targets of population control, and the play 'Norplant' came about with two main objectives - firstly to alert poor women, especially in urban bastis, to the trials and the contraceptive itself; and secondly to put pressure on the government to scrap the trials as they were hazardous and unethical.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "According to a Saheli who was part of creating and performing the play, \"The decision of a street play seemed the fastest way to get to the lower middle class and basti women before they became targets.\" The play sought to highlight the coercive family planning programme, the politics of multinational corporations and the role of the health ministry, by satirising key players such as ministers and doctors, renaming the Health Minister, Mr Fotedaar as Khotedaar, (meaning unreliable), recreating scenes of how decision makers make hasty decisions, take action that serves their only own/global/funding/election purposes, or simply for meeting 'population targets'. It is these very actions that adversely impact poor women who are the subjects of their trials, who are given wrong information to get their consent, and are ultimately refused medical action in the end when they need it.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The play was direct and satirical in its take on the Indian government, global governments and funding agencies. It was a well-travelled play that was performed in resettlement colonies and bastis all over the city, and always garnered a big audience of both men and women. The women in the audience were always responsive to the message, and shared their stories freely, leading to engaged discussions about reproductive health. Like 'Om Swaha', the cast included both men and women.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "While all the plays mentioned above were quite clearly campaign devices, the story of 'Kaun Jaat' has been slightly different. One of the major issues Saheli and several women's groups in the country have engaged with is the problem of growing communalism and the influence of right wing forces in the country. Post Gujarat genocide in 2002, many troubling questions about women's roles in situations of communal conflict arose. There was a need to look at connections between caste identity, religious identity and so on, and examine the various ways in which women are socialised into these and how they negotiate them in everyday life, particularly in the context of marriage and the family. A study conducted by Saheli in this context involved interviewing women in Delhi from varying backgrounds, about their lives in the context of their various identities of caste, class, religion and sexuality. When the report, titled 'Talking Marriage, Caste and Community - Voices From Within' was complete, many discussions and presentations followed. But we felt that a play would be a good way to clarify these interconnections, and trigger debates on how they impact and define women's lives.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Hence, the play 'Kaun Jaat' (Literally, \"What Caste?\", but in common parlance, also used as \"What regional, religious, linguistic and gender identity?\"). Unlike the street play on sexual harassment, a script like Kaun Jaat would not primarily be a form of informationdissemination, but would rather be an awareness-raising exercise, an attempt to build connections between women's experiences and negotiations within the family, community and society. For us, Kaun Jaat became a way to articulate how women's differing locations in hierarchies shape the specificities of their oppressions, the challenges they face, and perhaps most importantly,to find ways to build bridges across these differences.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "This was a challenging play to write and perform, since it dealt with a range of issues and did not focus on a single problem or resolufi'on. After much conversafi'on and playing around with ideas, we decided to use monologues, derived in part from the interviews we had done for the report. What was important here was to bring out the interconnections between different forms of exploitative systems, in such a way that it could shake the audience.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "There were five monologues in all. The first character is a Dalit doctor, who talks about her experience of caste discrimination and the deep impact of the vicious anti-reservation movement in Delhi, especially within India's premium medical institution. Then there is a young Muslim woman who falls in love and marries a Hindu and abides by his family's condition to convert and subsume her own religious identity - her loneliness and pain is telling. The third is a woman who, years after being in a traditional arranged marriage who realises she is not quite 'happily married' like she was deluding herself. Then, a photographer talks about coming out as a lesbian to her family, even as she discusses the difficulty of working things out with her partner. The play's last monologue talks about sexual violence in situations of conflict - between communities and even with the State - and brings out the connections between different kinds of violence and oppressions, and how women's bodies are frequently the sites of violence. The monologues are interspersed with powerful poetry and satirical songs that show the absurdity of rigid religious and community norms that control women's lives.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The subtlety and irony with which Kaun Jaat plays, within the more direct parameters of a street play, has been received very differently in different contexts. While most audiences respond knowingly to the questions being raised, there have been some memorable instances where it has come across as reinforcing hierarchies, leading to audience members questioning the play and its message itself. All in all, Kaun Jaat has led to some very thoughtful and interesting discussions.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "At the end of the presentation we once again raised the question as to why is it important for us to talk about street plays as a text for the women's movement. Street plays, both with their content and form, are important devices of individual campaigns or larger social questions that the women's movement seeks to undertake as we have seen above. The journey of a street play, from its conception to its writing to its performance, its discussions and its after life, can serve as an illustration of the life of the campaign and shed light on some facets of politics of the movement as a whole. In themselves, street plays are an important way of doing politics for the women's movement as well, in simple physical terms of gathering an audience that is mostly dominated by women, claiming a public space and turning it into a place of discussion and debate, and a creative way of reaching out to people, spreading awareness or raising concerns about issues. Street plays can thus provide us with an alternative history of the movement, embedded in the stories, reminiscences, discussions and songs that are associated with each play.The history of plays in a collective like Saheli is also one of reviving feminist energies, with new women joining in for the play performance but staying on for just about everything, and a language of protest and struggle embodied in songs and dialogues that link us across generations and groups.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "imageCombo",
-            "content": [
-                {
-                    "type": "image",
-                    "url": "/4.png",
-                    "alt": {
-                        "en": "",
-                        "hi": ""
-                    },
-                    "credit": "Performance of Kaun Jaat at Hyderabad Central University, 2010",
-                    "creditUrl": "",
-                    "creditType": "text"
-                }
-            ]
-        },
-        {
-            "type": "paragraphCombo",
-            "class": "mb-16",
-            "content": {
-                "en": [
-                    {
-                        "type": "paragraph",
-                        "content": {
-                            "en": "The presentation took place before the students of the MA Gender Studies class, and there was an atmosphere of easy discussion wherein the audience was free to ask us questions and clarifications during our talk. After the presentation, the students had questions on many details of the campaigns and the process of writing plays, whether having a street play as a part of a campaign was seen as a kind of natural progression and so on. Us gregarious Sahelis ended up talking about movements and street plays and the stories of interactions that took place at various venues for a while longer, and we were even requested (quite persuasively!) to sing more songs, and so the day ended with the tune of ",
-                            "hi": ""
-                        }
-                    },
-                    {
-                        "type": "paragraph",
-                        "class": "fs-italic",
-                        "content": {
-                            "en": "“Mashaale le kar chalna, ke ab tak raat baaki hai...”",
-                            "hi": ""
-                        }
-                    }
-                ]
-            }
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article380 — image 5",
+            "hi": "लेख 380 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
         }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article380 — newsletter illustration 6",
+            "hi": "लेख 380 — पत्रिका का चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यहाँ सहेली द्वारा अंबेडकर विश्वविद्यालय में स्नातकोत्तर स्तर पर जैंडर स्टडीज़ के पाठ्यक्रम के मॉडयूल के एक भाग के रूप में की गई एक प्रस्तुति का एक संस्करण दिया जा रहा है । प्रस्तुति की शुरूआत हमेशा की तरह 'हे जी रे' से हुई और इस में 'कौन जात' और 'माहौल बदलना है' नाटकों के वीडियो के हिस्सों को भी शामिल किया गया। इस प्रस्तुति बाद विद्यार्थियों के साथ तीन घंटों की शानदार चर्चा, सवाल जवाब और और गाने हुए !"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रंग मंच किस तरह से महिला आंदोलन की इबारत बन सकता है ? इस सवाल के जवाब के लिए हमें खासतौर पर नुक्कड़ नाटक की ओर और नुक्कड़ नाटकों ने सामाजिक आंदोलनों में और खासकर महिला आंदोलन में जिस तरह से भूमिका निभाई है उसकी ओर ध्यान देना पड़ेगा । हमने छोटे में उन नाटकों की बात की जिनका हमने सहेली के अभियानों में इस्तेमाल किया था और फिर चर्चा की कि इनमें किस तरह के मुद्दों की उठाया गया था। इसके अलावा हमने यह बात की कि इन नाटकों को तैयार किए जाने और इनकी प्रस्तुति की प्रक्रिया किस तरह से आंदोलन और अभियान का हिस्सा थे । यह नाटक थे 'ओम स्वाहा', दहेज के लालच में की गई हत्याओं के ऊपर किया गया यह नाटक 1980 के दशक के दहेज विरोधी अभियान का हिस्सा था । 'नॉरप्लांट', नामक नाटक गर्भनिरोधकों के खतरों के बारे में था जो कि स्वास्थ्य अभियान का हिस्सा था । 'माहौल बदलना है', काम की जगह पर यौन शोषण के संबंध में था जो कि विशाखा दिशानिर्देशों के संबंध में था और 'कौन जात' नाम का नाटक, शोषण के विभिन्न पक्षों के बीच के अंर्तसंबंध को समझने की ज़रूरत के परिणामस्वरूप अस्तित्व में आया था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नुक्कड़ नाटक लंबे समय से भारतीय उपमहाद्वीप की लोक संस्कृति का हिस्सा रहे हैं और विभिन्न सामाजिक आंदोलनों द्वारा बहुत प्रभावी ढंग से इस्तेमाल किए जाते रहे हैं । अभिनेताओं की प्रस्तुतियाँ आमतौर पर हल्ला गुल्ला मचाती हुई, शक्तिशाली और मुग्ध कर देने वाली होती हैं और ये नाटक बड़े सादे तरीके से मज़ाक और गानों के माध्यम से आलोचना और बदलाव का संदेश पहुँचाने की कोशिश की जाती है । पर जहाँ तक महिला आंदोलन का सवाल है, नुक्कड़ नाटकों का महत्व और भी बढ़ जाता है । पहली बात तो यह है कि नुक्कड़ नाटक बहुत ही सीधे साधे ढंग से सार्वजनिक जगहों में प्रवेश कर पाते हैं और आमतौर पर जिसे निजी माना जाता है उसे सार्वजनिक दायरे में पहुँचा देते हैं, यानी वह कर पाते हैं जो कि स्त्री अधिकार आंदोलन अपने विभिन्न अभियानों और मुद्दों के माध्यम से हमेशा करने की कोशिश करता है। यह महिलाओं पर हो रही हिंसा के मुद्दे पर सबसे अच्छी तरह से उभर कर आता है । इस हिंसा को हमेशा 'घर के मामले’ की में श्रेणी में डाला जाता है यानी इसे परिवार का निजी मामला बना दिया जाता है, खासतौर पर तब जब इसके साथ शर्म और इज्जत के सवाल जोड़ दिए जाते हैं। इन मामलों में जनता के बीच खुल कर बोल पाना हमेशा एक चुनौती रही है - भुग्तभोगी महिलाओं पर से लांझन हटाने और दोषियों को सामाजिक और कानूनी रूप से सजा दिलवाने दोनों ही के लिए । जैसा कि पहले बताया गया है 'ओम स्वाहा' 80 के दशक के सशक्त दहेज विरोधी अभियान का हिस्सा था। इस अभियान में दहेज से संबंधित हत्याओं के मुद्दे को उठाया गया और आम लोगों को इस मुद्दे के बारे में उस समय सचेत किया गया जब दहेज से संबंधित हत्याओं के बारे में बात करने के लिए कोई भी तैयार नहीं था और इसे एक निजी मामला कह कर टाल दिया जाता था । महाराष्ट्र समेत पूरे उत्तर भारत में फैले इस अभियान का उद्देश्य धरनों और प्रदर्शनों के माध्यम से इस मुद्दे के संबंध में व्याप्त चुप्पी को तोड़ना था ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नाटक की शुरूआत एक नवयुवक की नीलामी से होती है। इस मज़ाकिया दृश्य के माध्यम से 'शादी के बाज़ार' में बिठा दिए जाने पर महिलाओं को होने वाली शर्मिंदगी और उत्पीड़न को दर्शाया गया है। इसके बाद इसमें एक युवा लड़की की जन्म से लेकर शादी तक ही कहानी दिखाई जाती है। उसके बाद पर्याप्त दहेज न लाने के कारण ससुराल वालों द्वारा प्रताड़ित किया जाना और माता पिता द्वारा उसे वापस न ले जाना दिखाया जाता है। आखरी दृश्य के लिए नाटक करने वालों और दर्शकों के बीच की दीवार हटा जाती है और दशकों से आखरी दृश्य के लिए दो दृश्यों के बीच चुनाव करने के लिए कहा जाता है जिसमें महिला अपने पति के घर में हिंसा में मर जाती है और दूसरा जिसमें वह अपने अधिकार के लिए उठ खड़ी होती है और अंततः वह घर छोड़ देती है और अपनी जिंदगी फिर से बनाती है । इसके बाद दोनों दृश्यों को प्रस्तुत किया जाता है ताकि पहली स्थिति की दयनियता को दर्शाया जा सके। नाटक में बीच बीच में पंजाबी लोक गीत डाले गए हैं ताकि दशक इसके साथ जुड़ सकें, ऐसा इसलिए किया गया था कि दहेज विरोधी आंदोलन का इलाका ज़्यादातर दिल्ली और उसके आसपास का था जहाँ दहेज से संबंधित हिंसा सबसे ज़्यादा हो रही थी । परन्तु नाटक का अनुवाद कई और भाषाओं में किया गया और इसे देश के कई अन्य भागों में भी किया गया ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "‘ओम स्वाहा’ की प्रस्तुति 80 के दशक में 300 बार हुई। इससे दहेज विरोधी आंदोलन की जरूरत को भी बल मिला क्योंकि नाटक की प्रस्तुति महिलाओं के लिए अपने घरों में अपने साथ हो रही हिंसा के बारे में खुल कर बोलने और इसके संबंध में महिला संगठनों के पास मदद के लिए जाने का माध्यम बन पाईं। इस तरह से नाटक से दो उद्देश्य पूरे हुए, पहला यह मुद्दा सार्वजनिक चर्चा का मुद्दा बन पाया और दूसरो इससे दर्शकों में समाज में फैल रही इस बुराई को खतम करने के लिए ज़िम्मेदार बनाने में भी इसकी भूमिका रही।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने नुक्कड़ 'नाटकों के एक और महत्वपूर्ण प्रभाव के बारे में भी चर्चा की और वह है सार्वजनिक स्थान पर काबिज हो पाना । आमतौर पर नुक्कड़ नाटक भीड़ भरे बाज़ारों, बस्तियों और फैक्टरियों के बाहर की गलियों, कॉलिजों के मैदानों में किए जाते हैं। ये वे जगहें हैं जो कि आमतौर पर महिलाओं के लिए असुविधाजनक होती हैं, पर जब इन्हीं जगहों पर रंगबिरंगे कपड़ों में शोर मचाती महिलाओं की टोली दर्शकों को बटोरती है और उनके लिए नाटक करती है तो इनका स्वरूप ही बदल जाता है । ये जगहें फिर संवाद की जगहें बन जाती हैं, जहाँ महिलाओं के मुद्दों की जांच पड़ताल की जाती है, जहाँ बदलाव की संभावना असली और साझा बन जाती है । कम से कम जब तक नाटक चलता रहता है उस समय तक तो ये सार्वजनिक जगहें एक अलग तरह की उर्जा से भर जाती हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सार्वजनिक जगहों में महिलाओं के मुद्दे पर बात करें तो काम की जगह पर यौन शोषण से संबंधित सर्वोच्च न्यायालय के 1997 के दिशानिर्देश, के नाम से जाने जाते है, इस देश के पहले ऐसे निर्देश हैं जो यौन शोषण की परिधि को पारिभाषित करते है जिसका सामना महिलोओं को आए दिन करना पड़ता हैं। यह भी पहली बार हुआ की सरकार ने माना कि काम की जगहे महिलाओ के लिए कितनी प्रतिकूल और भेदभावपूर्ण हो सकती हैं। दिशानिर्देश आने के लगभग एक साल बाद, सहेली ने अलग- अलग क्षेत्र में रोजगार में लगी महिलोओं के साथ एक सर्वे किया था। इसमें यही पता लगाने की कोशिश की गई थी कि उनके काम की जगह का महोल कितना  प्रतिकूल हैं। और उन्हें किस तरह के उत्पीडन का समाना पड़ता हैं। इस सर्वे के बाद सहेली ने 1998 में अपनी रिपोर्ट जारी की जिसका नाम था, ‘अनदर ऑक्यूपेशनल हैजार्ड : सैक्सुअल हैरासमैंट एट वक्र प्लेस',  \"एक और व्यावसायिक जोखिमः काम की जगह पर यौन उत्पीड़न” सर्वे में मुख्यतः तीन महत्वपूर्ण बाते सामने आईं : पहली काम की जगह पर होने वाले यौन उत्पीड़न की समस्या को पहचाने जाने का अभाव है और इसे बहुत ही महत्वहीन करके आंका जाता है और दूसरा 'कि भुग्तभोगी महिलाओं को ही अपने उत्पीड़न दोषी ठहराया जाता है और तीसरा यह की हालांकि हर क्षेत्र में कार्यरत महिलाओं को यौन उत्पीड़न का सामना करना पड़ता है, परन्तु हिंसा का प्रकार और हद उनके वर्ग, काम के प्रकार, काम की जगह, नौकरी की सुरक्षा आदि पर निर्भर करते हैं। दिशानिर्देशों के बारे में जानकारी फैलाने के साथ साथ इन गंभीर मुद्दों को संबोधित करना भी ज़रूरी था । सहेली ने भी यौन उत्पीड़न के कुछ मामलों पर काम किया था, इससे हमें और भी गंभीरता से लगने लगा कि इस मामले पर एक सम्मिलित अभियान की ज़रूरत है। इस तरह से इस विषय पर नुक्कड़ नाटक करने विचार सामने आया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'माहौल बदलना है' नाटक में चार पात्र हैं ये सभी कामकाजी महिलाएं हैं जो कि अपनी काम की जगहों पर अलग-अलग हद तक उत्पीड़न का सामना कर रही हैं । इस नाटक में हमने एक नई चीज़ की वह यह कि इसमें उत्पीड़न करने वालों को नहीं दिखाया गया । ऐसा इसलिए किया गया कि उत्पीड़न के दृश्यों का असर अकसर कामुक हो जाता है और अगर उन्हें ठीक से नहीं किया जाए तो वे मज़ाक जैसे भी बन जाते हैं! इस लिए हर दृश्य में केवल एक तरफ की बातचीत है - जिसमें महिला अपना रोज़ का काम कर रही है, उसे चिढ़ाए जाने या हमलों का सामना करना पड़ रहा है, वह इसका सामना कैसे कर रही है वगैरह ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिलाओं के अपने शरीर पर हक और उत्पीड़न के खिलाफ अपने हक के बृहद मुद्दों को दो विपरीत दृश्यों द्वारा दिखाया जाता है । पहला दृश्य खुद महिला को ही दोषी ठहराए जाने से संबंधित है, जिस में जब महिला अपने को उत्पीड़ित किए जाने की शिकायत करती है तो उसे बताया है कि यह उसका ही कसूर है क्योंकि वह कुछ खास तरह के कपड़े पहनती है, या वह थोड़ी सी सीधी साधी छेड़छाड़ का ज़्यादा तूल दे रही है, या फिर उसका दोष यह है कि वह काम के लिए बाहर निकली। दूसरा, जो कि लगभग वैसा ही है, जिसमें सड़क पर एक आदमी का बटुआ चोरी हो जाता है तब उसे आसपास के लोगों से वैसे ही ताने सुनने को मिलते हैं कि उसने ज़रूर कुछ ऐसा उकसाने वाला किया होगा जिससे चोर का ध्यान उसके बटुए की तरफ गया । इन दोनों दृश्यों से उभरी हुई विडंबना से दर्शकों के साथ एक तरफा बात की शुरूआत की जाती है ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिलाओं के साथ होने वाले अपराधों के लिए उन्हें ही दोषी ठहराना कितना गलत और बेतुका है ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दूसरा दृश्य इसका भी उदाहरण है कि नुक्कड़ नाटक में किस तरह से हास्य का इस्तेमाल किया जा सकता है। इससे नाटक के साथ जुड़े रहने में मदद मिलती है क्योंकि इसमें यौन उत्पीड़न की शिकार महिला को खुद इसके लिए दोषी ठहराए जाने की विसंगता का अहसास होता है। हास्य का इस्तेमाल उन चीज़ों की तरफ ध्यान दिलाने का एक बहुत अच्छा तरीका है जो हमें बहुत स्वाभाविक लगती हैं। और इस तरह 'शादी की नीलामी' की तरह 'ओम स्वाहा' में पुजारी भी एक कपटी लहजा अपनाता है क्योंकि इसमें एक महत्वपूर्ण मुद्दे को हल्के फुल्के अंदाज़ में दिखाए जाने की कोशिश की गई है और दर्शकों को अच्छी तरह से पता होता है कि जो मुद्दा उठाया जा रहा है वह एक गंभीर मुद्दा है। उदाहरण के लिए 'माहौल बदलना है' के दृश्य में एक महत्वपूर्ण बात यह बताई गई है कि हम शारीरिक स्वायत्ता को किस तरह से देखते हैं और दर्शकों का ध्यान इस असुविधाजनक तथ्य की ओर दिलाने की कोशिश करते हैं कि यौन उत्पीड़न के मामले में कितनी आसानी से शारीरिक स्वायत्ता और किसी की अपनी यौनिकता के सवाल को नज़रअंदाज़ कर दिया जाता है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "साथ ही पात्रों के साथ बातचीत के माध्यम से, नाटक में यह विचार लाने की कोशिश भी की गई है की स्वीकृति का भी अपनी एक महत्वपूर्ण भूमिका है। ऐसा इसलिए किया गया है क्योंकि हम लोगों के बीच हंसी मज़ाक वाले रिश्तों को और इच्छाओं के महत्व को खतम नहीं करना चाहते।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "‘माहौल बदलना है' नाटक 2000 के दशक की शुरूआत से विभिन्न समूहों और अभिनेत्रियों द्वारा किया जाता रहा है । हममे से कई एक ने नाटक में अलग अलग समय पर कई एक पात्रों का अभिनय किया है। क्योंकि नाटक के समूह के लचीलेपन के कारण कोई भी जना कभी भी आ कर नाटक में हिस्सा ले सकता है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पिछले सालों में गाने, चर्चा और बातचीत जो कि नुक्कड़ नाटकों का अभिन्न हिस्सा हैं, महिला आंदोलन में भागीदारी का एक अच्छा तरीका बन गए हैं। कुछ लोग कभी कभी तो अपने पात्र से मन से जाते हैं। अलग अलग पीढ़ियों की सहेलियों द्वारा नाटक में भाग लेने के अपने अनुभवों को बांट कर एक दूसरे से जुड़ता हुआ देखना बहुत ही दिलचस्प होता है! नाटक और इसके गाने सहेली की सदस्यों ने ही लिखे थे। इसके प्रकरण रिपोर्ट में शामिल असल कथानकों में से लिए गए हैं। आज इसके गाने बृहद महिला आंदोलन के गानों की किताब का हिस्सा बन गए हैं और नुक्कड़ नाटक को आंदोलन का हिस्सा बना देने में सहायक हुए हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने नाटक पर दर्शकों की प्रतिक्रिया में सालों साल में आए बदलाव के बारे में भी बात की। 2000 की शुरूआत में नाटक देखकर लोग आशावान होते थे कि प्रस्तावित दिशानिर्देशों से और कमिटियाँ बनाए जाने से काम की जगह पर यौन उत्पीड़न में कमी आएगी। पर हाल में 2011-12 में जब यह नाटक खेला गया तो कानून के क्रियान्वन को लेकर निराशा व्यक्त की गई, ऐसा खासकर इसलिए है क्योंकि महिलाओं को धमिकियाँ मिलने, उनके उत्पीड़न और हिंसा की घटनाओं की घटनाएं न केवल काम की जगह पर ही नहीं बल्कि सभी सार्वजनिक जगहों पर बहुत ही ज़्यादा बढ़ती जा रही हैं ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ऐसे हालात में, खासकर कॉलेजों में बातचीत अकसर अन्य महिलाओं के साथ अपने अनुभवों के बारे में बातचीत करके और रोज़ के यौन उत्पीड़ने से निपटने की रणनीति बनाकर एकजुटता बनाने पर पहुँच जाती है ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने जिन अन्य दो नाटकों के बारे में बात की है वे बहुत ही अलग तरह के अभियानों का हिस्सा रहे हैं। 'नॉरप्लांट' नाम का नाट 1991-92 में तैयार किया गया था। यह नाटक स्वास्थ्य के लिए खतरनाक गर्भनिरोधकों और खासकर नारप्लांट के खिलाफ चल रहे अभियान का हिस्सा था । 90 के दशक में सरकार के परिवार नियोजन के कार्यक्रम के हिस्से के रूप में लाया गया नारप्लांट एक वैकल्पिक लंबे समय में काम करने वाला हार्मोनल गर्भनिरोधक था जिसे महिला के शरीर में शल्यक्रिया द्वारा प्रत्यारूपित किया जाता था । जिस समय यह नाटक अस्तित्व में आया नारप्लांट के खिलाफ अभियान व्यापक धरनों, विरोध प्रदर्शनों और प्रैस कांफ्रेंस के माध्यम से ज़ोर शोर से चल रहा था। अभियान में इस बात की पूरी समझ थी कि तीसरी दुनिया में गरीबी और जनसंख्या विस्फोट को जिस तरह से जोड़ कर दिखाया जा रहा है उसी से गर्भनिरोधक के लिए व्यापक विदेशी फंड हासिल किया जा रहा है। तीसरी दुनिया की महिलाएं जनसंख्या नियंत्रण का आसान निशाना बन गईं । नाटक 'नॉरप्लांट' के पीछे मुख्यतः दो उद्देश्य थे पहला गरीब महिलाओं, खासकर शहरी बस्तियों की गरीब महिलाओं को गर्भनिरोधक और इसके परीक्षणों के संबंध में सचेत करना और दूसरा सरकार पर दबाव बनाना कि इसके परीक्षणों को रोका जाए क्यों कि ये स्वास्थ्य के लिए खतरनाक हैं और ऐसा करना अनैतिक भी है"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक सहेली के अनुसार जो कि नाटक को तैयार करने और खेलने में शामिल रह चुकी हैं, ' नुक्कड़ नाटक करना निम्न मध्यम वर्ग और बस्तियों की महिलाओं तक पहुँचने का सबसे तेज़ तरीका था, इससे पहले कि वे इन परीक्षणों का निशाना बन जाएं' । नाटक में ज़र्बदस्ती थोपे जा रहे परिवार नियाजन कार्यक्रम, बहुराष्ट्रीय निगमों की राजनीति और स्वास्थ्य मंत्रालय की भूमिका को उजागर करना था । इसके लिए प्रमुख पात्रों जेसे मंत्रियों, डॉक्टरों को को मज़ाकिया रूप में दिखाने, जैसे कि स्वास्थ्य मंत्री फोतेदार का नाम बदल कर खोटेदार कर देने, और फैसले लेने वालों द्वारा जल्दी जल्दी फैसले लिए जाने के और उनके अपने, वैश्विक, फंडिंग और चुनावी फायदों को पूरा करने वाले सीधे सीधे ‘जनसंख्या लक्ष्यों को पूरा करने के कारनामों के दृश्यों को रूपान्तिरित करके दिखाने के तरीके अपनाए गए। यही वे कारनामे हैं जो कि गरीब महिलाओं पर बुरा असर डालती हैं जिन पर वे ऐसे गर्भनिरोधकों के परीक्षण करते हैं, जिनसे सहमति लेने के लिए उन्हें गलत गलत जानकारी दी जाती है और अंत में उन्हें जब स्वास्थ्य सेवाओं की ज़रूरत होती है तो ये सेवाएं उन्हें उपलब्ध नहीं करवाई जातीं ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नाटक में भारत सरकार, वैश्विक सरकारों और फंड देने वाली एजेंसियों पर सीधा और व्यंगात्मक था हमला किया गया था । यह नाटक खूब जगह घूमा और इसका मंचन शहर भर की पुनर्वास कॉलोनियों और बस्तियों में किया गया जहां बहुत सारे दर्शक, महिलाएं और पुरूष इक्ट्ठे हो जाते थे । दर्शकों में शामिल महिलाएं नाटक में दिए गए संदेश को ध्यान से सुनती थीं और खुल कर अपनी कहानियां बांटतीं थीं, जिससे प्रजनन स्वास्थ्य पर विचार विमर्श हो पाता था । ओम स्वाहा नाटक में अभिनेत्रियों के साथ अभिनेता भी शामिल थे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हालांकि ऊपर जिन नाटकों का ज़िक्र किया गया है वे सभी अभियान का हिस्सा थे, पर कौन जात थोड़ा सा अलग था। सहेली और अन्य महिला समूहों ने एक बड़े मुद्दे जिस पर लगातार काम किया है वह है बढ़ती हुई सांप्रदायिकता और देश में दक्षिणपंथी बलों के बढ़ते हुए प्रभाव की स्थिति में महिलाओं की भूमिका के संबंध में कई एक परेशान करने का मुद्दा | 2002 के गुजरात के मानवसंहार के बाद सांप्रदायिक टकराव वाले सवालों को जन्म दिया । ज़रूरत है जातीय पहचान और धार्मिक पहचान के बीच के संबंध वगैरह को समझने की और महिलाएं जिस तरह से इन सब के बीच रोज़मर्रा की जिंदगी में खासकर शादी और परिवार के संदर्भ में तालमेल बिठाती हैं उसे समझने की। इस संदर्भ में सहेली द्वारा एक अध्ययन किया गयां जिसमें अलग अलग पृष्ठभूमि की महिलाओं के साथ उनकी जाति, धर्म, वर्ग और यौनिकता के संबंध में साक्षात्कार किए गए। ‘टाकिंग मैरिज, कास्ट एंड कम्यूनिटी रिपोर्ट के पूरा होने के बाद बहुत से विचार विमर्ष और प्रस्तुतियां हुईं। पर हमें लगा कि इन अंर्तसंबंधों को स्पष्ट करने के लिए नाटक अच्छा तरीका होगा। नाटक के माध्यम से इस बारे में विचार विमर्ष हो पाएगा कि इनसे महिलाओं की जिंदगियाँ किस तरह से प्रभावित होती हैं । कौनजात शब्द हालांकि जात की तरफ इषारा करता है पर आम बातचीत में इसे क्षेत्रीय, धार्मिक, भाषाई और लिंग आधारित पहचान के लिए इस्तेमाल किया जाता है। यौन शोषण पर नुक्कड़ नाटक के उलट कौन जात केवल जानकारी फैलाने वाला नाटक नहीं है, पर इसका उद्देष्य परिवार, समाज और संप्रदायों के बीच महिलाओं के अनुभवों और समायोजनों के संबंध में जागरूकता फैलाने है । हमारे लिए कौन जात एक तरीका बना जिससे यह समझा जा सकता है कि समाज के विभिन्न स्तरों की महिलाएं किस तरह से अलग अलग तरह के दमन और किस किस तरह की चुनौतियो का सामना करती हैं और शायद सबसे महत्वपूर्ण इन अंर्तविरोधों को पाटने के तरीके ढूंढने की कोशिश करने का ।यह लिखने और मंचन के लिहाज से एक चुनौतीपूर्ण नाटक था, क्योंकि इसमें बहुत सारे मुद्दों पर बात की गई है और यह किसी एक समस्या पर केन्द्रित नहीं है। खूब सारी बातचीत और कई तरह के तरीकों पर विचार करने के बाद, हमने इस नाटक के लिए एकालाप का इस्तेमाल करने का निर्णय किया, जिनमें से कई एक रिपोर्ट के लिए किए गए साक्षात्कारों में से लिए गए थे । महत्वपूर्ण यह था कि विभिन्न तरह की शोषणकारी व्यवस्थाओं के बीच अंर्तसंबंधों को इस तरह से उजागर करना कि उससे दर्षकों को हिलाया जा सके ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नाटक में कुल पांच एकालाप थे। पहली पात्र एक दलित कार्यकर्ता थी, जो जाति आधारित भेदभाव के अपने अनुभवों के बारे में, दिल्ली में और खासकर यहाँ के एक प्रमुख चिकित्सीय संस्थान में आरक्षण विरोधी आंदोलन के गहरे विपरीत असर के बारे में बात करती हैं। फिर एक मुसलमान महिला की कहानी है जो एक हिंदू के प्यार में पड़ कर शादी कर लेती है और फिर उसके परिवार की शर्त मानकार धर्मपरिवर्तन कर है और अपनी धार्मिक पहचान त्याग देती है - यह उसक अकेलेपन और दर्द की कहानी है। तीसरी कहानी एक महिला की है जिसे सालों तक परंपरागत तयषुदा शादी में बंधे रहने के बाद यह अहसास होता है कि वह सुखी नहीं है और वह अपने को धोखा देती रही है । फिर एक फोटोग्राफर की कहानी है जो बताती है कि कैसे उसने अपने परिवार को अपने समलैंगिक होने के बारे में बताया और अपने साथी के साथ चीजें ठीक ठाक करने में आने वाली समस्याओं के बारे में बताती है । नाटक के आखरी एकालाप में संप्रदायों के बीच और राज्य के साथ टकराव की स्थिति में होने वाली यौनिक हिंसा के बारे में बताया जाता है। इस एकालाप में विभिन्न तरह की हिंसा के बीच के संबंध के बारे में बात की जाती है और यह भी कि हिंसा की स्थिति में किस तरह से महिलाओं के शरीर को निषाना बनाया जाता है । इन एकालापों के में कविताएं और व्यंगात्मक गाने चलते रहते हैं जिनमें महिलाओं की ज़िंदगियों को नियंत्रित करने वाले कठोर धार्मिक और सामुदायिक नियमों के बेतुकेपन के बारे में बात की जाती है ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "‘कौन जात’ जिस तरह से नुक्कड़ नाटक के सीधे साधे पैमानों के भीतर विडंबना को उभारता है उसे विभिन्न जगहों और संदर्भों में अलग अलग तरह से ग्रहण किया गया। हालांकि ज़्यादातर दर्षक नाटक में उठाए जा रहे सवालों को लेकर स्वीकृति ज़ाहिर करते थे, पर कई जगह ऐसे यादगार घटनाएं भी हुईं जबकि वही गैरगराबरी हावी होती दिखाई दी, जबकि दर्षक नाटक पर और उसके संदेष पर सवाल उठाने लगते थे। कौन जात ने कई बहुत ही गंभीर और दिलचस्प विचारविमर्षों को जन्म दिया ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्रस्तुति के अंत में हमने फिर से यह सवाल उठाया कि हमारे लिए नुक्कड़ नाटक को महिला आंदोलन के एक कथानक की तरह देखना क्यों ज़रूरी है। जैसा कि हमने देखा अपनी विषयवस्तु और शैली दोनों से ही नुक्कड़ नाटक विषिष्ट अभियानों या फिर महिला आंदोलन द्वारा उठाए जा रहे बृहद सामाजिक सवालों के लिए एक बहुत ही महत्वपूर्ण तरीका हैं। किसी नुक्कड़ नाटक के विचार के जन्म लेने, उसके लिखे जाने, उसे तैयार किए जाने, उसके मंचन, उसके ऊपर हुए विचार विमर्ष और उसके बाद की उसकी यात्रा एक अभियान की यात्रा का एक उदाहरण होते हैं और उस आंदोलन की राजनीति के विभिन्न आयामों पर रौषनी डालते हैं । नुक्कड़ नाटक अपनेआप में महिला आंदोलन की राजनीति को चलाने का एक महत्वपूर्ण तरीका भी होते हैं - दर्षकों को इकट्ठा करने, जो कि अधिकतर महिलाएं होती हैं, सार्वजनिक स्थान काबिज करने और इसे विचार विमर्ष और वाद विवाद की जगहों में बदलने और लोगों तक पहुंचने के रचनात्मक तरीके और मुद्दों के बारे में जानकारी और सरोकार फैलाने के रूप में । नुक्कड़ नाटक अपनी कहानी, संस्मरणों, विचार विमर्षो और गानों के माध्यम से हमें आंदोलन लिए नाटकों का इतिहास स्त्रीअधिकारवादी शक्ति को पुर्नजीवित करने का एक वैकल्पिक इतिहास मुहैया करवाते हैं । सहेली जैसे समूहों के का इतिहास है - जबकि नई महिलाएं केवल नाटक में हिस्सेदारी करने के लिए समूह का हिस्सा बनती हैं और फिर सभी कुछ करने के लिए संघर्ष की भाषा हमें विभिन्न पीढ़ियों और समूहों से जोड़ती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्रस्तुति एमए जैंडर स्टडीज़ की कक्षा के समक्ष हुई थी, और वहाँ एक स्वतंत्र विचार विमर्ष का माहौल था, जिसमें दर्षक खुल कर सवाल पूछ सकतीं थीं और स्पष्टीकरण मांग सकती थीं । प्रस्तुति के बाद विद्यार्थियों ने अभियानों के संबंध में, नुक्कड़ नाटकों को तैयार करने की प्रक्रिया के बारे में और नुक्कड़ नाटक किस तरह से अभियान को आगे ले जाता है इस संबंध में बहुत से सवाल पूछे । सहेलियाँ आंदोलन, नुक्कड़ नाटकों और विभिन्न जगहों पर प्रस्तुति के दौरान हुई बातचीत के बारे में देर तक बतातीं रहीं। और हमसे और गाने गाने के लिए बड़ी ज़ोर से आग्रह किया गया और इसलिए दिन का अंत ' मशालें ले के चलना क्योंकि रात बाकी है' से हुआ ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "PG 20 IMAGE 1:  दहेज विरोधी तख्तियां ...अभिवान की एक झलक"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "PG 20 IMAGE 2:  'माहौल बदलना है' की सबसे पहली प्रस्तुति"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "PG 21 IMAGE 1:  दिल्ली के सुल्तानपुरी में 'महौल बदलना है-' की प्रस्तुति, 2011"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "PG 23 IMAGE 1: 'कीन जात' की प्रस्तुति, हैदराबाद सेंट्रल यूनिवर्सिटी, 2010"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article380 — image 1",
+              "hi": "लेख 380 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article380 — image 2",
+              "hi": "लेख 380 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article380 — image 3",
+              "hi": "लेख 380 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/4.png",
+            "alt": {
+              "en": "Article380 — image 4",
+              "hi": "लेख 380 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article380 — image 5",
+              "hi": "लेख 380 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article380 — newsletter illustration 6",
+              "hi": "लेख 380 — पत्रिका का चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
     ]
+  }
 }

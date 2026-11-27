@@ -1,0 +1,62 @@
+[
+  {
+    "article": "Article14",
+    "changes": [
+      {
+        "from": "/1.jpeg",
+        "to": "/1.jpg"
+      }
+    ]
+  },
+  {
+    "article": "Article225",
+    "changes": [
+      {
+        "from": "/3.png",
+        "to": "/2.png"
+      },
+      {
+        "from": "/2.png",
+        "to": "/3.png"
+      }
+    ]
+  },
+  {
+    "article": "Article299",
+    "changes": [
+      {
+        "from": "/10.png",
+        "to": "/9.png"
+      }
+    ]
+  },
+  {
+    "article": "Article3",
+    "changes": [
+      {
+        "from": "/1-25.png",
+        "to": "/1.png"
+      },
+      {
+        "from": "/2-25.png",
+        "to": "/2.png"
+      },
+      {
+        "from": "/3-26.png",
+        "to": "/3.png"
+      },
+      {
+        "from": "/1-25.png",
+        "to": "/1.png"
+      },
+      {
+        "from": "/2-25.png",
+        "to": "/2.png"
+      },
+      {
+        "from": "/3-26.png",
+        "to": "/3.png"
+      }
+    ]
+  }
+]

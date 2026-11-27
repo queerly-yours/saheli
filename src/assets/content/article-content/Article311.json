@@ -1,43 +1,88 @@
 {
-    "sections": [
-        {
-            "type": "imageText",
-            "layout": "left",
-            "image": {
-                "url": "/1.png",
-                "alt": {
-                    "en": "Ilina Sen portrait",
-                    "hi": "इलिना सेन का चित्र"
-                },
-                "credit": "vagabomb.com",
-                "creditUrl": "https://vagabomb.com/"
-            },
-            "content": {
-                "en": "Ilina’s life and work were dedicated to making meaningful linkages between women’s movements challenging patriarchal oppression, and peoples’ movements struggling for livelihood, as well as the sustainability of natural resources of jal, jangal and zameen. For many years, Ilina chose to be with marginalised and oppressed communities and workers in the political battle for their rights, but also to live with and learn from them. She taught adivasi children, was an integral part of public health movements, trade unions, human rights and adivasi/tribal organisations. Her pathbreaking work, A Space Within the Struggle – Women’s Participation in People’s Struggles chronicles the struggles of brick workers, landless labourers, fishworkers, etc., people who still often remain invisible to the discipline of women’s studies; and continues to be a pioneering work on understanding women’s participation in people’s struggles and their fight to bring women’s perspectives to these struggles.",
-                "hi": "इलिना का जीवन और कार्य पितृसत्तात्मक उत्पीड़न को चुनौती देने वाले महिला आंदोलनों और आजीविका के लिए संघर्षरत जन आंदोलनों के बीच सार्थक संबंध बनाने के लिए समर्पित था, साथ ही जल, जंगल और जमीन जैसे प्राकृतिक संसाधनों की स्थिरता के लिए भी। कई वर्षों तक इलिना ने हाशिए पर रह रहे और उत्पीड़ित समुदायों और मजदूरों के साथ उनके अधिकारों की राजनीतिक लड़ाई में भाग लिया, उनके साथ रहकर और उनसे सीखते हुए। उन्होंने आदिवासी बच्चों को पढ़ाया, सार्वजनिक स्वास्थ्य आंदोलनों, ट्रेड यूनियनों, मानवाधिकार और आदिवासी संगठनों में सक्रिय भूमिका निभाई। उनका महत्वपूर्ण कार्य *A Space Within the Struggle – Women’s Participation in People’s Struggles* ईंट भट्ठा मजदूरों, भूमिहीन मजदूरों, मछुआरों आदि के संघर्षों का दस्तावेज है — वे लोग जो अक्सर महिला अध्ययन के क्षेत्र में अदृश्य रह जाते हैं। यह पुस्तक जन आंदोलनों में महिलाओं की भागीदारी और उन आंदोलनों में महिलाओं के दृष्टिकोण को सामने लाने के संघर्ष को समझने में अग्रणी मानी जाती है।",
-                "class": "article-paragraph no-top-margin"
-            }
+  "sections": [
+    {
+      "type": "imageText",
+      "layout": "left",
+      "image": {
+        "url": "/1.png",
+        "alt": {
+          "en": "Ilina Sen portrait",
+          "hi": "इलिना सेन का चित्र"
         },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Ilina's later work Sukhwasin: The Migrant Woman of Chhattisgarh on the issue of migration out of Chhattisgarh due to drought, famine and hunger, threw special light on the conditions of migrant women. Thus, long before she joined the Gender Studies Departments in Mahatma Gandhi Antarrashtriya Hindi University, Wardha, and later the Tata Institute of Social Sciences, and becoming President, Indian Association of Women Studies, she was writing and thinking about the intersectionality of struggles.",
-                "hi": "इलिना का बाद का कार्य *Sukhwasin: The Migrant Woman of Chhattisgarh* सूखा, अकाल और भूख के कारण छत्तीसगढ़ से होने वाले पलायन और प्रवासी महिलाओं की स्थितियों पर विशेष प्रकाश डालता है। महात्मा गांधी अंतरराष्ट्रीय हिंदी विश्वविद्यालय, वर्धा के जेंडर स्टडीज़ विभाग और बाद में टाटा सामाजिक विज्ञान संस्थान से जुड़ने तथा भारतीय महिला अध्ययन संघ की अध्यक्ष बनने से बहुत पहले ही वे संघर्षों की अंतर्संबद्धता पर लिख और सोच रही थीं।"
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Ilina’s soft demeanor concealed her firm resolve to fight for justice. Her personal and political struggles became inextricably intermeshed when her husband and fellow activist Binayak Sen was arrested and charged with the UAPA. She fought relentlessly, not just for his release but also against the abysmal conditions and overcrowding in Indian prisons. Despite failing health, she never faltered in her determination to resist anti-people public health and development policies, attempts to quash dissent, rampant human rights violations, laws against sedition, and so on.",
-                "hi": "इलिना के सौम्य स्वभाव के पीछे न्याय के लिए संघर्ष करने का उनका अडिग संकल्प छिपा था। उनके व्यक्तिगत और राजनीतिक संघर्ष तब गहराई से एक-दूसरे से जुड़ गए जब उनके पति और साथी कार्यकर्ता बिनायक सेन को यूएपीए के तहत गिरफ्तार किया गया। उन्होंने न केवल उनकी रिहाई के लिए बल्कि भारतीय जेलों की दयनीय और भीड़भाड़ वाली परिस्थितियों के खिलाफ भी निरंतर संघर्ष किया। बिगड़ती सेहत के बावजूद वे जनविरोधी सार्वजनिक स्वास्थ्य और विकास नीतियों, असहमति को दबाने के प्रयासों, मानवाधिकार उल्लंघनों और देशद्रोह जैसे कानूनों के खिलाफ डटी रहीं।"
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "The sweetness with which Ilina would render songs of women’s and peoples’ rights movements still lingers with us. Her determination and clarity of purpose still inspires us. Zindabad, Ilina.",
-                "hi": "महिलाओं और जन अधिकार आंदोलनों के गीतों को जिस मधुरता से इलिना गाया करती थीं, उसकी गूंज आज भी हमारे साथ है। उनका दृढ़ संकल्प और उद्देश्य की स्पष्टता आज भी हमें प्रेरित करती है। ज़िंदाबाद, इलिना।"
-            }
+        "credit": "vagabomb.com",
+        "creditUrl": "https://vagabomb.com/"
+      },
+      "content": {
+        "en": "Ilina’s life and work were dedicated to making meaningful linkages between women’s movements challenging patriarchal oppression, and peoples’ movements struggling for livelihood, as well as the sustainability of natural resources of jal, jangal and zameen. For many years, Ilina chose to be with marginalised and oppressed communities and workers in the political battle for their rights, but also to live with and learn from them. She taught adivasi children, was an integral part of public health movements, trade unions, human rights and adivasi/tribal organisations. Her pathbreaking work, A Space Within the Struggle – Women’s Participation in People’s Struggles chronicles the struggles of brick workers, landless labourers, fishworkers, etc., people who still often remain invisible to the discipline of women’s studies; and continues to be a pioneering work on understanding women’s participation in people’s struggles and their fight to bring women’s perspectives to these struggles.",
+        "hi": "इलिना का जीवन और कार्य पितृसत्तात्मक उत्पीड़न को चुनौती देने वाले महिला आंदोलनों और आजीविका के लिए संघर्षरत जन आंदोलनों के बीच सार्थक संबंध बनाने के लिए समर्पित था, साथ ही जल, जंगल और जमीन जैसे प्राकृतिक संसाधनों की स्थिरता के लिए भी। कई वर्षों तक इलिना ने हाशिए पर रह रहे और उत्पीड़ित समुदायों और मजदूरों के साथ उनके अधिकारों की राजनीतिक लड़ाई में भाग लिया, उनके साथ रहकर और उनसे सीखते हुए। उन्होंने आदिवासी बच्चों को पढ़ाया, सार्वजनिक स्वास्थ्य आंदोलनों, ट्रेड यूनियनों, मानवाधिकार और आदिवासी संगठनों में सक्रिय भूमिका निभाई। उनका महत्वपूर्ण कार्य *A Space Within the Struggle – Women’s Participation in People’s Struggles* ईंट भट्ठा मजदूरों, भूमिहीन मजदूरों, मछुआरों आदि के संघर्षों का दस्तावेज है — वे लोग जो अक्सर महिला अध्ययन के क्षेत्र में अदृश्य रह जाते हैं। यह पुस्तक जन आंदोलनों में महिलाओं की भागीदारी और उन आंदोलनों में महिलाओं के दृष्टिकोण को सामने लाने के संघर्ष को समझने में अग्रणी मानी जाती है।",
+        "class": "article-paragraph no-top-margin"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Ilina's later work Sukhwasin: The Migrant Woman of Chhattisgarh on the issue of migration out of Chhattisgarh due to drought, famine and hunger, threw special light on the conditions of migrant women. Thus, long before she joined the Gender Studies Departments in Mahatma Gandhi Antarrashtriya Hindi University, Wardha, and later the Tata Institute of Social Sciences, and becoming President, Indian Association of Women Studies, she was writing and thinking about the intersectionality of struggles.",
+        "hi": "इलिना का बाद का कार्य *Sukhwasin: The Migrant Woman of Chhattisgarh* सूखा, अकाल और भूख के कारण छत्तीसगढ़ से होने वाले पलायन और प्रवासी महिलाओं की स्थितियों पर विशेष प्रकाश डालता है। महात्मा गांधी अंतरराष्ट्रीय हिंदी विश्वविद्यालय, वर्धा के जेंडर स्टडीज़ विभाग और बाद में टाटा सामाजिक विज्ञान संस्थान से जुड़ने तथा भारतीय महिला अध्ययन संघ की अध्यक्ष बनने से बहुत पहले ही वे संघर्षों की अंतर्संबद्धता पर लिख और सोच रही थीं।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Ilina’s soft demeanor concealed her firm resolve to fight for justice. Her personal and political struggles became inextricably intermeshed when her husband and fellow activist Binayak Sen was arrested and charged with the UAPA. She fought relentlessly, not just for his release but also against the abysmal conditions and overcrowding in Indian prisons. Despite failing health, she never faltered in her determination to resist anti-people public health and development policies, attempts to quash dissent, rampant human rights violations, laws against sedition, and so on.",
+        "hi": "इलिना के सौम्य स्वभाव के पीछे न्याय के लिए संघर्ष करने का उनका अडिग संकल्प छिपा था। उनके व्यक्तिगत और राजनीतिक संघर्ष तब गहराई से एक-दूसरे से जुड़ गए जब उनके पति और साथी कार्यकर्ता बिनायक सेन को यूएपीए के तहत गिरफ्तार किया गया। उन्होंने न केवल उनकी रिहाई के लिए बल्कि भारतीय जेलों की दयनीय और भीड़भाड़ वाली परिस्थितियों के खिलाफ भी निरंतर संघर्ष किया। बिगड़ती सेहत के बावजूद वे जनविरोधी सार्वजनिक स्वास्थ्य और विकास नीतियों, असहमति को दबाने के प्रयासों, मानवाधिकार उल्लंघनों और देशद्रोह जैसे कानूनों के खिलाफ डटी रहीं।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The sweetness with which Ilina would render songs of women’s and peoples’ rights movements still lingers with us. Her determination and clarity of purpose still inspires us. Zindabad, Ilina.",
+        "hi": "महिलाओं और जन अधिकार आंदोलनों के गीतों को जिस मधुरता से इलिना गाया करती थीं, उसकी गूंज आज भी हमारे साथ है। उनका दृढ़ संकल्प और उद्देश्य की स्पष्टता आज भी हमें प्रेरित करती है। ज़िंदाबाद, इलिना।"
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम इस न्यूज़लेटर का काम पूरा ही करने वाले थे जब हमें एक और नारीवादी आंदोलनकारी, अध्यापिका, शोधकर्ता, लेखक और जन अधिकारों के लिए संघर्ष करने वालीं इलीना सेन के जाने की दुखद ख़बर मिली।"
         }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इलीना की जिंदगी और काम का मक़सद, पितृसत्तात्मक उत्पीड़न को चुनौती दे रहे नारीवादी आंदोलनों और आजीविका के लिए, जल, जंगल, जमीन के प्राकृतिक संसाधनों की निरंतरता बनाए रखने के लिए, संघर्ष कर रहे जनआंदोलनों के बीच सार्थक गठजोड़ बनाना था। कई वर्षों तक इलीना ने ना सिर्फ़ हाशिए पर और प्रताड़ित समुदायों और श्रमिकों के साथ काम करने और उनके अधिकारों की राजनीतिक लड़ाई लड़ने का फ़ैसला किया बल्कि उन्हीं के बीच रहने और सीखने-समझने का भी निश्चय किया। उन्होंने आदीवासी बच्चों को पढ़ाया और वो जन स्वास्थ्य आंदोलनों, ट्रेड यूनियनों, मानवाधिकार, आदीवासी अधिकार संगठनों का आधारभूत हिस्सा रहीं। नारीवादी अध्ययन में अब भी अक्सर अनदेखे हो जाने वाले समुदायों, जैसे ईंट की भट्टियों में काम करने वालों, भूमिहीन मजदूरों, मछुआरों इत्यादि, के संघर्षों पर उनके काम, ए स्पेस विदिन द स्ट्रगल वुमेन्स पार्टिसिपेशन इन पीपल्स स्ट्रगल्स, ने नई ज़मीन बनाई; और अब भी उन पहली ऐसी कोशिशों में जिनमें जन आंदोलनों में औरतों की हिस्सेदारी, और उन आंदोलनों में औरतों का दृष्टिकोण लाने के उनके संघर्षों पर लिखा गया। छत्तीसगढ़ से सूखे, अकाल और भूख की वजह से होने वाले प्रवास पर उनके बाद के काम, सुखवासिन: दी माइग्रेंट वूमेन ऑफ़ छत्तीसगढ़, ने प्रवासी औरतों के हालात पर ख़ास रौशनी डाली। यानी वर्धा के महात्मा गांधी अंतर्राष्ट्रीय हिंदी विश्वविद्यालय के जेंडर स्टडीज़ विभाग, और बाद में टाटा इंस्टीट्यूट ऑफ़ सोशल साइंसिज़ में नियुक्त होने और इंडियन एसोसिएशन ऑफ़ जेंडर स्टडीज़ की अध्यक्ष बनने से पहले ही वो अलग-अलग संघर्षों के आपस में संपर्क में आने और जुड़ने के बारे में सोच और लिख रही थीं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इलीना के नर्म स्वभाव के पीछे इंसाफ़ की लड़ाई के लिए उनका दृढ़ संकल्प छिपा था। जब उनके पति और सह-आंदोलनकारी बिनायक सेन को यूएपीए (UAPA) के तहत गिरफ़्तार किया गया, तब उनका निजी और राजनीतिक संघर्ष आपस में पूरी तरह मिल गया। इलीना ने बड़ी शिद्दत से ना सिर्फ़ उनकी रिहाई के लिए लड़ाई लड़ी बल्कि भारतीय जेलों की बहुत ख़राब हालत और उनमें तय सीमा से कहीं ज़्यादा कैदियों को रखने के ख़िलाफ़ भी आवाज़ उठाई। ढ़लते स्वास्थ्य के बावजूद, वो जन-विरोधी जन-स्वास्थ्य और विकास की नीतियों, असहमति की आवाज़ों को दबाने, मानवाधिकार उल्लंघन, राजद्रोह के ख़िलाफ़ क़ानून, इत्यादि का विरोध करने के अपने इरादे से पीछे नहीं हटीं। औरतों और जन-अधिकार आंदोलनों के गीत इलीना जिस मिठास के साथ गाती थीं, वो अब भी हमारे साथ है। उनकी सुदृढ़ता और उद्देश्य के प्रति स्पष्ट दृष्टि हमें अब भी प्रेरित करती है।  ज़िन्दाबाद, इलीना।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "55"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article311 — image 1",
+              "hi": "लेख 311 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
     ]
+  }
 }

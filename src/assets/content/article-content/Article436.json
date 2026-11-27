@@ -1,0 +1,396 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Health and the Urban Poor"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Reviews of demographic and social surveys reveal that increasing numbers of people will be living in urban areas by 2000 A.D. The population projections for Bombay, Calcutta, Delhi and Madras are 16.5, 16.5, 11.5 and 12.7 million respectively (Urban, rural and city population, 1950-2000, as assessed in 1978, Dept. of International Economic and Social Affairs, Population Division, United Nations, NY, 1980). While in developed countries it has been the 'pull' of economic opportunity that has led to urbanization, which is today considered a sign of progress, in India and other Third World countries, people have migrated to cities because of 'push' factor--rural poverty, landlessness, economic recession, drought, floods. Thus in India the rate of urbanization itself adds to the problems of urbanization."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The migrating people, when they come to cities, gravitate toward the slum as they have no access to any form of housing. They put up jhuggies of mud, and thatched or tin roofs; these jhuggies consist of a single room. There is no arrangement for clean water, sewage disposal, lighting, or any toilet facilities. Garbage collects around the settlement, and is a breeding place for flies and rats. During monsoons, water collects in ponds, waste water overflows, roofs leak. Most such settlements are not regular, and people constantly face the threat of eviction. In a few instances they are re- settled in low-cost housing, barely better than their jhuggies in terms of water, sewage, toilet facilities."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The migrating people carry with them their poverty and their lack of skills for a job market. Most have to generate their own income, and turn towards irregular employment like rag picking, vending vegetables, envelope making, or prostitution, drug trafficking, alcohol, etc."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "While all the slum dwellers are vulnerable to ill- health as a group, within them there are groups that are more vulnerable than the rest. These include children, youth and women."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Children face, besides health problems, lack of parental supervision, abandonment, early childhood labour, lack of formal or informal education, support of relatives available within the extended family, and other abuses."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "There are many school dropouts who do not manage to develop any skill for a job; there are numerous unwanted pregnancies, illegal abortions; VD, drug addiction, and violence abound."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Girls and women are the most exploited. An increasing number of families are headed by women, who are often the sole earning members. The woman has no close relatives nearby for support, and there is no way to foster development of alternative support systems. Only low-income occupations come her way, She has to work long and irregular hours. Looking for male support means persistent risk of pregnancy. There is often sexual harassment both at work and in the home."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Patterns of health and disease"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The urban poor are the interface between under- development and industrialization, and their health problems reflect both. They face three main hazards which operate in a synergistic manner."
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "class": "",
+      "items": {
+        "en": [
+          {
+            "type": "text",
+            "class": "",
+            "text": "The first factor is poverty. This results in low education status, low income, malnutrition, over- crowding, under protection and makes the people more vulnerable to infections, malnutrition and such health problems.",
+            "value": 1
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Manmade conditions of the environment, such as pollution, including industrial pollution, traffic, noise stress and alienation lead to increased cardio- vascular diseases, hypertension, accidents and mental health problems.",
+            "value": 2
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "The social instability and insecurity engendered by the above two factors drives women from the bastis to prostitution, drugs, alcohol, violence, V.D., for which the health care system in the country as a whole is not geared. The negligible and negligent services provided to the urban poor are in no way capable of even recognizing that these problems exist.",
+            "value": 3
+          }
+        ]
+      },
+      "start": 1,
+      "markerType": "decimal"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The specific health problems reflect these hazards. In the case of women, who are already overworked and anemic, the hazards pose even greater danger. These highly vulnerable women nurse those who are already sick, and thus receive a further onslaught of germs."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Fungal infections, sore eyes (conjunctivitis), scabies, respiratory diseases, worms reach mini-epidemic forms. Roundworms, which consume almost 'one- fourth the food a person eats, contribute to a further decline in nutritional status. Hookworms are particularly dangerous as they suck blood from the intestines and increase anemia."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Among the infectious diseases that are most prevalent are malaria, tuberculosis, and diarrhoea. Urban malaria is an important reason for the setback of the malaria eradication programme. Malaria is either imported or locally transmitted. Migration from rural areas (which are the reservoirs of malaria) imports the disease, and the presence of open drains, stagnant pools of water, results in local transmission. Malaria is particularly dangerous to a pregnant woman. Dengue is also epidemic in urban slums, where the conditions for transmitting these diseases is very high."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The map of tuberculosis conforms with the map of poverty. And the conditions in urban slums are particularly favourable to its spread-congested housing, overcrowding, lack of sunlight, smoke, air pollution, and insanitary surroundings. The disease is exacerbated by malnutrition, poverty, the lack of access to health services, the duration of treatment, and the emergence of streptomycin resistant bacilli."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Diarrhoea and dysentery are the biggest killers of children under five. They are basically waterborne diseases, which could be to a large extent prevented if there was adequate drinking water, sewage and toilet facilities and garbage dumps at reasonable distances. Diarrhoeal attacks occur more frequently in the under- nourished, and contribute to further undernourishment, thus establishing a vicious spiral that ends in death. As always, women have to bear the brunt of nursing, exposing themselves to infection more often than any other group."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Specific problems of women"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In addition to the above problems, women are more vulnerable to many other types of health hazards."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Water is at a premium in most cities, and the situation is worse in slums. There is usually only one community tap or handpump available. Women and girls queue up for hours for a couple of buckets of water. Carrying this heavy load over quite some distance again and again is a common cause of back and neck ache."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The lack of sanitation means that women have to go out into the open to urinate and pass stools. Certain times of the day are set aside for them, and they go in groups usually. Retention of urine for long periods of time can lead to urinary tract infection. As the opening of the urinary tract is close to the vagina, many of these infections are transmitted to the reproductive tract and can cause vaginitis, cervicitis, and pelvic inflammatory disease. All of these contribute to increased tiredness, backache and morbidity. Menstrual hygiene cannot be maintained due to lack of privacy and this leads to further infections including fungal infections like thrush (monaliasis). Recent research has shown that thrush may be more dangerous than previously thought-it could be the precursor to more dangerous diseases."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "V.D., particularly gonorrhoea and syphilis, is very difficult to diagnose in women, and can debilitate them further, leading to chronic vaginal discharge and back- ache. Both these diseases can affect the baby at birth or earlier. If gonorrhoea germs reach further up from the vagina, they can cause pelvic inflammatory disease."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Overcrowding and the lack of privacy leads to increased incidence of rape and incest. Girls and women are always at risk not just from their neigh- bours but from the male members of their family. The incidence of abortion including illegal abortion is very high among slum women."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The smoky atmosphere of the kitchen if the woman has one, leads to numerous respiratory problems.  Studies have shown that a woman using cow- dung or firewood inhales the equivalent of 20 packets of cigarette smoke a day while cooking. Smoke affects the eyes also, and is a major contributing factor to weak eyes along with bad lighting."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Imbalances in the health services available"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Traditionally cities have received a disproportionately large share of health resources. Statistics are often quoted to show that the health of city dwellers is better than that of people in rural areas. However, these statistics do not reflect the disparities in the distribution of health services. While there are government hospitals, dispensaries, and charitable institutions offering free medical help, most of those who actually need such help are unaware of this. For example, at a Nizamuddin basti in Delhi, though a voluntary organization runs a clinic in one part of the basti, women from the other areas did not even know that such a clinic existed let alone the fact that they could utilize it."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Even when women do know that such services exist, they do not visit them. One of the reasons for this is that getting any sort of service at such centres takes time-resulting in a loss of wages. Again as many women do not have any male support, they are looked upon with suspicion by the health centres. Many women again do not accept that they are ill until they cannot physically work any more, when going to one of these centres means a loss of more working days, wages, and so on. So they prefer to go to the private practitioner nearby who charges them fat fees for consultation, prescribes symptomatic treatment without checking the underlying causes of the disease, and ensures that they get healthy enough to continue working in order to support him."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The same holds true in the case of pregnancy and birth. Women do not recognize early signs of danger, and cannot utilize health services. cannot afford private maternity clinics and die in large numbers of wholly preventable causes."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "The need for more governmental resources"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The urban poor are different from the rural poor in that they are a self selected group with a determination and initiative to progress. Resourcefulness is the dominant quality. This resourcefulness is restricted by the unsympathetic social and physical environment that they are forced into. As the government is responsible for the development policies which have forced the migrating population into this situation, the government should make larger resource allocations to study and improve the situation of the urban poor."
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ऐसा अनुमान है कि भविष्य में लोग बढ़ती हुई संख्या में शहरों की ओर खिंचने वाले हैं। उदाहरण के तौर पर सन् 2000 तक दिल्ली, बम्बई, मद्रास व कलकत्ता, चारों महानगरियों की जनसंख्या एक से दो करोड़ के बीच हो जायेगी। लोगों का खिंचाव इसलिए नहीं होगा कि शहरों में सुविधाएं व काम मिलने के आसार बढ़ेंगे बल्कि इसलिए कि गाँवों में हालात और भी बदतर हो जाएंगे व बेरोजगारी, भूमि छिनना, बाढ़, सूखा इत्यादि के कारण लोग मजबूर होकर शहर आयेंगे। ऐसे में शहरीकरण की समस्याएं और भी गम्भीर हो जाएगी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आवास की कोई व्यवस्था न होने के कारण ये नए प्रवासी गंदी बस्तियों में रहने को मजबूर होंगे। जहां वे मिट्टी और टीन से अपने झोंपड़े खड़े करेंगे। जहाँ न पानी की व्यवस्था होगी न गंदगी के निकास की, न रोशनी की, न संडास की। जहाँ झोपड़ों के चारों थोर मलबा इकट्ठा होने से मक्खी, मच्छर व चूहे फैलेंगे। जहां बरसात में छत चूएगी व रास्ते पर पानी जम जाएगा।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आज भी ऐसी बस्तियों की कमी नहीं है। इन बस्तियों के अनाधिकृत होने के कारण यहां रहने वाले लोग हमेशा हटाए जाने के डर में रहते हैं। दिल्ली में कभी-कभी उनको सस्ते घर मुहैया कराए जाते हैं, पर पानी, संडास और सफाई की दृष्टि से नई बस्तियां झुग्गियों से बेहतर नहीं होतीं। हाँ सरकार उन्हें छुपाने के लिए इन बस्तियों व राष्ट्रीय मार्गों के बीच ऊंचे घने पेड़ों की व्यवस्था जरूर कर देती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मजबूरी में शहर आए लोगों के पास अपनी गरीबी के अलावा कुछ नहीं होता। जीविका कमाने के लिए वे कोई हुनर नहीं जानते, फिर भी जीने के लिए कुछ मेहनत तो इन्हें करनी ही पड़ती है भले 'ही उसके ठीक दाम मिले या नहीं, भले ही उस काम का कोई मान हो या नहीं, भले ही वह काम जायज हो या नाजायज। प्रवासी लोग घरों का काम, रद्दी चुनना, फुटकर दुकान लगाना, लिफाफे बनाना, वैश्यावृत्ति, शराब व अन्य नशीले पदार्थ बेचना इत्यादि काम ही कर पाते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वैसे तो बस्ती में रहने वाला हर व्यक्ति कभी भी बीमारी का शिकार हो सकता है पर ,नौजवान व औरतों के लिए ज्यादा ही संकट होते हैं। तीन खतरें ज्यादा हैं पर ये खतरे आपस में मिलकर और भी भयंकर रूप धारण कर लेते हैं :"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "पहला खतरा है - गरीबी का। गरीबी का नतीजा है कम शिक्षा, कम भोजन, रहने के लिए थोड़ी सी घुटी हुई जगह, मौसम से बचाव की कम सुविधा- इन सब कारणों से लोगों को कुपोषण बीमारियों का शिकार होने का ज्यादा डर रहता है।",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "दूसरा कारण है इन्सान का बनाया गंदा वातावरण, पानी व हवा का प्रदूषण, वाहनों का प्रदूषण, वाहन, शोर शराबा और सामाजिक अकेलापन, जिनसे दिल व नसों की बीमारी, बढ़ा हुआ रक्तचाप, बीमारी व दुर्घटनाएं ज्यादा हो सकते हैं।",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "तीसरा कारण है माहौल की पैदा की हुई मजबूरियाँ। अपने जीवन की कठिनाइयों की मार की चोट कम करने के लिए जो सहारे लोग अपनाते हैं उनके कारण नशीले पदार्थों की लत, शराब की लत, गुप्त रोग, मार पीट इत्यादि में काफी बढ़ोत्तरी होती है। ये बीमारियां ऐसी है कि सरकारी स्वास्थ्य व्यवस्था इनके इलाज के लिए सक्षम ही नहीं है। वैसे भी गरीबों के पल्ले स्वास्थ्य सुविधायों के जो छोटे टुकड़े आते हैं, उनसे इलाज तो दूर यह पता लगाना ही मुश्किल है कि बीमारियाँ किस हद तक फैली हुई है।",
+              "value": 3
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "औरतों की शक्ति ज्यादा काम और कम भोजन से पहले ही कम हो गई होती है और उनमें खून की भी कमी होती है। ऐसी औरतें जब बीमारों की देख-भाल करती है तो उन्हें खुद को बीमारी लगने की बड़ी आशंका रहती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बच्चों को न तो कोई सम्भालने वाला होता है न उनको किसी तरह की शिक्षा हो मिलती है। ऊपर से कच्ची उम्र में उन्हें कमाना शुरू करना पड़ता है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नौजवान बेकार बैठे रहते हैं। कई कारणो से न पढ़-लिख नहीं पाते, न उनको कोई हुनर सीखने का मौका मिलता है। कई लड़कियाँ न चाहते हुए गर्भवती हो जाती हैं और गर्भपात सही तरीके से न कराकर नीम हकीमी तरीके अपनाए जाते हैं। काफी लोगों को गुप्त 'रोग होते हैं व नशीली दवाओं की लत भी पड़ जाती है। हिंसा का चलन भी ज्यादा रहता है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लड़कियों और औरतों का सबसे ज्यादा शोषण होता है। बढ़ती हुई संख्या में औरतें अकेली अपना परिवार चलाती हैं, उनके अलावा कमाने वाला और कोई नहीं होता। कोई करीबी रिश्तेदार भी नहीं होते जिनसे उसे जरूरत के वक्त सहारा मिल जाए, न बस्तियों का सामाजिक वातावरण ही ऐसा होता है कि दूसरे सहारे बन सके। औरत को बहुत ही कम आमदनी वाले काम मिल पाते हैं। काम के घंटे लम्बे होते हैं और तय भी नहीं होते। अगर वह किसी आदमी का जरूरत पड़ने पर सहारा ढूंढती है तो वह उससे फायदा उठाना चाहता है। काम की जगह पर व बस्ती में दोनों ही जगह अकेली औरत गलत नजर का शिकार होने का जोखिम उठाती है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "स्वास्थ्य की हालत और बीमारियों के उदाहरण :"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शहरी गरीब एक ओर तो अविकसित देश के गरीबों को होने वाली बीमारियों के खतरे में जीते हैं और दूसरी ओर औद्योगीकरण के साथ बढ़ने वाले खतरों से पीड़ित होते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फफूंदी की छुतहा बीमारी, आंखें आना, खुजली, सांस की बीमारी, पेट के कीड़े एक बार शुरू हुए तो महामारी का रूप धारण कर लेते हैं। पेट के कीड़े या तो खाए हुए भोजन का बड़ा हिस्सा हजम करके कुपोषण बढ़ाते हैं या आंतों से चिपककर खून चूस कर खून की कमी को बढ़ाते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कभी पीछा न छोड़ने वाली छूत की बीमारियाँ हैं तपेदिक, डायरिया व मलेरिया। राष्ट्रीय मलेरिया उन्मूलन कार्यक्रम की असफलता का खास कारण शहरी मलेरिया माना गया है। मलेरिया बस्ती में भी फैल सकता है और गांव से आने वालों के साथ भी आ सकता है। बस्ती का वातावरण मलेरिया के लिए आदर्श होता है क्योंकि खुली नाली व जमे हुए पानी दोनों की यहाँ भरमार होती है। गर्भवती महिलाओं को मलेरिया से खास ख़तरा है। इसी तरह डेंगू भी बस्ती में आसानी से फैल सकता है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तपेदिक का गहरा रिश्ता गरीबी से है। ऊपर से शहर की बस्तियों का घना पन, गंदगी, धूप की कमी, धुआं, हवा का प्रदूषण सभी आग में हवा का काम देते हैं। स्वास्थ्य सेवाएं प्राप्त करने की अक्षमता, लम्बा इलाज व दवा का असर सह सकने वाले कीटाणु, सभी तपेदिक को बढ़ावा देते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "डायरिया व पेचिश पांच साल से कम उम्र के बच्चों की सबसे ज्यादा मौतों के जिम्मेदार हैं। ये ज्यादातर पानी की गन्दगी से फैलते हैं। अगर साफ पानी मिले, संडास की पूरी व्यवस्था हो व पानी के निकास की व्यवस्था हो तो इन बीमारियों में काफी कमी आ सकती है। डायरिया के शिकार कुपोषित लोग ज्यादा जल्दी होते हैं व कुपोषण को बढ़ाता भी है, बढ़ते-बढ़ते मौत भी हो जाती है। बच्चों की देख-भाल औरतों के जिम्मे होने के कारण उन्हें भी डायरिया ज्यादा होता है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "औरतों की खास स्वास्थ्य समस्याएं :"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ऊपर लिखित समस्याओं से परेशान रहने के अलावा औरतों को दूसरे भी खतरे रहते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शहरों में पानी मुश्किल से हासिल होने के कारण घंटों लाइन में लगने के बाद ही औरतें अपनी बालटी भर पाती हैं। लम्बी दूरी तक पानी लाद कर ले जाने से पीठ व गर्दन के दर्द की शिकायत आम रहती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "संडास न होने के कारण पेशाब व संडास दोनों के लिए औरतों को खुले मैदान में जाना पड़ता है। औरतों के लिए दिन का खास समय निश्चित रहता है और वे झुंड में इस काम के लिए जाती हैं। लम्बे समय तक पेशाब रोके रहने के कारण पेशाब के रास्ते में रोग हो जाता है। शरीर की विशिष्ट बनावट के कारण ये कीटाणु प्रजनन अंगों पर भी असर करते हैं व विभिन्न अंगों या पूरी प्रजनन प्रणाली को रोगी कर सकते हैं। इन रोगों से थकान, पीठ में दर्द व दूसरी बीमारियाँ होने की आशंका बढ़ जाती है। माहवारी के दिनों में एकांत न मिलने से ठीक से सफाई रखना मुश्किल हो जाता है व फफूंदी की बीमारी लग सकती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "गुप्तागों के रोगों की पहचान करना औरतों के मामले में मुश्किल रहता है व इन रोगों के कारण बच्चा पेट में या पैदा होते वक्त खराब हो सकता है। इन बीमारियों के कारण पीठ में दर्द व सफेद पानी जाना दोनों ही होते हैं व प्रजनन अंगों की खराबी की सम्भावना बनी रहती। बस्ती की औरतों में गर्भपात के प्रकरण भी ज्यादा होते हैं जिनमें अवैध तरीके से किए गए गर्भपात भी शामिल है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बन्द कमरे में चूल्हे पर खाना बनाने से सांस की बीमारियाँ हो सकती हैं। शोध द्वारा पता चला है कि खाना बनाने के लिए लकड़ी व कंडे इस्तेमाल करने वाली औरत के फेफड़ों में दिन भर में 20 सिगरेट जितना धुआं चला जाता है। कम रोशनी व धुंए का आँखों पर भी असर पड़ता है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "स्वास्थ्य सेवाओ का एकतरफा पन :"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शहरों को स्वास्थ्य सेवाओं पर खर्चे पैसों का जनसंख्या के अनुपात से कहीं ज्यादा पैसा मिल रहा है। आंकड़े हमेशा दर्शाते हैं कि गाँवों की अपेक्षा शहर के लोगों का स्वास्थ्य बेहतर है। पर इन आंकड़ों से विभिन्न वर्गों के बीच का अन्तर नहीं पता चलता। स्वास्थ्य सेवाओं के नाम पर मुक्त व सरकारी क्लीनिक अस्पताल आदि सब कुछ हैं पर जरूरतमन्दों को इनकी जानकारी ही नहीं है। बारा पुल्ला नाम की 250 परिवारों की बस्ती में भी यह हाल है कि एक स्वयंसेवी डाक्टर आता है, पर बस्ती के दूसरे कोने में रहने वाली औरतों को उसके अस्तित्व तक का ज्ञान नहीं है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पता होने पर भी कई बार लोग मुफ्त स्वास्थ्य सेवाओ का फायदा नहीं उठा पाते क्यों कि वहाँ भीड़ के कारण इलाज करवाने में दिन भर की कमाई से हाथ धोना पड़ता है। अकेली औरत को शक की निगाह से देखा जाता है। कई औरतें तो काम के बोझ से इतनी दबी हुई होती है कि जब तक वे अपने-आप को घसीट सकती है अपने को बीमार ही नहीं मानती। क्योंकि बीमारी का मतलब होता है काम न कर पाना, काम न कर पाने का मतलब है भुखमरी दवा का खर्चा अलग। समय कीमती होने के कारण उन्हें प्राइवेट डाक्टर के पास जाना पड़ता है। पर प्राइवेट डाक्टर बीमारी का कारण नहीं ढूंढते सिर्फ लक्षणों से छुटकारा दिलाने की कोशिश करते है। ताकि औरत काम करती रहे व उनकी फीस भरती रहे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इसी तरह गर्भावस्था में भी बीमारी का कोई इलाज नहीं होता और खतरे के लक्षण नहीं समझे जाते। नतीजा यह होता है कि औरतें ऐसी बीमारियों से मर जाती हैं जिनका इलाज आसानी से किया जा सकता है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सरकारी खर्चे में बढ़ोत्तरी की जरूरत :"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शहर और गाँव के गरीबों में सिर्फ एक ही अन्तर होता है - शहर वे ही लोग पहुंचते हैं जो अपने हालात बदलने की ठान चुके होते हैं। साधन जुटाकर चाहे जिस हाल में जी लेना इन लोगों की खासियत है। पर माहौल से इन्हें किसी प्रकार की मदद नहीं मिलती। इनके शहर पहुंचने का कारण सरकार की असफलता है। इसलिए सरकार की यह नैतिक जिम्मेदारी है कि वह इन लोगों के हालात बदलने के लिए कुछ करें।"
+        }
+      }
+    ]
+  }
+}

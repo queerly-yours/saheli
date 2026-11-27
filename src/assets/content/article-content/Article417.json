@@ -1,0 +1,262 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "A Request to Our Readers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We would like to hear your views so that we can keep in better contact with you and expand our mailing list. We would be grateful if you would send us your answers to the following questions. Please circle the appropriate answer and use another sheet if you would like to comment in more detail. Thank you."
+      }
+    },
+    {
+      "type": "list",
+      "style": "number",
+      "class": "",
+      "items": {
+        "en": [
+          {
+            "type": "text",
+            "class": "",
+            "text": "Do you receive the Saheli newsletter? Yes / No",
+            "value": 1
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Do you receive our newsletter in exchange for your publication? Yes / No",
+            "value": 2
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Do you contribute towards it? Yes / No",
+            "value": 3
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "If you do not receive our newsletter regularly, would you like to? Yes / No. If yes, please send us your full address.",
+            "value": 4
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "How long have you been reading our newsletter? 1 year / 2–5 years / More than 5 years",
+            "value": 5
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "How do you regard our newsletter? For in-depth, serious study / As light reading / For a quick look at the issues covered / For information on the subject matter / Other—please specify",
+            "value": 6
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "How many people read your copy? Only you / Between 2 and 5 / More than 5",
+            "value": 7
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Who are these readers? Women / Men / Activists / Members of an organisation / Family / Other—please specify",
+            "value": 8
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Do you like the content and presentation of our newsletter? Yes / No",
+            "value": 9
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "If not, what changes would you like? Content / Choice of subjects / Writing style / Other—please specify",
+            "value": 10
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Do the articles and reports in the newsletter raise questions in your mind? Yes / No / Sometimes / You do not expect them to",
+            "value": 11
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Is there any discussion of the issues raised in the newsletter? Yes / No",
+            "value": 12
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Would you like readers to participate in the newsletter? Yes / No / Not necessary",
+            "value": 13
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Is the newsletter too serious or solemn / preachy? Yes / No",
+            "value": 14
+          },
+          {
+            "type": "text",
+            "class": "",
+            "text": "Would you like to receive other reports published by Saheli? Yes / No",
+            "value": 15
+          }
+        ]
+      },
+      "start": 1,
+      "markerType": "decimal"
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article417 — image 1",
+            "hi": "लेख 417 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आपसे बेहतर संपर्क बनाए रखने और अपनी पतों की सूची का विस्तार करने के लिए हम आपके विचार जानना चाहते हैं। निम्नलिखित प्रश्नों का उत्तर हम तक पहुँचाने के लिए हम आपके आभारी होंगे। कृपया उपयुक्त उत्तर पर गोलाकार बनाएँ और विस्तार से कुछ कहने के लिए एक अन्य पृष्ठ का उपयोग करें। धन्यवाद।"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या आप सहेली समाचार पत्रिका पाते हैं? हाँ / नहीं",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या आप अपनी पत्रिका के बदले में हमारी पत्रिका पाते हैं? हाँ / नहीं",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या आप इसके लिए सहयोग राशि देते हैं? हाँ / नहीं",
+              "value": 3
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "अगर आप हमारी पत्रिका को नियमित रूप से नहीं ले रहे हैं, तो क्या आप लेना चाहेंगे? हाँ / नहीं। यदि हाँ, तो अपना पूरा पता हमें लिख भेजिए।",
+              "value": 4
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "आप कितने समय से हमारी पत्रिका पढ़ रहे हैं? 1 साल / 2–5 साल / 5 से अधिक सालों से",
+              "value": 5
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "आप हमारी इस पत्रिका को किस प्रकार आँकते हैं? गहन गंभीर अध्ययन के रूप में / हल्के-फुल्के पठन की तरह / दिए हुए मामलों को सरसरी तौर पर देखने के रूप में / विषय-वस्तु की जानकारी के लिए / अन्य—बताएँ",
+              "value": 6
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "आपकी प्रति के कितने पाठक हैं? आप अकेले / 2–5 के बीच में / 5 से अधिक",
+              "value": 7
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "ये पाठक कौन हैं? महिलाएँ / पुरुष / कार्यकर्ता / संस्था के सदस्य / परिवार / अन्य—बताएँ",
+              "value": 8
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या आपको हमारी पत्रिका की विषय-वस्तु और प्रस्तुति पसंद है? हाँ / नहीं",
+              "value": 9
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "यदि नहीं, तो आप इसमें क्या परिवर्तन चाहेंगे? विषय-वस्तु / विषयों का चयन / लिखने का ढंग / अन्य—बताएँ",
+              "value": 10
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या पत्रिका के लेख और रिपोर्ट आपके मन में प्रश्न उठाते हैं? हाँ / नहीं / कभी-कभी / आप ये अपेक्षा ही नहीं करते",
+              "value": 11
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या पत्रिका में उठाए गए मुद्दों पर कोई बहस होती है? हाँ / नहीं",
+              "value": 12
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या आप पत्रिका में पाठकों की हिस्सेदारी चाहते हैं? हाँ / नहीं / आवश्यक नहीं है",
+              "value": 13
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या पत्रिका बहुत गंभीर या संजीदा / उपदेशात्मक है? हाँ / नहीं",
+              "value": 14
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "क्या आप सहेली द्वारा प्रकाशित अन्य रिपोर्टें लेना चाहते हैं? हाँ / नहीं",
+              "value": 15
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article417 — image 1",
+              "hi": "लेख 417 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -185,20 +185,25 @@
           {
             "type": "text",
             "url": "",
-            "text": "The personal history of their problems."
+            "text": "The personal history of their problems.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "Various names and addresses; and practical details about police complaints, documentary proof of harassment, details of marriage dowry etc. depending on the nature of the problem."
+            "text": "Various names and addresses; and practical details about police complaints, documentary proof of harassment, details of marriage dowry etc. depending on the nature of the problem.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "The attitude of her own relatives. We try to find out what she wants to do. What has she thought of her future?"
+            "text": "The attitude of her own relatives. We try to find out what she wants to do. What has she thought of her future?",
+            "value": 3
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "decimal"
     },
     {
       "type": "paragraph",
@@ -236,7 +241,8 @@
         "en": "To listen to the woman’s problem with total involvement. Help her feel stronger to face the difficult situation she is in. Motivate her to become economically independent. Help her End a job. Give shelter if she needs it in our own houses. Empower her to take some steps. Help her share her feelings. Help her change from being meek and helpless to being strong. She must struggle and make space for herself wherever she is. After coming to Saheli a few times she is clearer about what she wants to do. We try our best to settle things out of court. Working through the problem may require any one or more of the following actions :",
         "hi": ""
       }
-    },{
+    },
+    {
       "type": "list",
       "style": "number",
       "items": {
@@ -244,20 +250,25 @@
           {
             "type": "text",
             "url": "",
-            "text": "If a woman requests, we try to seek appointments with the husband or in-laws or even parents as the case may be. We go ourselves if we do not get any response. We feel that talking to both parties can be helpful on two counts first it gives us a better understanding of the situation and second it helps in settling matters later."
+            "text": "If a woman requests, we try to seek appointments with the husband or in-laws or even parents as the case may be. We go ourselves if we do not get any response. We feel that talking to both parties can be helpful on two counts first it gives us a better understanding of the situation and second it helps in settling matters later.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "Again on request we can mediate a dialogue between the two parties. We often find that while talking to us people are quite busy painting the other side black but in front of each other are more honest n and forthright. `Sometimes these women would like to continue the relationship if some ground rules are changed. We try to get some conditions accepted in writing. Sometimes these solutions do work out because the husband knows that there are others aware of the situation and the woman has support. If they want to discontinue the relationship and get a divorce we try to work at a mutual consent divorce which is a less time consuming process. If this is not possible we help the woman find a lawyer. If she is poor we take her for legal aid but if she can afford it she pays. We help her prepare her case and accompany her to the court."
+            "text": "Again on request we can mediate a dialogue between the two parties. We often find that while talking to us people are quite busy painting the other side black but in front of each other are more honest n and forthright. `Sometimes these women would like to continue the relationship if some ground rules are changed. We try to get some conditions accepted in writing. Sometimes these solutions do work out because the husband knows that there are others aware of the situation and the woman has support. If they want to discontinue the relationship and get a divorce we try to work at a mutual consent divorce which is a less time consuming process. If this is not possible we help the woman find a lawyer. If she is poor we take her for legal aid but if she can afford it she pays. We help her prepare her case and accompany her to the court.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "If the problem entails physical abuse · we approach the police. Same is done if there is any threat or dispute regarding property."
+            "text": "If the problem entails physical abuse · we approach the police. Same is done if there is any threat or dispute regarding property.",
+            "value": 3
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "decimal"
     },
     {
       "type": "paragraph",
@@ -280,5 +291,295 @@
         "hi": ""
       }
     }
-  ]
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली में लोग वकील द्वारा, लोगों द्वारा और अखबारों में प्रकाशित सहेली के परिचय को पढ़कर, आस-पास से पता, फोन नम्बर लेकर पहुँच जाते हैं। कई बार संस्था से परिचित लोग अन्य लोगों को हमारे पास पत्र देकर भी भेजते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली के बारे में अधिक जानकारी लेने के लिए अधिकतर लड़की के माता-पिता या दूसरे निकट सम्बन्धी ही आते हैं। इनके पास होते हैं ढेर सारे प्रश्न।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्र : सहेली का सर्वेसर्वा कौन है? हम उसी से बातचीत करना चाहेंगे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उ: माफ करें सहेली का कोई सर्वेसर्वा नहीं है। यहाँ तो साथ मिलजुल कर हमीं लोग सब काम निपटाते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्र : अच्छा यह बताइये कि सहेली गैर सरकारी है या सरकारी? क्या यह किसी राजनीतिक दल से जुड़ी हुई है?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उ: जी नहीं, न तो सहेली सरकारी है न ही किसी राजनीतिक दल से जुड़ी हुई है। यह एक स्वतंत्र संस्था है जिसे औरतों ने औरतों के लिए ही संगठित किया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्र : क्या आपकी उच्च अधिकारियों, पुलिस अफसरों या राजनीतिक नेताओं से कोई खास पहचान है?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उ: नहीं। हम पहले भी बता चुके हैं कि हम यहाँ मिल-जुलकर काम करते हैं। अपनी सामुहिक शक्ति में हमें पूरा विश्वास है इसलिए जान-पहचान को हम ज़रूरी नहीं समझते।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्र: आप अपना खर्चा कैसे चलाते हैं? कहीं से आपको आर्थिक सहायता मिलती है कि नहीं?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उ: शुरू से सहेली चंदा इकट्ठा करके अपना काम चलाती रही है। कोई 2रु० देती है तो कोई 100 रु०।  इस साल से हमें औरतों को सहायता देने के काम के लिए और उनके रहने के लिए एक घर चलाने के लिए कुछ सहायता मिली है। हमारी पत्रिका के प्रकाशन के लिए भी हमें कुछ पैसा मिला है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्र: इस संस्था में कितनी कार्यकर्ता हैं?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उ: आज हम करीब 20 कार्यकर्ता हैं, इनमें से 4 अपना पूरा समय सहेली को देती हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्र: अच्छा यह बताइये कि आप हमारी क्या मदद कर सकती हैं?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उ: पहले हमें अपनी समस्या समझाइये। जिस औरत पर बीती है हम उससे बात करेंगे। ज्यादातर औरत की सोच तो पता ही नहीं लगती क्योंकि उसे बोलने का मौका ही नहीं दिया जाता। औरत को खुद अपनी ज़िंदगी का फैसला करने का अधिकार है। क्या किया जाएगा यह तो उस पर ही निर्भर हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्र: क्या आपके पास वकील भी हैं जो संस्था की ओर से काम करते हों?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उ: जी हाँ, हमारे साथ वकील भी जुड़े हुए हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्र: एक आखिरी सवाल... कहीं आप दूसरी पार्टी से मिल तो नहीं जाओगी?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उ: बिल्कुल नहीं, आप हमारे ऊपर भरोसा रखो।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस सवाल जवाब के बाद तय होता है कि औरत से इस तारीख पर इतने बजे मिलना है। शायद उस औरत ने अपने मन की बात अब तक किसी को न कही हो तो सहेली से कह सकती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तय किए समय पर औरत अकेली सहेली नहीं आती। अपने मां-बाप बहन-भाइयों के साथ आती है। बड़ी दुखी, उदास, सहमी हुई निराश सी। इतने सारे लोगों के रहते हम समझ जातें हैं कि समस्या किसकी हो सकती है। सबसे परिचय करवाने के बाद ही आगे की कार्यवाही शुरू होती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पहले तो हर औरत अपनी समस्या बताने में हिचकिचाती है। साथ आए लोगों की ओर प्रश्न भरी नज़रों से देखती है। उसकी काफी हिम्मत बढ़ाने के बाद वह बोलना शुरू करती है। उसके बोलने में कभी तो जोश दिखाई देता है, कभी-कभी गुस्सा, बात करते-करते रोती भी रहती है। अगर वह कुछ सोचने के लिए चुप हो जाती है तो इस बीच भाई और पिताजी या साथ आए लोग मौके का फायदा उठाकर बोलना शुरू कर देते हैं। कई बार इन लोगों के बोलने में बदले की भावना झलकती है। \"वे लोग हमारे दुश्मन हैं। उन्होंने हमारी बेटी के के साथ यह सब किया है हम भी उनसे बदला लेकर ही रहेंगे।\" वे लोग यह नहीं सोचते कि बदले की भावना में सजा किसे मिलेगी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "औरत अक्सर कहती है कि मैंने कभी सोचा भी नहीं था कि मेरे साथ भी ऐसा हो सकता है। मेरे भी कितने अरमान थे, कितने सपने थे। ससुराल वाले समझते हैं कि एक नौकरानी घर में आ गई है। वह उनकी इच्छा से उठेगी-बैठेगी, खायेगी-पियेगी, पहनेगी आदि-आदि। उसकी अपनी कोई ज़िंदगी नहीं है। अक्सर सास ननद को कोसती रहती है। कभी-कभी कहती हैं कि अगर पति साथ देता तो यह दिन कभी नहीं देखना पड़ता।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "औरत से अकेले में बात करने के लिए उसके साथ आए हुए लोगों को हम थोड़ी देर के लिए बाहर भेज देते हैं। लगातार उसकी बात सुनने के साथ-साथ हम भी उससे कुछ सवाल करते"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हैं। उसके बारे में जानकारी का हम रिकार्ड रखते हैं ताकि हमारे काम में सहूलियत मिले।"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "उसकी तकलीफों का पूरा ब्योरा।",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "हर तरह के नाम व पते और अन्य जानकारी जैसे पुलिस रिपोर्ट की कॉपी, कागज़ात, दहेज, शादी, धर्म का ब्यौरा।",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरत की पढ़ाई-लिखाई और नौकरी करने की क्षमता।",
+              "value": 3
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "उसके रिश्तेदारों का रवैया।",
+              "value": 4
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "उसकी दूसरी जरूरतें।",
+              "value": 5
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कई बार पहली मुलाकात में औरतें खुलकर नहीं बोल पातीं। हम उन्हें बार-बार सहेली आने को कहते हैं। कई बार बाद में हमें पता लगता है कि समस्या तो कुछ और होती है और हमसे कहा कुछ जाता है। यह इसलिए कि औरतें सोचती हैं कि ऐसा सिर्फ उनके साथ ही हो रहा है और अगर वे सब साफ-साफ कह देंगी तो लोग उनको नीचा समझने लगेंगे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम जानना चाहते हैं कि वह क्या करना चाहती है। सवाल पूछते ही उसका रोना शुरू हो जाता है। मुझे समझ में नहीं आता कि मैं क्या करूं? ऐसा लगता है बस सारी जिंदगी खत्म। अब मेरे जीवन में क्या रहा?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फिर उसे हम समझाते हैं \"तुमको ऐसा नहीं सोचना चाहिए। यह समस्या केवल तुम्हारी अकेली की नहीं है। हम सबकी है। तुम अकेली नहीं हो हम सब तुम्हारे साथ हैं। अपने जीवन के बारे में भी उसे बताते हैं। हमारा यह वायदा नहीं कि सहेली में आकर फटाफट तुम्हारी समस्या हल हो जाएगी। सबसे पहले अपनी मायूसी को छोड़ो। दिन-रात सोचते रहने, रोते रहने से कुछ बनने वाला नहीं है सहेली आया करो दूसरों से मिला करो। आगे की सोचो। नौकरी के बारे में सोचो। क्या नौकरी कर सकती हो? अपने पैरों पर खड़ी हो। क्या आगे पढ़ना चाहती हो? तुम्हारे सामने कितने ही रास्ते पड़े हुए हैं। तुमको तय करना है कि कौन सा रास्ता अपनाना है। तुमको अपनी समस्या को खुद ही हमारे साथ बैठकर सुलझाना है और सुलझाओगी भी।\""
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "हमारा काम और कोशिश :"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "औरत की समस्या को पूरी लगन के साथ सुनना। समस्या का सामना करने के लिए हिम्मत बढ़ाना। नौकरी करने व आत्म-निर्भर बनने की बातें करना। नौकरी ढूंढ़ने में मदद करना। यह अहसास दिलाना कि वह भी कुछ कर सकती है। सहेली में आकर वह खुलकर बोल सकती है। उसे यह विश्वास दिलाते हैं कि सहेली के बाहर बात नहीं जाएगी। वह उदासी और निराशा से दबी दबी आती है। उसकी निराशा को आशा में बदलना तथा दबने को हिम्मत में बदलना होता है। उसे यह पता लगना चाहिए कि इस समस्या से उसकी ज़िंदगी खत्म नहीं हो गयी। उसे लड़कर नयी जिंदगी शुरू करनी है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "औरत से बार-बार मिलकर उसके साथ बैठकर तय किया जाता है कि समस्या को कैसे सुलझाया जाये। सहेली की पूरी कोशिश रहती है कि कोर्ट में जाकर लम्बी लड़ाई न हो। किसी भी समस्या को लेकर नीचे लिखे एक या अधिक तरीके इस्तेमाल किए जाते हैं।"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "पत्र डालकर या फोन करके उसके पति को सहेली में बुलाया जाता है। अगर वह नहीं आता तो उसकी काम करने की जगह पर सहेली के एक-दो सदस्य चले जाते हैं। दूसरे पक्ष से बातचीत करना हम बहुत जरूरी समझते हैं। उससे फिर हम तय कर सकते हैं कि कौन सा रास्ता अपनाया जाये। साथ ही हमें पूरी समस्या भी नज़र आने लगती है।",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "ज़रूरत होने पर दोनों पक्षों को सहेली में बुलाकर बातचीत भी की जाती है। काफी चर्चा करने के बाद अगर लगता है कि समझौता करके दोनों एक साथ रह भी सकते हैं तो दोनों स्थिति को बेहतर बनाने के लिए अपनी-अपनी बात सामने रखते हैं। दोनों की शर्तों को लिखित रूप में रखा जाता है। इस तरह से कभी-कभी समस्याएं हल भी हो जाती हैं। क्योंकि दुर्व्यवहार करने के पहले पति जानता है कि अब औरत अकेली नहीं रही। दूसरे कभी-कभी गलतफहमियाँ भी दूर हो जाती हैं।",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "कभी-कभी औरतों को इतने कड़वे अनुभव होते हैं कि वे खुद ही अपने पति के पास नहीं जाना चाहतीं। कई बार पति भी औरतों को नहीं रखना चाहते। ऐसे में भी सामने कई रास्ते हैं पर हम यह कोशिश करते हैं कि सारी बातें आमने-सामने तय हो जाए जिनमें औरत की सहमति हो।",
+              "value": 3
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "हाँ कई बार हम पति से बातचीत ही नहीं कर पाते। वह तैयार ही नहीं होता। ऐसे में फिर औरत के लिए वकील तय करते हैं। उसकी माली हालत देखकर या तो लीगल एड में भेजते हैं या वकील कर देते हैं। उसे वकील से मिलवाना उसके साथ कोर्ट जाना, यह काम भी सहेली का है।",
+              "value": 4
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "अगर औरत के साथ हिंसा का मामला है या उसे जान की धमकी दी गई है, या सामान को लेकर झगड़ा है तो फिर हम उसे पुलिस में भी ले जाते हैं। पुलिस में रिपोर्ट लिखवाना और उनसे पूछते रहना यह काम भी हमारा है। शुरू में हमसे इस तरह का सहयोग पाकर, धीरे-धीरे वो अकेले या अपने परिवार वालों या सहेलियों के साथ अपनी समस्याओं के लिए आवश्यक कार्यवाही करने का साहस भी जुटा लेती है। कई बार वही औरतें जो अपनी समस्याएं लेकर हमारे पास आई थीं, बाद में दूसरी औरतों की मदद करती हैं।",
+              "value": 5
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ऊपर लिखी बातों से आप यह अनुमान न लगा लें कि हमारे पास औरतें सिर्फ “पति व ससुराल\" की समस्याएं ही लेकर आती है। उन्हें कभी माँ-बाप, कभी बच्चों, कभी नौकरी, कभी रहने की जगह, कभी किरायेदारों की, कभी सड़क चलते गुण्डों की छेड़खानी इत्यादि की भी परेशानियां रहती है। हम दूसरे पक्ष से अधिकांश समस्याओं में मिलते हैं, समझा-बुझाकर फैसला करने की कोशिश भी करते हैं, अगर अपराध बहुत खराब न हो तो। वैसे हम पुलिस, दफ्तर वालों, इत्यादि से मिलकर दबाव भी डलवाते हैं। और अगर बात हद से बाहर निकल चुकी है तो मोर्चा भी करते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आजकल जल मरने के बहुत से केस हो रहे हैं। पहले से हमने अपनी सीमित संख्या को देखकर यह तय कर रखा था कि जिंदा औरतों के हम ज्यादा काम आ सकते हैं। फिर कुछ मौत के मामलों में हमने पहल भी की। पर कानूनी दाव पेंच कुछ ऐसे हैं कि हम ज्यादा कुछ कर नहीं पाए। अब हम अपने पास की जानकारी भर रिश्तेदारों को देते हैं और प्रायः इन केसों में कुछ काम नहीं करते।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह कहना सही नहीं होगा कि सब लोग हमारे पास अपनी असली समस्या लेकर आते हैं। कई बार वे सिर्फ \"बदनामी” कराने या मुफ्त कानूनी मदद ढूंढ़ते हुए भी पहुंच जाते हैं। जब हमें यह पता लगता है तो हम इस प्रकार की मदद करने से साफ इंकार कर देते हैं। कई लोग हमारे पास शादी के लिए लड़की ढूंढ़ने के लिये भी पहुंचते हैं। यह काम भी हमारा नहीं है। हाँ कई लोगों की शादी करने में हमने मदद की है वह सिर्फ इसलिए कि वह लड़की अपनी इच्छा से शादी करना चाह रही थी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारे पास आई औरतों के साथ हम अपना संबंध बनाए रखने की पूरी कोशिश करते हैं। हर महीने एक मीटिंग रखते है जिसमें सबको आने को कहते हैं। अब हम अपने दफ्तर में सामान्य समस्याओं पर औरतों के तीन-चार ग्रुप बनाकर चर्चा करने की सोच रहे हैं। सहेली दिवस व महिला दिवस पर भी सबको बुलाते है। यह पत्र भी सबको भेजते हैं ताकि एक ओर हमारा सम्पर्क बना रहे व दूसरी ओर और अधिक औरतें 'सहेली' के काम से जुड़ पायें।"
+        }
+      }
+    ]
+  }
 }

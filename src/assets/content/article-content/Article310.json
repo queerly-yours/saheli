@@ -1,43 +1,82 @@
 {
-    "sections": [
-        {
-            "type": "imageText",
-            "layout": "left",
-            "image": {
-                "url": "/1.png",
-                "alt": {
-                    "en": "",
-                    "hi": ""
-                },
-                "credit": "vagabomb.com",
-                "creditUrl": "https://vagabomb.com/"
-            },
-            "content": {
-                "en": "Vidya Bal, or Vidya tai to many, especially in Maharashtra, was a feminist icon, popular magazine editor and founder of several political initiatives in her long and eventful life. But for us in Saheli, she was simply and amazingly, just Vidya. Loved by all of us not just because her daughter Vineeta has been a long time Saheli, but because Vidya’s warm and loving persona was a perfect complement to her sharp political convictions. As a tiny group that struggles to publish a bi-annual newsletter, we were totally floored when she shared how she and her group publish the monthly magazine, Miloon Saryajani, consistently since 9 August 1989 (coincidentally on Saheli’s eight anniversary!). ",
-                "hi": "",
-                "class": "article-paragraph no-top-margin"
-            }
+  "sections": [
+    {
+      "type": "imageText",
+      "layout": "left",
+      "image": {
+        "url": "/1.png",
+        "alt": {
+          "en": "",
+          "hi": ""
         },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "We felt the strength of her spirit when she spoke out fearlessly against the targeted killing of the eminent rationalist, Narendra Dabholkar, only to find herself facing death threats at almost the age of 80! Vidya was inspiring in many ways too. She reconfigured the famed feminist slogan of ‘personal is political’ by proving that ‘political can go far beyond the personal’.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Many instances come to mind. When Vidya realised she didn’t know enough about emerging LGBTQI+ issues, she chose to engage with those who could help her understand and teach her, before she stepped out in support and even led the Pune Pride. Vidya also led a legal battle for women’s right to enter the sanctum sanctorum of the Shani Shingnapur temple, even though she was herself an avowed atheist. That’s the kind of feminism not everyone can believe in, much less, live. But Vidya did, and we’ll always be inspired by that.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "You are missed far beyond the state of Maharashtra, Vidya. With much love, from all of us in Saheli, New Delhi.",
-                "hi": ""
-            }
+        "credit": "vagabomb.com",
+        "creditUrl": "https://vagabomb.com/"
+      },
+      "content": {
+        "en": "Vidya Bal, or Vidya tai to many, especially in Maharashtra, was a feminist icon, popular magazine editor and founder of several political initiatives in her long and eventful life. But for us in Saheli, she was simply and amazingly, just Vidya. Loved by all of us not just because her daughter Vineeta has been a long time Saheli, but because Vidya’s warm and loving persona was a perfect complement to her sharp political convictions. As a tiny group that struggles to publish a bi-annual newsletter, we were totally floored when she shared how she and her group publish the monthly magazine, Miloon Saryajani, consistently since 9 August 1989 (coincidentally on Saheli’s eight anniversary!). ",
+        "hi": "",
+        "class": "article-paragraph no-top-margin"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We felt the strength of her spirit when she spoke out fearlessly against the targeted killing of the eminent rationalist, Narendra Dabholkar, only to find herself facing death threats at almost the age of 80! Vidya was inspiring in many ways too. She reconfigured the famed feminist slogan of ‘personal is political’ by proving that ‘political can go far beyond the personal’.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Many instances come to mind. When Vidya realised she didn’t know enough about emerging LGBTQI+ issues, she chose to engage with those who could help her understand and teach her, before she stepped out in support and even led the Pune Pride. Vidya also led a legal battle for women’s right to enter the sanctum sanctorum of the Shani Shingnapur temple, even though she was herself an avowed atheist. That’s the kind of feminism not everyone can believe in, much less, live. But Vidya did, and we’ll always be inspired by that.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "You are missed far beyond the state of Maharashtra, Vidya. With much love, from all of us in Saheli, New Delhi.",
+        "hi": ""
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "विद्या बाल, नारीवादी आंदोलनकारी और एक लोकप्रिय पत्रिका की संपादक जिन्होंने अपनी ज़िंदगी के लंबे और घटनाओं से भरे सफ़र में कई राजनीतिक आंदोलनों की अगुवाई की। कई लोग, ख़ास तौर पर महाराष्ट्र में, उन्हें प्यार से विद्या ताई बलाते थे। पर सहेली में हम सबके लिए वो बस अद्भुत विद्या थीं। वो हम सबको सिर्फ़ इसलिए प्यारी नहीं थीं कि उनकी बेटी विनीता लंबे समय से सहेली का हिस्सा हैं, पर इसलिए भी क्योंकि विद्या का स्नेही व्यक्तित्व, उनकी तेज़-तर्रार राजनीतिक सोच को ख़ूबसूरत तरीके से पूरा करता था। हम एक छोटा संगठन हैं जिनके लिए साल में दो बार न्यूज़लेटर निकालना जद्दोजहद भरा प्रयास रहता है। जब उन्होंने अपनी मासिक पत्रिका, मिलून साऱ्याजणी, को लगातार 9 अगस्त 1989 (जो संयोगवश सहेली की आठवीं सालगिरह थी!) से प्रकाशित करने का अनुभव बांटा तो हम बेहद प्रभावित हुए। हमने उनके साहस को महसूस किया, जब वो प्रख्यात रैशनलिस्ट, नरेंद्र दाभोलकर, को निशाना बनाकर की गई हत्या के ख़िलाफ़ बोलीं, जिसके बाद उन्हें 80 की उम्र में जान से मारने की धमकियां दी गईं! विद्या ने कई और वजहों से भी हमे प्रेरित किया। उन्होंने जाने-माने नारीवादी नारे, 'निजी राजनीतिक है', को नया आयाम देते हुए ये दिखाया कि, 'राजनीतिक निजी सेबहुतआगे जा सकता है'। कई वाक्ये मन में आते हैं। जब विद्या को अहसास हुआ कि वो एलजीबीटीक्यूआई + के उभरते मुद्दों के बारे में ज़्यादा नहीं जानतीं, तब उन्होंने तय किया कि वो उन लोगों से बात करेंगी जो इनके बारे में समझ रखते हैं और उन्हें सिखा सकते हैं। उसके बाद ही उन्होंने अपना समर्थन ज़ाहिर किया और पुणे प्राइड का नेतृत्व भी किया। ख़ुद ईश्वर को ना मानने के बावजूद विद्या ने शनि शिंगणापूर मंदिर के पवित्र स्थान में महिलाओं को दाख़िल होने देने के अधिकार के लिए क़ानूनी लड़ाई की अगुवाई भी की। इस तरह के नारीवाद में विश्वास करना और जीना हर किसी के बस की बात नहीं। पर विद्या ने ऐसा किया और हम हमेशा उनसे प्रेरित रहेंगे।"
         }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "विद्या, आपको महाराष्ट्र की सीमाओं से बहुत आगे तक याद किया जाता रहेगा।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ढेरों प्यार के साथ, नई दिल्ली में सहेली से हम सब।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article310 — image 1",
+              "hi": "लेख 310 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
     ]
+  }
 }

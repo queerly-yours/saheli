@@ -1,0 +1,294 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "The Weapon"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Sister, when you ask your man to avenge"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Your violation by the star, the trishul or the crescent"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "You forget so soon the sharp edges"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Of the same weapon pressed against your body..."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Weapons which drew the line"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Over which you could not cross."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "This line was safe-safe as the cocoon"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "But the silken threads of a cocoon tighten"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Unlike the gentle lapping of womb fluid."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "This thread stitched you up in Africa, bound your feet in"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "China, covered your eyes in Asia,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Became the wick that lit the stake to burn you yesterday."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The rope that hung you today."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The thread passed through many countries"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Was called so many names"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Islam, Confucianism, Christianity, Hinduism....."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "So many isms yet in all this diversity"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "It touched only you"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Remember the thread is a weapon"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "It links you closely with your sister Across the seas"
+      },
+      "class": "fs-italic"
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बहन, जब तुम अपने पुरुष से कहती हो"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कि वह 'सितारे', 'त्रिशूल' या 'चाँद' से तुम्हारे साथ हुई ज़्यादती का बदला ले,"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तो तुम कितनी जल्दी भूल जाती हो"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उसी हथियार की उन पैनी धारों को, जो कभी तुम्हारे ही शरीर पर चलाई गई थीं..."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वे हथियार, जिन्होंने खींची थी वह लकीर"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जिसे तुम कभी पार नहीं कर सकीं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह लकीर सुरक्षित थी — उतनी ही सुरक्षित, जितना कोई कोया"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मगर कोये के रेशमी धागे कसते जाते हैं —"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ठीक उसके उलट, जैसे गर्भ के तरल का कोमल स्पर्श होता है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इसी धागे ने तुम्हें अफ़्रीका में सिलकर बाँध दिया, चीन में तुम्हारे पाँव जकड़ दिए, एशिया में तुम्हारी आँखें ढक दीं;"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यही धागा वह बत्ती बना जिसने कल तुम्हें जलाने के लिए आग दी,"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वह रस्सी बना, जिसने आज तुम्हें फाँसी पर लटका दिया।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह धागा न जाने कितने देशों से गुज़रा"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "न जाने कितने नाम दिए गए —"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस्लाम, कन्फ्यूशियसवाद, ईसाईवाद, हिंदूवाद..."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "न जाने कितने ही वाद — फिर भी इस सारी विविधता के बीच"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इसने छुआ तो बस तुम्हें ही।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "याद रखना, यह धागा एक हथियार है —"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह तुम्हें तुम्हारी बहन के साथ, गहराई से जोड़ता है"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सात समंदर पार भी।"
+        },
+        "class": "fs-italic"
+      }
+    ]
+  }
+}

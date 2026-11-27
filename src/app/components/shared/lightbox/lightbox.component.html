@@ -8,17 +8,21 @@
 
       @for (block of data; track $index) {
 
+      @if (block.type === 'link') {
+      <a [href]="block.url" target="_blank" rel="noopener noreferrer">{{ block.content?.[currentLang] || block.text?.[currentLang] || block.text || block.content }}</a>
+      }
+
       <!-- TITLE BLOCK -->
       @if (block.title) {
       <div class="modal-title">
-        {{ block.title }}
+        <span [innerHTML]="block.title | articleLinks"></span>
       </div>
       }
 
       <!-- PARAGRAPH BLOCK -->
       @if (block.type === 'paragraph') {
       <p class="modal-paragraph">
-        {{ block.content }}
+        <span [innerHTML]="block.content | articleLinks"></span>
       </p>
       }
 
@@ -29,7 +33,7 @@
           <img [src]="imageURL + articleId + item.url" [alt]="item.alt[currentLang]" [class]="item?.class" />
           @if(item.creditType === blocks.TEXT){
           <span class="credit">
-            {{ item.credit }}
+            <span [innerHTML]="item.credit | articleLinks"></span>
           </span>
           }
           @else {

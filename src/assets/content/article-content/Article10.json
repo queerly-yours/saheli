@@ -101,10 +101,25 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "paragraphCombo",
+      "class": "",
       "content": {
-        "en": "A media explosion followed and the judgement made headlines in newspapers all over the world, with the majority of the press coverage hailing the High Court decision. Suddenly'! The taboo surrounding the word 'sex' had crumbled. Consensual sex. Non Consensual sex. Anal sex. Vaginal sex. Oral sex. Gay sex. These were topics of discussion on news channels, in homes and on the streets. Everything except lesbian sex, that is. Of course pictures of queer women were all over the papers but lesbian women and their lives were hardly ever the topic of discussion. Even the fall of Section 377 isn't enough to break the silence on female sexuality!",
-        "hi": ""
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "A "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "media explosion followed and the judgement made headlines in newspapers all over the world, with the majority of the press coverage hailing the High Court decision. Suddenly'! The taboo surrounding the word 'sex' had crumbled. Consensual sex. Non Consensual sex. Anal sex. Vaginal sex. Oral sex. Gay sex. These were topics of discussion on news channels, in homes and on the streets. Everything except lesbian sex, that is. Of course pictures of queer women were all over the papers but lesbian women and their lives were hardly ever the topic of discussion. Even the fall of Section 377 isn't enough to break the silence on female sexuality!"
+            }
+          }
+        ]
       }
     },
     {
@@ -152,6 +167,121 @@
         "en": "Astrologer Suresh Kaushal, the Apostolic Churches Alliance and yoga guru, Baba Ramdev did file Special Leave Petitions in the Supreme Court challenging the High Court judgment. The Supreme Court then asked the Government of India for its response to the High Court judgement (because the Health and the Home ministries had taken contradictory stands in the High Court). At the subsequent hearing on 20 July, 2009, the government had requested for and received 8 weeks more time to revert on the matter. Meanwhile, the Supreme Court has refused to stay the High Court judgment. So Sec 377 remains read Down Down Down! As we wait for the next hearing on 14 September 2009 we are aware that a die been cast and there will be no looking back.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article10 — image 1",
+            "hi": "लेख 10 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     }
-  ]
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कई सालों से यह केस उच्च न्यायालय में था। कई महीनों से दलीलें पेश हो रही थीं और एक अरसे से फैसले का इंतजार था। अंततः जब 2 जुलाई 2009 को फैसले का समय आया, तब हम काफी चिंतित थे पता नहीं था कि ऊँट किस करवट बैठेगा।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब जजों ने फैसला पढ़ना शुरू किया तो पूरी खामोशी छाई हुई थी। कमरा समलैंगिक, द्विलैंगिक, लिंग बदलने वाले व अन्य क्वीयर कार्यकर्ताओं से भरा हुआ था। \"हम घोषणा करते हैं कि भारतीय दण्ड संहिता की धारा 377 का वह अंश जो दो वयस्कों के बीच मर्जी से निजी जगह पर बनाए गए यौन संबंधों को अपराध ठहराता है वह भारतीय संविधान के अनुच्छेद 21, 14 व 15 का उल्लंघन करता है\"। लोगों की खुशी तब दबी न रह सकी - जानते हुए कि शोर नहीं होना चाहिए, हम चुप न रह सके। खड़े होकर हमने इस फैसले का स्वागत किया जो कि क्वीयर अधिकारों को मान्यता मिलने की कड़ी में पहला ऐतिहासिक कदम था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कुछ ही पलों में धारा 377 संकुचित हो गई। स्पष्ट रूप से किसी भी वयस्कों के बीच यौन संबंध अब अपराध नहीं है बशर्ते वे आपसी सहमति से बनाए गए हों और लोग उनके लिए निजी जगह का इस्तेमाल करें। अर्थात् सहमति के साथ स्थापित समलैंगिक व द्विलैंगिक सभी प्रकार के लोगों के बीच बने संबंध वैध हैं। यही नहीं वे विषम लैंगिक संबंध भी अब वैध है जिन्हें बच्चे पैदा करने के लिए नहीं किया जाता हो - धारा 377 उन विषम लैंगिक संबंधों को भी अपराध मानती थी जहाँ मुँह या गुदाद्वार का प्रयोग होता था भले ही जोड़ा विवाहित ही क्यों न रहा हो ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस नए फैसले का एक महत्वपूर्ण पहलू यह भी है कि धारा 377 अवयस्कों के साथ बनाए गए या असहमति से स्थापित यौनिक संबंधों पर अभी भी लागू हैं अर्थात् बच्चों की यौनिक प्रताड़ना के केसों में अब भी यह धारा मददगार होगी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "भावनाओं से अभिभूत एस एम एस, फोन, आलिंगन से आपस में ही नहीं, दूसरे शहरों व देशों के दोस्तों और सह कार्यकर्ताओं के बीच भी खुशी बाँटी जा रही थी। आँसू-चीखों - हर प्रकार से इस फैसले का स्वागत हो रहा था। कइयों को तो ऐसी आशा ही नहीं थी कि वे जीते जी यह दिन भी देख पाएँगे। फैसले से कई लोग हरकत में आ गए। कुछ ने तो शादी भी कर ली, पर कई लोगों ने अपने दोस्तों, परिवार, दफ्तर व सार्वजनिक रूप से अपने यौनिक रुझान व संबंधों को जाहिर कर दिया। हालांकि इस फैसले का शादी से दूर-दूर तक लेना-देना नहीं है। कई लोगों ने हँसते हुए अपने संबंधों की अदृश्यता के अंत का मखौल बनाया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "संचार माध्यमों ने भी इस फैसले को पूरी दुनिया में फैलाया| सुर्खियाँ बनी इस खबर का अधिकतर अखबारों ने स्वागत किया। एकाएक “सेक्स” शब्द के इस्तेमाल की निषिद्धता ध्वस्त हो गई। सहमति वाला सेक्स, मलद्वार का सेक्स, मौखिक सेक्स, योनि वाला सेक्स, समलैंगिक सेक्स सब टीवी, घर व गलियों में चर्चा के विषय बन गए। सबकी बात हुई लेकिन औरतों के बीच यौन संबंधों की बात दबी ही रही। औरतों के फोटो जरूर छपे पर चुप्पी नहीं टूटी। धारा 377 का संकुचन अभी शायद औरतों की यौनिकता पर छाई चुप्पी तोड़ने के लिए काफी नहीं है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बच्चों के साथ हुए यौनिक अपराधों से निपटने के लिए अभी भी धारा 377 प्रभावी है। यह देखने में आया कि सेक्स के लिए “सहमति\" भी चर्चा का विषय बनी। “सहमति\" पर अब तक नारी समूह ही आवाज उठाते रहे हैं कि नारी शरीर पर किसका नियंत्रण है? क्या जबरन विवाह हो सकता है? बलात्कार की क्या व्याख्या हो? आदि।"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "विरोध भी फूट पड़ा"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " : नकारात्मक प्रतिक्रिया भी तेज ही रही। किसी को \"अच्छे” भारतीय परिवार के बिखरने की चिंता थी तो कोई कह रहा था “अरे मेरा बेटा अब समलैंगिक हो जाएगा\"। ये दृश्य टीवी पर लगातार दिख रहे थे। फिर हम चकित थे कि सारे धार्मिक नेता साथ आकर लामबंद हो गए समलैंगिकता के खिलाफ। कोई समलैंगिकता के इलाज के गुर जानता था तो कोई ज़्यादा सहनशील बनकर कह रहा था कि हाँ यह अपराध तो नहीं है पर लोगों को ऐसे रिश्ते नहीं बनाने चाहिए। फिर किसी ने उसे देश की सुरक्षा के लिए खतरा तक बता दिया। अंत में कइयों ने मिलकर प्रेस कांफ्रेंस की, और कहा कि वे मामले को सुप्रीम कोर्ट में ले जाएंगे। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "समाज के ठेकेदारों की लामबंदी सहज ही है अगर लोग अलग प्रकार के रिश्ते रखेंगे तो आज प्रचलित परिवार व सामाजिक परिपाटी पर आँच तो आएगी ही। नारीवादी होने के नाते हम तो मानते हैं कि परिपाटी के मंथन से बेहतर समाज बनेगा। अंततः एपोस्टोलिक चर्चेज अलाएंस, बाबा रामदेव व ज्योतिषी सुरेश कौशल ने उच्चतम न्यायालय में इस फैसले के खिलाफ अर्जी दे ही दी। इस केस की सुनवाई 14 सितंबर को हुई परन्तु केस आगे नहीं बढ़ा। इस दौरान भारत सरकार को अपना जवाब देना था। क्वीयर समूहों ने अपना पक्ष रखा। उच्चतम न्यायालय ने उच्च न्यायालय के फैसले पर रोक लगाने से इन्कार कर दिया है अर्थात् फैसला होने तक तो धारा 377 संकुचित ही रहेगी। बढ़े कदम अब कोई नहीं रोक पाएगा।"
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "गौरव प्रदर्शन से शुरू हुई अधिकार पाने के उत्सव से उच्चतम न्यायालय में दी गई चुनौती तक"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article10 — image 1",
+              "hi": "लेख 10 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
 }

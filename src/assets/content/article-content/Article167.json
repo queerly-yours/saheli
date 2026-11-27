@@ -8,65 +8,47 @@
       }
     },
     {
-      "type": "paragraphCombo",
-      "content": {
+      "type": "list",
+      "style": "number",
+      "class": "",
+      "items": {
         "en": [
           {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "(I)",
-              "hi": ""
-            }
+            "type": "text",
+            "class": "",
+            "text": "These rules may be called \"Rules of Saheli Women’s Resource Centre\".",
+            "runs": [
+              {
+                "text": "These rules may be called ",
+                "class": ""
+              },
+              {
+                "text": "\"Rules of Saheli Women’s Resource Centre\".",
+                "class": "fw-bold"
+              }
+            ],
+            "value": 1
           },
           {
-            "type": "paragraph",
-            "content": {
-              "en": "These rules may be called ",
-              "hi": ""
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "\"Rules of Saheli Women’s Resource Centre\".",
-              "hi": ""
-            }
+            "type": "text",
+            "class": "mb-0",
+            "text": "Definitions: In these rules unless the context otherwise requires:",
+            "runs": [
+              {
+                "text": "Definitions: ",
+                "class": "fw-bold"
+              },
+              {
+                "text": "In these rules unless the context otherwise requires:",
+                "class": ""
+              }
+            ],
+            "value": 2
           }
         ]
-      }
-    },
-    {
-      "type": "paragraphCombo",
-      "class": "mb-0",
-      "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "(II)",
-              "hi": ""
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "Definitions: ",
-              "hi": ""
-            }
-          },
-          {
-            "type": "paragraph",
-            "content": {
-              "en": "In these rules unless the context otherwise requires:",
-              "hi": ""
-            }
-          }
-        ]
-      }
+      },
+      "start": 1,
+      "markerType": "upper-roman"
     },
     {
       "type": "list",
@@ -77,30 +59,37 @@
           {
             "type": "text",
             "url": "",
-            "text": "Saheli \"means\" Saheli Women’s Resource Centre."
+            "text": "Saheli \"means\" Saheli Women’s Resource Centre.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "\"The Committee\" means the Executive Committee of Saheli."
+            "text": "\"The Committee\" means the Executive Committee of Saheli.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "\"The Internal Coordinator\" means the internal coordinator of the Executive Committee."
+            "text": "\"The Internal Coordinator\" means the internal coordinator of the Executive Committee.",
+            "value": 3
           },
           {
             "type": "text",
             "url": "",
-            "text": "\"A Member\" means a member admitted under these Rules."
+            "text": "\"A Member\" means a member admitted under these Rules.",
+            "value": 4
           },
           {
             "type": "text",
             "url": "",
-            "text": "\"The Rules\" means any of the rules, regulations and the bye-laws of Saheli."
+            "text": "\"The Rules\" means any of the rules, regulations and the bye-laws of Saheli.",
+            "value": 5
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-roman"
     },
     {
       "type": "paragraphCombo",
@@ -142,10 +131,13 @@
           {
             "type": "text",
             "url": "",
-            "text": "1. Individual Members"
+            "text": "Individual Members",
+            "value": 1
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "decimal"
     },
     {
       "type": "list",
@@ -180,17 +172,18 @@
           {
             "type": "text",
             "url": "",
-            "text": "2. Institutional Members"
+            "text": "Institutional Members",
+            "value": 2
           }
         ]
-      }
+      },
+      "start": 2,
+      "markerType": "decimal"
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(IV) Qualifications for Membership:",
-        "hi": ""
+        "en": "(IV) Qualifications for Membership:"
       }
     },
     {
@@ -211,38 +204,49 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "number",
       "class": "ml-25",
       "items": {
         "en": [
           {
             "type": "text",
             "url": "",
-            "text": "Associate membership of Saheli for a period of not less than one year."
+            "text": "Associate membership of Saheli for a period of not less than one year.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "Have worked actively with Saheli for a period of one year."
+            "text": "Have worked actively with Saheli for a period of one year.",
+            "value": 2
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
-      "type": "paragraph",
-      "class": "mb-0 ml-35",
-      "content": {
-        "en": "(ii) Associate Members are those women who are enrolled as such by the decision of the Committee.",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "mb-0 ml-35",
-      "content": {
-        "en": "(iii) Support Members are those men who are actively associated with Saheli work and are enrolled as such by the decision of the Committee.",
-        "hi": ""
-      }
+      "type": "list",
+      "style": "number",
+      "class": "",
+      "items": {
+        "en": [
+          {
+            "type": "text",
+            "class": "mb-0 ml-35",
+            "text": "Associate Members are those women who are enrolled as such by the decision of the Committee.",
+            "value": 2
+          },
+          {
+            "type": "text",
+            "class": "mb-0 ml-35",
+            "text": "Support Members are those men who are actively associated with Saheli work and are enrolled as such by the decision of the Committee.",
+            "value": 3
+          }
+        ]
+      },
+      "start": 2,
+      "markerType": "lower-roman"
     },
     {
       "type": "paragraph",
@@ -290,11 +294,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(VI) Privileges of Members:",
-        "hi": ""
+        "en": "(VI) Privileges of Members:"
       }
     },
     {
@@ -399,49 +401,47 @@
       }
     },
     {
-      "type": "paragraphCombo",
-      "content": {
+      "type": "list",
+      "style": "number",
+      "class": "",
+      "items": {
         "en": [
           {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "(VIII) General Body:",
-              "hi": ""
-            }
+            "type": "text",
+            "class": "",
+            "text": "General Body:The General Body of Saheli shall be composed of Ordinary Members.",
+            "runs": [
+              {
+                "text": "General Body:",
+                "class": "fw-bold"
+              },
+              {
+                "text": "The General Body of Saheli shall be composed of Ordinary Members.",
+                "class": ""
+              }
+            ],
+            "value": 8
           },
           {
-            "type": "paragraph",
-            "content": {
-              "en": "The General Body of Saheli shall be composed of Ordinary Members.",
-              "hi": ""
-            }
+            "type": "text",
+            "class": "mb-0",
+            "text": "Bi-Annual Conference:The Bi-Annual Conference shall be composed of the following:",
+            "runs": [
+              {
+                "text": "Bi-Annual Conference:",
+                "class": "fw-bold"
+              },
+              {
+                "text": "The Bi-Annual Conference shall be composed of the following:",
+                "class": ""
+              }
+            ],
+            "value": 9
           }
         ]
-      }
-    },
-    {
-      "type": "paragraphCombo",
-      "class": "mb-0",
-      "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": "(IX) Bi-Annual Conference:",
-              "hi": ""
-            }
-          },
-          {
-            "type": "paragraph",
-            "content": {
-              "en": "The Bi-Annual Conference shall be composed of the following:",
-              "hi": ""
-            }
-          }
-        ]
-      }
+      },
+      "start": 8,
+      "markerType": "upper-roman"
     },
     {
       "type": "list",
@@ -452,27 +452,30 @@
           {
             "type": "text",
             "url": "",
-            "text": "Ordinary Members"
+            "text": "Ordinary Members",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "Associate Members"
+            "text": "Associate Members",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "Representatives of Institutional Members."
+            "text": "Representatives of Institutional Members.",
+            "value": 3
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(X) Executive Committee:",
-        "hi": ""
+        "en": "(X) Executive Committee:"
       }
     },
     {
@@ -536,120 +539,140 @@
       }
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(XI) Rights, Powers, Duties of the Executive Committee",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "ml-25",
-      "content": {
-        "en": "1. All properties, moveable, immoveable or of any other kind shall stand vested in the committee.",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "ml-25",
-      "content": {
-        "en": "2. The business and affairs of Saheli. shall be carried on and managed by the Committee who shall exercise all such powers and authority of Saheli as are not specifically and expressly vested by the Rules in the General Body and Bi-Annual Conference.",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "ml-25",
-      "content": {
-        "en": "3. Without prejudice to the generality of the foregoing provisions, the Committee shall have the following powers:",
-        "hi": ""
+        "en": "(XI) Rights, Powers, Duties of the Executive Committee"
       }
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "number",
+      "class": "",
+      "items": {
+        "en": [
+          {
+            "type": "text",
+            "class": "ml-25",
+            "text": "All properties, moveable, immoveable or of any other kind shall stand vested in the committee.",
+            "value": 1
+          },
+          {
+            "type": "text",
+            "class": "ml-25",
+            "text": "The business and affairs of Saheli. shall be carried on and managed by the Committee who shall exercise all such powers and authority of Saheli as are not specifically and expressly vested by the Rules in the General Body and Bi-Annual Conference.",
+            "value": 2
+          },
+          {
+            "type": "text",
+            "class": "ml-25",
+            "text": "Without prejudice to the generality of the foregoing provisions, the Committee shall have the following powers:",
+            "value": 3
+          }
+        ]
+      },
+      "start": 1,
+      "markerType": "decimal"
+    },
+    {
+      "type": "list",
+      "style": "number",
       "class": "ml-25",
       "items": {
         "en": [
           {
             "type": "text",
             "url": "",
-            "text": "To acquire by gift, purchase, exchange, lease or otherwise, lands building or other immoveable property together with all rights appertaining thereto;"
+            "text": "To acquire by gift, purchase, exchange, lease or otherwise, lands building or other immoveable property together with all rights appertaining thereto;",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "To manage the properties of Saheli;"
+            "text": "To manage the properties of Saheli;",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "To accept the management of any trust; fund or endowment of any other body in which Saheli is interested;"
+            "text": "To accept the management of any trust; fund or endowment of any other body in which Saheli is interested;",
+            "value": 3
           },
           {
             "type": "text",
             "url": "",
-            "text": "To raise funds for Saheli, by gifts, donations or otherwise;"
+            "text": "To raise funds for Saheli, by gifts, donations or otherwise;",
+            "value": 4
           },
           {
             "type": "text",
             "url": "",
-            "text": "To raise loans;"
+            "text": "To raise loans;",
+            "value": 5
           },
           {
             "type": "text",
             "url": "",
-            "text": "To receive monies, securities, instruments and/or any other moveable property for and on behalf of Saheli;"
+            "text": "To receive monies, securities, instruments and/or any other moveable property for and on behalf of Saheli;",
+            "value": 6
           },
           {
             "type": "text",
             "url": "",
-            "text": "To enter into Agreements for and on behalf of Saheli;"
+            "text": "To enter into Agreements for and on behalf of Saheli;",
+            "value": 7
           },
           {
             "type": "text",
             "url": "",
-            "text": "To sue and defend all legal proceedings on behalf of Saheli;"
+            "text": "To sue and defend all legal proceedings on behalf of Saheli;",
+            "value": 8
           },
           {
             "type": "text",
             "url": "",
-            "text": "To grant receipts, to sign and execute instruments and to endorse or discount cheques or other negotiable instruments on behalf of Saheli;"
+            "text": "To grant receipts, to sign and execute instruments and to endorse or discount cheques or other negotiable instruments on behalf of Saheli;",
+            "value": 9
           },
           {
             "type": "text",
             "url": "",
-            "text": "To make, sign and execute such documents and instruments as may be necessary or proper for carrying on the management of the property and affairs of Saheli;"
+            "text": "To make, sign and execute such documents and instruments as may be necessary or proper for carrying on the management of the property and affairs of Saheli;",
+            "value": 10
           },
           {
             "type": "text",
             "url": "",
-            "text": "To manage, serve, transfer or otherwise dispose of any property moveable or immoveable of Saheli;"
+            "text": "To manage, serve, transfer or otherwise dispose of any property moveable or immoveable of Saheli;",
+            "value": 11
           },
           {
             "type": "text",
             "url": "",
-            "text": "To prescribe the number (subject to Rule - VII (2)], powers, functions and duties of the Office Bearers of Saheli;"
+            "text": "To prescribe the number (subject to Rule - VII (2)], powers, functions and duties of the Office Bearers of Saheli;",
+            "value": 12
           },
           {
             "type": "text",
             "url": "",
-            "text": "To appoint an auditor or auditors for auditing the accounts of Saheli and to report thereon;"
+            "text": "To appoint an auditor or auditors for auditing the accounts of Saheli and to report thereon;",
+            "value": 13
           },
           {
             "type": "text",
             "url": "",
-            "text": " To appoint from time to time, such and so many employees and on such terms and conditions, as may be tit for carrying on the management and the affairs of Saheli as also for conducting studies or any other work undertaken by Saheli."
+            "text": " To appoint from time to time, such and so many employees and on such terms and conditions, as may be tit for carrying on the management and the affairs of Saheli as also for conducting studies or any other work undertaken by Saheli.",
+            "value": 14
           },
           {
             "type": "text",
             "url": "",
-            "text": "To exercise, control over the employees of Saheli including the power of terminating the employment."
+            "text": "To exercise, control over the employees of Saheli including the power of terminating the employment.",
+            "value": 15
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
       "type": "paragraph",
@@ -708,12 +731,10 @@
         ]
       }
     },
-     {
-      "type": "paragraph",
-      "class": "fw-bold",
+    {
+      "type": "subHeading",
       "content": {
-        "en": "(XII) Rights, Powers & Duties of the Office Bearers:",
-        "hi": ""
+        "en": "(XII) Rights, Powers & Duties of the Office Bearers:"
       }
     },
     {
@@ -726,27 +747,32 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "number",
       "class": "ml-25",
       "items": {
         "en": [
           {
             "type": "text",
             "url": "",
-            "text": "shall convene and minute all meetings of the Committee, General Body and the Bi-Annual Conference,"
+            "text": "shall convene and minute all meetings of the Committee, General Body and the Bi-Annual Conference,",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "shall coordinate day to day internal functioning of Saheli."
+            "text": "shall coordinate day to day internal functioning of Saheli.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "shall be accountable to the Committee for this function."
+            "text": "shall be accountable to the Committee for this function.",
+            "value": 3
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
       "type": "paragraph",
@@ -758,22 +784,26 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "number",
       "class": "ml-25",
       "items": {
         "en": [
           {
             "type": "text",
             "url": "",
-            "text": "each Coordinator shall be responsible for planning and implementing of activities in their area through collective efforts and shall be accountable to the Committee for the same."
+            "text": "each Coordinator shall be responsible for planning and implementing of activities in their area through collective efforts and shall be accountable to the Committee for the same.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "shall approve expenditure related to activities in the area."
+            "text": "shall approve expenditure related to activities in the area.",
+            "value": 2
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
       "type": "paragraph",
@@ -784,11 +814,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(XIII) Terms of Office:",
-        "hi": ""
+        "en": "(XIII) Terms of Office:"
       }
     },
     {
@@ -800,73 +828,89 @@
           {
             "type": "text",
             "url": "",
-            "text": "The term of office of the initial Committee shall be two years from the date of registration. They will be eligible for re-election."
+            "text": "The term of office of the initial Committee shall be two years from the date of registration. They will be eligible for re-election.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "The subsequent Committee shall have a term of office of one year."
+            "text": "The subsequent Committee shall have a term of office of one year.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "Any vacancy in the office arising in the middle of the year shall be filled up by the remaining members of the Committee."
+            "text": "Any vacancy in the office arising in the middle of the year shall be filled up by the remaining members of the Committee.",
+            "value": 3
           },
           {
             "type": "text",
             "url": "",
-            "text": " Elections will be held every year during the Annual General Meeting using secret ballot."
+            "text": " Elections will be held every year during the Annual General Meeting using secret ballot.",
+            "value": 4
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "decimal"
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(XIV) MEETINGS:",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "ml-25",
-      "content": {
-        "en": "1. Place of Meetings: All meetings of the Committee, the Bi-Annual Conference and the General Body shall be held in Delhi.",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "ml-25",
-      "content": {
-        "en": "2. Frequency of Meetings:",
-        "hi": ""
+        "en": "(XIV) MEETINGS:"
       }
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "number",
+      "class": "",
+      "items": {
+        "en": [
+          {
+            "type": "text",
+            "class": "ml-25",
+            "text": "Place of Meetings: All meetings of the Committee, the Bi-Annual Conference and the General Body shall be held in Delhi.",
+            "value": 1
+          },
+          {
+            "type": "text",
+            "class": "ml-25",
+            "text": "Frequency of Meetings:",
+            "value": 2
+          }
+        ]
+      },
+      "start": 1,
+      "markerType": "decimal"
+    },
+    {
+      "type": "list",
+      "style": "number",
       "class": "ml-25",
       "items": {
         "en": [
           {
             "type": "text",
             "url": "",
-            "text": "The Committee shall meet at least once in two months."
+            "text": "The Committee shall meet at least once in two months.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "The General Body shall meet at least once a year."
+            "text": "The General Body shall meet at least once a year.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "The Bi—Annual Conference shall meet twice a year."
+            "text": "The Bi—Annual Conference shall meet twice a year.",
+            "value": 3
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
       "type": "paragraph",
@@ -878,27 +922,32 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "number",
       "class": "ml-25",
       "items": {
         "en": [
           {
             "type": "text",
             "url": "",
-            "text": "The meetings of the Committee shall be convened by the Internal Coordinator. Any special meetings can be called by one fourth of the members of the Committee."
+            "text": "The meetings of the Committee shall be convened by the Internal Coordinator. Any special meetings can be called by one fourth of the members of the Committee.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "The annual meeting of the General Body shall be convened by the Internal Coordinator. Any special meetings can be called by either one half of the Committee Members or by one fourth of the General Body."
+            "text": "The annual meeting of the General Body shall be convened by the Internal Coordinator. Any special meetings can be called by either one half of the Committee Members or by one fourth of the General Body.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "The Bi-Annual Conference shall be convened by the Internal Coordinator. Any special meetings can be called by one half of the Committee Members or one fourth of the General Body."
+            "text": "The Bi-Annual Conference shall be convened by the Internal Coordinator. Any special meetings can be called by one half of the Committee Members or one fourth of the General Body.",
+            "value": 3
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
       "type": "paragraph",
@@ -910,22 +959,26 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "number",
       "class": "ml-25",
       "items": {
         "en": [
           {
             "type": "text",
             "url": "",
-            "text": "There shall be ten days, clear notice for Committee Meetings. For special meetings three days’ notice shall suffice."
+            "text": "There shall be ten days, clear notice for Committee Meetings. For special meetings three days’ notice shall suffice.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "There shall be fifteen days, clear notice for Bi-Annual Conferences and Annual General Body meetings. For special meetings seven days, clear notice shall suffice."
+            "text": "There shall be fifteen days, clear notice for Bi-Annual Conferences and Annual General Body meetings. For special meetings seven days, clear notice shall suffice.",
+            "value": 2
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
       "type": "paragraph",
@@ -937,27 +990,32 @@
     },
     {
       "type": "list",
-      "style": "bullet",
+      "style": "number",
       "class": "ml-25",
       "items": {
         "en": [
           {
             "type": "text",
             "url": "",
-            "text": "For a meeting of the Committee the quorum shall be one third of its members."
+            "text": "For a meeting of the Committee the quorum shall be one third of its members.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "For a meeting of the General Body the quorum shall be one third of its members."
+            "text": "For a meeting of the General Body the quorum shall be one third of its members.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "For a meeting of the Bi-Annual Conference the quorum shall be one fourth of its members."
+            "text": "For a meeting of the Bi-Annual Conference the quorum shall be one fourth of its members.",
+            "value": 3
           }
         ]
-      }
+      },
+      "start": 1,
+      "markerType": "lower-alpha"
     },
     {
       "type": "paragraph",
@@ -968,11 +1026,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(XV) Rights, Powers and Duties of the General Body and the Bi-Annual Conferences:",
-        "hi": ""
+        "en": "(XV) Rights, Powers and Duties of the General Body and the Bi-Annual Conferences:"
       }
     },
     {
@@ -984,23 +1040,25 @@
           {
             "type": "text",
             "url": "",
-            "text": "The General Body: The General Body shall meet to consider the Annual Audit Report and to elect members to the Committee."
+            "text": "The General Body: The General Body shall meet to consider the Annual Audit Report and to elect members to the Committee.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "Bi-Annual Conference: The Bi-Annual Conference shall meet to recommend policy to the Committee."
+            "text": "Bi-Annual Conference: The Bi-Annual Conference shall meet to recommend policy to the Committee.",
+            "value": 2
           }
         ],
         "hi": []
-      }
+      },
+      "start": 1,
+      "markerType": "decimal"
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(XVI) Funds of Saheli:",
-        "hi": ""
+        "en": "(XVI) Funds of Saheli:"
       }
     },
     {
@@ -1012,23 +1070,25 @@
           {
             "type": "text",
             "url": "",
-            "text": "Saheli shall have its own funds and all the receipts of Saheli through grants, donations, subscriptions, income from investments and publications shall be carried to the fund and all the payments by Saheli shall be made there from,"
+            "text": "Saheli shall have its own funds and all the receipts of Saheli through grants, donations, subscriptions, income from investments and publications shall be carried to the fund and all the payments by Saheli shall be made there from,",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "The banking account of Saheli shall be maintained in the name of \"SAHELI\". The account shall be operated by any two members of the Committee, authorised in this behalf by the Committee."
+            "text": "The banking account of Saheli shall be maintained in the name of \"SAHELI\". The account shall be operated by any two members of the Committee, authorised in this behalf by the Committee.",
+            "value": 2
           }
         ],
         "hi": []
-      }
+      },
+      "start": 1,
+      "markerType": "decimal"
     },
     {
-      "type": "paragraph",
-      "class": "fw-bold",
+      "type": "subHeading",
       "content": {
-        "en": "(XVII) Accounts and Audits",
-        "hi": ""
+        "en": "(XVII) Accounts and Audits"
       }
     },
     {
@@ -1040,26 +1100,32 @@
           {
             "type": "text",
             "url": "",
-            "text": "Saheli shall cause to be maintained such books of Accounts and related other books as may be prescribed by the Committee."
+            "text": "Saheli shall cause to be maintained such books of Accounts and related other books as may be prescribed by the Committee.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "The Financial year of Saheli shall begin from 1st April and shall end on 31st March of the following calendar year."
+            "text": "The Financial year of Saheli shall begin from 1st April and shall end on 31st March of the following calendar year.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "The accounts of Saheli shall be audited by such persons as the Committee shall appoint."
+            "text": "The accounts of Saheli shall be audited by such persons as the Committee shall appoint.",
+            "value": 3
           },
           {
             "type": "text",
             "url": "",
-            "text": "The annual accounts of Saheli shall be laid before the annual meeting of the General Body in such form as may be decided by the Committee in consultation with the Auditors."
+            "text": "The annual accounts of Saheli shall be laid before the annual meeting of the General Body in such form as may be decided by the Committee in consultation with the Auditors.",
+            "value": 4
           }
         ],
         "hi": []
-      }
+      },
+      "start": 1,
+      "markerType": "decimal"
     },
     {
       "type": "paragraphCombo",
@@ -1251,5 +1317,1174 @@
         ]
       }
     }
-  ]
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब सहेली बनी थी तब हमें पता भी नहीं था कि उसे हम रजिस्टर भी करायेंगे या नहीं | अपना संविधान व नियमावली हमने कई महीनों की चर्चा के बाद रची ताकि इसमें सबकी राय का भी समन्वय हो और यह देश के कानूनों का पालन भी करे । इस अनोखी नियमावली को रजिस्टर कराना आसान न था पर रजिस्ट्रार से चर्चा कर-कर के हम उस में सफल ही रहे ।"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "ये नियम \" सहेली विमेन्स रिसोर्स सेंटर के नियम\" कहलायेंगे | ",
+              "runs": [
+                {
+                  "text": "ये नियम",
+                  "class": "fw-bold"
+                },
+                {
+                  "text": " \" सहेली विमेन्स रिसोर्स सेंटर के नियम\" कहलायेंगे | ",
+                  "class": ""
+                }
+              ],
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "परिभाषाएं: निम्नलिखित शब्दों का सामान्य अर्थ इस प्रकार है । (अगर इन्हें किसी और रूप से इस्तेमाल किया जाएगा तो उस इस्तेमाल का अभिप्राय अलग से दिया जाएगा)",
+              "runs": [
+                {
+                  "text": "परिभाषाएं:",
+                  "class": "fw-bold"
+                },
+                {
+                  "text": " निम्नलिखित शब्दों का सामान्य अर्थ इस प्रकार है । (अगर इन्हें किसी और रूप से इस्तेमाल किया जाएगा तो उस इस्तेमाल का अभिप्राय अलग से दिया जाएगा)",
+                  "class": ""
+                }
+              ],
+              "value": 2
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "upper-roman"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(क) \"सहेली\" का मतलब है सहेली विमेन्स रिसोर्स सेंटर |"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ख) \" समिति\" का मतलब है सहेली की कार्यकारिणी समिति ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ग) “आंतरिक संयोजक \" (इंटरनल कोर्डिनेटर) का मतलब है समिति का आंतरिक संयोजक ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(घ) \" सदस्य\" का मतलब है इन नियमों के अंतर्गत बनाया गया सदस्य |"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ङ) \"नियम\" का मतलब है सहेली के कोई भी नियम, उपनियम या अधिनियम |"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "(III) सदस्य:"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " सदस्यों की निम्नलिखित श्रेणियाँ होंगी । "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(i) व्यक्तियों के संदर्भ में ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "- साधारण सदस्य"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "-उप सदस्य"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "- सहायक संदस्य"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ii) संस्थागत सदस्य ।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "(V) सदस्यता के लिए योग्यताएँ:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(A) व्यक्तियों के संदर्भ में"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(i) साधारण सदस्य वे औरतें हैं जो सहेली में उसके उद्देश्यों को पूरा करने के लिए सक्रिय रूप से काम करती हैं और जिनके साधारण सदस्य बनने के विषय में समिति ने सकारात्मक फैसला लिया हो । सदस्यता के लिए निम्नलिखित शर्तें पूरी होना आवश्यक हैं ।"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "कम से कम एक वर्ष की सहेली की सदस्यता ।",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "एक साल तक सक्रिय रूप से सहेली में काम ।",
+              "value": 2
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "lower-alpha"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "उपसदस्य : वे औरतें हैं जो इस रूप में समिति द्वारा भर्ती की गई हो ।",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहायक सदस्य: वे पुरुष हैं जो सक्रिय रूप से सहेली के काम में सहायता देते हैं व समिति के निर्णय द्वारा भर्ती किए गए हैं।",
+              "value": 3
+            }
+          ]
+        },
+        "start": 2,
+        "markerType": "lower-roman"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(B) संस्थागत सदस्य : वे संस्थाएं या ग्रुप हैं जो सहेली के उद्देश्यों को पूरा करने के लिए सहयोग देते हैं व समिति के निर्णय द्वारा भर्ती किए गए हैं ।"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "(V) चंदा:"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " विभिन्न श्रेणियों के सदस्यों द्वारा निम्नलिखित दरों से चंदा दिया जाएगा ।"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "i) साधारण सदस्य : सालाना चंदा 24 रु० जिसे हर महीने, तिमाही अथवा हर साल अग्रिम चंदे के रूप में दिया जाएगा"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "(VI) सदस्यों की सुविधाएं : "
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "i) व्यक्तियों के लिए"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "- साधारण सदस्य : साधारण सदस्य सहेली की सभी सुविधाओं का समिति द्वारा बनाए गए नियम अनुसार उपयोग करने के अधिकारी हैं। साथ ही उन्हें सालाना आम सभा व छमाही सम्मेलनों में वोट देने का भी अधिकार होगा ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "--- उप सदस्य: उप सदस्यों को नियमानुसार सभी सुविधात्रों का उपयोग करने का अधिकार होगा । साथ ही बे छमाही सम्मेलन में वोट देने के अधिकारी भी होंगे ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "- सहायक सदस्य : सहायक सदस्यों के अधिकार समय- समय पर समिति द्वारा तय किए जाएंगे पर उन्हें वोट देने का अधिकार कभी भी नहीं होगा ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ii) संस्थागत सदस्य:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "- संस्था विशेष का मात्र एक सदस्य छमाही सम्मेलन में वोट दे सकता है |"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "(VII) पद धारक:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली के निम्नलिखित पदधारक होंगे ।"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "आतंरिक संयोजक |",
+              "value": 1
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "lower-roman"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "इसके अतिरिक्त कम से कम तीन संयोजक ।",
+              "value": 2
+            }
+          ]
+        },
+        "start": 2,
+        "markerType": "lower-roman"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "ग्राम सभा: सहेली की ग्राम सभा साधारण सदस्यों से बनेगी । ",
+              "runs": [
+                {
+                  "text": "ग्राम सभा:",
+                  "class": "fw-bold"
+                },
+                {
+                  "text": " सहेली की ग्राम सभा साधारण सदस्यों से बनेगी । ",
+                  "class": ""
+                }
+              ],
+              "value": 8
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "छमाही सम्मेलन: छमाही सम्मेलन का गठन निम्नलिखित से होगा । ",
+              "runs": [
+                {
+                  "text": "छमाही सम्मेलन:",
+                  "class": "fw-bold"
+                },
+                {
+                  "text": " छमाही सम्मेलन का गठन निम्नलिखित से होगा । ",
+                  "class": ""
+                }
+              ],
+              "value": 9
+            }
+          ]
+        },
+        "start": 8,
+        "markerType": "upper-roman"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(अ) साधारण सदस्य"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) उप संदस्य"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(स) संस्थागत सदस्यों के प्रतिनिधि"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "(X) कार्यकारिणी समिति:"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " कार्यकारिणी समिति का चुनाव श्राम सभा की वार्षिक बैठक में होगा । इसकी संरचना निम्न होगी । "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "आतंरिक संयोजक",
+              "value": 1
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "संयोजक - वित्त",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "संयोजक मदद कार्य",
+              "value": 3
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "संयोजक --- प्रकाशन",
+              "value": 4
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "संयोजक लायनरी व दस्तावेज",
+              "value": 5
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "समिति सदस्य",
+              "value": 6
+            }
+          ]
+        },
+        "start": 2,
+        "markerType": "decimal"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "समिति सदस्य",
+              "value": 6
+            }
+          ]
+        },
+        "start": 6,
+        "markerType": "decimal"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अगर समिति में कोई आकस्मिक रिक्त स्थान बनता है तो उसे बाकी के सदस्य भर सकते हैं बशर्ते इस नए सदस्य का कार्यकाल मौजूद समिति के कार्यकाल तक ही सीमित रहेगा ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(XI) कार्यकारी समिति के अधिकार व कर्तव्य ।"
+        },
+        "class": "fw-bold"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "सभी सम्पत्ति, चल अचल या अन्य किसी भी प्रकार की, पर समिति का हक होगा ।",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहेली के पूरे काम का संचालन समिति द्वारा होगा और उसके पास इसे निभाने के लिय पूरे अधिकार व ताकत होगी सिर्फ वही काम उसके दायरे के बाहर होगा जिसे जाहिर रूप से इन नियमों द्वारा ग्राम सभा या छमाही सम्मेलन को दे दिया गया हो ।",
+              "value": 2
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "ऊपर लिखी बातों को काटे बगैर विशेष रूप से समिति के हाथ में निम्नलिखित ताकतें होंगी ।",
+              "value": 3
+            }
+          ]
+        },
+        "start": 3,
+        "markerType": "decimal"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(अ) सहेली के लिए उपहार, खरीद, किराये या अन्य किसी तरीके से जमीन, बिल्डिंग या अन्य कोई भी अचल सम्पत्ति को सभी अधिकारों समेत हासिल करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) सहेली की सम्पत्ति का प्रबन्ध करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(स) किसी भी ट्रस्ट, फंड या दान के संचालन का काम करना अगर उसमें सहेली को रुचि हो ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(द) सहेली के लिए दान या उपहार द्वारा पैसे उगाना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(च) ऋण लेना |"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(छ) सहेली की ओर से पैसे, ऋण पत्र, प्रपत्र इत्यादि"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ज) सहेली की ओर से अनुबन्ध करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(झ) सहेली की ओर से मुकदमे दायर करना व सहेली पर हुए मुकदमों में प्रतिवाद करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ट) सहेली की ओर से रसीद काटना, प्रपत्र बनाना व उन पर अमल करना, चेक व अन्य विक्रय प्रपत्रों को डिस्काउंट करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ठ) सहेली की ओर से ऐसे कोई भी दस्तावेज व प्रपत्र बनाना व उन पर अमल करना जिनकी जरूरत सहेली के कार्य व सम्पत्ति को ठीक से चलाने के लिए पड़े ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ड) सहेली की किसी भी चल या अचल सम्पत्ति का संचालन करना, उसको हस्तांतरित करना अथवा बेच देना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ढ) सहेली के पदधारकों की संख्या तय करना (नियम VII (2) के अनुसार) तथा उनके काम, अधिकार व कर्तव्य तय करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(त) सहेली के खाते के लिए ओडिटर नियुक्त करना व उनसे रपट लेना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(थ) समय-समय पर सहेली के काम को ठीक से जारी रखने के लिए व सर्वे इत्यादि करने के लिए उचित नियानुसार कर्मचारियों की नियुक्ति करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(द) सहेली के कर्मचारियों को नियंत्रित करना व जरूरी होने पर उन्हें नौकरी से अलग करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(4) समिति को निम्नलिखित विषयों पर उपनियम बनाने का अधिकार होगा:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(अ) सहेली की सम्पत्ति फड, काम व प्रबंध करने के लिए ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) सहेली के सदस्य बनाने के लिए शर्तें तय करने के लिए ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(स) सहेली की मीटिंग बुलाने व उनका संचालन करने के लिए ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(द) ऐसे किसी भी विषय में जिसके लिए विशेष उपनियम बनाने की जरूरत पड़े ।"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "समिति को किसी भी काम के लिए व सहेली को सलाह देने के लिए उपसमिति बनाने का अधिकार है ।",
+              "value": 5
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "समिति को किसी भी उपनियम बदलने, वापस लेने व सुधारने का अधिकार है ।",
+              "value": 6
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "समिति को यह अधिकार है कि वह चाहे जिस सदस्य को सहेली के लिए पैसे इकट्ठे करने का अधिकार दे दे ।",
+              "value": 7
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "समिति को यह अधिकार है कि वह सहेली के उद्देश्यों को पूरा करने के लिए सेंटर या संस्था का गठन करे",
+              "value": 8
+            }
+          ]
+        },
+        "start": 5,
+        "markerType": "decimal"
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "(XII) पदधारकों के अधिकार व कर्त्तव्य |"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(1) प्रांतरिक संयोजक:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(अ) समिति, ग्राम सभा व छमाही सम्मेलन की बैठकों को बुलाना व उनका ब्योरा लिखना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) सहेली के रोजमर्रा के काम का संयोजन करना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(स) इस विषय में समिति के प्रति उत्तरदायी होना ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(2) अन्य संयोजक:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(अ) प्रत्येक संयोजक अपने क्षेत्र में सामूहिक प्रयासों द्वारा काम का संयोजन करने व चलाने के लिए समिति के प्रति जिम्मेदार है |"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) उसे अपने क्षेत्र के हुए खर्चे के लिए स्वीकृति देने का अधिकार होगा ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(3) अपने चुनाव के बाद पहली मीटिंग में समिति तय करेगी कि नियम VII (2) के अन्तर्गत कितने संयोजक नियुक्त किए जाएंगे और समिति ही यह तय करेगी कि किस संयोजक को क्या कार्य क्षेत्र दिया जाए ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(XIII) पदों की अवधि ।"
+        },
+        "class": "fw-bold"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहेली के रजिस्ट्रेशन की तारीख से शुद्ध होकर पहली समिति का कार्यकाल दो साल का होगा । समिति के सदस्य दुबारा चुनाव लड़ सकते हैं ।",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "बाद की हर समिति का कार्यकाल 1 साल होगा ।",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "अगर चुनावों के दौरान समिति में कोई स्थान रिक्त होता है तो उसे मौजूदा समिति के सदस्य मिलकर भरेंगे।",
+              "value": 3
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "आम सभा की सालाना बैठक में गुप्त मतदान द्वारा चुनाव होंगे ।",
+              "value": 4
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "(XIV) बैठकें:"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "बैठक का स्थान: समिति, छमाही सम्मेलन व आम सभा की बैठकें दिल्ली में होंगी ।",
+              "value": 1
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "बैठकों की बारम्बारता:",
+              "value": 2
+            }
+          ]
+        },
+        "start": 2,
+        "markerType": "decimal"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(अ) समिति दो महीनों में कम-से-कम एक बार मिलेगी ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) आम सभा साल में कम से कम एक बार मिलेगी ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(स) छमाही सम्मेलन साल में दो बार होगा ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "3. बैठकें बुलाने का तरीका:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(अ) समिति की बैठक आंतरिक संयोजक द्वारा बुलाई जाएगी । चाहने पर एक चौथाई सदस्य मिलकर कभी भी खास मीटिंग बुला सकते हैं ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) ग्राम सभा की बैठक प्रांतरिक संयोजक द्वारा बुलाई जाएगी । चाहने पर समिति के आधे सदस्य या ग्राम- सभा के चौथाई सदस्य कभी भी खास बैठक बुला सकते हैं"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(स) छमाही सम्मेलन आंतरिक संयोजक द्वारा बुलाया जाएगा । चाहने पर समिति के आधे सदस्य या आम सभा के चौथाई सदस्य कभी भी मीटिंग बुला सकते हैं ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "4. बैठकों की सूचना:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अ) समिति की बैठकों की सूचना सभी सदस्यों को बैठक के पूरे दस दिन पहले मिलनी चाहिए। खास बैठक के लिए तीन दिन की सूचना काफी रहेगी ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) छमाही सम्मेलन व सालाना आम सभा की सूचना सदस्यों को पूरे 14 दिन पहले मिलनी जरूरी है । खास बैठकों के लिए सात दिन का नोटिस काफी रहेगा ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "5. गणपूर्ति (कोरम):"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(अ) समिति की बैठक का कोरम एक तिहाई सदस्य होंगे ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(ब) ग्राम सभा का कोरम एक तिहाई सदस्य होंगे ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(स) छमाही सम्मेलन का कोरम एक चौथाई सदस्य होंगे । किसी भी स्थगित बैठक का कोई कोरम नहीं होगा ।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "(XV) ग्राम सभा व छमाही सम्मेलन के कर्त्तव्य व अधिकार :"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "ग्राम सभा: आम सभा ऑडिट की सालाना रपट पर गौर करेगी व समिति का चुनाव करेगी ।",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "छमाही सम्मेलन: छमाही सम्मेलन समिति को नीतियों के विषय में परामर्श देगा",
+              "value": 2
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "(XVI) सहेली की धन राशि"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहेली की अपनी खुद की धन राशि होगी और चंदे, दान, अनुदान, ब्याज और पठन सामग्री से हुई प्राय इसमें शामिल की जाएगी । सहली की धनराशि में से ही सब खर्चे भी निपटाए जाएंगे",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहेली का बैंक में खाता \"सहेली\" के नाम से ही होगा । खते को समिति के कोई भी ऐसे दो सदस्य चला सकते हैं जिन्हें समिति ने ऐसा करने का अधिकार दिया है।",
+              "value": 2
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "(XVII) लेखा और आडिट :"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहेली में हिसाब के वे सब रजिस्टर रखे जाएंगे जिन्हें समिति रखना जरूरी समझती है ।",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहेली का वित्तीय वर्ष 1 अप्रैल को शुरू होकर 31 मार्च को खत्म होगा ।",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहेली के लेखे का प्रॉडिट समिति द्वारा नियुक्त किए हुए व्यक्ति करेंगे ।",
+              "value": 3
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "सहेली का वार्षिक हिसाब आम सभा की सालाना बैठक में सबके सामने रखा जाएंगा। हिसाब का स्वरूप ऑडिटर के साथ मिलकर समिति तय करेगी ।",
+              "value": 4
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "decimal"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(XVIII) अगर कोई सदस्य सहेली के नियमों का उल्लंघन करती है अथवा उनके अनुसार काम करने में ढील बरतती है, या सदस्यता की राशि के अलावा अन्य देय राशि सुनिश्चित अवधि के दौरान देने में असफल रहती है या ऐसा कोई काम करती है जो समिति के मत में सहेली की साख को घटाता है तो उसे सहेली की सदस्यता से अलग किया जा सकता है । इस फैसले को इस विषय में बुलाई गई समिति की खास बैठक में लिया जाना जरूरी है जो 21 दिन पहले सूचना देकर बुलाई गई हो और जिसमें 3/5 सदस्यों ने मत डाला हो । पर ऐसा कोई भी फैसला लिए जाने से पहले जरूरी है कि उस सदस्य को 21 दिन पहले पंजीकृत (A / D) चिट्ठी भेजकर इस मीटिंग के स्थान, समय व तारीख की सूचना दी जाए; व उसे उन कारणों से अवगत कराया जाए जिसके आधार पर उसे निकालने का प्रस्ताव है, और साथ ही मौका दिया जाए कि वह अपना स्पष्टीकरण खुद आकर या लिखित में समिति के सामने रख सके ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "2. कोई भी सदस्य अपने आप सदस्यता खो बैठेगी अगर वह तीन महीने से ज्यादा अवधि गुजर जाने पर भी उन तीन महीनों का चंदा नहीं देगी । अगर वह वापस सदस्य बनना चाहती है तो उसे दाखिला तब ही दिया जाएगा जब वह समिति द्वारा निर्धारित रकम का भुगतान कर देगी ।"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "(XIX) बदलाव:"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " सहेली के नियमों में बदलाव समिति द्वारा किया जा सकता है वह भी तब जब समिति के 3/5 सदस्य उस बैठक में मौजूद हो और अपना मत डाले और बाद में इस बदलाव को ग्राम सभा की इसी बात के लिए बुलाई गई बैठक में पारित किया जाय । "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "(XX) भंग करना:"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " यह संस्था सोसाइटी रजिस्ट्रेशन एक्ट 1960 की धारा XIII व XIV के अंतर्गत भंग की जा सकती है ।"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(XXI) सहेली आंतरिक संयोजक के नाम से मुकदमे करेगी व सहेली पर हुए मुकदमे भी आंतरिक संयोजक के नाम पर ही होंगे ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(XXII) सोसाइटी रजिस्ट्रेशन एक्ट 1860 के सभी प्रावधान सहेली पर लागु होंगे ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(XXIII) उपरोक्त कानून का पालन करते हुए उसकी धारा 4 के अंतर्गत साल में एक बार समिति के सदस्यों की सूची रजिस्ट्रार औफ़ सोसाइटीस के पास जमा की जाएगी (XXIV) सहेली के उद्देश्य इस कानून की धारा 12 व 12A के अनुसार ही बदले जा सकते हैं ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "(XXV) हम प्रमाणित करते हैं कि यह सहेली के नियमों की सही नकल है ।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "\"सहेली के उददेश्य"
+        }
+      },
+      {
+        "type": "list",
+        "style": "number",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरतों के लिए कानूनी व डाक्टरी सहायता, रोज- गार, प्रशिक्षण व श्राश्रय की सुविधायें उपलब्ध कराना",
+              "value": 1
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरतों की समाज में स्थिति के बारे में व्यापक जाग- रुकता पैदा करना",
+              "value": 2
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "संकट में पड़ी औरतों की मदद करना",
+              "value": 3
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरतों से सम्बन्धित मुद्दों पर शोध व अध्यन की सुविधायें उपलब्ध कराना",
+              "value": 4
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरतों से सम्बन्धित जानकारी प्रकाशित करना व उसे दूसरों तक पहुंचाना",
+              "value": 5
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरतों के मुद्दों पर विचार विमर्श, गोष्ठियां व वर्कशाप अयौजित करना",
+              "value": 6
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरतों के विषय में सामयिक जानकारी एकत्रित करके उसे अन्य संस्थाओं को उपलब्ध कराना ।",
+              "value": 7
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरतों से सम्बन्धित किताबें व अन्य पाठन सामग्री का विभिन्न भाषाओं में लायब्रेरी सेवा द्वारा प्रसार करना ।",
+              "value": 8
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "अलग-अलग क्षेत्रों में सहेली जैसे केन्द्र खोलना ।",
+              "value": 9
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "मिलती-जुलती गतिविधियों वाले अन्य संगठनों की मदद करना 1,",
+              "value": 10
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "औरतों की परिस्थिति सुधारने के लिए कार्यक्रम लेना |",
+              "value": 11
+            }
+          ]
+        },
+        "start": 1,
+        "markerType": "lower-roman"
+      }
+    ]
+  }
 }

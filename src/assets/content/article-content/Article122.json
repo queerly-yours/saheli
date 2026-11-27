@@ -1,165 +1,587 @@
 {
   "sections": [
     {
-      "type": "paragraph",
+      "type": "subHeading",
       "content": {
-        "en": "Saheli is now into her 22nd year, looking back and yet thinking forward, ready to bring in something new under the flyover. With reducing numbers of volunteers, increasing NGOisation and the virtual disappearance of autonomous women’s groups like Saheli, we thought it's time for a few organisational changes. And the results have been exhilarating.",
-        "hi": ""
+        "en": "FRIENDS OF SAHELI KA KAMAL"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "It's Official:FRIENDS OF SAHELI "
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "Like every year, we began by planning our annual meeting in February – to re-view the good, the bad, the ugly! But this time around we wanted not only to discuss what we did or did not do; should or should not take up; but how we were going to do it and who would be our support base. For the first time, we opened up a part of our Annual Meeting to women who have believed in our work and vision, those who have been part of our struggles, and many who have shown interest in joining us.",
-        "hi": ""
+        "en": "Newsletter Jan - Apr 2003"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Saheli is now into her 22nd year, looking back and yet thinking forward, ready to bring in something new under the flyover. With reducing numbers of volunteers, increasing NGOisation and the virtual disappearance of autonomous women’s groups like Saheli, we thought it's time for a few organisational changes. And the results have been exhilarating."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "Many questions abounded. How many would were interested in looking at new ways of interacting with Saheli? What would opening up mean for Saheli as a group?; What would we call them/how would they see themselves? Will they even turn up? What about men who have been as much part of our support network... and many more. Yet some risks are worth it, so we took a deep breath and ventured right in!",
-        "hi": ""
+        "en": "Like every year, we began by planning our annual meeting in February – to re-view the good, the bad, the ugly! But this time around we wanted not only to discuss what we did or did not do; should or should not take up; but how we were going to do it and who would be our support base. For the first time, we opened up a part of our Annual Meeting to women who have believed in our work and vision, those who have been part of our struggles, and many who have shown interest in joining us."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "What we have seen over the past few weeks have reaffirmed our conviction that there is strength in numbers. The overwhelming response has been encouraging, and needless to say, it has nudged us into action - both to streamline areas of work and tackle organisational issues. The term \"Friends of Saheli\" emerged during the discussions and we continue with it. Currently, it is a loose grouping of women who may want to associate more closely and become full-fledged members of the group. For those of you who want to join in, Saturdays are open - for work, discussions, workshops, song-practice and other creative activities, so do drop in.",
-        "hi": ""
+        "en": "Many questions abounded. How many would were interested in looking at new ways of interacting with Saheli? What would opening up mean for Saheli as a group?; What would we call them/how would they see themselves? Will they even turn up? What about men who have been as much part of our support network... and many more. Yet some risks are worth it, so we took a deep breath and ventured right in!"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "There are some serious issues we need to deal with and one of them is the challenge of defining working guidelines for membership in the changing scenario that lies ahead of us. To be flexible and open and yet maintain a political identity as an autonomous women's group is no mean task. Beyond \"Friends of Saheli\" we still continue to count on our support network of men and women who sustain our work in many ways. Simultaneously, we continue to work with other women's groups, NGOs, democratic rights groups, mass organisations and trade unions on campaign issues and joint protest.",
-        "hi": ""
+        "en": "What we have seen over the past few weeks have reaffirmed our conviction that there is strength in numbers. The overwhelming response has been encouraging, and needless to say, it has nudged us into action - both to streamline areas of work and tackle organisational issues. The term \"Friends of Saheli\" emerged during the discussions and we continue with it. Currently, it is a loose grouping of women who may want to associate more closely and become full-fledged members of the group. For those of you who want to join in, Saturdays are open - for work, discussions, workshops, song-practice and other creative activities, so do drop in."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "What can we say about the afternoon of 9th February? Cheer, support, validation, criticism... and so many women sitting in one room who, oh-so-naturally began to call themselves, ‘Friends of Saheli’. Can’t think of a better way to sum up the day than a little rhyme that probably doesn’t rhyme too much.",
-        "hi": ""
+        "en": "There are some serious issues we need to deal with and one of them is the challenge of defining working guidelines for membership in the changing scenario that lies ahead of us. To be flexible and open and yet maintain a political identity as an autonomous women's group is no mean task. Beyond \"Friends of Saheli\" we still continue to count on our support network of men and women who sustain our work in many ways. Simultaneously, we continue to work with other women's groups, NGOs, democratic rights groups, mass organisations and trade unions on campaign issues and joint protest."
       }
     },
     {
-      "type": "emptySpace",
-      "margin": "24"
+      "type": "paragraph",
+      "content": {
+        "en": "What can we say about the afternoon of 9th February? Cheer, support, validation, criticism... and so many women sitting in one room who, oh-so-naturally began to call themselves, ‘Friends of Saheli’. Can’t think of a better way to sum up the day than a little rhyme that probably doesn’t rhyme too much."
+      }
     },
     {
-      "type": "poem-document",
-      "title": "Friends of Saheli",
-      "stanzas": [
+      "type": "paragraph",
+      "content": {
+        "en": "So much to do,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Many dreams we’ve seen."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Less hands we are,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "and legs? even less!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "But grey matter we have,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "And ideas galore..."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Why not call friends and supporters,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "and open some doors?"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Fears and apprehensions too,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "But POTENTIAL stands out"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Let’s multiply our numbers,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "and try settling some scores."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Yes, many scores to settle,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "with patriarchy, communalism and oppression."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Many voices to be raised,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "For peace, equality and optimism."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "With emails and calls, we took the plunge,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Reaching out to women of all kinds -"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Friends and allies"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Critics and supporters alike!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "And then they came,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "What a gathering it was,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "A balm for the soul to see a full house."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "’Cause a tough contest it was,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Saheli Annual Meeting Vs. Lazy Sunday Afternoon!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Some old, some new."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Some seasoned, some fresh."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Some vocal, some quiet..."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "But the ideas came in plenty."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Things for Saheli to do,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Things to do with Saheli..."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "I’ll set up the library."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The media is my target."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Some one’s got to clean the office!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Pick up the phone and say... “Hello, Saheli.”"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Hot chai and namkeens did all of us good,"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Talk of feeding feminist leanings"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Discussions, workshops and more..."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "A roomful of energy, a million dreams."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Invigorating"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Enthusing"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "And making it Official:"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Friends of Saheli"
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
         {
-          "type": "stanza",
-          "align": "right",
-          "image": "/1.png",
-          "alt": "illustration",
-          "class": "mb-0",
-          "lines": [
-            "So much to do,",
-            "Many dreams we've seen.",
-            "Less hands we are,",
-            "and legs? even less!"
-          ]
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article122 — image 1",
+            "hi": "लेख 122 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
         },
         {
-          "type": "stanza",
-          "lines": [
-            "But grey matter we have",
-            "And ideas galore.",
-            "Why not call friends and supporters,",
-            "and open some doors?"
-          ]
-        },
-        {
-          "type": "stanza",
-          "lines": [
-            "Fears and apprehensions too,",
-            "But POTENTIAL stands out",
-            "Let's multiply our numbers,",
-            "and try setting some scores."
-          ]
-        },
-        {
-          "type": "stanza",
-          "lines": [
-            "Yes, many scores to settle,",
-            "with patriarchy, communalism and oppression.",
-            "Many voices to be raised,",
-            "For peace, equality and optimism."
-          ]
-        },
-        {
-          "type": "stanza",
-          "lines": [
-            "With emails and calls, we took the plunge.",
-            "Reaching out to women of all kinds -",
-            "Friends and allies,",
-            "critics and supporters alike!"
-          ]
-        },
-        {
-          "type": "stanza",
-          "lines": [
-            "And then they came,",
-            "What a gathering it was,",
-            "A balm for the soul to see a full house.",
-            "'Cause a tough contest it was,",
-            "Saheli Annual Meeting Vs. Lazy Sunday Afternoon!"
-          ]
-        },
-        {
-          "type": "stanza",
-          "align": "right",
-          "image": "/2.png",
-          "alt": "group illustration",
-          "class": "mb-0",
-          "lines": [
-            "Some old, some new.",
-            "Some seasoned, some fresh.",
-            "Some vocal, some quiet...",
-            "But the ideas came in plenty.",
-            "Things for Saheli to do,",
-            "Things to do with Saheli..."
-          ]
-        },
-        {
-          "type": "stanza",
-          "lines": [
-            "I'll set up the library.",
-            "The media is my target.",
-            "Someone's got to clean the office!",
-            "Pick up the phone and say... \"Hello, Saheli.\""
-          ]
-        },
-        {
-          "type": "stanza",
-          "lines": [
-            "Hot chai and namkeens did all of us good,",
-            "Talk of feeding feminist leanings.",
-            "Discussions, workshops and more..."
-          ]
-        },
-        {
-          "type": "stanza",
-          "class": "mb-0",
-          "lines": [
-            "A roomful of energy, a million dreams.",
-            "Invigorating.",
-            "Enthusing.",
-            "And making it official:"
-          ]
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article122 — image 2",
+            "hi": "लेख 122 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
         }
       ]
-    },
-    {
-      "type": "paragraph",
-      "class": "mb-0 mt-0 fw-light-bold",
-      "content": {
-        "en": "Friends of Saheli",
-        "hi": ""
-      }
     }
-  ]
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस साल की वार्षिक बैठक की तैयारी के दौरान, वालंटियरों की घटती संख्या, आए दिन नये एनजीओ के शुरु होने का सिलसिला और सहेली जैसे स्वायत्त संगठनों का लगभग गायब होना जैसी परिस्थितियों को देखते हुए हमने संगठन में कुछ बदलाव लाने के बारे में सोचा, जिसके अच्छे नतीजे देखने का मिले। हर वर्ष की तरह इस साल भी वार्षिक बैठक में बीते वर्ष की उपलब्धियों, कमज़ोरियों व अच्छाईयों की समीक्षा करने की योजना बनाई गई। लेकिन इस वर्ष हमने तय किया कि हमें अपनी चर्चा इसी हद तक सीमित नहीं रखनी चाहिए कि हमने क्या किया और क्या नहीं किया; किन मुद्दों को उठाना चाहिए और किन्हें नहीं, बल्कि हमें इस बात पर भी ध्यान देना चाहिए कि अपने कार्यक्रम को आगे कैसे बढ़ाया जाए और मित्रों एवं सहयोगियों की सक्रिय भागीदारी को सहेली में औपचारिक रूप से कैसे शामिल किया जाए। फलस्वरूप हमने इस वार्षिक बैठक के दौरान एक सभा का आयोजन किया जिसमें कई महिला मित्रों एवं सहयोगियों को आमंत्रित किया, जो सहेली के काम एवं नज़रिए में विश्वास रखती थीं, हमारे संघर्षों में भागीदार थीं और कई अन्य जिन्होंने 'सहेली' से जुड़ने की इच्छा ज़ाहिर की थी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह निर्णय हमारे लिए इतना आसान नहीं था। मन में कई सवाल उठे और कई आशंकाएं भी पैदा हुईं। कितनी महिलाएं इस तरह के नये औपचारिक संबंधों के लिए तैयार होंगी? सहेली के लिए यह खुलापन क्या मायने रख सकता है? इन औपचारिक संबंधों को कैसे परिभाषित करेंगे? इस नई भूमिका में वे स्वयं को कैसे देखेंगी? वे आएंगी भी या नहीं? और पुरुष सहयोगी, जिन्हें अभी इस औपचारिक भूमिका में शामिल नहीं किया गया, वे क्या सोचेंगे... इत्यादि। कई सवाल उठे, पर हमने आगे बढ़ने का फैसला किया। ."
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पिछले कुछ हफ्तों उस सभा के बाद के अनुभवों ने हमारे इस विश्वास को और भी दृढ़ बनाया कि संख्या बल एवं शक्ति प्रदान करती है। सहयोगियों की हृदयस्पर्शी प्रतिक्रिया ने न केवल हमारा उत्साह बढ़ाया बल्कि अपने कार्यक्रम को व्यवस्थित करने और सांगठनिक मुद्दों से जूझने के लिए हमें प्रोत्साहित भी किया। चर्चा के दौरान इस लचीले ढाँचे के लिए 'सहेली के मित्र’ नाम की संज्ञा उभर कर आई जो अभी भी कायम है। अभी यह एक लचीला ढाँचा है जिसमें ऐसी महिलाएं भी हैं जो सहेली के साथ जुड़कर उसकी पूर्ण सदस्या बन सकती हैं। आप में से कोई जुड़ना चाहें तो आप को बता दें कि शनिवार का दिन सभी के लिए खुला है। किसी भी शनिवार के दिन आप सहेली आ सकती हैं और मौजूदा गतिविधियों रोजमर्रा के काम, चर्चा, वर्कशाप, गाने के अभ्यास व अन्य सृजनात्मक कला में शामिल हो अपना सहयोग दे सकती हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अभी भी कुछ ऐसे गहन मुद्दे हैं जिन पर विचार करने और उनसे जूझने की आवश्यकता है। उनमें से एक चुनौतीपूर्ण मुद्दा है बदलती परिस्थितियों में सदस्यों एवं सदस्यता के लिए काम करने के न्यूनतम मापदंडों को परिभाषित करना। खुलेपन और लचीलेपन के साथ-साथ स्वायत्त महिला संगठन की राजनैतिक पहचान कायम रखना कोई आसान काम नहीं। ऐसा नहीं है कि काम के लिए हम केवल 'सहेली के मित्र’ तक ही सीमित रहेंगे। समर्थन के लिए हम उन सभी पुरुष और महिला मित्रों एवं समर्थकों के उस व्यापक नेटवर्क पर भी निर्भर रहेंगे जिनके समर्थन एवं योगदान से हमें संघर्ष आगे बढ़ाने में शक्ति व प्रोत्साहन मिलता रहा है। साथ ही, अन्य महिला संगठनों, गैर सरकारी संस्थानों, लोकतांत्रिक अधिकार समूहों, जन अधिकार संगठनों और ट्रेड यूनियनों के साथ मिलकर सामूहिक अभियानों एवं संघर्षों पर भी हमारा काम जारी है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सोचा कितना कुछ करना है,"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "उन सपनों का"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "मगर"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "कितने कम हैं हम हमसफर,"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "फिर सोचा"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "जोश तो कम नहीं"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "न ही इरादे"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "तो क्यों न खोलें कुछ दरवाज़े"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "और पुकारे दोस्तों- मददगारों को"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "डर, झिझक के आगे खड़े थे"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "उम्मीद और विश्वास"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "मिलकर करने के लिए संघर्ष"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "संघर्ष - पितृसत्ता के खिलाफ"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "संघर्ष - साम्प्रदायिकता के खिलाफ"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "मिलकर आवाज़ उठाने"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "शान्ति के लिए"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "बराबरी के लिए"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "नई उम्मीदों के लिए"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "और फिर आवाज़ दी हमने"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "उन दोस्तों, साथियों, आलोचकों, समर्थकों को"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "साथ की थी उम्मीद जिनसे"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "पुरानी, नई, मंझी हुई"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "और कुछ ताज़गी लिए वे आई"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सशक्त वक्ता, सशक्त श्रोता"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "हुई विचारों की बौछार"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "'सहेली को क्या करना’"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "'सहेली के लिए क्या करना है’"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "उस रविवार, दोपहर की गर्मी में"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "लाखों सपनों और जोश के बीच"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "औपचारिक जन्म लिया"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सहेली की सहेलियों ने ।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article122 — image 1",
+              "hi": "लेख 122 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article122 — image 2",
+              "hi": "लेख 122 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -1,193 +1,525 @@
 {
-    "sections": [
+  "sections": [
+    {
+      "type": "imageText",
+      "layout": "left",
+      "image": {
+        "url": "/1.png",
+        "alt": {
+          "en": "Ilina Sen portrait",
+          "hi": ""
+        },
+        "credit": "Kalpana on her birthday, 2017. Photo credit: Aditi",
+        "creditUrl": ""
+      },
+      "content": {
+        "en": "This remembrance note must start with an apology to Kalpana Mehta. One day, when we were doing our usual adda-baazi she said, ‘Don’t try to write me off with a few pages of an obituary, I want a whole issue of the Saheli Newsletter on me.’ And Vani had replied flippantly, ‘Who’s going to put in so much effort, Kalpana? You’d better write it yourself, and translate it into Hindi as well, before you go.’ We all laughed out, our loud cackles filling the room, and hers crinkling up her eyes and shaking her whole body with glee. So, sorry Kalpana this issue isn’t about you but it is about the political concerns, struggles, hopes, rage and desperations we shared as friends, saathis and Sahelis... so in that sense, we think you’ll approve.",
+        "hi": "",
+        "class": "article-paragraph no-top-margin"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "On a more serious note though, this is a very difficult piece to write. As Savita said, ‘It’s impossible to put 40 years of friendship into words.’ But the real challenge is even bigger than that: Kalpana wasn’t just a friend, a saathi, a founder member of Saheli, she was a force of nature – loud, warm, wonderful, vibrant, fearless, loving, emotional, unpredictable, systematic, funny, determined, experienced, anadi (naïve)... and much more.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "As a young woman, Kalpana was doing her MBA in the U.S. after completing her B. Tech in Aeronautical Engineering from IIT-Kanpur when the Emergency was declared. When she returned to India in 1976, the country was still reeling under its impact. After a few years with trade unions, Kalpana joined other women from the Left and socialist movements as they started to organize themselves on issues confronting women – in what has since come to be known as the autonomous women’s movement of the late 1970s and early 1980s. An important part of this history is the founding of Saheli Women’s Resource Centre in Delhi on 9 August 1981, by ‘8 women – Amiya Rao, Bharati Roy Chaudhry, Buchy aka Lakshmi, Gouri Chowdhry, Kalpana Mehta, Rukmini Rao, Vichitra, Vidya Rao – with 80 rupees, two jhadoos, one notebook, a flyswatter and the strength of their convictions’, as the legend goes.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Ashima recalls, ‘It was early 1981 when I faced the first big challenge of my life. My marriage had crumbled, I had no job, and all that I could call my own including my clothes, personal effects and money in a joint bank account were out of reach. I also didn’t have anyone to turn to for advice and comfort except my parents. That is when my father took me to meet his youngest brother and sister-in-law, Gouri Chowdhury. That was on 4 August 1981, just a few days before Saheli was formally inaugurated. It was the day I met a bunch of young women who listened keenly to this very unhappy, confused and stressed out female. Their empathy and patience had a huge effect on me: this was the comfort zone which I had been searching for. Among the few who stood out for me was Kalpana. Somehow I was convinced that I had found my pillars of strength. During the period that followed – of a new job, receiving divorce summons in the office, finances in doldrums, making daily trips to Saheli office in Nizamuddin after work, the going got tougher. There were many moments when I would burst into tears. One day Kalpana took me outside the Saheli office and hugged me till I stopped crying. Since then she was always there when I needed advice and guidance, and her home was where I went to relax and spend some happy times. Of course, I got a lot of strength from other Saheli members too – together they helped me rebuild my tattered life.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Savita remembers that in 1981 when she came to Saheli seeking help on her personal crisis, the office would\n            open only in the evenings. Like Ashima, Savita too became part of Saheli, and was in fact, the group’s first full\n            timer dealing with other women’s problems: going to the police station with them, dealing with dowry death\n            cases, following up on FIRs and medical reports. ‘Kalpana had the ability to spot talent and channelize it. She\n            encouraged me to do all this, and even to write about these experiences for the first Saheli newsletter,’ reminisces\n            Savita, who still has to be cajoled into writing so many years later (clearly, we don’t all have Kalpana’s charm!).",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "It was soon after the 1984 riots that Ramani came to Saheli. ‘I met Kalpana, Elizabeth Vatsyayan and Nalini Bhanot\n            – they were the regulars at Saheli. Ashima Roy Chowdhry, Ranjana Padhi, Savita Sharma, Rukmini Rao, Sadhna\n            Arya, Sujata Madhok, Laxmi Murthy, Nilanjana Mukherjee and Malati Rao would also come on some days. It was\n            a very interactive and cohesive group. Saheli did case-work those days, so they taught me how to talk to women\n            in distress and write daily case-diaries. We also had weekly study classes about feminist issues and politics. I left\n            Saheli after a few years when I started teaching full time. When I returned after nearly a decade, the affection\n            and welcome I got from Kalpana and everyone else made me feel so much at home. This openness of all Sahelis\n            is what makes the group so special.’",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "‘I always saw Kalpana as very confident, courageous, intelligent, and sharp in her Left and feminist politics,”says\n            Sadhna. “Once she was convinced of something, she would lose no time in going ahead with it even if it invited\n            criticism or made some people unhappy. In the first Saheli publication titled, The First Four Years, Kalpana writes,\n            ’I come because I belong. It is not always love and warmth, it is fights and bickering as well. It is not always the\n            work I think I should be doing – but then I belong HERE, with all other Sahelis, so I come... One breathes Saheli\n            and sometimes it is breath of fresh air and at others... small rewards keep you growing and keep your faith in\n            “try and try again”. There are times of stress and distrust, times of peak activity and discovering togetherness...\n            Something we share is the courage to swim together against the tide – whether it is on the Egalitarian Civil Code\n            or opposing population control, the penny pinching in our work and the chaos in which we function.’ Decades\n            later Kalpana’s words ring true for most of us – through all the emotional bursts, highs and lows of being a Saheli.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "‘She was genuinely caring towards anyone who was troubled, but on the flip side, she could be very tough and\n            could hurt people,’ remembers Ashima. ‘I will never forget that during a weekly meeting, everyone was being\n            asked to commit more time to Saheli work, and I said I couldn’t. Kalpana said I should work in Saheli during my\n            next annual leave and not go off traversing to some foreign land. After much arguments and mediation I agreed,\n            but I was angry. But over time, I understood that it was her dedication to Saheli and the women’s movement that\n            drove her to push me that way.’",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Sadhna notes, ’Kalpana understood that as a small organisation, we need to strategise to take our perspective/s\n            forward, connect with struggles of working class women, and engage with mass based organisations like AIDWA,\n            NFIW, etc., be part of struggles against displacement and its impact on women be they because of “conflict” or\n            “development”. In fact, at the event marking 25 years of Saheli, she spoke passionately about the need for metro\n            based women’s groups to connect more deeply with groups and women in smaller towns. Equally, she believed\n            that institutions of the state should be held accountable. ‘Until we organise women on a wider basis, the most\n            we can do is to act as a vigilant body, to see that these institutions/forces are used to protect rather than exploit\n            the oppressed. The need is to extend ourselves – increase our collective strength.’ So it was no surprise that she\n            was an integral part of planning and implementing a sit-in inside the office of the Drugs Controller of India (DCI)\n            against hazardous long acting contraceptives, leading a protest into the NCW office to demand the report on jail\n            conditions of Soni Sori and others, compelling the NCW team to visit a displacement site in Madhya Pradesh, or\n            the Cover-Up Campaign, in which we dumped countless bedsheets with political messages at the CBI headquarters\n            for their “next cover-up” after they wilfully botched up the Shopian double rape and murder investigation.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "‘‘Her zest for life took the form of delightful subversions as political strategy,’\n            remembers Vani. ‘When I first started coming to Saheli, the group was in the\n            throws of the campaign against EP drugs (High dose combination hormonal\n            pills and injections that were wrongly and harmfully used to diagnose\n            pregnancy). The government’s claim was that since it was supposedly\n            available only on prescription, its (mis)use was controlled. To call out their\n            lie, one strategy was for us to collect fake prescriptions and buy the drug\n            over the counter with the name of the DCI as the prescribing doctor! To\n            me, a neophyte in feminist politics, this seemed like too daring a move. But\n            the Sahelis would just crack up with delight every time one of us came in\n            with more ‘evidence’ that strengthened our case. And then of course was\n\n            the historic ‘let’s-leap-over-the-walls-and-bust-a-public-relations-press-\n            conference-on-Depo-Provera moment’. These may of course, have been\n\n            the very moments when I fell in love with this group of badmaash aurtein\n            called Saheli.’",
+        "hi": ""
+      }
+    },
+    {
+      "type": "imageCombo",
+      "content": [
         {
-            "type": "imageText",
-            "layout": "left",
-            "image": {
-                "url": "/1.png",
-                "alt": {
-                    "en": "Ilina Sen portrait",
-                    "hi": ""
-                },
-                "credit": "Kalpana on her birthday, 2017. Photo credit: Aditi",
-                "creditUrl": ""
-            },
-            "content": {
-                "en": "This remembrance note must start with an apology to Kalpana Mehta. One day, when we were doing our usual adda-baazi she said, ‘Don’t try to write me off with a few pages of an obituary, I want a whole issue of the Saheli Newsletter on me.’ And Vani had replied flippantly, ‘Who’s going to put in so much effort, Kalpana? You’d better write it yourself, and translate it into Hindi as well, before you go.’ We all laughed out, our loud cackles filling the room, and hers crinkling up her eyes and shaking her whole body with glee. So, sorry Kalpana this issue isn’t about you but it is about the political concerns, struggles, hopes, rage and desperations we shared as friends, saathis and Sahelis... so in that sense, we think you’ll approve.",
-                "hi": "",
-                "class": "article-paragraph no-top-margin"
-            }
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "Early years, the Saheli group.",
+          "creditUrl": "",
+          "creditType": "text",
+          "class": "h-250"
         },
         {
-            "type": "paragraph",
-            "content": {
-                "en": "On a more serious note though, this is a very difficult piece to write. As Savita said, ‘It’s impossible to put 40 years of friendship into words.’ But the real challenge is even bigger than that: Kalpana wasn’t just a friend, a saathi, a founder member of Saheli, she was a force of nature – loud, warm, wonderful, vibrant, fearless, loving, emotional, unpredictable, systematic, funny, determined, experienced, anadi (naïve)... and much more.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "As a young woman, Kalpana was doing her MBA in the U.S. after completing her B. Tech in Aeronautical Engineering from IIT-Kanpur when the Emergency was declared. When she returned to India in 1976, the country was still reeling under its impact. After a few years with trade unions, Kalpana joined other women from the Left and socialist movements as they started to organize themselves on issues confronting women – in what has since come to be known as the autonomous women’s movement of the late 1970s and early 1980s. An important part of this history is the founding of Saheli Women’s Resource Centre in Delhi on 9 August 1981, by ‘8 women – Amiya Rao, Bharati Roy Chaudhry, Buchy aka Lakshmi, Gouri Chowdhry, Kalpana Mehta, Rukmini Rao, Vichitra, Vidya Rao – with 80 rupees, two jhadoos, one notebook, a flyswatter and the strength of their convictions’, as the legend goes.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Ashima recalls, ‘It was early 1981 when I faced the first big challenge of my life. My marriage had crumbled, I had no job, and all that I could call my own including my clothes, personal effects and money in a joint bank account were out of reach. I also didn’t have anyone to turn to for advice and comfort except my parents. That is when my father took me to meet his youngest brother and sister-in-law, Gouri Chowdhury. That was on 4 August 1981, just a few days before Saheli was formally inaugurated. It was the day I met a bunch of young women who listened keenly to this very unhappy, confused and stressed out female. Their empathy and patience had a huge effect on me: this was the comfort zone which I had been searching for. Among the few who stood out for me was Kalpana. Somehow I was convinced that I had found my pillars of strength. During the period that followed – of a new job, receiving divorce summons in the office, finances in doldrums, making daily trips to Saheli office in Nizamuddin after work, the going got tougher. There were many moments when I would burst into tears. One day Kalpana took me outside the Saheli office and hugged me till I stopped crying. Since then she was always there when I needed advice and guidance, and her home was where I went to relax and spend some happy times. Of course, I got a lot of strength from other Saheli members too – together they helped me rebuild my tattered life.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Savita remembers that in 1981 when she came to Saheli seeking help on her personal crisis, the office would\n            open only in the evenings. Like Ashima, Savita too became part of Saheli, and was in fact, the group’s first full\n            timer dealing with other women’s problems: going to the police station with them, dealing with dowry death\n            cases, following up on FIRs and medical reports. ‘Kalpana had the ability to spot talent and channelize it. She\n            encouraged me to do all this, and even to write about these experiences for the first Saheli newsletter,’ reminisces\n            Savita, who still has to be cajoled into writing so many years later (clearly, we don’t all have Kalpana’s charm!).",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "It was soon after the 1984 riots that Ramani came to Saheli. ‘I met Kalpana, Elizabeth Vatsyayan and Nalini Bhanot\n            – they were the regulars at Saheli. Ashima Roy Chowdhry, Ranjana Padhi, Savita Sharma, Rukmini Rao, Sadhna\n            Arya, Sujata Madhok, Laxmi Murthy, Nilanjana Mukherjee and Malati Rao would also come on some days. It was\n            a very interactive and cohesive group. Saheli did case-work those days, so they taught me how to talk to women\n            in distress and write daily case-diaries. We also had weekly study classes about feminist issues and politics. I left\n            Saheli after a few years when I started teaching full time. When I returned after nearly a decade, the affection\n            and welcome I got from Kalpana and everyone else made me feel so much at home. This openness of all Sahelis\n            is what makes the group so special.’",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "‘I always saw Kalpana as very confident, courageous, intelligent, and sharp in her Left and feminist politics,”says\n            Sadhna. “Once she was convinced of something, she would lose no time in going ahead with it even if it invited\n            criticism or made some people unhappy. In the first Saheli publication titled, The First Four Years, Kalpana writes,\n            ’I come because I belong. It is not always love and warmth, it is fights and bickering as well. It is not always the\n            work I think I should be doing – but then I belong HERE, with all other Sahelis, so I come... One breathes Saheli\n            and sometimes it is breath of fresh air and at others... small rewards keep you growing and keep your faith in\n            “try and try again”. There are times of stress and distrust, times of peak activity and discovering togetherness...\n            Something we share is the courage to swim together against the tide – whether it is on the Egalitarian Civil Code\n            or opposing population control, the penny pinching in our work and the chaos in which we function.’ Decades\n            later Kalpana’s words ring true for most of us – through all the emotional bursts, highs and lows of being a Saheli.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "‘She was genuinely caring towards anyone who was troubled, but on the flip side, she could be very tough and\n            could hurt people,’ remembers Ashima. ‘I will never forget that during a weekly meeting, everyone was being\n            asked to commit more time to Saheli work, and I said I couldn’t. Kalpana said I should work in Saheli during my\n            next annual leave and not go off traversing to some foreign land. After much arguments and mediation I agreed,\n            but I was angry. But over time, I understood that it was her dedication to Saheli and the women’s movement that\n            drove her to push me that way.’",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Sadhna notes, ’Kalpana understood that as a small organisation, we need to strategise to take our perspective/s\n            forward, connect with struggles of working class women, and engage with mass based organisations like AIDWA,\n            NFIW, etc., be part of struggles against displacement and its impact on women be they because of “conflict” or\n            “development”. In fact, at the event marking 25 years of Saheli, she spoke passionately about the need for metro\n            based women’s groups to connect more deeply with groups and women in smaller towns. Equally, she believed\n            that institutions of the state should be held accountable. ‘Until we organise women on a wider basis, the most\n            we can do is to act as a vigilant body, to see that these institutions/forces are used to protect rather than exploit\n            the oppressed. The need is to extend ourselves – increase our collective strength.’ So it was no surprise that she\n            was an integral part of planning and implementing a sit-in inside the office of the Drugs Controller of India (DCI)\n            against hazardous long acting contraceptives, leading a protest into the NCW office to demand the report on jail\n            conditions of Soni Sori and others, compelling the NCW team to visit a displacement site in Madhya Pradesh, or\n            the Cover-Up Campaign, in which we dumped countless bedsheets with political messages at the CBI headquarters\n            for their “next cover-up” after they wilfully botched up the Shopian double rape and murder investigation.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "‘‘Her zest for life took the form of delightful subversions as political strategy,’\n            remembers Vani. ‘When I first started coming to Saheli, the group was in the\n            throws of the campaign against EP drugs (High dose combination hormonal\n            pills and injections that were wrongly and harmfully used to diagnose\n            pregnancy). The government’s claim was that since it was supposedly\n            available only on prescription, its (mis)use was controlled. To call out their\n            lie, one strategy was for us to collect fake prescriptions and buy the drug\n            over the counter with the name of the DCI as the prescribing doctor! To\n            me, a neophyte in feminist politics, this seemed like too daring a move. But\n            the Sahelis would just crack up with delight every time one of us came in\n            with more ‘evidence’ that strengthened our case. And then of course was\n\n            the historic ‘let’s-leap-over-the-walls-and-bust-a-public-relations-press-\n            conference-on-Depo-Provera moment’. These may of course, have been\n\n            the very moments when I fell in love with this group of badmaash aurtein\n            called Saheli.’",
-                "hi": ""
-            }
-        },
-        {
-            "type": "imageCombo",
-            "content": [
-                {
-                    "type": "image",
-                    "url": "/2.png",
-                    "alt": {
-                        "en": "",
-                        "hi": ""
-                    },
-                    "credit": "Early years, the Saheli group.",
-                    "creditUrl": "",
-                    "creditType": "text",
-                    "class": "h-250"
-                },
-                {
-                    "type": "image",
-                    "url": "/3.png",
-                    "alt": {
-                        "en": "",
-                        "hi": ""
-                    },
-                    "credit": "Old and young Sahelis and friends gather after the fire in the office, 2011.",
-                    "creditUrl": "",
-                    "creditType": "text",
-                    "class": "h-250"
-                }
-            ]
-        },
-        {
-            "type": "paragraph",
-            "class": "mt-0",
-            "content": {
-                "en": "‘After being in Delhi for 3-4 years one day in 1994, I went to Saheli to pick up\n            a parcel that had been left for me,’ remembers Vineeta. ‘A group of women\n            happily chatted with me and extended an open invitation to come to Saheli\n            whenever I felt like. I have no recollection of who I met during that first\n            visit, but I soon started dropping in, and before I realised it, I was roped\n            into discussions, participating in meetings, and became a Saheli. Eventually\n            I came to know Kalpana, Elizabeth, Laxmi, Ranjana, Sadhna, Vani better.\n            But it was Kalpana who took me under her wing, as was her wont. She was\n            warm, hospitable and often invited me to stay back at her place after Saheli\n            meetings. Late night discussions, arguments about nuclear weapons and\n            nuclear energy, contraceptive devices, vaccines, including anti-hCG vaccine\n            as a contraceptive followed – while we agreed on the goal we were working\n            towards, we often had strong disagreements about how we should get there.\n            I was quite naive on the issue of population control, but Kalpana helped me\n            get a grasp of it. Despite my inadequacies she asked me to help revise Saheli’s\n            primer on women’s health and contraceptives [fondly described as the ‘Red\n            Book’!]. Saheli’s work in women’s reproductive health helped me develop a\n            feminist perspective on contraception and women’s health, and opened my\n            eyes to the lack of social and economic understanding of health issues as\n            they are taught in medical college.’",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Besides Saheli, Kalpana was involved in the conceptualisation and setting\n            up of several other feminist initiatives. ‘Paridhi’asought to research and\n            manufacture diaphragms as part of a larger feminist search for effective\n            barrier methods of contraception that would be healthy, safe and in the\n            control of women themselves. She set up ‘Manasi’with a group of health\n            activists and doctors to provide health care from traditional healing systems\n            as well as allopathy. She was also a trained Reiki master who used the practice\n            to heal others, as well as on herself, once she contracted the immensely\n            debilitating ALS (amyotrophic lateral sclerosis, one type ofmotor neuron\n            disease) which eventually took her away.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "‘One thing that perplexed me about Kalpana was her increasing dependence\n            on and use of alternative forms of medicine such as Reiki. How could\n            somebody, who waded through piles and piles of references and collected\n            scientific information to counter the arguments made by those who forced\n            hazardous contraceptives on women, start believing in forms of medicine where evidence for their use is still lacking?’ says Vineeta. ‘In the early 2000s when\n            I joined Saheli, Kalpana was a name you read in the ‘First 4 Years’ booklet. As I\n            stayed longer, it seemed that Kalpana was more a historical figure and less a real\n            one, quoted here in a souvenir, there in a newsletter. As my involvement with Saheli\n            deepened, I was sure that Kalpana was actually a concept, a feminist principle.\n            When you meet such a figure in person you do what many younger feminists have\n            done and will continue to do – challenge them, their methods... it’s inevitable. 20\n            years later, I wish this had not been the case,’ muses Deepti. But differences weren’t\n            what made or broke relationships with Kalpana. She had the ability to rise above\n            them and reach out if she sensed unhappiness in someone; she could get up from\n            an acrimonious Saheli meeting, and invite you over to share a drink, have a laugh,\n            and continue the argument, of course! As Savita says, the ‘relationship with her was\n            always both, political and familial.’",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "In the first decade of the 2000s, a small but determined group including Kalpana was\n            instrumental in setting up Women Against Sexual Violence and State Repression\n            (WSS) – a national level feminist response to the increasing use of sexual violence\n            as a means of state repression – an attempt to address the failure of the mainstream\n            women’s movement to respond adequately to the issue. The national canvas of the\n            network, the range of activists and movements it drew together, brought Kalpana’s\n            organisational and inter-personal skills to the fore once again, and gave her renewed\n            strength and energy.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "‘Kalpana was always methodical and determined, but I am especially inspired by how\n            she stayed politically engaged till the very end’ remembers Satnam. An apt tribute\n            to a woman who beat the odds of her health condition to stay totally updated on\n            issues till her last moments: raging against the CAA-NRC-NPR project; challenging\n            the detention camps and saying, ‘I want to be a doubtful citizen and have them look\n            after me in my current situation’; and signing a petition for the release of anti-CAA\n            activists wrongly charged for sedition, just a day before she passed on.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "In closing, a lovely memory: After the Saheli office was burnt down by a fire in 2009,\n            we decided to gather in the office to get our energies back. In the crowd room, we\n            all, Sahelis and friends of Saheli, sat together laughing, crying, talking over each\n            other. And there she was, Kalpana sitting in the middle of everyone, singing – Mein\n            Zindagi ka saath nibhata chala gaya, har fikr ko dhooyen mein udaata chala gaya...",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Zindabad Kalpana. It’s hard to think of you in the past tense, but your work and its\n            legacy lives on. They really don’t make them like you any more.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "imageCombo",
-            "content": [
-                {
-                    "type": "image",
-                    "url": "/4.png",
-                    "alt": {
-                        "en": "",
-                        "hi": ""
-                    },
-                    "credit": "An early International Women’s Day, 8 March rally.",
-                    "creditUrl": "",
-                    "creditType": "text",
-                    "class": "h-200"
-                },
-                {
-                    "type": "image",
-                    "url": "/5.png",
-                    "alt": {
-                        "en": "",
-                        "hi": ""
-                    },
-                    "credit": "An anti HPV vaccine press conference, 28 December, 2009.",
-                    "creditUrl": "",
-                    "creditType": "text",
-                    "class": "h-200"
-                }
-            ]
+          "type": "image",
+          "url": "/3.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "Old and young Sahelis and friends gather after the fire in the office, 2011.",
+          "creditUrl": "",
+          "creditType": "text",
+          "class": "h-250"
         }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "class": "mt-0",
+      "content": {
+        "en": "‘After being in Delhi for 3-4 years one day in 1994, I went to Saheli to pick up\n            a parcel that had been left for me,’ remembers Vineeta. ‘A group of women\n            happily chatted with me and extended an open invitation to come to Saheli\n            whenever I felt like. I have no recollection of who I met during that first\n            visit, but I soon started dropping in, and before I realised it, I was roped\n            into discussions, participating in meetings, and became a Saheli. Eventually\n            I came to know Kalpana, Elizabeth, Laxmi, Ranjana, Sadhna, Vani better.\n            But it was Kalpana who took me under her wing, as was her wont. She was\n            warm, hospitable and often invited me to stay back at her place after Saheli\n            meetings. Late night discussions, arguments about nuclear weapons and\n            nuclear energy, contraceptive devices, vaccines, including anti-hCG vaccine\n            as a contraceptive followed – while we agreed on the goal we were working\n            towards, we often had strong disagreements about how we should get there.\n            I was quite naive on the issue of population control, but Kalpana helped me\n            get a grasp of it. Despite my inadequacies she asked me to help revise Saheli’s\n            primer on women’s health and contraceptives [fondly described as the ‘Red\n            Book’!]. Saheli’s work in women’s reproductive health helped me develop a\n            feminist perspective on contraception and women’s health, and opened my\n            eyes to the lack of social and economic understanding of health issues as\n            they are taught in medical college.’",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Besides Saheli, Kalpana was involved in the conceptualisation and setting\n            up of several other feminist initiatives. ‘Paridhi’asought to research and\n            manufacture diaphragms as part of a larger feminist search for effective\n            barrier methods of contraception that would be healthy, safe and in the\n            control of women themselves. She set up ‘Manasi’with a group of health\n            activists and doctors to provide health care from traditional healing systems\n            as well as allopathy. She was also a trained Reiki master who used the practice\n            to heal others, as well as on herself, once she contracted the immensely\n            debilitating ALS (amyotrophic lateral sclerosis, one type ofmotor neuron\n            disease) which eventually took her away.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "‘One thing that perplexed me about Kalpana was her increasing dependence\n            on and use of alternative forms of medicine such as Reiki. How could\n            somebody, who waded through piles and piles of references and collected\n            scientific information to counter the arguments made by those who forced\n            hazardous contraceptives on women, start believing in forms of medicine where evidence for their use is still lacking?’ says Vineeta. ‘In the early 2000s when\n            I joined Saheli, Kalpana was a name you read in the ‘First 4 Years’ booklet. As I\n            stayed longer, it seemed that Kalpana was more a historical figure and less a real\n            one, quoted here in a souvenir, there in a newsletter. As my involvement with Saheli\n            deepened, I was sure that Kalpana was actually a concept, a feminist principle.\n            When you meet such a figure in person you do what many younger feminists have\n            done and will continue to do – challenge them, their methods... it’s inevitable. 20\n            years later, I wish this had not been the case,’ muses Deepti. But differences weren’t\n            what made or broke relationships with Kalpana. She had the ability to rise above\n            them and reach out if she sensed unhappiness in someone; she could get up from\n            an acrimonious Saheli meeting, and invite you over to share a drink, have a laugh,\n            and continue the argument, of course! As Savita says, the ‘relationship with her was\n            always both, political and familial.’",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In the first decade of the 2000s, a small but determined group including Kalpana was\n            instrumental in setting up Women Against Sexual Violence and State Repression\n            (WSS) – a national level feminist response to the increasing use of sexual violence\n            as a means of state repression – an attempt to address the failure of the mainstream\n            women’s movement to respond adequately to the issue. The national canvas of the\n            network, the range of activists and movements it drew together, brought Kalpana’s\n            organisational and inter-personal skills to the fore once again, and gave her renewed\n            strength and energy.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "‘Kalpana was always methodical and determined, but I am especially inspired by how\n            she stayed politically engaged till the very end’ remembers Satnam. An apt tribute\n            to a woman who beat the odds of her health condition to stay totally updated on\n            issues till her last moments: raging against the CAA-NRC-NPR project; challenging\n            the detention camps and saying, ‘I want to be a doubtful citizen and have them look\n            after me in my current situation’; and signing a petition for the release of anti-CAA\n            activists wrongly charged for sedition, just a day before she passed on.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In closing, a lovely memory: After the Saheli office was burnt down by a fire in 2009,\n            we decided to gather in the office to get our energies back. In the crowd room, we\n            all, Sahelis and friends of Saheli, sat together laughing, crying, talking over each\n            other. And there she was, Kalpana sitting in the middle of everyone, singing – Mein\n            Zindagi ka saath nibhata chala gaya, har fikr ko dhooyen mein udaata chala gaya...",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Zindabad Kalpana. It’s hard to think of you in the past tense, but your work and its\n            legacy lives on. They really don’t make them like you any more.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "imageCombo",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "An early International Women’s Day, 8 March rally.",
+          "creditUrl": "",
+          "creditType": "text",
+          "class": "h-200"
+        },
+        {
+          "type": "image",
+          "url": "/5.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "An anti HPV vaccine press conference, 28 December, 2009.",
+          "creditUrl": "",
+          "creditType": "text",
+          "class": "h-200"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस स्मृति को कल्पना से माफी के साथ ही शुरू करना होगा। एक दिन, जब हम हमेशा कि तरह अड्डाबाज़ी कर रहे थे, उसने कहा, 'सनो, मेरी याद में एक-आध पन्ने लिखने से नहीं चलेगा, मेरे लिए सहेली न्यूज़लैटर का एक पूरा संस्करण लिखना पड़ेगा।' और वाणी ने मज़ाक में जवाब दिया था, 'इतनी मेहनत कौन करेगा कल्पना? तुम खुद ही लिख लेना, और उसका हिंदी में अनुवाद भी कर के जाना।' हम सभी ज़ोर से हंस पड़े और कल्पना भी मस्ती में ज़ोर से हंसने लगी। माफ करना कल्पना, ये पूरा संस्करण तो तुम पर नहीं है लेकिन हाँ, इसमें वही राजनीतिक मुद्दे, संघर्ष, उम्मीदें, गुस्सा, और मायूसी शामिल है, जिसे हम सब ने एक दोस्त, साथी और सहेली होने के नाते हमेशा साझा किया... तो उम्मीद है कि तुम मान जाओगी। लेकिन सच में कहा जाए, तो यह लेख लिखना बहुत बहुत मुश्किल है। जैसा कि सविता ने कहा, '40 साल की दोस्ती को शब्दों में बयाँ करना नामुमकिन है।' लेकिन हमारे सामने चुनौती उस से भी बहुत बड़ी है: कल्पना न केवल एक दोस्त, एक साथी, सहेली की संस्थापक सदस्य थी, बल्कि वो अपने आप में एक प्राकृतिक ताकत थी-पूरे दम से बोलने वाली, दिल से जुड़ने वाली, अद्भुत, जीवंत, निडर, प्यार देने वाली, भावनात्मक, अप्रत्याशित, व्यवस्थित, मज़ेदार, दृढ़, अनुभवी, अनाड़ी... और बहुत कुछ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "युवा काल में कल्पना ने आईआईटी कानपुर से ऐरोनॉटिकल इंजीनियरिंग में बी. टेक करने के बाद अमरीका में एमबीए किया, जब भारत में आपातकाल घोषित कर दिया गया। जब वो 1976 में भारत लौटी, तो देश आपातकाल के प्रभावों से बाहर निकलने का प्रयास कर रहा था। कुछ वर्ष ट्रेड यूनियनों के साथ काम करने के बाद, जब वामपंथी और समाजवादी आंदोलनों ने महिला मुद्दों पर संगठित होना शुरू किया तो कल्पना भी उनसे जुड़ गई जो कि बाद में 1970 के दशक के अंत और 1980 के दशक की शुरुआत का स्वायत्त महिला आंदोलन कहलाया। इस इतिहास का एक महत्वपूर्ण हिस्सा है दिल्ली में 9 अगस्त, 1981 को 8 औरतों-अमिय राव, भारती रॉय चौधरी, बूची यानि लक्ष्मी, गौरी चौधरी, कल्पना मेहता, रुक्मिणी राव, विचित्रा, विद्या राव द्वारा, सहेली महिला संसाधन केंद्र की स्थापना, जिसकी शुरुआत 80 रुपए, 2 झाडू, एक नोटबुक, एक मक्खीमार, और उन सब के संगठित विश्वास से हुई।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आशिमा बताती है, '1981 की शुरुआत में मैंने अपने जीवन की सबसे बड़ी चुनौती का सामना किया। मेरी शादी टूट चुकी थी, मेरे पास कोई नौकरी नहीं थी, और मेरा जो कुछ भी था-मेरे कपड़े, मेरा निजी समान, और एक जॉइन्ट खाते में पैसे, वो मैरी पहुँच से बाहर था। उस समय मेरे पिताजी मुझे अपने सबसे छोटे भाई और भाभी, गौरी चौधरी, से मिलवाने के लिए ले गए। वो दिन 4 अगस्त, 1981 का दिन था, सहेली के औपचारिक उद्घाटन से कुछ दिन पहले। उस दिन मैं ऐसी औरतों से मिली, जो एक नाखुश, उलझी हुई और बेहद तनाव से भरी हुई औरत को बड़े ध्यान से सुन रही थीं। उनकी सहानुभूति और सब का मुझ पर बहुत ज़्यादा असर हुआ : ये ऐसी शांति भरी जगह थी, जिसकी मुझे तलाश थी। इनमें से कुछ का प्रभाव मुझ पर ज़्यादा हुआ, और उनमें से एक थी, कल्पना। पता नहीं क्यों, लेकिन मुझे विश्वास था कि मुझे इन से मज़बूती मिलेगी। इसके बाद के समय में-एक नई नौकरी, तलाक के लिए ऑफिसों के चक्कर लगाना,"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पैसे की तंगी, काम के बाद रोज़ निजामुद्दीन में सहेली के ऑफिस जाना, सब कुछ संभालना बहुत मुश्किल होने लगा। मैं कई बार फूट कर रो पड़ती थी। एक दिन कल्पना मुझे सहेली ऑफिस के बाहर ले गई, और मुझे तब तक झप्पी में जकड़े रही, जब तक कि मैंने रोना बंद नहीं कर दिया। तब से लेकर आज तक, वो हमेशा मेरे साथ थी, जब भी मुझे सलाह चाहिए होती, या मार्गदर्शन की ज़रूरत होती, मैं उसके घर आराम करने और कुछ खुशी के पल बिताने जाती थी। मुझे सहेली के और सदस्यों से भी बहुत ताकत मिली-उन सब ने मिलकर मेरी जिंदगी के बिखरे हुए टुकड़ों को समेटने में मेरी बहुत मदद की।'"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सविता याद करती है कि 1981 में वो अपने निजी मामले को लेकर सहेली आई थी, उस समय ऑफिस सिर्फ शाम को खुला करता था। आशिमा की ही तरह, सविता भी सहेली का हिस्सा बन गई, और वास्तव में वो सहेली की पहली पूरे दिन काम करने वाली सदस्य बन गई जो अन्य औरतों को उनकी समस्याओं में मदद करती थी: उनके साथ पुलिस स्टेशन जाना, उनकी एफ.आई.आर. करवाना और अस्पताल में जांच करवाना। \"कल्पना में काबलियत थी कि वो आपका हुनर समझ कर उसे सही जगह लगाने में मदद करती थी। उसने मुझे यह सब करने के लिए प्रोत्साहित किया, और इन सब अनुभवों को सहेली के पहले न्यूज़लेटर के लिए लिखने को भी, सविता याद करती है, जिसे आज, इतने सालों के बाद भी कुछ लिखने के लिए बहुत मनाना पड़ता है (अब हम सब में कल्पना जैसी खूबी तो है नहीं!)।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "1984 के दंगों के बाद रमणी सहेली आई। 'मैं कल्पना, एलिज़ाबेथ वात्स्यायन और नलिनी भानोत से मिली 'उस समय वे नियमित रूप से सहेली आया करते थे। आशिमा रॉय चौधरी, रंजना पाढ़ी, सविता शर्मा, रुक्मिणी राव, साधना आर्या, सुजाता मदहोक, लक्ष्मी मूर्ती, निलंजना मुकर्जी और मालती राव भी कुछ कुछ दिन आया करते थे। इस समूह में आपस मेँ खूब बातें और चर्चाएँ होती थीं। उन दिनों, सहेली में केस वर्क हुआ करता था, तो उन्होंने मुझे सिखाया कि जब कोई महिला अपनी समस्या लेकर आती है तो उससे कैसे बात करनी चाहिए और रोज़ केस डायरी कैसे लिखते हैं। हम लोग हर सप्ताह नारीवादी मुद्दों और राजनीति पर क्लास भी करते थे। कुछ वर्षों बाद मुझे पूरे दिन पढ़ाने का काम मिलने पर मैंने सहेली छोड़ दिया। जब मैं लगभग एक दशक के बाद लौटी, तो कल्पना और बाकी सब से मुझे जो स्वागत और प्यार मिला उससे मुझे लगा जैसे कि मैं अपने घर वापस आ गई। सहेलियों का यही खुलापन इसे एक खास जगह बनाता है।'"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "\"मैंने कल्पना को हमेशा एक आत्म-विश्वास से भरी, हिम्मतवाली, बुद्धिमान, और वामपंथी तथा नारीवादी राजनीति में स्पष्ट महिला के रूप में देखा,” साधना बताती है। “एक बार उसने ठान लिया, तो वो उसे करने में कोई देर नहीं करती थी, फिर चाहें उसके लिए उसे लोगों की आलोचना का ही सामना क्यों न करना पड़े, या लोग उससे नाराज़ ही क्यों न हो जाएं। सहेली के पहले प्रकाशन, पहले चार वर्ष में कल्पना ने लिखा, 'मैं आई, क्योंकि मैं यहीं की हूँ। हमेशा सिर्फ प्यार और अपनापन ही नहीं, झगड़े और बहसें भी जरूरी होती हैं। यह नहीं कि मुझे लगता है मुझे यह काम करना चाहिए-लेकिन मैं तो यहीं की हूँ, सब सहेलियों के साथ, इसलिए मैं यहाँ आती हूँ... हमारी तो साँसों में सहेली बसा है और फिर कभी कभी यहाँ आकरे ताज़गी महसूस होती है और कभी... छोटी छोटी सफलताएँ आपको चलाए रखती हैं और आपको विश्वास दिलाती रहती हैं कि \"कोशिश करते रहो\"। कभी कभी तनाव और अविश्वास का समय भी आता है, फिर एकदम हलचल भरा समय और एक-दूसरे के साथ जुड़कर काम करने का समय... एक चीज़ जो हम सब में हैं, वह है लहर के खिलाफ खड़े रहने का विश्वास-चाहें वह समानाधिकार नागरिक संहिता हो या जनसंख्या नियंत्रण का विरोध, पाई पाई बचा कर काम करना या हमारे काम करने के अस्त व्यस्त तरीके।' आज इतने दशकों के बाद भी कल्पना के यह शब्द हमारी वास्तविकता बयां करते हैं सहेली से जुड़े होने के भावनाओं से भरे पल, सफलताएँ और तकलीफ़े।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'वो सच में किसी को तकलीफ़ में नहीं देख सकती थी, लेकिन दूसरी ओर वो बहुत कड़क भी थी और कभी कभी लोगों को तकलीफ़ भी पहुँचा देती थी, आशिमा याद करती है। 'मैं कभी नहीं भूलूँगी, एक साप्ताहिक बैठक में, सबसे कहा जा रहा था कि वो सहेली में और समय दें और मैंने कहा कि मैं और समय नहीं दे सकती। कल्पना ने कहा कि मुझे अपने अगले वार्षिक अवकाश में विदेश घूमने जाने के बजाए, सहेली में काम करना चाहिए। बहुत झगड़े और बीच-बचाव के बाद मैं राज़ी हो गई, लेकिन मैं बहुत गुस्से में थी। लेकिन समय के साथ-साथ, मैंने समझा कि यह उसका सहेली और महिला आंदोलन के प्रति समर्पण था जिसके कारण उसने मुझ पर इतना दबाव डाला।'"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "साधना कहती है, 'कल्पना को समझ थी कि एक छोटी संस्था के रूप में, हमें अपनी सोच को आगे ले जाने के लिए रणनीति बनानी होगी, कामकाजी औरतों के संघर्षों से जुड़ाव बनाना होगा, और ऐडवा, एनएफआईडब्लू जैसे जन संगठनों के साथ मिलकर काम करना होगा, विस्थापन विरोधी आंदोलनों का हिस्सा बनना होगा। वास्तव में, सहेली के 25 वर्ष पूरे होने के समारोह में, उसने बहुत भावुक होकर कहा था कि महानगरों के महिला समूहों को छोटे शहरों के महिला समूहों के साथ जुड़ाव बनाने चाहिए। उसका मानना था कि सरकारी संस्थाओं को ज़िम्मेदार ठहराना ज़रूरी है। 'जब तक हम व्यापक स्तर पर औरतों को संगठित नहीं कर पा रहे, तब तक हमें सतर्क संस्थाओं के रूप में काम करना चाहिए, जो निगरानी रखें कि यह संस्थान/ताकतें शोषित लोगों की सुरक्षा कर रही हैं, न कि उनका दमन। हमें खुद को और मज़बूत करना होगा अपनी सामूहिक शक्ति बढ़ानी होगी।' इसलिए यह आश्चर्य की बात नहीं थी कि वह ड्रग्स कन्ट्रोलर ऑफ इंडिया के ऑफिस में खतरनाक लंबे परिणाम वाले गर्भ निरोधकों के खिलाफ़ आयोजित धरने का"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "51"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हिस्सा रही, सोनी सोरी और अन्य लोगों की जेल में स्थिति पर रिपोर्ट की मांग लेकर महिला आयोग के ऑफिस में विरोध का नेतृत्व किया, महिला आयोग को मध्य प्रदेश के एक पुनर्वास स्थल का निरीक्षण करने के लिए विवश किया, या फिर कवर-अप अभियान जिसमें हम सब ने राजनैतिक संदेश लिखी अनगिनत चादरें सीबीआई के मुख्यालय में जमा कीं, कि वे अपने अगले पर्दा डालने वाली कार्यवाही में इस्तेमाल कर सकते हैं, क्योंकि उन्होंने शोपीयां के दोहरे बलात्कार और हत्या कांड पर जान-बूझ कर पर्दा डाला था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "\"उसका जीवन के लिए उत्साह राजनैतिक रणनीति के लिए मज़ेदार तरीके निकाल कर लाता था', वाणी याद करती है। 'जब मैंने सहेली आना शुरू किया, उस समय ईपी ड्रग्स (हॉर्मोनल गोलियां और इन्जेक्शन जिनका गर्भ धारण का पता लगाने के लिए गलत इस्तेमाल किया जाता था) के खिलाफ अभियान चल रहा था। सरकार का दावा था कि चूंकि यह केवल डॉक्टर के पर्चे पर ही खरीदी जा सकती थीं, उसका गलत उपयोग नहीं किया जा सकेगा। उनके झूठ का पर्दाफ़ाश करने के लिए, एक तरीका था कि हम डॉक्टरों के नकली पर्चे ले जाकर दवा खरीदें, जिसमें डॉक्टर के नाम की जगह ड्रग्स कन्ट्रोलर ऑफ इंडिया लिखा हो! मुझ जैसी नारीवाद की नौसिखिया के लिए, यह एक बेहद हिम्मत वाला काम था। लेकिन हर बार हम में से कोई सबूत ले कर आता था, तो सारी सहेलियाँ ठहठहा के हंस पड़ती थीं। और फिर वो दिन आया जब हमने दीवार फांद कर डेपो प्रॉवेरा पर आयोजित जन संपर्क प्रेस कॉनफेरेंस में हलचल मचा दी। शायद यही सब मौके थे, जब मैं इस बदमाश औरतों के समूह, सहेली से प्यार करने लगी।'"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'दिल्ली में 3-4 साल रहने के बाद एक दिन 1994 में, मैं सहेली में अपना एक पार्सल लेने गई, 'विनीता याद करते हुए बताती है। 'वहाँ कुछ औरतों ने मेरे साथ बहुत खुशी से बात की और कहा कि मैं जब चाहें सहेली आ सकती हूँ। मुझे याद नहीं कि उस दिन मैं किस से मिली थी, लेकिन मैंने जल्दी ही वहाँ जाना शुरू कर दिया, और इससे पहले कि मैं समझ पाती, मुझे चर्चाओं में शामिल कर लिया गया, बैठकों का हिस्सा बना लिया गया, और मैं सहेली बन गई। और फिर मैं कल्पना, एलिज़ाबेथ, लक्ष्मी, रंजना, साधना, वाणी को और अच्छे से जानने लगी। लेकिन कल्पना ने मुझे अपना शागिर्द बना लिया। वो बहुत दिलवाली, मेहमाननवाज़ थी और अक्सर सहेली की बैठकों के बाद मुझे अपने घर पर रोक लेती थी। देर रात तक चर्चाएं, झगड़े होते ... परमाणु हथियारों और परमाणु ऊर्जा पर, गर्भ निरोधक उपकरणों, टीकों पर, जैसे कि एचसीजी टीके पर-हालांकि हमारे उद्देश्यों पर हमारी सहमति थी, लेकिन वहाँ तक पहुँचने के तरीकों पर अक्सर हमारा मतभेद हो जाता था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मुझे जनसंख्या नियंत्रण के मुद्दे पर ज़्यादा अनुभव नहीं था, लेकिन कल्पना ने मुझे उसे समझने में मदद की। मेरी कमियों के बावजूद, उसने मुझे सहेली के महिला स्वास्थ्य और गर्भ निरोधकों पर लिखे गए प्राथमिकी (जिसे हम प्यार से लाल किताब कहते हैं!) पर दोबारा काम करने को कहा। सहेली के महिला प्रजनन स्वास्थ्य के मुद्दे पर काम से मुझे गर्भ निरोधन और महिला स्वास्थ्य पर नारीवादी दृष्टिकोण बनाने में मदद मिली, और किसी मेडिकल कॉलेज में स्वास्थ्य के मुद्दे पढ़ाए जाने में उनके सामाजिक और आर्थिक पहलुओं की कमी की ओर मेरी आँखें खुलीं।'"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली के अलावा, कल्पना ने कई अन्य नारीवादी प्रयास स्थापित किए। 'परिधि' ने गर्भ निरोधन के प्रभावकारी, सुरक्षित, स्वस्थ और महिलाओं के नियंत्रण में तरीकों के रूप में डाइफ्रेम पर अध्ययन करने और उनका उत्पादन करने का काम शुरू किया। उसने स्वास्थ्य कार्यकर्ताओं और डॉक्टरों के एक समूह के साथ मिलकर 'मानसी' स्थापित किया, जो कि ऐलोपैथी और अन्य पारंपरिक उपचार प्रणालियों के आधार पर स्वास्थ्य सेवाएं उपलब्ध कराती है। वो एक प्रशिक्षित रेकी मास्टर भी थी और लोगों का उपचार भी करती थी, और अपना भी, जब उसे ए.एल.एस. हो गया,  जो कि एक तरह की मोटर न्यूरॉन बीमारी होती है, जिसने आखिरकार उसे हम सब से दूर कर दिया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "52"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'एक बात जो मुझे कल्पना के बारे में कभी समझ नहीं आई वो थी उसकी वैकल्पिक दवाओं के प्रति बढ़ती निर्भरता, जैसे कि रेकी। एक ऐसा व्यक्ति जो हर तरह की वैज्ञानिक जानकारी इकट्ठा करके औरतों पर खतरनाक गर्भ निरोधक थोपे जाने का विरोध करती थी, वो खुद ऐसे उपचार पर कैसे विश्वास कर सकती थी, जिनके कोई प्रमाण नहीं हैं?' विनीता का कहना है। '2000 के दशक की शुरुआत में, जब मैंने सहेली आना शुरू किया, तब कल्पना वो नाम था, जिसे आप सहेली के 'पहले चार वर्ष' किताब में पढ़ते थे। मेरे सहेली के साथ लंबे सफर में, कल्पना एक ऐतिहासिक हस्ती थी, जिसके वक्तव्य कहीं किसी स्मारिका में या किसी न्यूज़लेटर में पढ़ने को मिलते थे। जब मेरा सहेली के साथ काम गहरा होता गया, मैं मानने लगी थी कि कल्पना एक अवधारणा थी, एक नारीवादी सिद्धांत। जब आप ऐसे व्यक्ति से आमने-सामने मिलते हैं, आप वही करते हैं जो आम तौर पर युवा नारीवादी करते आए हैं और अभी भी करते हैं-उनको चुनौती देना, उनके तरीकों को चुनौती देना... यह होना स्वाभाविक है। 20 सालों के बाद, आज मुझे लगता है कि काश ऐसा न हआ होता,' दीप्ति कहती है। लेकिन कल्पना के साथ आपके मतभेद के कारण आपका रिश्ता न तो बनता था, न बिगड़ता था। उसमें इन मतभेदों से ऊपर उठकर आप तक पहुँचने की क्षमता थी; वो झगड़े भरी सहेली की बैठक से उठकर, फिर भी आपको घर पर पार्टी के लिए आमंत्रित कर लेती थी, कि सब मिलकर हंस सकें, और हाँ, झगड़ा तो वहाँ भी जारी ही रहता! जैसे कि सविता कहती है, 'उसके साथ रिश्ता राजनैतिक और पारिवारिक, दोनों स्तरों पर था।'"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "2000 के पहले दशक में, एक छोटे लेकिन दृढ़ संकल्प समूह, जिसमें कल्पना भी शामिल थी, ने यौनिक हिंसा और राजकीय दमन के खिलाफ औरतों के समूह का गठन किया-राजकीय दमन के लिए यौनिक हिंसा के बढ़ते उपयोग के खिलाफ एक राष्ट्र स्तरीय नारीवादी प्रतिक्रिया-जो कि मुख्यधारा महिला आंदोलन द्वारा इस मुद्दे पर उचित प्रतिक्रिया करने में विफलता को संबोधित करने का एक प्रयास था। इस नेटवर्क के राष्ट्रीय स्वरूप, और जिस प्रकार के कार्यकर्ता और आंदोलन इससे जुड़े, उन्होंने कल्पना के संस्था-निर्माण तथा पारस्परिक रिश्ते बनाने के कौशल को एक बार फिर बाहर लाया, और उसमें एक नई शक्ति और ऊर्जा भर दी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'कल्पना हमेशा व्यवस्थित और दृढ़ निश्चयी थी, लेकिन मैं सबसे ज़्यादा प्रभावित इस बात से हई कि वो अंत तक राजनैतिक रूप से सक्रीय रही सतनाम याद करते हुए कहती है। अपने अंतिम क्षणों तक मुद्दों पर सक्रिय, अपनी बीमारी की स्थिति की बाधाओं को हराने वाली कल्पना के लिए एकदम सही श्रद्धांजलिः चाहें वह सीएए एनआरसी-एनपीआर का विरोध हो; हिरासत कैम्प को चुनौती देना और कहना, 'मेरी नागरिकता पर शक करें और इस हालत में मुझे वहाँ रख कर मेरी देख-रेख कर लें’, और सीएए विरोधी कार्यकर्ताओं को देश-द्रोह के अंतर्गत हिरासत में लिए जाने के विरोध में ज्ञापन पर हस्ताक्षर करना, उसकी मृत्यु के एक दिन पहले!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अंत में, एक प्यार भारी याद: 2009 में सहेली ऑफिस में आग लगने के बाद, हम सब ने तय किया कि हम सहेली ऑफिस में मिलते हैं, उसी से हमें ऊर्जा मिलेगी। भरे हुए कमरे में, हम सब सहेलियाँ, और सहेली के दोस्त, साथ बैठ कर हँसे, रोए, एक दूसरे से बात कर रहे थे। और वहाँ सब के बीच में, कल्पना बैठी थी और गा रही थी- मैं ज़िंदगी का साथ निभाता चला गया, हर फिक्र को धुएं में उड़ाता चला गया..."
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ज़िन्दाबाद कल्पना! तुम्हें अतीत मानना अभी हमारे लिए संभव नहीं है, तुम्हारा काम और तुम्हारी विरासत हमारे साथ हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सही में, अब वो साँचा ही नहीं रहा जिसमें तुम जैसे लोग गढ़े जाते थे!"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "Page 50 — Image 1\n"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " “कल्पना, अपने जन्मदिन पर, 2017. चित्र: अदिति मेहता”"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "Page 52 — 2 images"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "Image 1\n"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " “सहेली के पहले कुछ सदस्य”"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "Image 2\n"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " “ऑफिस में आग लगने के बाद पुराने-नए दोस्त इकठ्ठा हुए, 2011”"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "Page 53 — 2 images"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "Image 1\n"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " “अंतर्राष्ट्रीय महिला दिवस”"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "Image 2\n"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " “HPV वैक्सीन के खिलाफ प्रेस कॉन्फरेंस, 28 Dec 2009”"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "imageCombo",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.png",
+            "alt": {
+              "en": "",
+              "hi": ""
+            },
+            "credit": "An early International Women’s Day, 8 March rally.",
+            "creditUrl": "",
+            "creditType": "text",
+            "class": "h-200"
+          },
+          {
+            "type": "image",
+            "url": "/5.png",
+            "alt": {
+              "en": "",
+              "hi": ""
+            },
+            "credit": "An anti HPV vaccine press conference, 28 December, 2009.",
+            "creditUrl": "",
+            "creditType": "text",
+            "class": "h-200"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article309 — image 1",
+              "hi": "लेख 309 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article309 — image 2",
+              "hi": "लेख 309 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article309 — image 3",
+              "hi": "लेख 309 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
     ]
+  }
 }

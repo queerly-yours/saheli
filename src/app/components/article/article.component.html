@@ -1,12 +1,71 @@
 <div class="article-container">
+    <ng-template #imageComboTemplate let-combo>
+    <div class="image-combo" [ngClass]="combo.class">
+        @for (item of combo.content; track $index) {
+        <div class="image-combo-item">
+            <img [src]="imageURL + articleId + item.url" [alt]="item.alt[currentLang]" [class]="item.class" />
+            @if(item.creditType === elements.TEXT){
+            <span class="credit">
+                <span [innerHTML]="item.credit | articleLinks"></span>
+            </span>
+            }
+            @else {
+            <a class="credit" [href]="item.creditUrl" target="_blank">
+                {{ item.credit }}
+            </a>
+            }
+        </div>
+        }
+    </div>
+    </ng-template>
+
+    <ng-template #listItemTemplate let-entry>
+        @if (entry.type === elements.LINK) {
+        <a [href]="entry.url" target="_blank" rel="noopener noreferrer" class="li-link">{{ entry.text }}</a>
+        } @else if (entry.runs) {
+        @for (run of entry.runs; track $index) {
+        <span [ngClass]="run.class"><span [innerHTML]="run.text | articleLinks"></span></span>
+        }
+        } @else {
+        <span [innerHTML]="entry.text | articleLinks"></span>
+        }
+        @for (child of entry.children || []; track $index) {
+        <ng-container *ngTemplateOutlet="listTemplate; context: { $implicit: child }" />
+        }
+    </ng-template>
+
+    <ng-template #listTemplate let-list>
+        @if (list.style === 'number') {
+        <ol class="article-list" [ngClass]="list.class" [attr.lang]="currentLang"
+            [attr.start]="list.start || 1" [style.list-style-type]="list.markerType || 'decimal'">
+            @for (entry of list.items[currentLang] || []; track $index) {
+            <li [ngClass]="entry.class" [attr.value]="entry.value ?? null">
+                <ng-container *ngTemplateOutlet="listItemTemplate; context: { $implicit: entry }" />
+            </li>
+            }
+        </ol>
+        } @else if (list.style === 'bullet') {
+        <ul class="article-list" [ngClass]="list.class" [attr.lang]="currentLang">
+            @for (entry of list.items[currentLang] || []; track $index) {
+            <li [ngClass]="entry.class">
+                <ng-container *ngTemplateOutlet="listItemTemplate; context: { $implicit: entry }" />
+            </li>
+            }
+        </ul>
+        }
+    </ng-template>
 
     @for (section of articleContent; track $index) {
 
     @switch (section.type) {
 
+    @case (elements.LINK) {
+    <a [href]="section.url" target="_blank" rel="noopener noreferrer">{{ section.content?.[currentLang] || section.text?.[currentLang] || section.text }}</a>
+    }
+
     @case (elements.PARAGRAPH) {
     <p class="article-paragraph" [ngClass]="section.class + ' ' + (currentLang === 'hi' ? 'lh-16 fs-18' : '')">
-        {{ section.content[currentLang] }}
+        <span [innerHTML]="section.content[currentLang] | articleLinks"></span>
     </p>
 
     @if (section.content.popover) {
@@ -20,19 +79,19 @@
         @if (item.type !== elements.SUPERSCRIPT) {
         @if (item.type === elements.PARAGRAPH) {
         <span [ngClass]="item.class + ' ' + (currentLang === 'hi' ? 'lh-16 fs-18' : '')">
-            {{ item.content[currentLang] }}
+            <span [innerHTML]="item.content[currentLang] | articleLinks"></span>
         </span>
         } @if (item.type === elements.LINK) {
         <a [href]="item.url" target="_blank"> {{item.content[currentLang]}}</a>
         }
         @if (item.type === elements.QUOTE) {
         <span class="article-quote">
-            {{ item.content[currentLang] }}
+            <span [innerHTML]="item.content[currentLang] | articleLinks"></span>
         </span>
         }
         @if (item.type === elements.LIGHTBOX) {
         <span class="lightbox" (click)="openLightbox(item.content.lightboxContent)">
-            {{ item.content[currentLang] }}
+            <span [innerHTML]="item.content[currentLang] | articleLinks"></span>
         </span>
         }
         } @else {
@@ -51,7 +110,7 @@
 
             @if(section.image.creditType === elements.TEXT){
             <span class="credit">
-                {{ section.image.credit }}
+                <span [innerHTML]="section.image.credit | articleLinks"></span>
             </span>
             }
             @else {
@@ -64,23 +123,7 @@
     }
 
     @case (elements.IMAGECOMBO) {
-    <div class="image-combo" [ngClass]="section.class">
-        @for (item of section.content; track $index) {
-        <div class="image-combo-item">
-            <img [src]="imageURL + articleId + item.url" [alt]="item.alt[currentLang]" [class]="item.class" />
-            @if(item.creditType === elements.TEXT){
-            <span class="credit">
-                {{ item.credit }}
-            </span>
-            }
-            @else {
-            <a class="credit" [href]="item.creditUrl" target="_blank">
-                {{ item.credit }}
-            </a>
-            }
-        </div>
-        }
-    </div>
+    <ng-container *ngTemplateOutlet="imageComboTemplate; context: { $implicit: section }" />
     }
 
     @case (elements.IMAGETEXT) {
@@ -95,7 +138,7 @@
         </div>
 
         <div class="text">
-            <p [class]="section.content.class">{{ section.content[currentLang] }}</p>
+            <p [class]="section.content.class"><span [innerHTML]="section.content[currentLang] | articleLinks"></span></p>
         </div>
     </div>
     }
@@ -104,7 +147,7 @@
     @if (section.layout === 'left') {
     <div class="pullquote">
         <span class="quote">`</span>
-        <p class="quote-text">{{ section.content[currentLang] }}</p>
+        <p class="quote-text"><span [innerHTML]="section.content[currentLang] | articleLinks"></span></p>
     </div>
     } @else if(section.layout === 'withImage') {
     <div [class]="'pullquote-wrapper' + ' ' + section.class">
@@ -112,7 +155,7 @@
             <img [src]="imageURL + articleId + section.image.url" [alt]=" section.image.alt[currentLang]" />
             @if( section.image.creditType === elements.TEXT){
             <span class="credit">
-                {{ section.image.credit }}
+                <span [innerHTML]="section.image.credit | articleLinks"></span>
             </span>
             }
             @else {
@@ -123,7 +166,7 @@
         </div>
         <div class="pullquote">
             <span class="quote">`</span>
-            <p class="quote-text">{{ section.content[currentLang] }}</p>
+            <p class="quote-text"><span [innerHTML]="section.content[currentLang] | articleLinks"></span></p>
         </div>
     </div>
     }
@@ -133,10 +176,10 @@
     @case (elements.HEADING) {
     <ng-container>
         @if (section.level === 2) {
-        <h2>{{ section.content[currentLang] }}</h2>
+        <h2><span [innerHTML]="section.content[currentLang] | articleLinks"></span></h2>
         }
         @if (section.level === 3) {
-        <h3>{{ section.content[currentLang] }}</h3>
+        <h3><span [innerHTML]="section.content[currentLang] | articleLinks"></span></h3>
         }
     </ng-container>
     }
@@ -144,8 +187,8 @@
 
     <!--- SUBHEADING --->
     @case (elements.SUBHEADING) {
-    <div class="article-subheading {{'subh-'+[currentLang]}}" [ngClass]="section.class">
-        {{ section.content[currentLang] }}
+    <div [class]="'article-subheading subh-' + currentLang" [ngClass]="section.class">
+        <span [innerHTML]="section.content[currentLang] | articleLinks"></span>
     </div>
     }
 
@@ -154,7 +197,7 @@
     @case (elements.POETRY) {
     <div>
         @for(item of section.content[currentLang]; track $index) {
-        <div class="article-poetry">{{item}}</div>
+        <div class="article-poetry"><span [innerHTML]="item | articleLinks"></span></div>
         }
     </div>
     }
@@ -163,7 +206,7 @@
 
     <div class="poem-container">
 
-        <!-- <h2 class="poem-title">{{ section.title }}</h2> -->
+        <!-- <h2 class="poem-title"><span [innerHTML]="section.title | articleLinks"></span></h2> -->
 
         @for (stanza of section.stanzas; track $index) {
 
@@ -175,7 +218,7 @@
 
             <div>
                 @for (line of stanza.lines; track $index) {
-                <p class="mt-0 mb-0">{{ line }}</p>
+                <p class="mt-0 mb-0"><span [innerHTML]="line | articleLinks"></span></p>
                 }
             </div>
 
@@ -199,7 +242,7 @@
 
     @case (elements.POETRYAUTHOR) {
     <div [ngClass]="section.content.popover ? 'flex-display': ''">
-        <div [class]="'article-poetry-author' + ' ' + section.class">{{section.content[currentLang]}}</div>
+        <div [class]="'article-poetry-author' + ' ' + section.class"><span [innerHTML]="section.content[currentLang] | articleLinks"></span></div>
         @if (section.content.popover) {
         <sup class="triangle" [appPopover]="dynamicPopover" [popoverData]="section.content.popover"></sup>
         }
@@ -210,11 +253,11 @@
     <div class="dictionary-wrapper">
         @for (item of section.content[currentLang]; track $index) {
         <div class="dictionary-entry">
-            <div class="word">{{item.word}}</div>
-            <div class="part-of-speech">{{item.partOfSpeech}}</div>
+            <div class="word"><span [innerHTML]="item.word | articleLinks"></span></div>
+            <div class="part-of-speech"><span [innerHTML]="item.partOfSpeech | articleLinks"></span></div>
 
             <div class="definition">
-                {{item.meaning}}
+                <span [innerHTML]="item.meaning | articleLinks"></span>
             </div>
         </div>
         }
@@ -224,43 +267,38 @@
     <!-- QUOTE -->
     @case (elements.QUOTE) {
     <blockquote class="article-quote">
-        {{ section.content[currentLang] }}
+        <span [innerHTML]="section.content[currentLang] | articleLinks"></span>
     </blockquote>
     }
 
     <!-- IMAGE FULL WIDTH -->
     @case (elements.IMAGE) {
     <figure class="article-image">
-        <img [src]="section.url" />
-        <figcaption>{{ section.caption[currentLang] }}</figcaption>
+        <img [src]="articleImageUrl(section.url)" [alt]="section.alt?.[currentLang] || ''" />
+        <figcaption><span [innerHTML]="section.caption?.[currentLang] | articleLinks"></span></figcaption>
     </figure>
     }
 
     <!-- LIST -->
-    @case (elements.LIST) {
-    @if (section.style === 'bullet') {
-    <ul [class]="section.class">
-        @for (item of section.items[currentLang]; track $index) {
-        <li [class]="'mb-5' + ' ' + item.class">
-            @if (item.type === elements.LINK) {
-            <a [href]="item.url" target="_blank" class="li-link">
-                {{ item.text }}
-            </a>
-            } @else {
-            {{ item.text }}
-            }
-        </li>
-        }
-    </ul>
+    @case (elements.TABLE) {
+    <div class="article-table-scroll" tabindex="0" role="region"
+        [attr.aria-label]="currentLang === 'hi' ? 'लेख की तालिका' : 'Article table'" [attr.lang]="currentLang">
+        <table class="article-source-table">
+            <tbody>
+                @for (row of section.rows[currentLang]; track $index) {
+                <tr>
+                    @for (cell of row; track $index) {
+                    <td><span [innerHTML]="cell | articleLinks"></span></td>
+                    }
+                </tr>
+                }
+            </tbody>
+        </table>
+    </div>
     }
 
-    @if (section.style === 'number') {
-    <ol [class]="section.class">
-        @for (item of section.items[currentLang]; track $index) {
-        <li [class]="'mb-5' + ' ' + item.class">{{ item.text }}</li>
-        }
-    </ol>
-    }
+    @case (elements.LIST) {
+    <ng-container *ngTemplateOutlet="listTemplate; context: { $implicit: section }" />
     }
 
     <!-- TWO COLUMN -->
@@ -273,13 +311,13 @@
         <div class="text-column">
 
             <u class="title">
-                {{ section.columns[0].title }}
+                <span [innerHTML]="section.columns[0].title | articleLinks"></span>
             </u>
 
             <div class="poem" [ngClass]="section.columns[0].italic ? 'fs-italic' : ''">
 
                 @for (line of section.columns[0].content; track $index) {
-                <span>{{ line }}</span><br>
+                <span><span [innerHTML]="line | articleLinks"></span></span><br>
                 }
 
             </div>
@@ -312,8 +350,12 @@
 
     <!-- CUSTOM YELLOW BOX -->
     @case (elements.CUSTOMYELLOWBOX) {
-    <div class="custom-yellow-box">
+    <div class="custom-yellow-box" [ngClass]="[section.class || '', boxVariantClasses[section.variant] || '']" [attr.lang]="currentLang"
+        [style.--poem-rows]="section.variant === 'poem' ? section.items.length - 1 : null">
         @for (item of section.items; track $index) {
+        @if (item.type === elements.IMAGECOMBO) {
+        <ng-container *ngTemplateOutlet="imageComboTemplate; context: { $implicit: item }" />
+        }
         @if (item.type === elements.BANNERIMAGE) {
         <div class="banner-image">
             <div class="banner-image-block">
@@ -321,7 +363,7 @@
 
                 @if(item.image.creditType === elements.TEXT){
                 <span class="credit">
-                    {{ item.image.credit }}
+                    <span [innerHTML]="item.image.credit | articleLinks"></span>
                 </span>
                 }
                 @else {
@@ -335,7 +377,7 @@
 
         @if (item.type === elements.SUBHEADING) {
         <div class="article-subheading" [ngClass]="item.class">
-            {{ item.content[currentLang] }}
+            <span [innerHTML]="item.content[currentLang] | articleLinks"></span>
         </div>
         }
 
@@ -345,14 +387,14 @@
             @if (item.type !== elements.SUPERSCRIPT) {
             @if (item.type === elements.PARAGRAPH) {
             <span [ngClass]="item.class + ' ' + (currentLang === 'hi' ? 'lh-16 fs-18' : '')">
-                {{ item.content[currentLang] }}
+                <span [innerHTML]="item.content[currentLang] | articleLinks"></span>
             </span>
             } @if (item.type === elements.LINK) {
             <a [href]="item.url" target="_blank"> {{item.content[currentLang]}}</a>
             }
             @if (item.type === elements.QUOTE) {
             <span class="article-quote">
-                {{ item.content[currentLang] }}
+                <span [innerHTML]="item.content[currentLang] | articleLinks"></span>
             </span>
             }
             } @else {
@@ -365,26 +407,15 @@
 
         @if (item.type === elements.PARAGRAPH) {
         <p class="article-paragraph" [ngClass]="item.class + ' ' + (currentLang === 'hi' ? 'lh-16 fs-18' : '')">
-            {{ item.content[currentLang] }}
+            <span [innerHTML]="item.content[currentLang] | articleLinks"></span>
         </p>
         }
 
         @if (item.type === elements.LIST) {
-        @if (item.style === 'bullet') {
-        <ul [class]="item.class">
-            @for (item of item.items[currentLang]; track $index) {
-            <li [class]="'mb-5' + ' ' + item.class">
-                @if (item.type === elements.LINK) {
-                <a [href]="item.url" target="_blank" class="li-link">
-                    {{ item.text }}
-                </a>
-                } @else {
-                {{ item.text }}
-                }
-            </li>
-            }
-        </ul>
+        <ng-container *ngTemplateOutlet="listTemplate; context: { $implicit: item }" />
         }
+        @if (item.type === elements.LINK) {
+        <a [href]="item.url" target="_blank" rel="noopener noreferrer">{{ item.content?.[currentLang] || item.text?.[currentLang] || item.text }}</a>
         }
         }
     </div>
@@ -409,7 +440,7 @@
             }
 
             @if (item.type === elements.TEXT) {
-            <span>{{ item.text }}</span>
+            <span><span [innerHTML]="item.text | articleLinks"></span></span>
             }
             }
         </div>

@@ -1,0 +1,117 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "governance by ordinance!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "It is indeed interesting to speculate how the Central government, when it comes to issues and everyday lives, is repeatedly bypassing democratic consultative processes and unilaterally governing through ordinances! This of course means that groups directly affected by these ordinances may not be a part of the process, and that their voices remain unacknowledged by the government even though there has been much uproar on the issues. Ordinances are temporary laws promulgated by the President of India on the recommendation of the Union Cabinet and can be issued only when the Parliament is not in session. However, time after time, it seems this government is waiting for the Parliamentary Sessions to get over to then sneakily pass these ordinances with little deliberation. So how should we understand these moves of the government? As a strategic misuse of a legal option? As a way to avoid putting controversial Bills to test on the floor of the Rajya Sabha where it does not have a majority? Or simply as a means of unilaterally imposing their will on the people?"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Example 1: The Muslim Women (Protection of Rights on Marriage) Ordinance, (known as the Triple Talaq Bill) was rushed through the Lok Sabha, but got stuck in the Rajya Sabha because of many objections to it! So the government promulgated an ordinance in Sept 2018, and repromulgated it in Jan 2019!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Example 2: The Aadhaar and Other Laws (Amendment) Bill was rushed through the Lok Sabha in Jan 2019. Criticised for prioritising the demands of companies over the needs and privacy of citizens, it was not even tabled in the Rajya Sabha. And instead, disingenuously pushed through as an ordinance in Feb 2019!"
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article321 — image 1",
+            "hi": "लेख 321 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह विचार वास्तव में दिलचस्प है कि किस तरह रोज़मर्रा की ज़िन्दगी और उससे जुड़े मुद्दों के सम्बन्ध में केन्द्रीय सरकार बार-बार लोकतान्त्रिक और परामर्श पर आधारित प्रक्रियाओं को दरकिनार कर अध्यादेशों माध्यम से एकतरफा शासन चला रही है। इसका सीधा मतलब यही है कि जो समूह इस अध्यादेश से प्रभावित हो रहे हैं, वह प्रकिया का हिस्सा नहीं थे और उनकी आवाज़ सरकार द्वारा नहीं सुनी गयी। भले ही मुद्दों पर कितना ही हंगामा क्यूँ न हुआ हो। अध्यादेश केंद्रीय मंत्रिमंडल की सिफारिश पर भारत के राष्ट्रपति द्वारा जारी अस्थायी कानून हैं और यह तभी जारी किया जा सकता है जब संसद सत्र में न हो। लेकिन एक के बाद एक अध्यादेश आने से ऐसा लगता है कि यह सरकार संसद सत्रों के पूरा होने का इंतज़ार करती है ताकि वह चुपके से अध्यादेशों को बिना विचार विमर्श कर पारित कर दे। तो हमे सरकार की इन गतिविधियों को किस प्रकार से देखना समझना चाहिए? कानूनी विकल्प के दुरुपयोग के रूप में? विवादित विधेयकों को राज्य सभा के सदन में, जहां सरकार का बहुमत नहीं है, वहाँ परीक्षण से बचाव के रास्ते के रूप में? या फिर अपनी एक तरफ़ा सोच लोगों पर थोपने के साधन के रूप में?"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold fs-italic",
+              "content": {
+                "hi": "उदाहरण 1: "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "मुस्लिम महिला (मुस्लिम महिला विवाह अधिकार संरक्षण) अध्यादेश जिसे ट्रिपल तलाक अध्यादेश के नाम से भी जाना जाता है, इस बिल को जल्दबाज़ी में लोकसभा में पारित करवाया गया मगर राज्यसभा में मतभेदों के चलते यह बिल अटक गया। इसलिए सरकार द्वारा सितम्बर 2018 में अध्यादेश जारी किया गया जिसे जनवरी में पुनः जारी किया गया।"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold fs-italic",
+              "content": {
+                "hi": "उदाहरण 2: "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "जनवरी 2019 में आधार और अन्य विधियां (संशोधन) विधेयक लोकसभा में पारित किया। इस विधयेक की नागरिकों की जरूरतों और निजिता की बजाय कंपनियों की मांगों को प्राथमिकता देने के लिए आलोचना की गयी थी। यह विधेयक राज्य सभा पेश भी नहीं किया गया। इसे बिना किसी निष्ठा और ईमानदारी के साथ फरवरी 2019 में अध्यादेश के रूप में जारी कर दिया गया।"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article321 — image 1",
+              "hi": "लेख 321 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "SAFE IN THE CITY?"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "the figures do the talking"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Earlier this year, we had conducted a survey on sexual assault during a series of self-defence workshops organised with women studying and working in Delhi and Lucknow."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Some significant findings of our survey:"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "\"Nervous...scared...disturbed...dejected...fearful ...angry...disgusted...humiliated\" were some of the expressions women used to describe how they felt."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "While friends, acquaintances and relatives figured high on the list of aggressors, most women said that the aggressor was a stranger."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Thrice as many women said that the attack occurred during morning and afternoon, contrary to the popular notion that such acts happen only after dark."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Twice as many women reported the presence of a bystander whose reaction predictably enough was to ignore what was happening. In some cases, women said that the bystander joined the attacker."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Most attacks occurred in public spaces like roads, public transport etc."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Many women also reported being attacked at home."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Almost five times as many women described the attacker as being smart or well dressed, thereby debunking the notion that \"well-off\" or educated people don't harass women."
+      }
+    },
+    {
+      "type": "customYellowBox",
+      "items": [
+        {
+          "type": "subHeading",
+          "content": {
+            "en": "SOMETHING TO THINK ABOUT"
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "A shocking 95 out of 100 women said they would not inform the police about the incident. Just goes to show the lack of confidence in the police force and in the judicial system."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "Lack of trust, fear of further complications, negative publicity were some of the reasons that women cited for not reporting the crime to the police."
+          }
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article413 — image 1",
+            "hi": "लेख 413 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "2002 के प्रारंभ में दिल्ली और लखनऊ में छात्राओं और कामकाजी महिलाओं के लिए आत्मरक्षा कार्यशालाओं का आयोजन किया गया। इन कार्यशालाओं के दौरान यौनिक हिंसा पर हमने एक सर्वे भी किया था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "चिंताजनक बात है कि इंटरव्यू में शामिल सभी महिलाएं किसी न किसी प्रकार की यौनिक हिंसा का शिकार हुई थीं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "VISUAL"
+        }
+      },
+      {
+        "type": "table",
+        "class": "article-source-table",
+        "rows": {
+          "hi": [
+            [
+              "बिना इजाज़त के स्पर्श",
+              "21%"
+            ],
+            [
+              "शारीरिक हमले की शिकार",
+              "7%"
+            ],
+            [
+              "अश्लील फोन काल्स",
+              "19%"
+            ],
+            [
+              "अंग-प्रदर्शन (फ्लैशिंग",
+              "14%"
+            ],
+            [
+              "पीछा किया गया",
+              "19%"
+            ],
+            [
+              "बलात्कार की शिकार",
+              "3%"
+            ],
+            [
+              "यौनिक स्पर्श के लिए मजबूर",
+              "3%"
+            ],
+            [
+              "शाब्दिक आक्रमण",
+              "14%"
+            ]
+          ]
+        }
+      },
+      {
+        "type": "list",
+        "style": "bullet",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "प्रतिशत के आंकड़े पूर्ण अंकों में"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "उत्तर देने वालों की संख्या : 153"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "ज्यादातर औरतों की उम्र 15 से 30 वर्ष के बीच थी।"
+            }
+          ]
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सर्वे के कुछ महत्वपूर्ण निष्कर्ष"
+        }
+      },
+      {
+        "type": "list",
+        "style": "bullet",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "अपनी भावनाओं को महिलाओं ने “घबराई... आतंकित… अशांत... डरी... निराश... क्रोधित... अपमानित \" इत्यादि शब्दों में व्यक्त किया।"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "अपराधियों की सूची में दोस्त, परिचित, और रिश्तेदार हालांकि सबसे ऊपर थे, ज्यादातर महिलाओं ने बताया कि अपराधी कोई अजनबी था।"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "तीन गुणा महिलाओं ने बताया कि ये अपराध दिन के उजाले में हुए। ठीक उस आम धारणा के विपरीत जिसके अनुसार इस तरह के अपराध केवल अंधेरे में ही होते हैं।"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "दो गुणा महिलाओं ने बताया कि अपराध के समय अन्य व्यक्ति मौजूद था / थे परंतु हादसे को नज़रअंदाज़ किया गया, जो एक आम प्रतिक्रिया है। कुछ मामलों में, महिलाओं ने बताया कि दर्शक भी अपराध में शामिल हुआ/हुए।"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "ज्यादातर हमले सार्वजनिक जगहों सड़कों पर या सार्वजनिक परिवहनों, इत्यादि में हुए।"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "कई महिलाओं ने घर के अंदर भी हमले होने की बात कही।"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "पांच गुणा महिलाओं ने अपराधी को स्मार्ट या बना-ठना बताया, जो उस धारणा को चुनौती देता है कि संपन्न और शिक्षित परिवार के लोग महिलाओं का उत्पीड़न नहीं करते।"
+            }
+          ]
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "कुछ बातें जो सोचने को विवश करती हैं"
+        }
+      },
+      {
+        "type": "list",
+        "style": "bullet",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "100 में से 95 महिलाओं ने कहा कि वे अपराध के बारे में पुलिस को सूचित नहीं करेंगी। इससे यही पता चलता है कि पुलिस और न्यायिक व्यवस्था पर उनका भरोसा नहीं है।"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "अविश्वास, समस्या के अधिक उलझने और बुरे प्रचार का डर, अपराध के बारे में पुलिस को सूचना न देने के अन्य कारण बताए गए।"
+            }
+          ]
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article413 — image 1",
+              "hi": "लेख 413 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
+}

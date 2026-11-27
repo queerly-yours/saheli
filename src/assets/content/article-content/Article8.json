@@ -1,32 +1,39 @@
 {
   "sections": [
-     {
+    {
       "type": "subHeading",
       "class": "",
       "content": {
         "en": "A morning to remember...",
-        "hi": ""
+        "hi": "उत्सव एवं संघर्ष : स्वतित्त राजनीति का सशक्तिकरण  :\nएक यादगार सुबह..."
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "An indignant, “Hey, where’s my name?!”… followed by a pleased, “Aha, there it is…!” Women peering over each other’s shoulders, stretching up to find their names inscribed on a white banner in various colours, in different handwritings. Names of all the women who have ever been in Saheli. Names gleaned from old daily diaries, minutes books, letters, e-mails and word of mouth. An attempt to record what was hitherto only oral history.",
-        "hi": ""
+        "hi": "एक रोषपूर्ण आवाज, \"अरे, मेरा नाम कहाँ है?\" फिर एक खुशी की लहर, ओह, यहां है।\" एक सफेद बैनर पर रंग-बिरंगे अक्षरों में, अलग-अलग लिखाई से लिखे अपने नाम उचक-उचक कर देखती - एक दूसरे के कंधों पर से झांकती महिलाएं, उन सभी महिलाओं के नाम जो सहेली में किसी भी समय रही हैं। पुरानी डायरियों, मिनिट बुक्स, चिट्ठियों और मुंह जबानी इकट्ठा किए सारे नामों की सूची, अब तक के मौखिक इतिहास को रिकार्ड करने की कोशिश!"
+      }
+    },
+    {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "\"The faces have changed, of course... the flyover is the same\""
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Bal Bhawan on August 12, 2006, was witness to a historic occasion: Saheli completes 25 years of activism. As Kalpana, one of the founder members succinctly put it, “One of our main achievements is that 25 years have gone by, and we are still here. When Saheli started in 1981, we did not know how far we would come. The values have not changed. The faces have changed, of course. The flyover is the same…we keep thinking it will fall, but it still hasn’t. I want to congratulate ourselves, those who have gone by and those who are here, as well as those who will come, for keeping us going for a long long time.”",
-        "hi": ""
+        "hi": "बाल भवन में 12 अगस्त, 2006 का ऐतिहासिक दिन सहेली के 25 वर्ष के एक्टीविज़म का चश्मदीद गवाह। जैसा कि कल्पना, सहेली की एक संस्थापिका सदस्य ने बड़े सारगर्भित शब्दों में कहा, 'हमारी मुख्य उपलब्धि यह है कि 25 वर्ष बीत गए हैं और आज हम सब यहां एक साथ है। जब 1981 में सहेली की शुरूआत हुई थी तो हम नहीं जानते थे कि हम कितनी दूर जाएंगे, हमारे मूल्य नहीं बदले हैं. हां चेहरे जरूर बदल गए हैं, पर फ्लाइओवर वहीं है हम अक्सर सोचते हैं कि शायद किसी दिन वह गिर जाएगा..मगर वह बदस्तूर है। मैं, हम सब उन अपनों को बधाई देना चाहती हूं जो बाहर चले गए हैं, जो यहां हैं और जो आएंगे और जो सहेली को एक लंबे अर्से तक चलाते रहेंगे।\""
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Almost two hundred women came – 3 months old to 80 years, from Mumbai and Munsiyari, Betul and Bangalore, Hyderabad, Jaipur, Pune, Kolkata and Canada. The invitations had gone more than four months earlier, and everyone made time to be with Saheli. And it was a day for matters of the heart, of politics, of memories…of togetherness. Some the past, some the present, and all the future of Saheli. Old friends and new, milling around and sipping tea, some taking a quick bath, until they were ushered into the hall, decorated with glorious posters and banners that we had put together for the occasion.",
-        "hi": ""
+        "hi": "‘चेहरे ज़रूर बदल गए हैं, पर फ़्लाइओवर वहीं हैं’"
       }
     },
     {
@@ -51,128 +58,145 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "“Hey Jee Re .. Hey Jee Re ..”",
+              "hi": "आने वाली महिलाओं की संख्या लगभग 200 थी। 3 मास से लेकर 80 साल तक की उम्र तक की महिलाएं - कहां कहां से आई...मुंबई, और मुन्स्यारी, बेतूल और बंगळूर, हैदराबाद, इंदौर, जयपुर, पुणे, कोलकाता और कैनेडा से। आमंत्रण पत्र 3 माह पहले भेज दिए गए थे और सभी नें सहेली के साथ होने का समय निकाल ही लिया। वह दिन था - दिल का राजनीति का, यादगारों का और एक साथ  कुछ सहेली के गुजरे जमाने का, कुछ आज का और बाकी सब कुछ आगे आने वाले समय का - पुराने और नए मित्र इकट्ठा चाय की चुस्कियां लेते, बतियाते,  कुछ जल्दी से नहा-धोकर तैयार हो के हाल में घुसते हुए, वह हाल जिसे आज के दिन के लिए शानदार पोस्टरों और बैनरों से सजाया गया था। हाल की सीढ़ियों पर कतारों से बैठते लोगों का जोश... पुराने पसंदीदा गाने 'हे, जीरे’ की गुनगुनाहट की गूंजती ध्वनि...हाल का माहौल देखने लायक था। 25वीं वर्षगांठ का वह दिन - सहेली की स्वायत्तता के लेखे-जोखे का दिन! 1981 में हमने जिस तरह की स्वायत्तता की कल्पना की थी - आज की बदलती दुनिया की वास्तविकता में उसको कितना व्यवहार में ला पा रहे हैं, यह हमें सहेली की प्रस्तुतियों व दूसरे स्वायत्त आंदोलन के मित्रों के साथ अनुभवों व विश्लेषणों को बांटकर देखना था। और संचालन का भार संभालती वाणी सुबह की शुरूआत कर चुकी थी!"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " the sounds of the old favourite song filled the room, as more people filtered in to take their seats on the steps of the amphitheatre.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The meeting to mark 25 years was an occasion to take stock of what kind of autonomy we had dreamed of in 1981 and what is the practice in the reality of today’s changing world – seen through presentations by Saheli as well as a sharing of experiences and analyses by friends from other autonomous movements.",
-        "hi": ""
+        "hi": "श्वेता ने इस बात को मानते हुए कि उसे काफी घबराहट हो रही हैं, सहेली व उसकी सदस्याओं का परिचय पर्दे पर तस्वीरें दिखा कर दिया। गौरी के गराज में सहेली के पहले दफ़्तर की तस्वीर, जहां केवल एक मेज़ और चंद बेंत की कुर्सियां थीं। इसका काफी सराहनापूर्ण हंसी से स्वागत हुआ और उसके बाद उनकी लंबी सांसें - यह जानकर कि हम फ्लाईओवर के नीचे सहेली के दफ्तर में आज भी उन कुर्सियों पर बैठते हैं। श्वेता ने बताया कि हमारी राजनैतिक अवधारणाओं में एक निरंतरता अभी भी है, जब की हमने नई चुनौतियों की प्रतिक्रिया स्वरूप अपने को बदला भी है ।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "And with Vani conducting the show, the morning had begun!",
-        "hi": ""
+        "hi": "सहेली का हर सदस्य अलग-अलग आशाएं, अपेक्षाएं लेकर आया...कुछ भावनात्मक, कुछ राजनैतिक और कुछ हर एक के जीवन की परिस्थितियां अलग रही हैं, कोशिश हमेशा यही रही है कि ज़रूरतों, गुणों, क्षमताओं और योग्यताओं, कमजोरियों और अपनी मजबूतियों को ध्यान में रखकर हम आगे बढ़ें।  हमारे मित्र, सहायक और सहयात्री जिन्होंने हमेशा साथ दिया, शुरू से आज तक हमारी ताकत रहे हैं। कुछ ऐसे भी हैं जिन्होंने सहेली के दफ्तर में कदम भी नहीं रखा, फिर भी वे सहेली की राजनीति से जुड़े रहे हैं और वे हम से कभी-कभी जवाबदेही भी मांगते हैं। सहेली ने बहुत जिंदगियों को छुआ है। कौन जानता है कब, कहां, कौन-सी सहेली मिल जाएगी। जब हमने कुछ औरतों से पूछा कि वे सहेली क्यों नहीं आती? क्या उन्होंने सहेली को छोड़ दिया है? उनका जवाब था, \"कौन कहता है हमने सहेली को छोड़ दिया? हमने सहेली को नहीं छोड़ा है।\""
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Shweta, who confessed that she was very nervous, gave a brief introduction to what Saheli is, and who we are, along with showing pictures projected on a screen on stage. Photographs of the first office in Gouri’s garage, with the cane chairs and table, drew appreciative laughs from the audience – not to mention the gasps when we told everyone that we still sit on the very same chair underthe flyover today! Shweta stressed that there has been a continuity in our political perspective, while we have changed in response to newer challenges.",
-        "hi": ""
+        "hi": "गैर बराबरियों को चुनौती"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "“Every member of Saheli has come with different hopes, and expectations… some emotional, others political and yet others…something else… Everyone’s life situation has been different. The attempt has always been to move forward keeping in mind differing needs, talents, skills, weaknesses and strengths,” she added.",
-        "hi": ""
+        "hi": "वाणी ने सहेली के महत्वपूर्ण योगदान के निम्न उदाहरण देते हुए बताया, 'सहेली के काम ने गैर-बराबरियों को सामने लाया है और उनको चुनौतियां दी हैं। सहेली कभी भी बहुत बड़ी संस्था नहीं रही, सहेली की कई पीढ़ियों की यही कमज़ोरी भी रही है और ताकत भी, उसके छोटे आकार में ही है। क्या हम कुछ बदलाव ला सकते हैं? दरअसल सहेली है क्या? मकसद तो कुछ बदलाव ही लाना है न?"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The source of our strength has been our friends, supporters and co-travellers, who have always stood by us – right from the very beginning until now. There are some who may have never stepped into our office, but feel linked to Saheli’s politics, and sometimes demand accountability from us!",
-        "hi": ""
+        "hi": "हमारी शुरूआत \"औरतों के लिए एक जगह की तरह हुई एक अभियान समूह जिसने घरेलू हिंसा झेलती महिलाओं तक पहुंचने की कोशिश की और जब हमने उनके साथ बातचीत की तो पाया कि वहां एक गहरी खामोशी है, जिसे तोड़ा जाना जरूरी है। आज एक रिक्शावाला भी जानता है कि महिला संगठन क्या है? लेकिन 25 साल पहले 'औरतों की एक जगह’ बिल्कुल नई अवधारणा थी, महिलाओं के लिए अपने घर से बाहर निकलकर एक सार्वजनिक जगह को अपनी जगह मानना, एक क्रांति से कम नहीं था। घरेलू हिंसा को सामाजिक मान्यता मिलना; कानूनों में गैरबराबरी, जिससे वह परिवार से कट जाती हैं; संपत्ति के गैरबराबर कानून और सामुदायिक पहचान आदि के मुद्दों को घरेलू हिंसा से जोड़ना - हमारे काम रहे हैं।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Saheli has touched many lives… and who knows where, how and which Saheli one will encounter! When we asked some of the women who do not or cannot come to Saheli for whatever reasons, why they had left Saheli, they replied, “Who said we have left Saheli? We have NOT left Saheli!”",
-        "hi": ""
+        "hi": "और जब पाटनचेरू के एक महिला समूह ने नेटएन गर्भनिरोधक सुइयों के अनैतिक ढंग से इस्तेमाल किए जाने का पता लगाया, तो सहेली ने गलत स्वास्थ्य नीतियों को महिलाओं पर हिंसा के मुद्दे से जोड़ कर उसे प्रकाशित किया। जनसंख्या नियंत्रण के राष्ट्रीय एजेंडे का महिलाओं पर प्रभाव, खतरनाक गर्भ निरोधकों के महिलाओं पर इस्तेमाल को महिलाओं पर हिंसा व स्वास्थ्यनीतियों से जोड़ा और उन्हें प्रकाश में लाया गया।"
       }
     },
-     {
+    {
       "type": "subHeading",
       "class": "",
       "content": {
         "en": "CHALLENGING INEQUALITIES...",
-        "hi": ""
+        "hi": "और इसी तरह सांप्रदायिकता एक निजी जगह परिवार में किस तरह हिंसा झेल रही हैं- भयमुक्त माहौल में जी रही हैं... इनको धार्मिक और सामुदायिक पहचान, सामाजिक और न्यायिक प्रक्रियाओं से जोड़ना बदलाव ढूंढना - राज्य व उसके संस्थानों से जवाबदेही मांगना, कानूनों में भेदभाव खासकर व्यक्तिगत कानूनों में हस्तक्षेप करके हमने महिलाओं के मुद्दों को सार्वजनिक बनाने की कोशिश की।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Vani illustrated how Saheli’s significant contribution has been to visibilise and challenge inequalities. “Saheli has never been a very large organisation, and the question, for generations of Sahelis has been: is smallness a weakness, or a strength? Can we make a difference?",
-        "hi": ""
+        "hi": "साथ में हमारा मानना है कि हमें बदलाव के लिए लगातार कोशिश जारी रखनी है और दूसरे आंदोलनों से सीख भी लेनी है। अगर मुद्दों को प्रकाश में लाना, उजागर करना पहला कदम है तो हम यह भी जानते है कि आगे की लड़ाई बहुत लंबी है - नई रणनीतियां बनानी हैं, जिन बदलावों की हम आशा करते हैं - जिस दुनिया का हम सपना देखते हैं।\""
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We started as a ‘women’s space’ – a campaign group that sought to reach out to women facing domestic violence. And from our handling of this we learnt that there is a deeper silence that needs to be broken. Today, an autorickshaw driver knows what a ‘mahila sanghathan’ is – but 25 years ago the concept of a ‘women’s space’ was novel. For women to come out of the domestic space and claim public space, was almost revolutionary. To draw connections between domestic violence and the societal sanction for it, and the inequalities in law that serve to isolate women, as well as the links between unequal property laws and community identity.",
-        "hi": ""
+        "hi": "महिलाओं के खिलाफ हिंसा को प्रकाश में लाना"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Similarly it was a group of women in Patancheru who discovered unethical trials of the injectable contraceptive Net En. Saheli has played a role to make visible the linkages between health policies and violence against women, hazardous contraceptives, the national agenda of population control and its impact on women.",
-        "hi": ""
+        "hi": "वाणी ने तस्वीरों के साथ सहेली के हिंसा पर किए गए काम का ब्यौरा दिया। सहेली ने 1981 में काम शुरू किया। 1970 के दशक के बाद के सालों में दहेज और हिरासत में बलात्कार को लेकर देशव्यापी अभियान से पूरे देश में हलचल मच गई। और नतीजतन देश के कई भागों में कई महिला समूह बने... मथुरा, रमीजा बी, माया त्यागी, सुधा गोयल- महिला आंदोलन के प्रतीक बन गए... इन मुद्दों के साथ-साथ घरेलू हिंसा का मुद्दा सहेली के काम का केन्द्रबिंदु बना।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "And so also for communalism - to make the connections between the trauma that women were going through in a private space like the family… and its connections with larger questions of religious and community identity, social and judicial processes… seeking change… seeking accountability from the state and its institutions, the discrimination in laws, especially personal laws. We sought to make ‘women’s issues’ public issues.",
-        "hi": ""
+        "hi": "सहेली के ज्यादातर कामों की तरह - यह सिर्फ हमारे काम नहीं है... यह हम सबके काम हैं, खासकर यहां उपस्थित अनेक महिलाओं के, जिनके इतिहास, विरासत के हम साझी हिस्सेदार हैं। हिंसा के खिलाफ रैलियां बिल्कुल अनसुनी बात थी, घरेलू हिंसा जैसे मुद्दों पर खामोशी तोड़ना, घरेलू हिंसा जिसे सामाजिक मान्यता मिली हुई है, सरकार और पुलिस द्वारा भी मान्यता मिली हुई है। शुरूआती दिनों में सहेली का काम मुसीबत में पड़ी महिलाओं के साथ सीधी / सड़क पर कार्यवाही करना था, दहेज हत्या के दोषी ससुराल वालों के घर के बाहर प्रदर्शन, ससुराल से स्त्रीधन और महिला के दूसरे सामान निकलवाना...जाकर जवाबदेही मांगना, जहां स्त्री को प्रताड़ित किया गया - कार्यस्थल पर, पत्नियों की पिटाई करने वाले पतियों को शर्मिंदा करना आदि अनेक तरीकों से सहेली ने परिस्थितियों के अनुसार तमाम कार्रवाइयां की थीं,  इतनी ज्यादा कि कभी- कभी सहेली के पास महिलाएं खास तौर पर प्रदर्शन के लिए मांग करने आती थीं।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "At the same time… we believe we need to constantly push for change, while also learning from various other movements. If visibilising is the first step, we also know there is much more to fight for… in our strategies, the changes we hope for… the world we dream of.",
-        "hi": ""
+        "hi": "बलात्कार पर हमारा काम नीतियों के स्तर पर सीमित नहीं रहा है। सड़कों पर धरना / विरोध, लोगों तक पहुंचना, बलात्कार को समाज का एक आम हिस्सा माने जाने वाली संस्कृति को बदलने की कोशिश, हमारे अभियान का अटूट हिस्सा रही है। 'दिल्ली चुप्पी तोड़ो, हिंसा रोको' के नारे लगाकर हमने सड़क पर चुपचाप खड़े तमाशबीनों तक अपनी अपील पहुंचाई। हमने भीड़ भरे बाज़ारों, सड़कों के कोनों और विश्वविद्यालयों के परिसर में पर्चियां बाँटकर अपील पहुंचाई- 'हिंसा और नहीं के स्टिकरों ने दिल्ली की कई जगहों की कारों और स्कूटरों द्वारा यह संदेश फैलाया। रैलियों और 'रात को वापस लो' आदि अभियानों से हमने अपनी जगह वापस पाने की कोशिश की है, ताकि हम दिल्ली की सड़कों पर रात या दिन में बिना डर से घूम सकें। पोस्टर वगैरह इस्तेमाल करके हमने सार्वजनिक जगहों पर पहुंचने की कोशिश की हैं। फिर भी महिला समूह के रूप में हम शहर में महिलाओं के खिलाफ उत्तरोत्तर बढती हिंसा को रोक नहीं पाए हैं, हममें हिंसा को बरदाश्त करने का मादा बढ़ गया है- महिला समूहों में भी, शायद हमें यहां एक पुनर्लोकन- नई रणनीति के बारे में सोचना होगा।"
       }
     },
-     {
+    {
       "type": "subHeading",
       "class": "",
       "content": {
         "en": "VISIBILISING VIOLENCE AGAINST WOMEN",
-        "hi": ""
+        "hi": "इसी दौरान दूसरी महिलाओं के साथ हम कानूनों में संशोधन और न्यायिक क्रिया के इस्तेमाल में भी लगे हैं। हम कानून और न्यायिक तंत्र की सीमाओं से अच्छी तरह वाकिफ हैं, कि वे दोनों ही सर से पांव तक पितृसत्ता में डूबे हुए हैं। फिर भी हम उस कानूनी तंत्र का इस्तेमाल कर रहे हैं जिससे सही व गलत के कुछ मापदंड तो बने हैं और उससे महिलाओं को कुछ तो राहत मिलती है। यह एक समस्यामूलक प्रश्न बना हुआ है जिससे सभी एक्टिविस्ट और महिला समूह जूझ रहे हैं। यह जानते हुए भी कि कानूनी संशोधनों का भी ज़्यादा कुछ असर होने वाला नहीं है, चाहे वह धारा 498 हो, या घरेलू हिंसा, बलात्कार व दहेज कानून हम कानूनों के लिए लड़ रहे हैं और कानूनों को लागू करने के लिए लड़ रहे हैं।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "With photographs to illustrate, Vani continued to talk about Saheli’s work on violence. Saheli started in 1981 out of the campaigns against dowry and custodial rape in the late 1970s, which shook the country and catalysed the emergence of women’s groups in several cities. Mathura, Rameeza Bi, Maya Tyagi, Sudha Goel… became symbols of the women’s movement these issues and the issue of domestic violence remained the focus of Saheli’s work... like much of Saheli work... is not just ours... it is all of ours, especially the many women in the room, whose history/legacy we were sharing with each other!",
-        "hi": ""
+        "hi": "हमने इधर हाल में कार्यस्थल पर यौन उत्पीड़न पर काम किया है। सुप्रीम कोर्ट में विशाखा फैसले के बाद हमें ऐसा लगा कि ज्यादातर औरतें इस फैसले के बारे में कुछ भी नहीं जानती हैं इसलिए हमने एक सर्वे किया- महिलाओं के साथ इस मुद्दे पर बातचीत की, जागरूकता पैदा की और इस पर एक रिपोर्ट - एक अन्य व्यावसायिक खतरा'  शीर्षक से निकाली। फिर हमने एक नाटक “माहौल बदलना है\" बनाया। लेकिन इस मुद्दे पर हम काफी अर्से से काम कर रहे हैं। जब हमने अपनी 80 के दशक की रोजाना डायरीज़ में देखा तो वहां कई ऐसी महिलाओं के केस दर्ज थे जिन्होंने हमें बताया कि किन-किन तरीकों से उनके पुरुष साथी उनके साथ छेड़-छाड़ करते थे।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Rallies against violence were unheard of until we began breaking the silence around issues like domestic violence. Violence inside homes that had social sanction… the sanction of the state and the police. In the early years, Saheli’s work with women in crisis was marked by direct/street action. From demonstrations outside in-laws homes where women had been murdered for dowry; going and retrieving stri-dhan and a woman’s belongings from her marital home; demanding accountability in workplaces where women had been harassed... shaming men who beat their wives… there were many ways Saheli responded to situations. So much so that some women approached Saheli to ‘demonstrate on demand!’",
-        "hi": ""
+        "hi": "हमने विशेष संकट की स्थितियों में बीच बचाव भी किया - व्यक्तिगत केसों में कार्यवाही की और चार साल तक एक आश्रय - गृह भी चलाया। हमें हमेशा यह लगता रहा है कि हमें लोगों तक पहुंचना चाहिए। हमने दिल्ली के विश्वविद्यालयों के साथ एक मजबूत संपर्क बनाया है-दिल्ली विश्वविद्यालय, जेंडर स्टडीज़ ग्रुप, दि.वि.वि. फोरम अगेन्स्ट सेक्सुअल हैरेसमेंट और कैम्पेन फॉर ए सेफ युनिवर्सिटी, जे.एन.यू. के जेंडर सेन्सेटाइज़ेशन कमेटी अगेन्स्ट सैक्सुअल हैरेसमेंट। हमने कुछ सकारात्मक कदम भी उठाए हैं - हम ने कालेज छात्रों के साथ, एक्टिविस्टों, ट्रांसजेन्डर इंसानों, कार्पोरेशनों मे काम करने वाली महिलाओं के साथ नारीवादी आत्मसुरक्षा कार्यशालाएं या वेनलीडो की हैं।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Our work on rape has not been restricted to policy level alone. Street protests, reaching out to the public, and attempting to change the culture of acceptance of rape as a ‘normal’ part of society, has been an important aspect of our campaign. ‘DILLI, CHUPPI TODO, HINSA ROKO’ (Break the Silence! Stop the Violence!) was how we appealed to the silent spectators on the street. We also distributed leaflets in crowded bazaars, in street corners and on the University campus. Stickers declaring ‘NO MORE VIOLENCE’ made their presence felt in many parts of Delhi, on cars and scooters. Through rallies and ‘TAKE BACK THE NIGHT’ actions, we have attempted to reclaim our space, and our right to move around freely on the streets of Delhi – by day or by night. Trying to reach out in public spaces, using posters etc. Yet, as women’s groups, we have been unable to tackle the spiralling violence against women in the city. There is a growing tolerance to violence, even within women’s groups. There perhaps needs to be a re-look and perhaps change in strategy.",
-        "hi": ""
+        "hi": "'ओम स्वाहा' नाटक आंदोलन में एक तरह का छापचिन्ह था। लाजपत नगर के पास के एक स्कूल में बलात्कार पर प्रतिक्रिया स्वरुप एक नाटक बनाया - यौन उत्पीड़न के खिलाफ नाटक 'माहौल बदलना’ है, एक लंबी प्रक्रिया का नतीजा था, यह सर्वे और महिलाओं के अनुभवों के आधार पर विकसित किया गया था और इसका मंचन कई जगहों पर किया गया - मई दिवस रैली से लेकर घरेलू कामगार युनियनों व कालेजों में। बीच-बीच में हमें कई दुविधाओं का भी सामना करना पड़ा। सार्वजनिक कंपनियों में राज्य और प्रबन्धन उनके विरोध में खड़ा होना आसान है, उन पर कानून का वास्ता देकर दबाव डाला जा सकता है। लेकिन जब गैर सरकारी संगठनों में यह मुद्दे हो तो क्या हम इसी तरह दबाव बना सकते हैं? एक हद तक वे हमारे अपने लोग हैं, समान राजनीति वाले लोग हैं, हम किस तरह की राजनीति अपनाएं जिससे हमारा एका बना रहे? हमारे सामने अनेक सवालों में एक सवाल यह भी है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Simultaneously, like other groups, we have engaged with law reform, and using the judiciary. Knowing fully well the limitations, and that the law and judiciary are entrenched in patriarchy. Yet, we have had to engage with the legal system, which does set some benchmarks for what is right and wrong, and provides some access for redressal for women. This has been a problematic question, with which all activist groups, and women’s groups have continued to engage. We continue to fight for laws, fight with the NCW, and fight for implementation, while being aware of what a limited impact legal reform can have – whether in the case of 498A, domestic violence, amendment to rape and dowry laws.",
-        "hi": ""
+        "hi": "हम बढ़ती हिंसा का सामना किस तरह करें। लिंग चुनावजन्य गर्भपात से लेकर साम्प्रदायिक झगड़ों जनित हिंसा, बलात्कार के व्यक्तिगत मामले, समलैंगिक महिलाओं पर हिंसा - अनेकों प्रकार हैं और दिन-प्रतिदिन हमें एक नई तरह की हिंसा देखने को मिलती है। और अनेकों समूहों की तरह हम भी इन सवालों से जूझ रहे हैं।"
       }
     },
     {
@@ -205,14 +229,39 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "One of the main areas we have worked on recently is sexual harassment at the workplace. We have engaged with it at many levels. After the Vishakha judgement in the Supreme Court, we realised that most women were not even aware of the judgement. So we did a survey – going to and talking to women about the issue, raising awareness - and brought out a report called ‘Another Occupational Hazard’. After that, we developed a play ",
+              "hi": "सहेली में ‘महिलाएं और स्वास्थ्य’ अभियान"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Mahaul Badalna Hai.",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " But our engagement with the issue has been long standing. When we looked at old daily diaries of the 1980s, we came across cases of women coming and telling us how their male colleagues would harass them.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We also did crisis intervention, individual handling of cases, and ran a shelter for four years. Simultaneously, we have always felt we must reach out. One of the areas we have had a strong linkage with is universities in Delhi. With Delhi University …linkages with Gender Studies Group - DU, Forum Against Sexual Harassment, Campaign for a Safe University; with JNU Gender Sensitization Committee Against Sexual Harassment. And on a positive note, we also do feminist self-defence workshops or Wenlido, with college students, activists, transgendered, women working in corporations etc.",
-        "hi": ""
+        "hi": "महिलाओं के स्वास्थ्य पर चर्चा करते हुए विनीता ने बताया कि सहेली में महिलाएं और स्वास्थ्य का मुद्दा हमेशा महत्वपूर्ण रहा है। उसमें मुख्य रूप से हमारी रणनीतियों और हमने लोगों तक पहुंचने के लिए कौन से तरीके अपनाए हैं  - के बारे में बताया। लोगों तक पहुंचने का हमारा कोई एक ही तरीका नहीं था - हमने कोर्ट में केस भी दायर किए, जनसुनवाईयों में भाग लिया, संसद में प्रश्न उठाए, लोकसभा सांसदों के साथ लॉबिंग की, प्रेसविज्ञप्तियां जारी की और लेख लिखे। हमने सरकार के साथ भी बातचीत की और उन पर दबाव डालने की कोशिश की चाहें - वह आई. सी. एम. आर. हो या स्वास्थ्य मंत्रालय या कभी-कभी ड्रग इन्स्पेक्टर, जिन के साथ हमारे कभी अच्छे संबंध नहीं रहे। हमने उनका घेराव किया है, नारे लगाएं हैं। शायद वह हमसे तंग आकर सोचता हो कि यह औरतें उसे अकेला छोड़कर वहां से चली जाएं। लेकिन हमें तो खतरनाक दवाओं और गर्भनिरोधकों के खिलाफ आवाज़ उठानी थी और हमने उठाई।"
       }
     },
     {
@@ -261,106 +310,154 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "The play, ",
+              "hi": "इसके अलावा हम देश के और कई अन्तर्राष्ट्रीय स्तर के समूहों के साथ भी काम करते हैं। असल में तो आप में से कई लोगों ने हमारे साथ नकली ग्राहक बन कर गैरकानूनी दवाओं का पर्दाफाश करने में साथ दिया है। हमने और कई तरीके भी अपनाए हैं - मीटिंगों में हस्तक्षेप करके, सवाल उठाकर और विरोध जताकर, हस्ताक्षर अभियान चलाकर शुरू में कागज़ पर और अब ई-मेल से। ई-मेल पेटीशन जहां एक ओर जल्दी से समर्थक जुटा देते हैं, दूसरी ओर आलोचना का केंद्र भी बने हैं। ई-पिटीशन्स की मजबूतियां और कमजोरियां दोनों ही हैं। हमने अपने नज़रियों को जताने के लिये, उसके प्रसार के लिए न्यूज़लैटर में समय-समय पर कई रिपोर्टें निकाली हैं - और दस्तावेज भी, जैसा कि सहेली के 25 वर्ष पूरे होने के स्मरणोत्सव के उपलक्ष में।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Om Swaha",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " was sort of a marker in the movement. There was another spontaneous street play following a rape in a nearby school in Lajpat Nagar. Our play on sexual harassment, ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Mahaul Badalna Hai,",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " involved a longer process – developing a play out of the survey, out of women’s experiences; developing it, and taking it out. We took it to a variety of places – from a May Day rally, to a domestic workers’ union, to a college event.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We also dealt with dilemmas along the way. Working on sexual harassment, in a context where there is a proliferation of NGOs poses a peculiar problem. For public sector companies, there is a state, or a management. Confronting is relatively easy – you can put pressure, tell them there is a law, etc. When it comes to NGOs, how do you exert that same pressure? To some extent they are ‘our’ people, with ‘our’ politics. How do we evolve strategies without getting divided? These are some of the questions we face.",
-        "hi": ""
+        "hi": "हमने नॉर प्लांट पर एक नाटक भी बनाया- खतरनाक गर्भनिरोधकों पर बनाये नाटक का सड़कों पर मंचन आसान नहीं था। आमने-सामने बैठकर गर्भ निरोधकों पर बात करना यों भी आसान नहीं है - 15 साल पहले भी यही स्थिति थी और आज भी है। हमने गीत भी गाए हैं - भले ही वे बहुत सुर-ताल में न हों! हमने पर्चियों, पत्रकों का भी इस्तेमाल किया है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "How do we cope with the scale of violence that is growing –from sex selective abortion to communal violence to individual cases of rape, violence on lesbian women… the range is enormous, and we are also coming across nuances. Like many other groups, we too are grappling with these questions.",
-        "hi": ""
+        "hi": "विनीता ने जो तस्वीरें दिखाई दर्शकों को बहुत आनंद आया। सहेली की गर्भनिरोधकों और महिलाओं के स्वास्थ्य पर 'लाल किताब', जनसंख्या नीति के विरोध में बना पोस्टर, लिंग निर्धारण परीक्षण की रोकथाम और महिलाओं के स्वास्थ्य पर एक पुरानी पर्ची जिसमें संपर्क करने का पता था। गौरी और बूची के नाम के साथ पुराना निज़ामुद्दीन का पता..."
       }
     },
-     {
+    {
       "type": "subHeading",
       "class": "",
       "content": {
         "en": "WOMEN AND HEALTH CAMPAIGNS IN SAHELI",
-        "hi": ""
+        "hi": "महिलाओं के स्वास्थ्य पर काम संबंधी विवरण करते हुए विनीता ने कहा \"25 साल एक बहुत लंबा समय है और इस अवसर पर यह पूछने का मोह संवरण करना मुश्किल है कि हमने क्या पाया है? हमें कहां तक सफलता मिली है?\" शुरूआत के अभियानों में एस्ट्रोजेन, प्रोजेस्टरोन दवाएं थीं इनके इस्तेमाल के कई कारण थे। 1980 के दशक में इन दवाओं की बिक्री पर रोक थी, लेकिन अब यह दवाएं हार्मोन पुनर्स्थापन के लिए धड़ल्ले से इस्तेमाल की जा रही हैं। लिंग निर्धारण परीक्षण पर एक लंबी लड़ाई के बाद सबसे पहले महाराष्ट्र में रोक लगाई गई। 1994 में केंद्र में इसके खिलाफ कानून बना, एक जनहित याचिका के बाद पी. एन. डी. टी. अधिनियम पास हो गया। पर आज भी हम नहीं जानते कि इस कानून के कोई दांत है या नहीं। इसके तहत पिछले 12 वर्षों में केवल एक अपराधी को सजा मिल पाई है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Going on to talk about Saheli’s work on women’s health, Vineeta mentioned that campaigns on women and health have always had an important place in Saheli. She focused on the strategies we adopted, and the methods we used to reach out to people. Reaching out to the public however was not the only method used – we also filed court cases, attended public hearings, raised questions in Parliament, lobbied with MPs, released press statements and wrote articles. We also dialogued with the government, and attempted to pressurise them – be it the ICMR or Health Ministry, or occasionally the Drugs Controller – with whom we have never had a good relationship! We have gheraoed him, shouted slogans, and probably made him wish these women would go away and leave him alone. But we had a responsibility to protest about hazardous contraceptives and drugs for women, and we did!",
-        "hi": ""
+        "hi": "खतरनाक दवाईयां - इनकी एक लंबी और जटिल कहानी है। नेट एन. डीपो प्रोवीरा, नॉर प्लांट, क्विनाक्रीन स्टेरिलाइज़ेशन और जननक्षमता कम करने की वैक्सीन - सूची काफी लंबी है। नेट एन और डीपो प्रोवीरा के साथ पतनचेरू के बाद काफी कुछ हुआ है-जब पहली बार गैरकानूनी परीक्षणों का पर्दाफाश हुआ था। केवल एक केस सुप्रीम कोर्ट में जाने से परिवार नियोजन कार्यक्रम में नेट एन के प्रवेश को 14 वर्ष तक रोकने में कामयाबी मिली।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Besides this, we work along with several groups – both within the country and internationally. In fact, there are many of you here who, along with us, became decoy customers to expose the illegal sale of drugs. Other forms we used were - intervening in meetings and raising questions and protesting, signature campaigns – in early days on paper and now on e-mail. The use of e-mail petitions, while undoubtedly helping to garner support fast, has also come in for its share of criticism and they have their weaknesses and strengths. We have been using the newsletter and reports from time to time, and the document such as the one brought out specially to commemorate Saheli’s 25 years to publicise our views.",
-        "hi": ""
+        "hi": "नॉर प्लांट का जल्दी ही प्रवेश होने वाला है और क्विनक्रीन स्टेरिलायज़ेशन का गैर-कानूनी तौर पर प्रयोग हो रहा है, खासकर बंगाल में। जनन क्षमता कम करने की वैक्सीन का इस्तेमाल कुछ समय के लिए स्थगित कर दिया गया है, शायद अभियान का असर है - इसके कुछ वैज्ञानिक आपत्तिजनक कारण भी हैं। इसे शायद हम अपनी सफलता मान सकते हैं।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We also developed a play on Norplant. To take to the streets with a play on hazardous contraceptives was not easy. The subject of contraceptives is not easy to broach face to face – such was the situation 15 years ago, and it continues till date. We have also sung songs – whether or not they were tuneful! Parchis, leaflets have also been used.",
-        "hi": ""
+        "hi": "जहां तक चिकित्सीय परीक्षणों का सवाल है हमने कई नैतिक सवाल भी उठाए हैं। चिकित्सीय परीक्षणों में जानकारी देकर मंजूरी लेना एक महत्वपूर्ण पहलू है जिसके बारे में हमने लिखा भी है और ऐसा न किए जाने का विरोध भी किया है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The slides Vineeta showed kept the audience rapt. The picture of Saheli’s ‘Red Book’ on contraception and women’s health, the poster against population policy, the poster demanding a ban on sex determination tests, and an old parchi (pamphlet) about a workshop on women and health, with the contact address as Gouri and Buchy and the old Nizamuddin address!",
-        "hi": ""
+        "hi": "महिलाओं के स्वास्थ्य में स्वायत्त राजनीति का कितना महत्व है इस पर जितना ही ज़ोर दिया जाए कम है। सरकार और वित्तीय एजेन्सियों से स्वतंत्र रहकर अपनी भूमिका निर्धारित करना (वित्तीय सहायता के संदर्भ में) पिछले 10-15 वर्षों से एक खतरे में पड़ गया है और हमारे सामने यह सवाल बन कर खड़ा है।"
+      }
+    },
+    {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "25 years is a long time, and it is tempting to ask what we have achieved."
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Summing up our work on women’s health, Vineeta said, “25 years is a long time, and it is tempting to ask what we have achieved.”",
-        "hi": ""
+        "hi": "साम्प्रदायिकता के खिलाफ अभियान"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Estrogen-Progesterone drugs was one of the early campaigns. The drug was used for a variety of reasons. There was a ban in the 1980s, but EP drugs are now being used for hormone replacement.",
-        "hi": ""
+        "hi": "सहेली के साम्प्रदायिकता के मुद्दे पर काम के बारे में साधना ने बताया,  कि क्या- क्या रणनीतियां इस्तेमाल की गईं और क्या-क्या चुनौतियां हमारे सामने हैं। सहेली की शुरुआत के समय हमें नहीं मालूम था कि हमारे सामने भविष्य में क्या है? जब हमने बलात्कार, घरेलू हिंसा, दहेज यहां तक कि सती मन्दिर बनाए जाने के खिलाफ अभियान चलाया - तभी हमें लगने लगा था कि केवल इन सबसे लड़ना ही काफी नहीं है। साम्प्रदायिक ताकतें बहुत मज़बूत और जटिल हैं और वे हमारे लिए बहुत बड़ी चुनौती हैं। यह चुनौती आज भी हमारे सामने है। धर्म का जिस तरह इस्तेमाल / चालाकी से इस्तेमाल, परंपरा, रीति रिवाज और संस्कृति के नाम पर होता है, वह एक जटिल प्रक्रिया है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Sex determination, after a long struggle, was banned in Maharashtra, and then a central law in 1994. After a PIL, the PCPNDT amendments were passed. But even now, we don’t know if the Act has teeth.There has been just one conviction so far.",
-        "hi": ""
+        "hi": "सहेली का साम्प्रदायिकता के खिलाफ संघर्ष कई स्तरों पर चलता रहा है। शुरू में हमारे अभियान ने इस पूरी प्रक्रिया को समझने की कोशिश की जिसमें परिवार, समुदाय और विवाह द्वारा महिलाओं को नियंत्रित किया जाता है। साम्प्रदायिक हिंसा के दौरान राहत और पुनर्वास हमेशा हमारा कार्यक्षेत्र रहा है। 1984 की सिख विरोधी हत्याकांड के समय से, दूसरी ओर समाज में साम्प्रदायिक नफरत के खिलाफ जंग और शांति के लिये काम करना। हमारा काम साम्प्रदायिक दंगों के अपराधियों को सज़ा दिलवाना भी रहा है। 1992 से एक और महत्वपूर्ण पहलू हमारे सामने आया है, जिसे खासकर महिला समूहों ने उठाया है। वह यह कि साम्प्रदायिक ताकतें किस तरह साम्प्रदायिक नफरत फैलाने के लिए महिलाओं के शरीर का इस्तेमाल कर रही हैं - खासकर 2002 में गुजरात में हुई यौनिक हिंसा।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Hazardous drugs – it is a long and complicated story. The list is long -Net En, Depo Provera, Norplant, Quinacrine sterilisation, and there are anti-fertility vaccines. With Net En and Depo, many things have happened since Patancheru (where the first illegal trials were exposed). A case in the Supreme Court was successful in stalling the introduction of Net En into the family planning programme for 14 years.",
-        "hi": ""
+        "hi": "1984 में हमने अपना काम राहत व पुनर्वास पर केन्द्रित किया था और साम्प्रदायिक सदभाव का संदेश फैलाया। उस समय हमारे ध्यान में न तो काम और न ही अवधारणा के स्तर पर महिलाएं थीं - किस तरह साम्प्रदायिक दंगों से उनकी जिंदगानियां प्रभावित होती हैं। लेकिन धीरे-धीरे हमारी यह समझ बनी कि किस तरह साम्प्रदायिक ताकतों की पकड़ दिन-ब-दिन मज़बूत होती आ रही है और इन सबसे किस तरह महिलाओं की जिंदगानियां प्रभावित हो रही हैं - यह भी हमारे काम का केंद्र बना। धीरे-धीरे हमने यह भी देखा कि भारतीय राजनीति में भी साम्प्रदायिक ताकतें प्रमुख भूमिका निभा रही हैं और धर्म व राजनीति के गठजोड़ से महिलाओं की जिंदगी से खेला जा रहा है। फिर चाहें वह शाहबानो हो या \"समान नागरिक संहिता\"। एक और चिंताजनक पहलू साम्प्रदायिक ताकतों द्वारा महिलाओं का इस्तेमाल - उन्हें साम्प्रदायिक एजेन्ट बनाना, साम्प्रदायिक नफरत फैलाना, गुजरात में 2002 में औरतों के शरीर का इस्तेमाल उनका बलात्कार करके व उन्हें मौत के घाट उतार कर दूसरे समुदाय को बेइज्जत करने व नीचा दिखाने के लिए किया गया।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Norplant too is about to be introduced and Quinacrine sterilisation is still being illegally used, particularly in Bengal. Trials on anti-fertility vaccines have been indefinitely shelved – perhaps due to the weight of the campaign, and also due to scientific objections. This too can be counted as a success.",
-        "hi": ""
+        "hi": "केसों पर काम करके भी हमें यह साफ नज़र आ रहा था कि किस तरह समुदाय व धर्म महिलाओं की जिंदगी पर नियंत्रण रख रहे हैं। हमने अंतर्जातीय और विभिन्न धर्मों की शादियों में हस्तक्षेप किया और व्यक्तिगत कानूनों में गैर-बराबरी का सामना किया। परिवार के भीतर महिलाओं के हकों में कमी से भी जूझा। किस तरह व्यक्तिगत कानून परिवार में महिलाओं की गैर-बराबर स्थिति की पुष्टि करते हैं यह हमें साफ दिखाई दिया और हमें यह स्पष्ट हुआ कि हमें परिवार में महिलाओं के अधिकारों के लिए लड़ना है। जैसे-जैसे समाज पर सामदायिक ताकतों की पकड़ मजबूत होने लगी महिलाओं के पारिवारिक हकों और व्यक्तिगत कानूनों के मुद्दों को उठाना और ज्यादा कठिन हो गया। सहेली में हमारा नज़रिया परिवार में महिलाओं के हकों को उठाना रहा है महिलाओं की गैर बराबर स्थिति को समझना और धार्मिक कानूनों में गैर-बराबरी के मुद्दों को उठाना। हमें लगा कि इस मुद्दे को अल्पसंख्यक या बहुसंख्यक धर्मो के ढांचे से अलग करके महिलाओं के घरेलू श्रम के नज़रिए से देखना होगा। दूसरे, हमें यह भी लगा कि इस मुद्दे को धार्मिक बहस से बाहर निकाल कर जनतंत्र और नागरिक अधिकार पर कन्द्रित किया जाना ज़रूरी है। महिला आन्दोलन ने इन दबावों का सामना किया है और साम्प्रदायिकता के बढ़ने से यह दबाव और भी ज्यादा बढ़ गए हैं। इस बहस में विस्तार से न जाते हुए यहां यह कहना काफी है - ऐसा लगता है कि महिला आंदोलन ने इस स्थिति कों कि महिलाओं की स्थिति में सुधार लाने के लिए हमें व्यक्तिगत कानूनों के भीतर सुधार लाने होंगे, को काफी हद तक स्वीकार कर लिया है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "But as far as clinical trials go, we also raised the ethical dimensions. Matters of informed consent in clinical trials have been an important aspect about which we have written and also protested.",
-        "hi": ""
+        "hi": "सती के मुद्दे को परंपरा बनाम आधुनिकता भारतीय बनाम पाश्चात्य के रूप में सामने रखा गया। हमारी संख्या कम होती थी- 12 से 20 तक यहां तक की रैलियों में भी बाकी सती समर्थक ताकतों की संख्या हमसे बहुत ज्यादा होती थी। हमें हमेशा यह सुनना पड़ता था कि हम औरतों को भड़का रहे हैं, बिगाड़ रहे हैं और सती विरोधी अभियान को भी इसी नज़र से देखा जा रहा था। 1987 से हमारा अभियान सती के खिलाफ, सती के महिमामंडन के खिलाफ और सती मंदिर के निर्माण के खिलाफ चलता रहा है। हम देख रहे हैं कि कानून तो जल्दी बन जाते हैं लेकिन उनका लागू होना एकदम बेअसर है। यह सवाल भी हमारे सामने रहा है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The importance of autonomous politics in the sphere of women’s health cannot be emphasised more. To remain independent of government as well as funding agencies, and stick to our views is crucial. This independent stand in the women’s health movement (vis-a-vis funding) has been severely jeopardised over the past 10-15 years, and this is a question before us.",
-        "hi": ""
+        "hi": "यह अभियान संयुक्त गठबंधन और साथ में काम करने का  ठोस उदाहरण है - सती विरोधी अभियान और समान नागरिक संहिता - हमें एक साथ काम करके बहुत ताकत मिली है और कई संयुक्त अभियानों में अपना योगदान दिया है। अभी हाल में अंतर्जातीय विवाह और उससे भड़की जाति आधारित हिंसा ने बहुत तूल पकड़ा है।"
       }
     },
     {
@@ -368,35 +465,57 @@
       "class": "",
       "content": {
         "en": "CAMPAIGNING AGAINST COMMUNALISM",
-        "hi": ""
+        "hi": "हमने अभियानों और गठबंधनों में तमाम मुददों पर अपनी स्थिति स्पष्ट रखने की कोशिश की है। अभी हमें यह साफ तौर पर नहीं समझ में आ रहा है कि परंपरा, धर्म, समुदाय और परिवार द्वारा महिलाओं पर पड़ने वाले असर से निबटने के लिए क्या रणनीतियां अपनाई जाएं - केवल राजनीति के स्तर पर ही नहीं,  सभ्य समाज, मीडिया, बाज़ार में भी परंपराओं और रीतिरिवाज़ों का बड़े स्तर पर इस्तेमाल हो रहा है। धर्म को हम हमारी जिंदगियों में कैसे देखते हैं - राजनीतिक और सामाजिक स्तर पर? आम इंसान धर्म को कैसे देखते हैं? हम इस खाई को कैसे पार्ट? यह एक बहुत बड़ी चुनौती हमारे सामने है। हम आज जिस जटिल स्थिति में अपने को पाते हैं उसके लिए हमें अपनी सोच और स्पष्ट बनानी है।"
       }
     },
     {
-      "type": "paragraph",
+      "type": "paragraphCombo",
+      "class": "",
       "content": {
-        "en": "Sadhna recounted some of Saheli’s work on communalism, the strategies used and the challenges we face. When Saheli started, no one could have known what was in store for us. While we began to fight against rape, domestic violence and dowry, and even against the building of sati temples, we began to realise that it is not sufficient to fight against these alone. The forces of communalism are very strong and complex, and a huge challenge before us. This challenge continues till date. The way in which religion is used/manipulated, customs, traditions and culture - it is extremely complex.",
-        "hi": ""
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Sadhna recounted some of Saheli’s work on communalism, the strategies used and the challenges we face. When Saheli started, no one could have known what was in store for us. While we began to fight against rape, domestic violence and dowry, and even against the building of "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "sati"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " temples, we began to realise that it is not sufficient to fight against these alone. The forces of communalism are very strong and complex, and a huge challenge before us. This challenge continues till date. The way in which religion is used/manipulated, customs, traditions and culture - it is extremely complex."
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Saheli’s struggle against communalism has been at various levels. First, the campaign against communalism involved understanding the way in which family, community and marriage exerted their control on women. Relief and rehabilitation during communal violence has always been an area of our response, right from the 1984 anti-Sikh carnage. Second, fighting against communal hatred in society and working towards peace. Our work has also focussed on punishing the guilty in communal riots. Another important aspect, especially since 1992, which women’s groups in particular have raised, is the manner in which communal forces have used women’s bodies to spread communal hatred, especially the sexual violence in Gujarat in 2002.",
-        "hi": ""
+        "hi": "लक्ष्मी ने वर्तमान में स्वायत्त राजनीति की प्रासंगिकता के बारे में बताया। सहेली के तमाम ऐतिहासिक दस्तावेज बताते हैं कि सहेली ने किसी खास ‘क्रांति’ के लिए मेनिफेस्टो (घोषणापत्र) या ब्लूप्रिंट (अंतिम रूपरेखा) को लेकर शुरूआत नहीं की थी। हमने शुरूआत अपने अनुभवों के विश्लेषण से की थी - व्यक्तिगत को राजनीति से जोड़ना - एक नारा जो आंदोलन के लिए बेहद महत्वपूर्ण रहा है। स्वायत्त राजनीति को ज़्यादातर नकारात्मक रूप में परिभाषित किया जाता है - जैसे हम किसी पार्टी या सरकार से नहीं जुड़े हैं। हम वित्तीय सहायता नहीं लेते। लेकिन स्वायत्त राजनीति का मतलब क्या है?  इसका बुनियादी केन्द्रबिन्दु क्या है?"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "In 1984, we concentrated on relief and rehabilitation, and spreading the message of communal harmony. The specific ways in which communal violence affects women was not so central to our work or perspective. But the ways in which women’s lives were specifically impacted, and the manner in which communal forces were getting more and more strengthened, and the consequent impact on women’s lives, eventually became central to our understanding. Gradually, we saw the way in which communalism began to play a central role in Indian politics – and the nexus between religion and politics began to play itself out on women’s lives. Be it Shah Banu or the debate on the ‘Egalitarian Civil Code’(ECC). Another disturbing aspect was the way in which women increasingly were being used by communal forces, and becoming ‘communal agents’, spreading communal hatred. In 2002 in Gujarat, women’s bodies were directly used to dishonour the other community by raping and murdering women.",
-        "hi": ""
+        "hi": "हम समाज में जो भी बदलाव लाना चाहते हैं, उसे अपने संगठन के भीतर लाना चाहते हैं, हम बिना छोटे-बड़े पद के जनतंत्रीय सोच के साथ मिलकर संगठन में काम करते हैं। दलित, उत्पीड़ित - चाहें वे महिलाएं, दलित, श्रमिक, आदिवासी या समलिंगीय कोई भी हों। अगर हम समाज में उन्हें समान अवसर देना चाहते हैं, ऐसा समाज जहां न कोई शासन करेगा, न कोई शासित होगा, कोई अपने विचार दूसरे पर थोपेगा नहीं, न ही दूसरे को दबाएगा, कुचलेगा, तो हमें संगठन के भीतर इन सिद्धांतों को अपनाना होगा। हमने अपने संगठन में इन सिद्धांतों का पालन करने की कोशिश की है, चाहें हमें हमेशा सफलता नहीं मिली है। हम यह नहीं कह सकते कि सब के पद या ताकत समान है, लेकिन हम यह निश्चित तौर पर कह सकते हैं कि यह हमारा सपना है और हम इस पर निरंतर चर्चाएं व कार्य करते रहते हैं और इस सपने को सच करने के रास्ते ढूंढते हैं।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Through case work too, we could clearly see how communities and religion controlled women’s lives. We intervened in inter-caste, inter-religious marriages, dealt with inequalities in personal laws, and confronted the lack of rights for women in the family. The manner in which personal laws reinforced the unequal status of women in the family became apparent, and it was clear that we had to struggle for women’s rights within the family. Even as the impact of communalism in society began to increase, it became more and more difficult to raise the issue of women and personal laws. At Saheli, our perspective has been to articulate women’s rights within the family, understanding women’s unequal status within the family, as well as inequality in religious laws. We felt that this issue had to be taken out of the framework of minority and majority religions, and looked at as one of women’s domestic labour. Second, we felt that to disentangle the issue from the religious debate, we had to take a perspective of democracy and citizenship. That women must have equal rights as citizens in this society. The women’s movement has faced these pressures, and with the growth of communalism, has come even more under pressure. Without going into the debate in detail here, it is enough to say that by now, it appears that the women’s movement has somewhat settled to a position of reform within personal laws, through which women’s lives will improve.",
-        "hi": ""
+        "hi": "हम अन्य लोगों के साथ मिलकर बदलाव लाने के लिए काम करते हैं - अपने अंदर अपने संगठन में और समाज में। यहां काफी स्वायत्त संगठन मौजूद हैं - मुंबई से, और दिल्ली से भी। हमें इसका इकरार करने से कोई आपत्ति नहीं कि हम औरों के साथ मिलकर काम करते हैं। और हम अपने छोटे आकार के लिए भी क्षमाप्रार्थी नहीं है (हालांकि अपने बीच में कभी-कभी इस बात से परेशान होते हैं)। लेकिन जो भी अभियान हमने आज तक चलाए हैं, यह स्पष्ट हैं कि छोटा आकार होने के बावजूद हम काफी शोर मचा लेते हैं। यह हमारी राजनीति का बहुत ही कुदरती हिस्सा रहा है। अभी हाल ही में हिंसा के विरुद्ध दिल्ली में किए अभियान ‘दिल्ली - चुप्पी तोड़ो' में हम केवल 7 लोग फ्लायओवर के ऊपर थे, लेकिन हमें हजारों लोगों ने देखा। स्वास्थ्य अभियानों में भी 1980 से ही हमने यह कहा है कि गरीबी का कारण जनसंख्या नहीं, जबकि इसका उल्टा है। उस समय यह सुनने के लिए कोई राजी नहीं था। हमने खतरनाक गर्भनिरोधकों का भी विरोध किया और इसका भी कि किस तरह औरतों के शरीर को निशाना बनाया जा रहा- यह भी कोई सुनने को तैयार नहीं था, हम भी धीरे-धीरे वामपंथी समाजशास्त्री और प्रगतिशील लोगों को अपना नजरिया दिखाने के लिये मनवा सके और 25 साल बाद, लगभग सभी इस पर एकमत हैं कि हमें जनसंख्या नियंत्रण का विरोध करना है, इसलिए जब हम रणनीतिक गठबंधन - हम किनके साथ काम करते हैं, एक व्यापक दायरे के प्रगतिशील संगठनों के साथ मुद्दा आधारित गठबंधन की बात करते हैं। साम्प्रदायिकता में हम नागरिक एकता मंच, साम्प्रदायिकता विरोधी आन्दोलन, पीपुल्स मूवमेंट फार सेक्युलैरिज़म और अमन एकता मंच का हिस्सा थे। हम संयुक्त फोरम के साथ मिल कर काम करते हैं, अपनी नारीवादी राजनीति साथ लेकर जाते हैं।"
       }
     },
     {
@@ -477,7 +596,80 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "The ",
+              "hi": "स्वायत्तता का दूसरा महत्वपूर्ण पहलू वित्तीय सहायता है। हम अपने काम के लिए व्यक्तिगत सहायता लेते हैं, स्वैच्छिक ताकत के सहारे काम करते हैं और संस्थागत वित्तीय मदद नहीं लेते - जिसकी हमने काफी गहरी समीक्षा की है। ऐसा नहीं है कि हमने कभी संस्थागत वित्तीय मदद नहीं ली है - हमने कुछ परियोजनाओं के लिए मदद ली है। इस पर भी हमने काफी बहस की थी। लेकिन पिछले 20 सालों से हमने अपने काम के लिए संस्थागत फंडिंग नहीं ली है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "sati",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " issue was portrayed as one of ‘tradition’ vs ‘modernity’, ‘Indian’ vs ‘Western’. We were always small in numbers – 12 or 20, even in rallies, and the pro-sati forces always had huge numbers with them. We have always had to face this backlash that we are out to ‘spoil’ ordinary women, and the anti-",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "sati",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " campaign was also seen in this light. This engagement, since 1987, was a long campaign not only against ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "sati",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", but also against the glorification of ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "sati",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", the building of sati temples etc. We see that laws are quick in coming, but implementation is not effective. This too has been a question for us.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -510,14 +702,39 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "These campaigns are a solid example of joint alliances and working together – on the anti-",
+              "hi": "संस्थागत वित्तीय मुद्दे के बारे में हमारी आलोचना एवं समीक्षा, संस्थागत नारीवाद की समीक्षा से निकल कर आई है - यह सरकार से आई हैं, फिर चाहें वह उत्तरप्रदेश या राजस्थान महिला विकास कार्यक्रम हो या महिला आयोग सेट-अप। इस सभागार में इन कार्यक्रमों से जुड़े कई लोग हैं और हम इस पर बहस व चर्चा जारी रखना चाहेंगे। हमारी समीक्षा व आलोचना का गलत मतलब भी निकाला गया है कि हम उन संस्थाओं के साथ काम नहीं करेंगे। लेकिन इस आलोचना के बावजूद हम साथ मिल कर काम करते हैं, चाहें वह राष्ट्रीय महिला आयोग हो या संयुक्त राष्ट्र या फिर बीजिंग प्रक्रियाएं।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "sati",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " campaign, and the campaign for ECC. We have drawn a lot of strength working together, and have also given a lot to joint campaigns. Of late, inter-caste marriages and the resultant caste-based violence has come up in a big way.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Our attempt has always been to have a clear position on various issues – through campaigns and alliances. But in terms of strategies, we are still grappling with how to confront the growing impact of tradition, religion, community and family on women’s lives. Not only at the level of politics, but in civil society, media, the market – rituals and customs are being used in a big way. It’s really difficult to make any breakthrough in that. How do we see religion in our own lives? At a political level, and social level? And how do ordinary people look at religion? How do we bridge this gap? What kind of strategies can we use? It is a big challenge before us. We need more clarity in our thoughts, and clear strategies to deal with this very complex situation we are in.",
-        "hi": ""
+        "hi": "आज की चुनौतियां – साम्प्रदायिकता, सैन्यीकरण और बाज़ारी अर्थव्यवस्था की हमारे ज़िंदगियों पर गहरी छाया मंडरा रही है। क्या इन बड़ी-बड़ी ताकतों को देखते हुए हम कुछ बदलाव ला पाएंगे? उत्तर है एक बड़ी हामी। हम बदलाव अवश्य लाएंगे। हमारा यह विश्वास इसलिये है कि हम अपनी राजनीति को बड़े या छोटे के रूप में नहीं देखते, हमारे अपने नज़रिए, अपनी रणनीति, लड़ाई, मुद्दों के बारे में सोच बिल्कुल स्पष्ट है। हमारा विश्वास इसलिये भी है क्योंकि आप सब हमारे साथ हैं। हम साथ मिलकर बदलाव लाएंगे। और यह खुद अपने उपर हंसने का उपयुक्त बिंदु था। \"नारीवाद बहना धीरे-धीरे आई\"। फिर हमने गोरख पांडे के समाजवाद पर करारा चांटा जताने वाले \"समाजवाद बबुआ\" की नकल पर गीत बनाया, जिसके द्वारा हमने पाश्चात्य, शहरी लोगों, वित्तीय मदद लेनेवाली नारिवादियों, राजनीतिक पार्टियों और सरकार द्वारा सारे महिलाओं के मुद्दों को अपने ढंग से अपनाने का खूब मज़ाक बनाया। हमने साथ मिलकर काम करने का भी मज़ाक बनाया कि हमें शासित होने के खिलाफ एलर्जी है। हमने वामपंथी लोगों को भी नहीं छोड़ा- हमने उनके 'एल' अक्षर के प्रति डर पर भी व्यंग्य किया कि वे इसीलिए लेस्बियनों को हाशिए पर रखते हैं।"
       }
     },
     {
@@ -525,56 +742,70 @@
       "class": "",
       "content": {
         "en": "RELEVANCE OF AUTONOMOUS POLITICS",
-        "hi": ""
+        "hi": "नारीवाद बहना धीरे-धीरे आई"
+      }
+    },
+    {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "Our own experiences were the starting point of analysis - linking personal to political"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Laxmi went on to outline the relevance of autonomous politics today. Many historic documents of Saheli state that Saheli did not start with any manifesto or blueprint for the revolution. Our own experiences were the starting point of our analysis…linking personal to political, a slogan that has been crucial for the movement. Autonomous politics is usually defined in the negative – that we are not affiliated to a party or government, we don’t take funds, but what is the meaning of autonomous politics? What is the fundamental core?",
-        "hi": ""
+        "hi": "नारीवाद बहना धीरे-धीरे आई, (2)"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Whatever change we want to bring about in society, we begin the transformation within the organisation itself. We start from a notion of collective functioning, non-hierarchy and democracy within the organisation. Oppressed people – whether women, Dalits, workers, adivasis, homosexuals… if we want to give everyone equal opportunities in society, where no one dominates, imposes their views on others, or crushes the other, we have to apply these principles even within the organisation. We have tried to follow these principles, even if we may not have been successful all the time. We cannot say there is absolutely no hierarchy or power. But we can definitely say that this is our dream, and we keep discussing, acting and trying to find ways to make it a reality.",
-        "hi": ""
+        "hi": "इंग्लैंड से आई! अमरीका से आई !"
+      }
+    },
+    {
+      "type": "pullQuote",
+      "layout": "left",
+      "content": {
+        "en": "We work together with others to bring this change - within ourselves, our organisation and within society."
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "We work together with others to bring this change – within ourselves, our organisation and within society. There are many autonomous groups here – from Mumbai, and also from Delhi. We make no bones about the fact that we have to work with others. And we do not apologise for being small (though we do lament in secret!). But whichever campaigns we have taken up it is clear that although a small group, we are able to make a lot of noise. It has been a very natural part of our politics. While conducting a campaign against violence recently with the ‘Dilli Chuppi Todo’ placard, only seven of us were on the flyover, and thousands of people could see what we were saying. Even in health campaigns –right from the early 1980s, we dared to stand up and say that population was not the reason for poverty, but the other way round. No one wanted to hear it at the time. We also protested against hazardous contraceptives and how women’s bodies were being targeted – no one wanted to hear that either. We slowly managed to convince the Left, the socialists, and other progressives, to see our point of view. And now there is a consensus, 25 years later, that we must all fight against population control. So when we talk of strategic alliances, who do we work with – issue-based alliances with broad range of progressive organisations. In communalism, we were part of Nagrik Ekta Manch, SVA, PMS and Aman Ekta Manch. We participate in joint forms, taking with us our feminist politics.",
-        "hi": ""
+        "hi": "दिल्ली से आई ! मुंबई से आई !"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Another important point of autonomy is funding. We raise money from individuals for our work, survive on volunteer power and do not take institutional funding, of which we have a very deep critique. It’s not that we have never taken institutional funding – we have taken, for some projects. This too was the subject of much debate. But for the past 20 years, we have not taken any institutional funding for our work.",
-        "hi": ""
+        "hi": "जनआंदोलन तो बन ही ना पाई। नारीवाद बहना धीरे-धीरे आई !"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "This critique of institutional funding evolves from our critique of institutionalised feminism. It comes from the government – whether the Women’s Development Programmes of Rajasthan and UP, or the Women’s Commission’s set up. There are many people associated with these programs here in this room – and we would like to keep the discussion going, the dialogue open on this issue. Our critique has often been misinterpreted to mean that we will not work with these institutions. But we engage with them with all our criticality – whether the National Commission for Women or the UN or the Beijing processes.",
-        "hi": ""
+        "hi": "वर्ल्ड बैंक से आईं। बैंक आर्थर से आई !"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Current challenges – communalism, militarisation and the market economy overshadow our reality. In the context of these larger forces, can we make a difference?",
-        "hi": ""
+        "hi": "आक्सफैम से आई ! नोरैडे से आई !"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The answer is a big YES! We will definitely bring change. And this faith is because we do not see our politics in terms of big or small, but in terms of the sharpness of our perspectives – where do we fight, and what strategies to adopt. We also have faith that we will bring about change because you are all with us, and together we will bring change.",
-        "hi": ""
+        "hi": "फिर भी ऑटोनॉमस कहलाई!"
       }
     },
     {
@@ -623,7 +854,48 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "And this was an ideal point to laugh at ourselves, through the song ",
+              "hi": "नारीवाद बहना धीरे-धीरे आई!"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "‘Naarivaad behna dhire dhire aayi’",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " (Feminism …. A long time coming!), a take off on ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "‘Samajwaad Babua’",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " – Gorakh Pande’s hard hitting satire of socialism. Through this song, we take pot shots at the labels of ‘Western’, ‘city-bred’, funded feminists; the co-option of women’s issues by all political parties, and the State; and also make digs at the confusion of collective functioning arising out of our allergy to domination! The Left too comes in for its share of spoof, as we satirise their fear of the ‘L’ word and marginalisation of lesbians.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -640,7 +912,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad behna dhire dhire aayi",
+              "hi": "नफरत नेतागिरी से और दिक्कत है हायरार्की से !"
+            }
+          }
+        ]
       }
     },
     {
@@ -665,7 +946,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad behna dhire dhire aayi",
+              "hi": "पर कलेक्टिव ने सबको रुलाई !"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " (2)",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -706,7 +1004,40 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "England ",
+              "hi": "नारीवाद बहना धीरे-धीरे आई!"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "se aayi",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "; Amrica ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "se aayi",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -723,7 +1054,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Dilli se aayi; Mumbai se aayi",
+              "hi": "सरकार से आई। महिला आयोग से आई !"
+            }
+          }
+        ]
       }
     },
     {
@@ -740,7 +1080,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Jan Andolan to ban hi naa paayi",
+              "hi": "यू.एन. से आई !बीजिंगवा से आई !"
+            }
+          }
+        ]
       }
     },
     {
@@ -757,7 +1106,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad behna dhire dhire aayi",
+              "hi": "सब मिलके खिचड़ी पकाई !"
+            }
+          }
+        ]
       }
     },
     {
@@ -798,7 +1156,40 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "World Bank ",
+              "hi": "नारीवाद बहना धीरे-धीरे आई !"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "se aayi",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "; McArthur ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "se aayi",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -839,7 +1230,40 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Oxfam ",
+              "hi": "कांग्रेस ने उठाई। भाजपा भी उठाई।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "se aayi",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "; Norad ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "se aayi",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -856,7 +1280,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Phir bhi autonomous kahlaai",
+              "hi": "मुलायम ने दोहराई !"
+            }
+          }
+        ]
       }
     },
     {
@@ -873,7 +1306,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad behna dhire dhire aayi",
+              "hi": "पर आरक्षण ने बैंड बजाई।"
+            }
+          }
+        ]
       }
     },
     {
@@ -890,7 +1332,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Nafrat netagiri se aur dikkat hai hierarchy se",
+              "hi": "नारीवाद उनकी धीरे-धीरे आई!"
+            }
+          }
+        ]
       }
     },
     {
@@ -907,7 +1358,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Nafrat netagiri se aur dikkat hai hierarchy se",
+              "hi": "निराशा लेफ्ट से पाई ! सात बहनें अपनाई!"
+            }
+          }
+        ]
       }
     },
     {
@@ -924,7 +1384,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Par Collective ne sab ko rulaayi",
+              "hi": "आठ मार्च अपनाई ! मोर्चा खूब चलाई!"
+            }
+          }
+        ]
       }
     },
     {
@@ -941,7 +1410,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad behna dhire dhire aayi",
+              "hi": "पर वह लेस्बियन सवाल से शरमाई।"
+            }
+          }
+        ]
       }
     },
     {
@@ -958,7 +1436,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Sarkaar se aayi, Mahila Aayog se aayi",
+              "hi": "यह कैसी नारीवाद आई?"
+            }
+          }
+        ]
       }
     },
     {
@@ -999,7 +1486,40 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "U.N. ",
+              "hi": "नारीवाद बहना धीरे-धीरे आई!"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "se aayi",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", Beijingva ",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "se aayi",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1016,7 +1536,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Sab milke khichri pakai",
+              "hi": "नारीवाद बहना धीरे-धीरे आई!"
+            }
+          }
+        ]
       }
     },
     {
@@ -1033,7 +1562,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad behna dhire dhire aayi",
+              "hi": "तालियों की गड़गड़ाहट के साथ हम चाय के लिए बाहर आए जिसकी काफी जरूरत महसूस हो रही थी। और हम सब मिल-जुलकर काम करने पर एक हल्की-फुल्की नज़र डालने वापस आए। सहेली की सामूहिक प्रक्रिया की एक नकल उतारी गई जिसमें कार्यस्थल पर यौन उत्पीड़न के लिए एक नाटक बनाया जा रहा है। साप्ताहिक संगठनात्मक मीटिंग की एक्टिंग के दृश्य को देखकर कई पुराने मीटिंग में आनेवाले साथियों को पुरानी बातें याद आ गई और काफी हंसी हुई। और अंत में माहौल बदलना है नाटक का गीत जिसकी ताल में ताल मिलाकर खूब तालियां बजीं।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1050,7 +1588,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Congress ne uthayi, Bha.Ja.Pa. bhi utahayi",
+              "hi": "सहेली के इतिहास दस्तावेज़ का लोकार्पण"
+            }
+          }
+        ]
       }
     },
     {
@@ -1067,7 +1614,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Mulayam, Laloo ne bhi doharayi",
+              "hi": "अक्षरा ने पिछले कुछ महीनों की सामूहिक प्रक्रिया को बताया कि किस तरह सहेली का इतिहास दस्तावेज बनाने में हम परेशान हो गए। हमने दैनिक डायरीज़ देखीं, पिछले 25 सालों की मीटिंगों के मिनिट्स देख। जो लोग सहेली में बाद में आये है उनके लिए पुरानी बातचीत पढ़ना एक रोचक अनुभव था। उन्होंने उन लोगों के बारे में सुना तो था लेकिन उनसे मिले नहीं थे। पुरानी सहेलियों के लिये वह उतना मज़ेदार नहीं था क्योंकि मिनिट बुक देख कर उनकी टिप्पणी थी, \"ओह, उस दिन मैंने ऐसा कहा था या \"मैंने ऐसा कब कहा था?\" कुछ नए लोगों का लगा कि वे तो वहां हैं ही नहीं।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1084,7 +1640,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Par arakshan ne band bajayi",
+              "hi": "अक्षरा ने नवंबर 1981 के शुरू में पहली सति विरोधी रैली की पर्ची ढूंढ निकाल के उसके बारे में बताते हुए कहा, \"मुझे कल ही यह महसूस हुआ कि यहां इकट्ठे सब लोगों में सिर्फ मैं सहेली से कम उम्र की हूं इस पर खूब हंसी हुई। उसने बताया कि इतिहास दस्तावेज के लिए जानकारी का एक स्त्रोत पुरानी और नई सहेलियों से साक्षात्कार भी था। उसने आशिमा, जो दर्शकों के बीच चुपचाप बैठी हुई थी, उसकी ओर इशारा करते हुए बताया कि किस तरह पिछले कुछ महीनों में वही लोगों के जवाबों का फॉलोअप कर रही थी। उसके 'वी रिमाइंडर्स' का ही नतीजा है कि हमें इतने ढेर से प्रत्युत्तर मिले। हमने बहुत से लोगों से बात की और उन बहुत से लोगों से मिले जिनसे मिल सकते थे। उन्होंने हमें अपने ढंग से सहेली के इतिहास के बारे में बताया। और जैसा कि सभी इतिहास के साथ होता है, लोगों की अलग-अलग व्याख्या थी।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1101,7 +1666,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad unka dhire dhire aayi",
+              "hi": "हमें बड़े अलग-अलग तरह के प्रत्युत्तर मिले। कुछ जवाब भावुक यादों के थे, कुछ अफसोस भरे, कुछ कड़वे। हमने उन सबको जोड़ कर एक दस्तावेज़ बनाया जिसमें स्वायत्त महिला आंदोलन के 25 वर्षों का मोटा मोटा वह इतिहास है जिसमें सहेली की भूमिका के बारे में बताया गया है। इसमें सब कुछ शामिल करना असंभव था और हम यह दावा भी नहीं करते हैं कि हमारे द्वारा प्रस्तुत इतिहास सबसे ज़्यादा सही व मान्य है। हमने इस इतिहास को यथासंभव ईमानदारी से सामने रखा है क्योंकि हमारी इतिहास बनाने की प्रक्रिया तब भी चल रही थी और आज भी चल रही है।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1118,7 +1692,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Nirasha Left se paayi, Saat Behne apnayi",
+              "hi": "अक्षरा ने जो कुछ बताया था, निधि ने उसका हिन्दी में अनुवाद किया।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1135,7 +1718,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Aath March manayi, morcha khub chalayi",
+              "hi": "दीप्ति ने माइक पकड़ते हुए इस बात पर जोर दिया कि दस्तावेज़ को बहुत से लोगों ने मिलकर बनाया है और यह सच में एक सामूहिक प्रयत्न का नतीजा है। इसलिए इसका लोकार्पण भी सामूहिक होना चाहिए। मैं सहेली के संस्थापक सदस्यों को मंच पर बुलाना चाहूंगी-गौरी, चंद्रा, प्रवीण, मलिका, सविता, उर्मिला, एलीजाबेथ, जयश्री, नीलांजना, रंजना, रूनू, अजिता।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1152,7 +1744,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Par woh lesbian saawal se sharmayi",
+              "hi": "दो लोग जिनके बिना यह दस्तावेज़ बनना संभव ही नहीं था, जिन्होंने बहुत मेहनत की, हमारा मानसिक संतुलन बनाए रखने में मदद की और मुख्य जिम्मेदारी संभाली वे हैं, आशिमा और नलिनी। उनको विशेष धन्यवाद! कैमरे के सामने आने से बचने वाली सहेलियों को भी बुलाया गया - दिव्या, श्वेता, वाणी, सर्वेश, विमला, विद्या, सबला संघ से ज्योतिका, रजनी, कमल, राधा, जिनके बिना हम मंच पर नहीं हो सकते थे।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1169,7 +1770,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Yeh kaisi naarivad aayi?!",
+              "hi": "और जो भी सहेली में शामिल होना चाहती हैं कृप्या मंच पर आ जाएं और वाकई कोई आया ! दीप्ति ने यह भी बताया कि जो सहेली मंच पर हैं वह हमारी पूरी तस्वीर नहीं है, कुछ सहेली जो मौजूद नहीं हैं - सतनाम, जो बीमारी की वजह से नहीं आ सकी,  दवी डर्बन में है और लता लंडन में, इस मौके पर हमें उनकी कमी खल रही है।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1186,7 +1796,16 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad behna dhire dhire aayi!",
+              "hi": "सब सहेलियों ने मंच पर हाथ पकड़कर एक गोला बनाया। कुछ बैंजनी रंग का इतिहास दस्तावेज़ हवा में लहराती हैं। हममें से कुछ को तो विश्वास ही नहीं हो रहा है कि वह छप गया है। अभी दो दिन पहले तो हम प्रूफ पढ़ रहे थे। और मंच पर फिर एक बार छिड़ा 'हे जी रे' गाना।"
+            }
+          }
+        ]
       }
     },
     {
@@ -1203,21 +1822,30 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naarivaad behna dhire dhire aayi",
+              "hi": "अनुभव बांटने का समय"
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Thunderous applause, continuing as we all filed out for much needed tea.",
-        "hi": ""
+        "hi": "वाणी ने कहा, 'अब हम आपसे सहेली के बारे में, आपके बारे में, दोस्ती, लड़ाई, काम, कार्रवाइयों सबके बारे में सुनना चाहते हैं। और शुरुआत करने के लिए सबसे उपयुक्त व्यक्ति कल्पना है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "And we came back to a lighter look at collective functioning – a spoof on Saheli’s group process while trying to develop a play on sexual harassment at the workplace. Enacting a typical scene at a weekly organisational meeting touched a chord in all of the veteran meeting goers and drew many laughs.",
-        "hi": ""
+        "hi": "संस्थापक सदस्य कल्पना ने सहेली को इतने साल चलाए रखने के लिए सबको मुबारकबाद दी और यह भी कहा कि आज काफी मुश्किल समय है, कई छोटी उम्र के लोगों का जुड़ाव कम हो गया है। बहुत से गैर-सरकारी संगठनों में चले गए हैं, वहां आप क्रांति भी ला सकती हैं और उसके लिए आपको पारिश्रमिक भी मिल सकता है। स्वैच्छिक काम बहुत कम हो गया है। हमें सोचना है कि इस परिदृश्य में हम कैसे आगे बढ़ें?  एक बदलाव यह भी आया है कि शुरू में हमें महिला आंदोलन के रूप में अपनी पहचान बनानी थी लेकिन आज के तेज़ी से बदलते माहौल और चुनौतियों को देखते हुए हमारी सबसे बड़ी चुनौती है - नारीवाद पूरे समाज में क्या नये आयाम जोड़ सकता है?"
       }
     },
     {
@@ -1250,7 +1878,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "The finale, singing ",
+              "hi": "उसने इस बात पर अफसोस जताया कि दिल्ली और मुंबई वाले महानगरों से बाहर के मुद्दों को बिल्कुल ही देख-सुन नहीं रहे हैं। दुर्भाग्य से चूंकि सरकार दिल्ली में केंद्रित है, तो आंदोलन भी वहीं केंद्रित हो जाता है। दिल्ली के पास मीडिया, अदालतें, संपर्क मुद्दे उठाने के लिए कहीं ज्यादा संसाधन हैं। सहेली को छोटे शहरों के आंदोलनों को अपना समर्थन व सहारा देने की ज़रूरत है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "‘Mahaul Badalna Hai’",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " from the play had the audience clapping along.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1258,84 +1911,84 @@
       "class": "",
       "content": {
         "en": "RELEASE OF THE HISTORY DOCUMENT",
-        "hi": ""
+        "hi": "रुक्मिनी, जो सहेली की संस्थापक सदस्य थी 1980 में दिल्ली छोड़कर हैदराबाद में ग्रामीण महिलाओं के साथ काम करने चली गई थी। वह कल्पना की टिप्पणी से सहमत थी। \"हम सबको रोज़ी रोटी के लिए नौकरियां करनी पड़ती है। सहेली हमारी जिंदगी का एक अहम् हिस्सा है। हममें बहुत कहासुनी होती थी लेकिन हमें पता था हम जब चाहें ज़रूरत पड़ने पर उन्हें बुला सकते हैं। हममें बहुत प्यार और एक दूसरे का बहुत सहारा था।“"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Akshara, summing up the past few months as the ‘horrors of the collective’, gave a brief background into the process of documenting the history of Saheli. “We went back to the Daily Diaries and minutes books for the past 25 years. For people who have not been in Saheli for very long, it was very exciting looking at conversations by people who we had only heard about but not met and as for older Sahelis, they got completely side tracked because they would be looking at minutes books and saying ‘Oh, I said that that day?’ or ‘When did I ever say that’. Some of the new people felt a little left out!” Relating her discovery in a file of a parchi of the first anti-sati rally in early November 1987, Akshara had the audience in splits when she admitted, “It struck me yesterday... that of everyone here, I’m the only one who is younger than Saheli!”",
-        "hi": ""
+        "hi": "स्वायत्तता के बारे में - एक तरफ हम स्वायत्त होना चाहते हैं, दूसरी ओर हम एक ऐसे समाज में रहते है जहां हम कहीं भी स्वायत्त नहीं हैं। कोलकाता सम्मेलन गैर सरकारी संगठनों से आई महिलाओं की महत्वाकांक्षा है कि वे स्वायत्त होकर काम करें। हमारी सहेली में जो समझ बनी, जिस तरह काम किया, मैं जहां भी गई उसी का इस्तेमाल किया। मैंने जो कुछ भी सीखा सहेली से सीखा,  सहेली मेरी प्रेरणा स्त्रोत है। संयुक्त संगठनों में हम महिलाओं का नेतृत्व और पुरुष साथियों की मदद से काम करना चाहते हैं। मैं यहां बहुत से युवा साथियों को देखकर बहुत खुश हूं। मुझे आशा है कि सहेली का उत्साह, जोश और साहस कायम रहेगा। \""
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Talking about one of the other sources of information for the history document was a series of interviews with old Sahelis and new. She pointed to Ashima, now sitting silently in the audience, who for the last few months had been dedicatedly following up and making sure we got responses – thanks to her now famous, ‘wee reminders’. We spoke to a lot of people, met whoever we could meet. And they told us about their interpretation of Saheli history. And as is the case with any history which has interpretations, we had varied responses. We’ve had nostalgic ones, regretful ones, bitter ones. So we put together a document which presents a broad history of the autonomous women’s movement over the past 25 years, with regard to Saheli’s role in it. And there’s no way that such a document can hope to be exhaustive, nor can we claim that our interpretation of Saheli’s history is truer or more valid than any other. We’ve also tried to put together this history as faithfully as possible because we were, and still are in the process of creating it.",
-        "hi": ""
+        "hi": "और तब बंगलोर की सरस्वती एक तितली के समान मंच पर आई। उसने कहा, \"जिस राजनीति की बात हो रही है वह मेरे लिए बहुत मूल्यवान है। मैं जो महसूस कर रही हूं उसे नाट्य रूप में बताउंगी। मेरे आदर्श तितली के समान हैं। वे हमें दिख तो रहे हैं पर पकड़ में नहीं आते और जब पकड़ में आ जाते हैं तो उन्हें भीतर ही रखना पड़ता है जहां वे पंख फड़फड़ाते रहते हैं। यह मैं बिना बोले दिखाना चाहती हूँ।\" वह मंच पर आई। उसने एक तितली पकड़ी और खुद एक तितली बन गई।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Nidhi then went on to translate what Akshara said into Hindi.",
-        "hi": ""
+        "hi": "मलिका जब सहेली में शामिल हुई वह 21 वर्ष की थी और दिल्ली में आंदोलन का हिस्सा बनी। उसने कहा \"हमारी जड़े सहेली में हैं और फिर हमने अलग-अलग रास्ते पकडे... अपनी राजनीति को प्रयोग में लाने के लिए आगे बढ़े। पहाड़ों में रह रही मलिका, अपनी वन पंचायत की सरपंच है और एक महिला समूह 'माटी' की सदस्य भी है। अब हमारी लड़ाई दूसरी तरह की है। हम समझते हैं कि जो राजनैतिक हैं वह व्यक्तिगत भी है। पहाड़ के लोगों के साथ क्या हो रहा है? हमारी जिंदगी पहाड़ों, जंगलों, घास और पानी से जुड़ी हुई है। हमें वहां महिलाओं की जिंदगी पर भूमंडलीकरण का असर साफ दिखाई दे रहा है। कैसे? जब किन्हीं संसाधनों पर हमारा हक नहीं है तो जिंदगी और रोजी-रोटी दोनों की ही तबाही है। हम सहेली के पास वापस आते रहे हैं क्योंकि हमारी आशा है कि आप हमारे संघर्ष की आवाज़ हैं। उसका चेहरा है, उस रिश्ते को जिंदा रखने के लिए जो 25 साल पहले बना था और 50-100 साल तक बना रहेगा !"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Taking the mike, Deepti reiterated that making the document has been the result of the effort of many many people – a genuine collective effort. So its release too must be collective. “I would like to call some people up to the stage. The founder members present here: Gouri, Rukmini, Kalpana, Vichitra.. please come up,” called Deepti, amidst much hooting and clapping.",
-        "hi": ""
+        "hi": "नैनीताल से उमा भट्ट एक चतुर्मासिक पत्रिका 'उत्तरा' निकालती हैं। 1993 में हुए कानपुर सम्मेलन से वापस आकर उन्होंने एक छोटी सी संस्था 'मैत्री' बनाई जो महिलाओं और सामाजिक मुद्दों पर काम कर रही हैं। 1994 में जब उत्तराखण्ड में अलग राज्य बनाने का संघर्ष चल रहा था 'मैत्री' भी उस आंदोलन से जुड़ी और उत्तराखण्ड महिला मंच बना। मंच की हालत बहुत अच्छी तो नहीं है। हम मिलते रहते हैं, बहसा-बहसी करते हैं, कभी-कभी उसे छोड़ देते हैं, कभी फिर से सम्मिलित हो जाते हैं। और यहां आने से हमें आशा है कि हमें नई ताकत मिलेगी, हमारा जोश व उत्साह बढ़ेगा, आपके साथ कुछ समय हंसी-खुशी से बिताएंगे।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "And others associated since 1981 were also called on the stage - Abha, Chandra, Prabeen, Malika, Savita, Urmil, Elizabeth, Jayashri, Nilanjana, Ranjana, Runu, Ajita.",
-        "hi": ""
+        "hi": "जमुना ने अपनी बात तेलुगु में रखी जिसका रुक्मिनी साथ-साथ अनुवाद करती गई। 1986 में वह 40 किलोमीटर दूर गाज़ियाबाद से आती थी और अगर वह सहेली में एक घंटा भी बिता पाती थी तो वह उसे उपयोगी लगता था, अपना आना सार्थक लगता था। उसने अपनी एक राजनैतिक सचिव से नेता बनने की यात्रा के बारे में बताया, अपने स्वयं के संघर्ष से नारीवादी सोच बनने की बात बताई, अब वह हैदराबाद में एक महिला समूह 'ग्राम्या' चला रही है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "“Two people without whom this document would not have been possible. Who worked hard, helped us to maintain our sanity and took on major responsibilities on their shoulders – Ashima and Nalini. A special thank you to them!”",
-        "hi": ""
+        "hi": "पुणे से आई जानीमानी नारीवादी लेखिका विद्या बाल ने जब यह कहा कि मेरे यहां आने के कई कारण हैं लेकिन सबसे प्रमुख कारण मेरी बेटी विनीता है, तो काफी लोग हंसे। उन्होंने कहा, \"आज मैं इस सभा में अपना परिचय विनीता की मां की तरह दूंगी। 20-30 साल पहले उसका परिचय मेरी बेटी की तरह दिया जाता था। और लोग पूछते थे की क्या वह भी लिखती है और वह दूसरे सवाल से बहुत चिढ़ती थी !\" विद्या ताई ने अपने संगठन 'नारी समता मंच' के अनुभव बताए जो अगले वर्ष अपने 25 वर्ष पूरे करने जा रहा है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Calling on the camera-shy Sahelis also to come: Divya, Shweta, Vani, Sarvesh, Vimla, Vidya, Jyotika, Rajni, Kamla, Radha and many more, without whom we cannot be on the stage!",
-        "hi": ""
+        "hi": "जागोरी की कल्पना (क्योंकि एक अलग सहेली की कल्पना है!) ने कहा, \"आज की सभा में हमारे संगठनों की संस्थापक मांएं हैं जो आकर बताती हैं कि युवा लोगों को देखकर बहुत अच्छा लगता है। हमारे जैसे लोग संस्थापक नहीं हैं और इतने युवा भी नहीं हैं। लेकिन यहां आये बहुत से लोग आंदोलन का हिस्सा हैं जो इस आंदोलन में ही बड़े हुए हैं। हमारी जगह कुछ और ही है। संस्थापक नहीं। बहुत जवान भी नहीं। मेरे लिए सहेली कई तरह से मेरी मित्र है, व्यक्तिगत एक्टिविस्टों में- साधना, रंजना, वाणी, लक्ष्मी हमारी मित्र रही हैं और हम कई आंदोलनों के बीच आगे बढ़े हैं। दिल्ली में जागोरी और सहेली दोनों महिला संगठन हैं। अगर कुछ होता है तो हम सबसे पहले सहेली को फोन करते हैं और हम आशा करते हैं कि सहेली भी हमें सबसे पहले फोन करेगी।\" (कोई धीरे से 'हां हां' हामी भरता है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "And any of those who want to join Saheli – all of you come up too! And someone comes!",
-        "hi": ""
+        "hi": "हमें  एक महिला संगठन जो एक गैर सरकारी संगठन भी है- सहेली की तरह के समूह के साथ काम करते हमेशा पंजों के बल खड़ा रहना पड़ता है और सहेली ने इसी तरह की भूमिका निभाई है। कई बार उनकी बातें हमें उत्तेजित करती हैं, गुस्सा दिलाती हैं। लेकिन सहेली और उस जैसे दूसरे समूहों का होना बहुत अच्छा है जो बराबर हमारी राजनीति पर बहस करते रहते हैं और यह भी कि हम कैसे आंदोलन में आगे बढ़ रहे हैं। फिर जब कभी हम को हताश - निराश पाते हैं तो ईमानदारी से उस पर सोचते भी हैं। जागोरी और सहेली, और भी दूसरे समूहों के साथ जो भी इतिहास रहा हो, हमें ऐसी जगह की ज़रूरत है जहां हम मिल बैठकर सोचें कि हम कहां जा रहे हैं। हमारे मुददे क्या हैं? हमारी राजनीति क्या है?  हमारे गठबंधन क्या हैं?  जो भी कहा जाए सहेली आप हमारे प्रेरणास्त्रोत है और आपकी दोस्ती हमारे लिए बहुत मूल्यवान है।"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Adds Deepti, “The Sahelis you see on stage here, it is not a complete picture. One of our close comrades, Satnam, is ill, so cannot be here. And Davi is sitting in Durban and Lata in London. We are missing all of them acutely on this occasion!”",
-        "hi": ""
+        "hi": "आभा  ने कहा, \"मेरी समझ में नहीं आ रहा है कि मैं क्या कहूं? आप सब हम में से एक हैं, यह समय बहसों और मुद्दों पर बात करने का नहीं है। हम सब इतिहास का एक बड़ा हिस्सा साथ लेकर चल रहे हैं और इस इतिहास को बनाए रखना और आगे बढ़ाना है। लेबनान के लिए युद्धविरोधी रैली के अपने अनुभव बताते हुए कहा, \"कितने कम विरोधी थे, हमें अपना दायरा बढ़ाना है और ज़्यादा मुद्दे शामिल करने हैं। और स्वायत्त राजनीति के बारे में, \"स्वायत्त राजनीति ठीक है लेकिन हमें अपनी आवाज़ को और भी मज़बूत बनाने के लिये उससे भी आगे जाना होगा। हम साथ-साथ मिलकर सोच विचार करना चाहते हैं कि कैसे एक आंदोलन का निर्माण करें।\""
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Holding hands, in a circle, the purple history document, still hot off the press, is waved in the air. Some of us can hardly believe that it’s printed! We were proof reading it just two days ago!",
-        "hi": ""
+        "hi": "आभा ने सहेली की शनिवार मीटिंगों में आने की स्वेच्छा जताई (सहेली से अलग होने के बाद वह कभी सहेली की सीढियां नहीं चढ़ी।) और कहा, 'थोड़ा झुकना बुरा नहीं है, हमारी राजनीति के लिए, एक ज्यादा मजबूत, ज़्यादा व्यापक आंदोलन बनाने के लिए। हमें मुद्दों पर खुल कर बात करनी है, लेकिन हताश होने की ज़रूरत नहीं है। इस समय साथ मिल कर कुछ निर्माण करना है।\" फिर गौरी ने भी कहा कि वह शनिवार सभाओं में आना चाहेंगी। वाणी ने इसपर टिप्पणी की कि इस तरह के उपहारों से अच्छे कौन से उपहार हो सकते हैं?"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "And with everyone on stage, we sing “Hey jee rey” again.",
-        "hi": ""
+        "hi": "आंचल, अब एक गैर सहायता प्राप्त संसाधन केंद्र 'कृति’ में है। अपने कालेज के प्रथम वर्ष में पहली बार सहेली में आई थी। उसने कहा, \"नारीवाद से मेरा पहला परिचय सहेली में हुआ - स्वायत्त राजनीति का नारीवाद। मैं एल. एस. आर. उसी नारीवाद को अपने साथ वापस लेकर गई। वहां महिला विकास सैल की स्थापना की। मेरे लिए सहेली वह जगह है जहां अलग-अलग व्यवसाय के लोग अपनी रचनात्मक शक्तियों और राजनीति का प्रयोग करके कुछ ठोस कर दिखाते हैं। सहेली एक ठोस महिला समूह के रूप में उभरा है, आंदोलन में और देश में। हमने 7 साल पहले कृति को एक स्वैच्छिक समूह कार्यकर्ताओं और चार कुर्सियों के साथ शुरू किया था। मुझे लगता है कि हम बिना अनुदान लिए अपनी शक्तियां लगाकर कुछ रचनात्मक कर सकते हैं जो सुंदर भी होगा और राजनैतिक रूप से मज़बूत भी।"
       }
     },
     {
@@ -1343,14 +1996,14 @@
       "class": "",
       "content": {
         "en": "A TIME FOR SHARING",
-        "hi": ""
+        "hi": "सरोजिनी 7-8 साल पहले जागोरी में थी और अब 'समा' में है। अपने पहली बार सहेली में आने के अनुभव बताकर सबका खूब मनोरंजन किया। \"मैं जब पहली बार यहां 'दवा के नाम पर’ फिल्म देखने के लिए आई तो काफी घबराई हुई थी। मुझे पता नहीं था कि सीढ़ियां चढ़ कर कैसे ऊपर पहुंची। मैने सहेली की कल्पना के बारे में बहुत कुछ सुना था। मैं इतनी डरी हुई थी मानों सहेली में मुझे कोई कच्चा खा जाएगा। लेकिन फिल्म इतनी रोचक थी कि मेरा मन हल्का हो गया और मैं वापस चली गई। आभा ने मुझे सहेली के साथ मिलने व जनसंख्या और गर्भनिरोधक मुद्दों पर काम करने के लिए प्रोत्साहित किया। मैंने बहुत कुछ सीखा। कल्पना ने मुझे और भी ज्यादा जी-जान लगाकर काम करने को कहा और मुझे जोर देकर 'मल्टी सेंटर ट्रायल' पढ़वाए। अब मैं इनकी बहुत अच्छी आलोचना व समीक्षा कर सकती हूँ।\""
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Says Vani, “Now is the time we would like to hear from you about Saheli, about yourselves, about the dosti, the fights, the work, the action… everything.” And the perfect person to start with is, Kalpana.",
-        "hi": ""
+        "hi": "प्रवीण ने भी सामूहिकता पर जोर देते हुए कहा, \"सबसे पहले तो हमें एक दूसरे को बधाई देनी चाहिए। जिस अवधारणा से सहेली बना था, वह आज भी आगे बढ़ रही है। हमारे दरवाजे, हमारे मन हमेशा सब औरतों के लिए खुले रहेंगे। सफाई के मुद्दे पर गंभीरता से बात करते हुए कहा, \"मैं बहुत ईमानदारी से झाडू लगा सकती हूं (शायद मैं कन्या राशि की हूं इसलिये !) और गौरी भी कर लेगी। लेकिन बाकी हम सब लोग जगह को कूड़ेदान बनाकर छोड़ दे सकते हैं। एक बहुत बड़ी बहस है, क्यों सभी नारीवादी गंदे होते हैं और क्यों सभी नारीवादी अपनी मौवें नहीं बनाते ? और यह एक हमेशा चलने वाली बहस है।\""
       }
     },
     {
@@ -1383,14 +2036,39 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Beginning with congratulating everyone for keeping Saheli going all these years, ",
+              "hi": "चयनिका 'फोरम', मुंबई से सहेली और फोरम का रिश्ता जुड़वा संगठनों की तरह है। ऐसे जुड़वा जो अलग-अलग शहरों में, अलग-अलग ढंग से कार्य कर रहे हैं। हम एक दूसरे से बराबर संपर्क बनाए रखते हैं। सहेली से मतभेद होने पर हम बेचैन हो जाते हैं और सोचने को मज़बूर हो जाते हैं।“"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Kalpana",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", a founder member also said that these are very difficult days. “The links with younger people have lessened. Many have gone to NGOs, since you can do revolution and also get paid for it. Voluntary efforts have gone down. We need to think how to go ahead in this scenario. Another change is that in the beginning, it was important to establish our identity as the women’s movement. But the sweeping changes and challenges we need to respond to – the biggest challenge is how can feminism bring another dimension to larger society?”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "She also regretted that Delhi and Mumbai are deaf to issues outside of metros. Unfortunately, if the government is centralised in Delhi, the movement also tends to get centralised. Delhi has the media, the courts, the contacts, far more resources to raise issues. Saheli needs to extend its support and solidarity to movements in smaller towns.",
-        "hi": ""
+        "hi": "'निरंतर' और 'प्रिज्म' की जया ने भी सहेली को अच्छी बधाई दी। “सहेली के हर काम में बड़ी गहराई, जोश और कठिन मेहनत होती है। 'प्रिज्म' का सहेली से एक ख़ास रिश्ता है। ऐसे कम समूह हैं जो एक संस्था की तरह नहीं वरन एक मंच की तरह काम करते हैं। चुनौतियां बहुत सारी हैं - एक्टीविज़्म और रोज़मर्रा के दबावों - पैसे कमाने के साथ कैसे तालमेल बिठाया जाए?  सहेली एक ऐसा उदाहरण हैं कि ऐसा हो सकता है। सहेली के काम और राजनीति में समलैंगिक मुद्दे और इनके वर्ग, जाति व लिंग संबंधी रिश्ते स्पष्ट हैं। 'प्रिज़्म' और 'वायसेज़' के लिए सहेली का दफ्तर बहुत महत्वपूर्ण रहा है, वहां अनेक मीटिंगें होती हैं। सहेली एक ऐसी जगह है जो हमे अपनी सी लगती है। यहां हमें एक बाहरी की तरह नहीं लगता। इसलिए हम सहेली को धन्यवाद भी नहीं दे सकते क्योंकि सहेली हमारी अपनी जगह है।\""
       }
     },
     {
@@ -1415,7 +2093,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Rukmini",
+              "hi": "जयपुर से कविता श्रीवास्तव ने अपने को ठेठ नारीवादी बुलाया। उसने अफसोस जाहिर करते हुए कहा, कभी-कभी मैं नारीवादी जगहों से अलग-अलग पड़ जाती हूं क्योंकि मैं नागरिक स्वातंत्र्य समूह जैसे संयुक्त मोर्चे के साथ काम कर रही हूं। सहेली नारीवादी विचारधारा के मूल स्त्रोत का प्रतिनिधित्व करती है जिससे हम सभी आकर्षित हुए हैं। हम सरकार द्वारा चलाए महिला विकास कार्यक्रम से जुड़े हुए हैं और अगर सहेली, जागोरी जैसे समूह न होते तो हम महिला आंदोलन से कभी नहीं जुड़ पाते। मुझे नारीवादी जगहों से प्यार है और मुझे वह सब भी बहुत प्यारा है सहेली जिसका प्रतिनिधित्व करती है। हमें यह देखने की ज़रूरत है कि वे कौन से धागे हैं जो गैर-नारीवादी प्रगतिवादियों को महिला आंदोलन से जोड़ते हैं। अब हमें दिल्लीवाली नारीवादियों से डर नहीं लगता। क्या इस मुहावरे में कोई फर्क आया है - क्या दिल्लीवाली नारीवादियों (जिसका सहेली प्रतिनिधित्व करती है) ने सचमुच इन बदलावों को आत्मसात किया है जो पूरे देश की नारीवादियां प्राप्त करने की कोशिश कर रही है?\""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", also a founder member, who had left Saheli in 1989 to go to Hyderabad and work with rural women, responded to Kalpana’s comment about working in NGOs. “All of us have to do jobs,” she said. “Saheli is a very important part of our lives – we squabbled a lot, but we knew we could call people up anytime, when you needed them. Our love and support for each other was immense.”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1448,7 +2143,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "“About autonomy – on the one hand we are supposed to be autonomous. On the other hand, we live in a society, where we are not at all autonomous. The conference in Kolkata – women coming from NGOs, and their aspirations are that they want to work in an autonomous way. The work and understanding I got in Saheli I have applied wherever I went. All my learning is from Saheli. Saheli is like a source of inspiration. Leadership ",
+              "hi": "'आवाज़-ए-निस्वां और फोरम से हसीना ने सहेली को जोर देकर कहा कि वे गुस्लिम औरतों के मुद्दो को समर्थन दे। क्या उनकी यह देखना ज़िम्मेदारी नहीं है कि 25 सालों में आंदोलन ने महिला मुद्दों को कहां तक छुआ है?"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "for",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " women, and male support is the focus of our work in mixed organisations. I am especially happy to see so many youngsters. And I hope the spirit of Saheli will go on very strongly.”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1481,7 +2201,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "And then a butterfly fluttered on to the stage, in the shape of ",
+              "hi": "रंजना ने अपनी राजनैतिक उलझन बांटते हुए कहा, \"मुझे अब बहुत तेजी से यह अहसास हो रहा है कि दुनिया बदल रही हैं - ऐसे बदलाव जो बेहद विनाशकारी हैं- टी.वी. के धारावाहिक आदि। मेरा पहले का उत्साह, जब मेरे पैर जमीन पर ही नहीं पड़ते थे - आज मुझे लगता है मानों मेरे पैरों तले की ज़मीन खिसक रही है। दिल्ली में फैक्टरियों के बंद होने से लाखों लोगों के विस्थापन के मुद्दे पर हाल में मैने एक मीटिंग में एक प्रगतिशील पुरुष द्वारा बहुत अच्छी प्रस्तुति के बारे में उमा को बताया। तो उमा ने कहा कि यह श्रम का लिंगीय विभाजन हैं, वे एक जगह विशेषज्ञ हो सकते हैं, हमें हर जगह होना है। साम्प्रदायिकता, सैन्यीकरण हर जगह महिलाओं के मुद्दों को उठाना है। हमारे सामने उनसे कहीं ज़्यादा चुनौतियां हैं जिनकी हम कल्पना भी नहीं कर सकते। सैद्धांतिक विवेचन नहीं कर सकते। हमें उनका लेखा-जोखा करना है। यह ईमानदारी नहीं होगी अगर मैं आपसे यह न बताऊँ कि आज मुझे लगता है कि मैं कहीं खो गई हूं।\""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Saraswati",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " from Bangalore. “For me, the politics we are talking about, is very precious. I will act out and show what I feel. Whatever are our ideals, they are like butterflies. We are seeing that.. but it is very difficult to catch. And when you do catch, you just have to put it inside, and it keeps fluttering. Without speaking, I want to show it.” She goes on the stage and catches a butterfly, and becomes one herself!",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1506,7 +2251,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Mallika",
+              "hi": "एक्शन इंडिया की नसीम ने कहा, \"जो पुराना है वह सोना है। मुझे लगा कि मैंने आज बहुत कुछ सीखा - महिला आंदोलन के एक खास नज़रिये से मेरी पहचान हुई।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", who was around 21 when she joined Saheli and became part of the movement in Delhi, said, “We also have our roots in Saheli and then took different routes… moved on to translate our politics into practice.” Now living in the mountains and the Sarpanch of her Van (forest) Panchayat, Malika farms the land and is also part of a women’s group - Maati. Now our struggle is different. ‘Personal is political’ is something that we understand. But the political is also personal! What is happening to people in the mountains? Our lives are linked to the mountains/forests/water/grass. Now we are getting to experience first hand the impact of globalisation on women’s lives. How, when there is no ownership of resources, life and livelihood is devastated. We keep coming back to Saheli, because we hope that you become the face of our struggle, our voice.. and keep alive a relationship that goes back 25 years. And go on for 50..100 years!”",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1539,7 +2301,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "From Nainital, ",
+              "hi": "दिल्ली विश्वविद्यालय के प्रोफेसर मनोरंजन मोहंती ने कहा, \"आज का यह अवसर अद्भुत है। पिछले कुछ महीनों में कलिंगनगर के हत्याकांड, सल्वा जुडूम से मुझे खूब आघात पहुंचा। लेकिन इस तरह के क्षण मुझे बड़ी ताकत देते हैं। मुझे आंदोलन से, सहेली और पी. यु. डी. आर. की तरह के संगठनों से बहुत फायदा मिला है। सहेली की तरह के स्वायत्त और राजनीतिक आंदोलन की यह खासियत है कि वे शासन और दमन के अब तक न दिखने वाले आयाम ढूंढ निकलती हैं।  यह महिला आंदोलन का योगदान है। उनका सैद्धांतिक और प्रणाली संबंध ती योगदान यह है कि हम अभी भी दमन के तमाम आयाम नहीं जानते। थ्री चीयर्स टू सहेली!\""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Uma Pant",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " brings out a quarterly newsletter, Uttara. Following the Kanpur conference of the autonomous women’s movement in 1993, she went back and began a small organisation – Maitri, working on women’s issues and social issues. In 1994, during the struggle for Uttarakhand state, Maitri joined the movement, and Uttarakhand Mahila Manch (UMM) emerged. “The Manch is not in good shape…we keep meeting, having discussions, we do some work...keep leaving...and then joining again. And coming here, we hope to get strength from all of you, and be part of the laughter, the spirit and solidarity” she said.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1564,7 +2351,24 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Jamuna",
+              "hi": "अंजलि ने स्त्री अधिकार संगठन की ओर से शुभकामनाएं दीं। वह उत्तर प्रदेश में काम करने के दिनों से सहेली की मित्र रही है। चंद्रा कांतिलाल अब आंध्र प्रदेश में है। उसने कहा, \"इतने सारे नये चेहरे देखकर बहुत खुशी हुई। उसने यह सुझाव दिया कि सहेली अपने इस मंच से पूरे देश की ग्रामीण औरतों के अधिकार और रोज़गार के मुद्दों पर काम करे।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", speaking in Telugu, with Rukmini translating, related how, in 1986 she used to come from 40 km away in Ghaziabad, but would find it useful and valuable to come for even one hour. She spoke of her own journey from a political secretary to a leader in the ML movement, to gaining feminist consciousness through her own personal struggle. She now runs Gramya, a women’s group in Hyderabad.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1597,7 +2401,32 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Well known feminist writer ",
+              "hi": "गौरी ने शंका जताई, \"क्या एक्शन इंडिया, जो अब अपने कार्यकाल के 30 वर्ष पूरा करने जा रहा है. सहेली के समान संपन्न प्रस्तुतियां दे पाएगा? सच पूछो तो पूरी सुबह मुझे काफी ईर्ष्या होती रही है। मै सच में सोच रही हूं कि क्या हमारे पुराने रिश्ते फिर से कायम हो नहीं सकते?  लेकिन यह सच है कि वहां इस तरह का बहनापा नहीं है?  मुझे सचमुच बहुत ईर्ष्या हो रही है। इसलिये मैं शनिवार की भीटिंग में आऊंगी। मैं सहेली को क्या बधाई दूं, जब की मैं उसकी संस्थापक सदस्य हूँ?\" गौरी ने बताया कि उन्होंने सहेली को नहीं छोड़ा था। उन्हें सहेली या एक्शन इंडिया में से एक चुनने को कहा गया था। \"सहेली को कभी खंडित नहीं होना चाहिए। सवाल उन्हें राजनैतिक दृष्टी से जोड़ने का है। मैं सबला संघ को फिर से सहेली के साथ जुड़ा देखना चाहूंगी। इसे कैसे व्यापक बनाया जाए।  महिला पंचायत नैटवर्क, गैर सरकारी संगठनों के दूसरे नेता भी महिलाओं के मुद्दों पर ही बात कर रहे हैं। मेरा एक अनुरोध है-क्या जागोरी, -एक्शन इंडिया, सबला संघ और सहेली 8 मार्च मनाने में एक साथ नेतृत्व कर सकते हैं।\""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Vidya Bal",
+              "hi": ""
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " from Pune, drew many laughs when she said, “There are many reasons for me to be here, but one of the main ones is that Vineeta is my daughter. And in this crowd, I would like to introduce myself as Vineeta’s mother. I remember days 20-30 years back, when everybody asked her, because she was always introduced as my daughter, whether she writes. And she was disgusted with this question!” Vidya Tai also shared that her organisation back home ‘Nari Samata Manch, is also going to complete 25 years next year.",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
@@ -1622,14 +2451,31 @@
             }
           }
         ],
-        "hi": []
+        "hi": [
+          {
+            "type": "paragraph",
+            "class": "fw-bold",
+            "content": {
+              "en": "Kalpana",
+              "hi": "सबला संघ की विद्या ने बताया कि, \"कुछ सहेलियां मेरा साक्षात्कार करने आई थीं। उनसे मैंने लड़ाई की थी कि जब हम 1984 में एक साथ काम कर रहे थे तो आज हम कैसे बंट सकते हैं? आप लोग हवा में काम कर रहे हो। जबतक आप ज़मीनी लोगों से जुड़कर काम नहीं कर सकते तो आप नारीवादी क्रांति कैसे ला सकती हैं? उसे कैसे फैला सकती है? यह मैंने काफी गुस्से और आवेश में पूछा था।\" फिर सबला संघ के सामूहिक गान ‘मैं तुमको विश्वास दूं तुम मुझको विश्वास दो’, पर सबने साथ मिलकर तालियां बजाईं।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": " who was known as ‘Kalpana of Jagori’ because there was a Kalpana of Saheli, said, “At such gatherings we have the founding mothers of these organisations, and they come up and say “It’s so nice to see young people”. And people like us are not founders of anything. And we no longer qualify as ‘young’. But a whole lot of us here are very much part of the movement, who have grown up in the movement. It’s a different space we occupy. Not founders, and no longer young.” For me, it has been a friendship with Saheli in many ways. Individual activists – Sadhna, Ranjana, Vani, Laxmi –have been my friends, and we have grown together in many movements. For us from Jagori, being two women’s organisations in Delhi, if anything happens, the first person you call up is Saheli. And I hope Saheli also calls us up first! (yes.. yes.. someone murmurs)",
+              "hi": ""
+            }
+          }
+        ]
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "“Being part of a women’s organisation that is also an NGO, having a group like Saheli to work with keeps us on our toes, and that is the role that Saheli has played. Though they are irritating at times, it’s nice to have groups like Saheli, and other such groups to work with and consistently keep discussing our politics and figure out where we are going as a movement. And to be able to reflect honestly, at the times when we feel we are down. Whatever the history between Jagori and Saheli and many other groups, we need spaces to reflect together on where we are going...what are the issues, what is our politics, who are our alliances. But at the end of it all…Saheli, you are an inspiration to all of us and we value your friendship tremendously,” added Kalpana.",
-        "hi": ""
+        "hi": "अगला कार्यक्रम भोजन का था और सबने बढ़िया पूरी, सब्जी, पुलाव, रायते व गुलाब जामुन का आनंद लिया। सभी पुराने मित्रों के साथ बतियाते, दीवाल पर लिखे साक्षात्कारों के अंश पढ़ रहे थे, गपशप में कितना ही समय बीत गया। यह सिलसिला चलता ही जाता, अगर उनसे कुछ गंभीर चर्चाओं के लिए हाल के अंदर आने को नहीं कहा जाता।"
       }
     },
     {
@@ -2126,6 +2972,1396 @@
         ],
         "hi": []
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article8 — image 1",
+            "hi": "लेख 8 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article8 — image 2",
+            "hi": "लेख 8 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article8 — image 3",
+            "hi": "लेख 8 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article8 — image 4",
+            "hi": "लेख 8 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article8 — image 5",
+            "hi": "लेख 8 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article8 — image 6",
+            "hi": "लेख 8 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article8 — image 7",
+            "hi": "लेख 8 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article8 — image 8",
+            "hi": "लेख 8 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article8 — image 9",
+            "hi": "लेख 8 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     }
-  ]
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक रोषपूर्ण आवाज, \"अरे, मेरा नाम कहाँ है?\" फिर एक खुशी की लहर, ओह, यहां है।\" एक सफेद बैनर पर रंग-बिरंगे अक्षरों में, अलग-अलग लिखाई से लिखे अपने नाम उचक-उचक कर देखती - एक दूसरे के कंधों पर से झांकती महिलाएं, उन सभी महिलाओं के नाम जो सहेली में किसी भी समय रही हैं। पुरानी डायरियों, मिनिट बुक्स, चिट्ठियों और मुंह जबानी इकट्ठा किए सारे नामों की सूची, अब तक के मौखिक इतिहास को रिकार्ड करने की कोशिश!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बाल भवन में 12 अगस्त, 2006 का ऐतिहासिक दिन सहेली के 25 वर्ष के एक्टीविज़म का चश्मदीद गवाह। जैसा कि कल्पना, सहेली की एक संस्थापिका सदस्य ने बड़े सारगर्भित शब्दों में कहा, 'हमारी मुख्य उपलब्धि यह है कि 25 वर्ष बीत गए हैं और आज हम सब यहां एक साथ है। जब 1981 में सहेली की शुरूआत हुई थी तो हम नहीं जानते थे कि हम कितनी दूर जाएंगे, हमारे मूल्य नहीं बदले हैं. हां चेहरे जरूर बदल गए हैं, पर फ्लाइओवर वहीं है हम अक्सर सोचते हैं कि शायद किसी दिन वह गिर जाएगा..मगर वह बदस्तूर है। मैं, हम सब उन अपनों को बधाई देना चाहती हूं जो बाहर चले गए हैं, जो यहां हैं और जो आएंगे और जो सहेली को एक लंबे अर्से तक चलाते रहेंगे।\""
+        }
+      },
+      {
+        "type": "pullQuote",
+        "content": {
+          "hi": "‘चेहरे ज़रूर बदल गए हैं, पर फ़्लाइओवर वहीं हैं’"
+        },
+        "layout": "left"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आने वाली महिलाओं की संख्या लगभग 200 थी। 3 मास से लेकर 80 साल तक की उम्र तक की महिलाएं - कहां कहां से आई...मुंबई, और मुन्स्यारी, बेतूल और बंगळूर, हैदराबाद, इंदौर, जयपुर, पुणे, कोलकाता और कैनेडा से। आमंत्रण पत्र 3 माह पहले भेज दिए गए थे और सभी नें सहेली के साथ होने का समय निकाल ही लिया। वह दिन था - दिल का राजनीति का, यादगारों का और एक साथ  कुछ सहेली के गुजरे जमाने का, कुछ आज का और बाकी सब कुछ आगे आने वाले समय का - पुराने और नए मित्र इकट्ठा चाय की चुस्कियां लेते, बतियाते,  कुछ जल्दी से नहा-धोकर तैयार हो के हाल में घुसते हुए, वह हाल जिसे आज के दिन के लिए शानदार पोस्टरों और बैनरों से सजाया गया था। हाल की सीढ़ियों पर कतारों से बैठते लोगों का जोश... पुराने पसंदीदा गाने 'हे, जीरे’ की गुनगुनाहट की गूंजती ध्वनि...हाल का माहौल देखने लायक था। 25वीं वर्षगांठ का वह दिन - सहेली की स्वायत्तता के लेखे-जोखे का दिन! 1981 में हमने जिस तरह की स्वायत्तता की कल्पना की थी - आज की बदलती दुनिया की वास्तविकता में उसको कितना व्यवहार में ला पा रहे हैं, यह हमें सहेली की प्रस्तुतियों व दूसरे स्वायत्त आंदोलन के मित्रों के साथ अनुभवों व विश्लेषणों को बांटकर देखना था। और संचालन का भार संभालती वाणी सुबह की शुरूआत कर चुकी थी!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "श्वेता ने इस बात को मानते हुए कि उसे काफी घबराहट हो रही हैं, सहेली व उसकी सदस्याओं का परिचय पर्दे पर तस्वीरें दिखा कर दिया। गौरी के गराज में सहेली के पहले दफ़्तर की तस्वीर, जहां केवल एक मेज़ और चंद बेंत की कुर्सियां थीं। इसका काफी सराहनापूर्ण हंसी से स्वागत हुआ और उसके बाद उनकी लंबी सांसें - यह जानकर कि हम फ्लाईओवर के नीचे सहेली के दफ्तर में आज भी उन कुर्सियों पर बैठते हैं। श्वेता ने बताया कि हमारी राजनैतिक अवधारणाओं में एक निरंतरता अभी भी है, जब की हमने नई चुनौतियों की प्रतिक्रिया स्वरूप अपने को बदला भी है ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली का हर सदस्य अलग-अलग आशाएं, अपेक्षाएं लेकर आया...कुछ भावनात्मक, कुछ राजनैतिक और कुछ हर एक के जीवन की परिस्थितियां अलग रही हैं, कोशिश हमेशा यही रही है कि ज़रूरतों, गुणों, क्षमताओं और योग्यताओं, कमजोरियों और अपनी मजबूतियों को ध्यान में रखकर हम आगे बढ़ें।  हमारे मित्र, सहायक और सहयात्री जिन्होंने हमेशा साथ दिया, शुरू से आज तक हमारी ताकत रहे हैं। कुछ ऐसे भी हैं जिन्होंने सहेली के दफ्तर में कदम भी नहीं रखा, फिर भी वे सहेली की राजनीति से जुड़े रहे हैं और वे हम से कभी-कभी जवाबदेही भी मांगते हैं। सहेली ने बहुत जिंदगियों को छुआ है। कौन जानता है कब, कहां, कौन-सी सहेली मिल जाएगी। जब हमने कुछ औरतों से पूछा कि वे सहेली क्यों नहीं आती? क्या उन्होंने सहेली को छोड़ दिया है? उनका जवाब था, \"कौन कहता है हमने सहेली को छोड़ दिया? हमने सहेली को नहीं छोड़ा है।\""
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "गैर बराबरियों को चुनौती"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वाणी ने सहेली के महत्वपूर्ण योगदान के निम्न उदाहरण देते हुए बताया, 'सहेली के काम ने गैर-बराबरियों को सामने लाया है और उनको चुनौतियां दी हैं। सहेली कभी भी बहुत बड़ी संस्था नहीं रही, सहेली की कई पीढ़ियों की यही कमज़ोरी भी रही है और ताकत भी, उसके छोटे आकार में ही है। क्या हम कुछ बदलाव ला सकते हैं? दरअसल सहेली है क्या? मकसद तो कुछ बदलाव ही लाना है न?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारी शुरूआत \"औरतों के लिए एक जगह की तरह हुई एक अभियान समूह जिसने घरेलू हिंसा झेलती महिलाओं तक पहुंचने की कोशिश की और जब हमने उनके साथ बातचीत की तो पाया कि वहां एक गहरी खामोशी है, जिसे तोड़ा जाना जरूरी है। आज एक रिक्शावाला भी जानता है कि महिला संगठन क्या है? लेकिन 25 साल पहले 'औरतों की एक जगह’ बिल्कुल नई अवधारणा थी, महिलाओं के लिए अपने घर से बाहर निकलकर एक सार्वजनिक जगह को अपनी जगह मानना, एक क्रांति से कम नहीं था। घरेलू हिंसा को सामाजिक मान्यता मिलना; कानूनों में गैरबराबरी, जिससे वह परिवार से कट जाती हैं; संपत्ति के गैरबराबर कानून और सामुदायिक पहचान आदि के मुद्दों को घरेलू हिंसा से जोड़ना - हमारे काम रहे हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "और जब पाटनचेरू के एक महिला समूह ने नेटएन गर्भनिरोधक सुइयों के अनैतिक ढंग से इस्तेमाल किए जाने का पता लगाया, तो सहेली ने गलत स्वास्थ्य नीतियों को महिलाओं पर हिंसा के मुद्दे से जोड़ कर उसे प्रकाशित किया। जनसंख्या नियंत्रण के राष्ट्रीय एजेंडे का महिलाओं पर प्रभाव, खतरनाक गर्भ निरोधकों के महिलाओं पर इस्तेमाल को महिलाओं पर हिंसा व स्वास्थ्यनीतियों से जोड़ा और उन्हें प्रकाश में लाया गया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "और इसी तरह सांप्रदायिकता एक निजी जगह परिवार में किस तरह हिंसा झेल रही हैं- भयमुक्त माहौल में जी रही हैं... इनको धार्मिक और सामुदायिक पहचान, सामाजिक और न्यायिक प्रक्रियाओं से जोड़ना बदलाव ढूंढना - राज्य व उसके संस्थानों से जवाबदेही मांगना, कानूनों में भेदभाव खासकर व्यक्तिगत कानूनों में हस्तक्षेप करके हमने महिलाओं के मुद्दों को सार्वजनिक बनाने की कोशिश की।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "साथ में हमारा मानना है कि हमें बदलाव के लिए लगातार कोशिश जारी रखनी है और दूसरे आंदोलनों से सीख भी लेनी है। अगर मुद्दों को प्रकाश में लाना, उजागर करना पहला कदम है तो हम यह भी जानते है कि आगे की लड़ाई बहुत लंबी है - नई रणनीतियां बनानी हैं, जिन बदलावों की हम आशा करते हैं - जिस दुनिया का हम सपना देखते हैं।\""
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "महिलाओं के खिलाफ हिंसा को प्रकाश में लाना"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वाणी ने तस्वीरों के साथ सहेली के हिंसा पर किए गए काम का ब्यौरा दिया। सहेली ने 1981 में काम शुरू किया। 1970 के दशक के बाद के सालों में दहेज और हिरासत में बलात्कार को लेकर देशव्यापी अभियान से पूरे देश में हलचल मच गई। और नतीजतन देश के कई भागों में कई महिला समूह बने... मथुरा, रमीजा बी, माया त्यागी, सुधा गोयल- महिला आंदोलन के प्रतीक बन गए... इन मुद्दों के साथ-साथ घरेलू हिंसा का मुद्दा सहेली के काम का केन्द्रबिंदु बना।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली के ज्यादातर कामों की तरह - यह सिर्फ हमारे काम नहीं है... यह हम सबके काम हैं, खासकर यहां उपस्थित अनेक महिलाओं के, जिनके इतिहास, विरासत के हम साझी हिस्सेदार हैं। हिंसा के खिलाफ रैलियां बिल्कुल अनसुनी बात थी, घरेलू हिंसा जैसे मुद्दों पर खामोशी तोड़ना, घरेलू हिंसा जिसे सामाजिक मान्यता मिली हुई है, सरकार और पुलिस द्वारा भी मान्यता मिली हुई है। शुरूआती दिनों में सहेली का काम मुसीबत में पड़ी महिलाओं के साथ सीधी / सड़क पर कार्यवाही करना था, दहेज हत्या के दोषी ससुराल वालों के घर के बाहर प्रदर्शन, ससुराल से स्त्रीधन और महिला के दूसरे सामान निकलवाना...जाकर जवाबदेही मांगना, जहां स्त्री को प्रताड़ित किया गया - कार्यस्थल पर, पत्नियों की पिटाई करने वाले पतियों को शर्मिंदा करना आदि अनेक तरीकों से सहेली ने परिस्थितियों के अनुसार तमाम कार्रवाइयां की थीं,  इतनी ज्यादा कि कभी- कभी सहेली के पास महिलाएं खास तौर पर प्रदर्शन के लिए मांग करने आती थीं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बलात्कार पर हमारा काम नीतियों के स्तर पर सीमित नहीं रहा है। सड़कों पर धरना / विरोध, लोगों तक पहुंचना, बलात्कार को समाज का एक आम हिस्सा माने जाने वाली संस्कृति को बदलने की कोशिश, हमारे अभियान का अटूट हिस्सा रही है। 'दिल्ली चुप्पी तोड़ो, हिंसा रोको' के नारे लगाकर हमने सड़क पर चुपचाप खड़े तमाशबीनों तक अपनी अपील पहुंचाई। हमने भीड़ भरे बाज़ारों, सड़कों के कोनों और विश्वविद्यालयों के परिसर में पर्चियां बाँटकर अपील पहुंचाई- 'हिंसा और नहीं के स्टिकरों ने दिल्ली की कई जगहों की कारों और स्कूटरों द्वारा यह संदेश फैलाया। रैलियों और 'रात को वापस लो' आदि अभियानों से हमने अपनी जगह वापस पाने की कोशिश की है, ताकि हम दिल्ली की सड़कों पर रात या दिन में बिना डर से घूम सकें। पोस्टर वगैरह इस्तेमाल करके हमने सार्वजनिक जगहों पर पहुंचने की कोशिश की हैं। फिर भी महिला समूह के रूप में हम शहर में महिलाओं के खिलाफ उत्तरोत्तर बढती हिंसा को रोक नहीं पाए हैं, हममें हिंसा को बरदाश्त करने का मादा बढ़ गया है- महिला समूहों में भी, शायद हमें यहां एक पुनर्लोकन- नई रणनीति के बारे में सोचना होगा।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इसी दौरान दूसरी महिलाओं के साथ हम कानूनों में संशोधन और न्यायिक क्रिया के इस्तेमाल में भी लगे हैं। हम कानून और न्यायिक तंत्र की सीमाओं से अच्छी तरह वाकिफ हैं, कि वे दोनों ही सर से पांव तक पितृसत्ता में डूबे हुए हैं। फिर भी हम उस कानूनी तंत्र का इस्तेमाल कर रहे हैं जिससे सही व गलत के कुछ मापदंड तो बने हैं और उससे महिलाओं को कुछ तो राहत मिलती है। यह एक समस्यामूलक प्रश्न बना हुआ है जिससे सभी एक्टिविस्ट और महिला समूह जूझ रहे हैं। यह जानते हुए भी कि कानूनी संशोधनों का भी ज़्यादा कुछ असर होने वाला नहीं है, चाहे वह धारा 498 हो, या घरेलू हिंसा, बलात्कार व दहेज कानून हम कानूनों के लिए लड़ रहे हैं और कानूनों को लागू करने के लिए लड़ रहे हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने इधर हाल में कार्यस्थल पर यौन उत्पीड़न पर काम किया है। सुप्रीम कोर्ट में विशाखा फैसले के बाद हमें ऐसा लगा कि ज्यादातर औरतें इस फैसले के बारे में कुछ भी नहीं जानती हैं इसलिए हमने एक सर्वे किया- महिलाओं के साथ इस मुद्दे पर बातचीत की, जागरूकता पैदा की और इस पर एक रिपोर्ट - एक अन्य व्यावसायिक खतरा'  शीर्षक से निकाली। फिर हमने एक नाटक “माहौल बदलना है\" बनाया। लेकिन इस मुद्दे पर हम काफी अर्से से काम कर रहे हैं। जब हमने अपनी 80 के दशक की रोजाना डायरीज़ में देखा तो वहां कई ऐसी महिलाओं के केस दर्ज थे जिन्होंने हमें बताया कि किन-किन तरीकों से उनके पुरुष साथी उनके साथ छेड़-छाड़ करते थे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने विशेष संकट की स्थितियों में बीच बचाव भी किया - व्यक्तिगत केसों में कार्यवाही की और चार साल तक एक आश्रय - गृह भी चलाया। हमें हमेशा यह लगता रहा है कि हमें लोगों तक पहुंचना चाहिए। हमने दिल्ली के विश्वविद्यालयों के साथ एक मजबूत संपर्क बनाया है-दिल्ली विश्वविद्यालय, जेंडर स्टडीज़ ग्रुप, दि.वि.वि. फोरम अगेन्स्ट सेक्सुअल हैरेसमेंट और कैम्पेन फॉर ए सेफ युनिवर्सिटी, जे.एन.यू. के जेंडर सेन्सेटाइज़ेशन कमेटी अगेन्स्ट सैक्सुअल हैरेसमेंट। हमने कुछ सकारात्मक कदम भी उठाए हैं - हम ने कालेज छात्रों के साथ, एक्टिविस्टों, ट्रांसजेन्डर इंसानों, कार्पोरेशनों मे काम करने वाली महिलाओं के साथ नारीवादी आत्मसुरक्षा कार्यशालाएं या वेनलीडो की हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'ओम स्वाहा' नाटक आंदोलन में एक तरह का छापचिन्ह था। लाजपत नगर के पास के एक स्कूल में बलात्कार पर प्रतिक्रिया स्वरुप एक नाटक बनाया - यौन उत्पीड़न के खिलाफ नाटक 'माहौल बदलना’ है, एक लंबी प्रक्रिया का नतीजा था, यह सर्वे और महिलाओं के अनुभवों के आधार पर विकसित किया गया था और इसका मंचन कई जगहों पर किया गया - मई दिवस रैली से लेकर घरेलू कामगार युनियनों व कालेजों में। बीच-बीच में हमें कई दुविधाओं का भी सामना करना पड़ा। सार्वजनिक कंपनियों में राज्य और प्रबन्धन उनके विरोध में खड़ा होना आसान है, उन पर कानून का वास्ता देकर दबाव डाला जा सकता है। लेकिन जब गैर सरकारी संगठनों में यह मुद्दे हो तो क्या हम इसी तरह दबाव बना सकते हैं? एक हद तक वे हमारे अपने लोग हैं, समान राजनीति वाले लोग हैं, हम किस तरह की राजनीति अपनाएं जिससे हमारा एका बना रहे? हमारे सामने अनेक सवालों में एक सवाल यह भी है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम बढ़ती हिंसा का सामना किस तरह करें। लिंग चुनावजन्य गर्भपात से लेकर साम्प्रदायिक झगड़ों जनित हिंसा, बलात्कार के व्यक्तिगत मामले, समलैंगिक महिलाओं पर हिंसा - अनेकों प्रकार हैं और दिन-प्रतिदिन हमें एक नई तरह की हिंसा देखने को मिलती है। और अनेकों समूहों की तरह हम भी इन सवालों से जूझ रहे हैं।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सहेली में ‘महिलाएं और स्वास्थ्य’ अभियान"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिलाओं के स्वास्थ्य पर चर्चा करते हुए विनीता ने बताया कि सहेली में महिलाएं और स्वास्थ्य का मुद्दा हमेशा महत्वपूर्ण रहा है। उसमें मुख्य रूप से हमारी रणनीतियों और हमने लोगों तक पहुंचने के लिए कौन से तरीके अपनाए हैं  - के बारे में बताया। लोगों तक पहुंचने का हमारा कोई एक ही तरीका नहीं था - हमने कोर्ट में केस भी दायर किए, जनसुनवाईयों में भाग लिया, संसद में प्रश्न उठाए, लोकसभा सांसदों के साथ लॉबिंग की, प्रेसविज्ञप्तियां जारी की और लेख लिखे। हमने सरकार के साथ भी बातचीत की और उन पर दबाव डालने की कोशिश की चाहें - वह आई. सी. एम. आर. हो या स्वास्थ्य मंत्रालय या कभी-कभी ड्रग इन्स्पेक्टर, जिन के साथ हमारे कभी अच्छे संबंध नहीं रहे। हमने उनका घेराव किया है, नारे लगाएं हैं। शायद वह हमसे तंग आकर सोचता हो कि यह औरतें उसे अकेला छोड़कर वहां से चली जाएं। लेकिन हमें तो खतरनाक दवाओं और गर्भनिरोधकों के खिलाफ आवाज़ उठानी थी और हमने उठाई।"
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "25 साल एक बहुत लंबा समय है और इस अवसर पर यह पूछने का मोह संवरण करना मुश्किल है कि “हमने क्या पाया है?\""
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इसके अलावा हम देश के और कई अन्तर्राष्ट्रीय स्तर के समूहों के साथ भी काम करते हैं। असल में तो आप में से कई लोगों ने हमारे साथ नकली ग्राहक बन कर गैरकानूनी दवाओं का पर्दाफाश करने में साथ दिया है। हमने और कई तरीके भी अपनाए हैं - मीटिंगों में हस्तक्षेप करके, सवाल उठाकर और विरोध जताकर, हस्ताक्षर अभियान चलाकर शुरू में कागज़ पर और अब ई-मेल से। ई-मेल पेटीशन जहां एक ओर जल्दी से समर्थक जुटा देते हैं, दूसरी ओर आलोचना का केंद्र भी बने हैं। ई-पिटीशन्स की मजबूतियां और कमजोरियां दोनों ही हैं। हमने अपने नज़रियों को जताने के लिये, उसके प्रसार के लिए न्यूज़लैटर में समय-समय पर कई रिपोर्टें निकाली हैं - और दस्तावेज भी, जैसा कि सहेली के 25 वर्ष पूरे होने के स्मरणोत्सव के उपलक्ष में।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने नॉर प्लांट पर एक नाटक भी बनाया- खतरनाक गर्भनिरोधकों पर बनाये नाटक का सड़कों पर मंचन आसान नहीं था। आमने-सामने बैठकर गर्भ निरोधकों पर बात करना यों भी आसान नहीं है - 15 साल पहले भी यही स्थिति थी और आज भी है। हमने गीत भी गाए हैं - भले ही वे बहुत सुर-ताल में न हों! हमने पर्चियों, पत्रकों का भी इस्तेमाल किया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "विनीता ने जो तस्वीरें दिखाई दर्शकों को बहुत आनंद आया। सहेली की गर्भनिरोधकों और महिलाओं के स्वास्थ्य पर 'लाल किताब', जनसंख्या नीति के विरोध में बना पोस्टर, लिंग निर्धारण परीक्षण की रोकथाम और महिलाओं के स्वास्थ्य पर एक पुरानी पर्ची जिसमें संपर्क करने का पता था। गौरी और बूची के नाम के साथ पुराना निज़ामुद्दीन का पता..."
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिलाओं के स्वास्थ्य पर काम संबंधी विवरण करते हुए विनीता ने कहा \"25 साल एक बहुत लंबा समय है और इस अवसर पर यह पूछने का मोह संवरण करना मुश्किल है कि हमने क्या पाया है? हमें कहां तक सफलता मिली है?\" शुरूआत के अभियानों में एस्ट्रोजेन, प्रोजेस्टरोन दवाएं थीं इनके इस्तेमाल के कई कारण थे। 1980 के दशक में इन दवाओं की बिक्री पर रोक थी, लेकिन अब यह दवाएं हार्मोन पुनर्स्थापन के लिए धड़ल्ले से इस्तेमाल की जा रही हैं। लिंग निर्धारण परीक्षण पर एक लंबी लड़ाई के बाद सबसे पहले महाराष्ट्र में रोक लगाई गई। 1994 में केंद्र में इसके खिलाफ कानून बना, एक जनहित याचिका के बाद पी. एन. डी. टी. अधिनियम पास हो गया। पर आज भी हम नहीं जानते कि इस कानून के कोई दांत है या नहीं। इसके तहत पिछले 12 वर्षों में केवल एक अपराधी को सजा मिल पाई है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "खतरनाक दवाईयां - इनकी एक लंबी और जटिल कहानी है। नेट एन. डीपो प्रोवीरा, नॉर प्लांट, क्विनाक्रीन स्टेरिलाइज़ेशन और जननक्षमता कम करने की वैक्सीन - सूची काफी लंबी है। नेट एन और डीपो प्रोवीरा के साथ पतनचेरू के बाद काफी कुछ हुआ है-जब पहली बार गैरकानूनी परीक्षणों का पर्दाफाश हुआ था। केवल एक केस सुप्रीम कोर्ट में जाने से परिवार नियोजन कार्यक्रम में नेट एन के प्रवेश को 14 वर्ष तक रोकने में कामयाबी मिली।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नॉर प्लांट का जल्दी ही प्रवेश होने वाला है और क्विनक्रीन स्टेरिलायज़ेशन का गैर-कानूनी तौर पर प्रयोग हो रहा है, खासकर बंगाल में। जनन क्षमता कम करने की वैक्सीन का इस्तेमाल कुछ समय के लिए स्थगित कर दिया गया है, शायद अभियान का असर है - इसके कुछ वैज्ञानिक आपत्तिजनक कारण भी हैं। इसे शायद हम अपनी सफलता मान सकते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जहां तक चिकित्सीय परीक्षणों का सवाल है हमने कई नैतिक सवाल भी उठाए हैं। चिकित्सीय परीक्षणों में जानकारी देकर मंजूरी लेना एक महत्वपूर्ण पहलू है जिसके बारे में हमने लिखा भी है और ऐसा न किए जाने का विरोध भी किया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिलाओं के स्वास्थ्य में स्वायत्त राजनीति का कितना महत्व है इस पर जितना ही ज़ोर दिया जाए कम है। सरकार और वित्तीय एजेन्सियों से स्वतंत्र रहकर अपनी भूमिका निर्धारित करना (वित्तीय सहायता के संदर्भ में) पिछले 10-15 वर्षों से एक खतरे में पड़ गया है और हमारे सामने यह सवाल बन कर खड़ा है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "साम्प्रदायिकता के खिलाफ अभियान"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली के साम्प्रदायिकता के मुद्दे पर काम के बारे में साधना ने बताया,  कि क्या- क्या रणनीतियां इस्तेमाल की गईं और क्या-क्या चुनौतियां हमारे सामने हैं। सहेली की शुरुआत के समय हमें नहीं मालूम था कि हमारे सामने भविष्य में क्या है? जब हमने बलात्कार, घरेलू हिंसा, दहेज यहां तक कि सती मन्दिर बनाए जाने के खिलाफ अभियान चलाया - तभी हमें लगने लगा था कि केवल इन सबसे लड़ना ही काफी नहीं है। साम्प्रदायिक ताकतें बहुत मज़बूत और जटिल हैं और वे हमारे लिए बहुत बड़ी चुनौती हैं। यह चुनौती आज भी हमारे सामने है। धर्म का जिस तरह इस्तेमाल / चालाकी से इस्तेमाल, परंपरा, रीति रिवाज और संस्कृति के नाम पर होता है, वह एक जटिल प्रक्रिया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली का साम्प्रदायिकता के खिलाफ संघर्ष कई स्तरों पर चलता रहा है। शुरू में हमारे अभियान ने इस पूरी प्रक्रिया को समझने की कोशिश की जिसमें परिवार, समुदाय और विवाह द्वारा महिलाओं को नियंत्रित किया जाता है। साम्प्रदायिक हिंसा के दौरान राहत और पुनर्वास हमेशा हमारा कार्यक्षेत्र रहा है। 1984 की सिख विरोधी हत्याकांड के समय से, दूसरी ओर समाज में साम्प्रदायिक नफरत के खिलाफ जंग और शांति के लिये काम करना। हमारा काम साम्प्रदायिक दंगों के अपराधियों को सज़ा दिलवाना भी रहा है। 1992 से एक और महत्वपूर्ण पहलू हमारे सामने आया है, जिसे खासकर महिला समूहों ने उठाया है। वह यह कि साम्प्रदायिक ताकतें किस तरह साम्प्रदायिक नफरत फैलाने के लिए महिलाओं के शरीर का इस्तेमाल कर रही हैं - खासकर 2002 में गुजरात में हुई यौनिक हिंसा।"
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "हमने शुरूआत अपने अनुभवों के विश्लेषण से की थी - व्यक्तिगत को राजनीति से जोड़ना"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "1984 में हमने अपना काम राहत व पुनर्वास पर केन्द्रित किया था और साम्प्रदायिक सदभाव का संदेश फैलाया। उस समय हमारे ध्यान में न तो काम और न ही अवधारणा के स्तर पर महिलाएं थीं - किस तरह साम्प्रदायिक दंगों से उनकी जिंदगानियां प्रभावित होती हैं। लेकिन धीरे-धीरे हमारी यह समझ बनी कि किस तरह साम्प्रदायिक ताकतों की पकड़ दिन-ब-दिन मज़बूत होती आ रही है और इन सबसे किस तरह महिलाओं की जिंदगानियां प्रभावित हो रही हैं - यह भी हमारे काम का केंद्र बना। धीरे-धीरे हमने यह भी देखा कि भारतीय राजनीति में भी साम्प्रदायिक ताकतें प्रमुख भूमिका निभा रही हैं और धर्म व राजनीति के गठजोड़ से महिलाओं की जिंदगी से खेला जा रहा है। फिर चाहें वह शाहबानो हो या \"समान नागरिक संहिता\"। एक और चिंताजनक पहलू साम्प्रदायिक ताकतों द्वारा महिलाओं का इस्तेमाल - उन्हें साम्प्रदायिक एजेन्ट बनाना, साम्प्रदायिक नफरत फैलाना, गुजरात में 2002 में औरतों के शरीर का इस्तेमाल उनका बलात्कार करके व उन्हें मौत के घाट उतार कर दूसरे समुदाय को बेइज्जत करने व नीचा दिखाने के लिए किया गया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "केसों पर काम करके भी हमें यह साफ नज़र आ रहा था कि किस तरह समुदाय व धर्म महिलाओं की जिंदगी पर नियंत्रण रख रहे हैं। हमने अंतर्जातीय और विभिन्न धर्मों की शादियों में हस्तक्षेप किया और व्यक्तिगत कानूनों में गैर-बराबरी का सामना किया। परिवार के भीतर महिलाओं के हकों में कमी से भी जूझा। किस तरह व्यक्तिगत कानून परिवार में महिलाओं की गैर-बराबर स्थिति की पुष्टि करते हैं यह हमें साफ दिखाई दिया और हमें यह स्पष्ट हुआ कि हमें परिवार में महिलाओं के अधिकारों के लिए लड़ना है। जैसे-जैसे समाज पर सामदायिक ताकतों की पकड़ मजबूत होने लगी महिलाओं के पारिवारिक हकों और व्यक्तिगत कानूनों के मुद्दों को उठाना और ज्यादा कठिन हो गया। सहेली में हमारा नज़रिया परिवार में महिलाओं के हकों को उठाना रहा है महिलाओं की गैर बराबर स्थिति को समझना और धार्मिक कानूनों में गैर-बराबरी के मुद्दों को उठाना। हमें लगा कि इस मुद्दे को अल्पसंख्यक या बहुसंख्यक धर्मो के ढांचे से अलग करके महिलाओं के घरेलू श्रम के नज़रिए से देखना होगा। दूसरे, हमें यह भी लगा कि इस मुद्दे को धार्मिक बहस से बाहर निकाल कर जनतंत्र और नागरिक अधिकार पर कन्द्रित किया जाना ज़रूरी है। महिला आन्दोलन ने इन दबावों का सामना किया है और साम्प्रदायिकता के बढ़ने से यह दबाव और भी ज्यादा बढ़ गए हैं। इस बहस में विस्तार से न जाते हुए यहां यह कहना काफी है - ऐसा लगता है कि महिला आंदोलन ने इस स्थिति कों कि महिलाओं की स्थिति में सुधार लाने के लिए हमें व्यक्तिगत कानूनों के भीतर सुधार लाने होंगे, को काफी हद तक स्वीकार कर लिया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सती के मुद्दे को परंपरा बनाम आधुनिकता भारतीय बनाम पाश्चात्य के रूप में सामने रखा गया। हमारी संख्या कम होती थी- 12 से 20 तक यहां तक की रैलियों में भी बाकी सती समर्थक ताकतों की संख्या हमसे बहुत ज्यादा होती थी। हमें हमेशा यह सुनना पड़ता था कि हम औरतों को भड़का रहे हैं, बिगाड़ रहे हैं और सती विरोधी अभियान को भी इसी नज़र से देखा जा रहा था। 1987 से हमारा अभियान सती के खिलाफ, सती के महिमामंडन के खिलाफ और सती मंदिर के निर्माण के खिलाफ चलता रहा है। हम देख रहे हैं कि कानून तो जल्दी बन जाते हैं लेकिन उनका लागू होना एकदम बेअसर है। यह सवाल भी हमारे सामने रहा है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह अभियान संयुक्त गठबंधन और साथ में काम करने का  ठोस उदाहरण है - सती विरोधी अभियान और समान नागरिक संहिता - हमें एक साथ काम करके बहुत ताकत मिली है और कई संयुक्त अभियानों में अपना योगदान दिया है। अभी हाल में अंतर्जातीय विवाह और उससे भड़की जाति आधारित हिंसा ने बहुत तूल पकड़ा है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने अभियानों और गठबंधनों में तमाम मुददों पर अपनी स्थिति स्पष्ट रखने की कोशिश की है। अभी हमें यह साफ तौर पर नहीं समझ में आ रहा है कि परंपरा, धर्म, समुदाय और परिवार द्वारा महिलाओं पर पड़ने वाले असर से निबटने के लिए क्या रणनीतियां अपनाई जाएं - केवल राजनीति के स्तर पर ही नहीं,  सभ्य समाज, मीडिया, बाज़ार में भी परंपराओं और रीतिरिवाज़ों का बड़े स्तर पर इस्तेमाल हो रहा है। धर्म को हम हमारी जिंदगियों में कैसे देखते हैं - राजनीतिक और सामाजिक स्तर पर? आम इंसान धर्म को कैसे देखते हैं? हम इस खाई को कैसे पार्ट? यह एक बहुत बड़ी चुनौती हमारे सामने है। हम आज जिस जटिल स्थिति में अपने को पाते हैं उसके लिए हमें अपनी सोच और स्पष्ट बनानी है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "स्वायत्त राजनीति की प्रासंगिकता"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लक्ष्मी ने वर्तमान में स्वायत्त राजनीति की प्रासंगिकता के बारे में बताया। सहेली के तमाम ऐतिहासिक दस्तावेज बताते हैं कि सहेली ने किसी खास ‘क्रांति’ के लिए मेनिफेस्टो (घोषणापत्र) या ब्लूप्रिंट (अंतिम रूपरेखा) को लेकर शुरूआत नहीं की थी। हमने शुरूआत अपने अनुभवों के विश्लेषण से की थी - व्यक्तिगत को राजनीति से जोड़ना - एक नारा जो आंदोलन के लिए बेहद महत्वपूर्ण रहा है। स्वायत्त राजनीति को ज़्यादातर नकारात्मक रूप में परिभाषित किया जाता है - जैसे हम किसी पार्टी या सरकार से नहीं जुड़े हैं। हम वित्तीय सहायता नहीं लेते। लेकिन स्वायत्त राजनीति का मतलब क्या है?  इसका बुनियादी केन्द्रबिन्दु क्या है?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम समाज में जो भी बदलाव लाना चाहते हैं, उसे अपने संगठन के भीतर लाना चाहते हैं, हम बिना छोटे-बड़े पद के जनतंत्रीय सोच के साथ मिलकर संगठन में काम करते हैं। दलित, उत्पीड़ित - चाहें वे महिलाएं, दलित, श्रमिक, आदिवासी या समलिंगीय कोई भी हों। अगर हम समाज में उन्हें समान अवसर देना चाहते हैं, ऐसा समाज जहां न कोई शासन करेगा, न कोई शासित होगा, कोई अपने विचार दूसरे पर थोपेगा नहीं, न ही दूसरे को दबाएगा, कुचलेगा, तो हमें संगठन के भीतर इन सिद्धांतों को अपनाना होगा। हमने अपने संगठन में इन सिद्धांतों का पालन करने की कोशिश की है, चाहें हमें हमेशा सफलता नहीं मिली है। हम यह नहीं कह सकते कि सब के पद या ताकत समान है, लेकिन हम यह निश्चित तौर पर कह सकते हैं कि यह हमारा सपना है और हम इस पर निरंतर चर्चाएं व कार्य करते रहते हैं और इस सपने को सच करने के रास्ते ढूंढते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम अन्य लोगों के साथ मिलकर बदलाव लाने के लिए काम करते हैं - अपने अंदर अपने संगठन में और समाज में। यहां काफी स्वायत्त संगठन मौजूद हैं - मुंबई से, और दिल्ली से भी। हमें इसका इकरार करने से कोई आपत्ति नहीं कि हम औरों के साथ मिलकर काम करते हैं। और हम अपने छोटे आकार के लिए भी क्षमाप्रार्थी नहीं है (हालांकि अपने बीच में कभी-कभी इस बात से परेशान होते हैं)। लेकिन जो भी अभियान हमने आज तक चलाए हैं, यह स्पष्ट हैं कि छोटा आकार होने के बावजूद हम काफी शोर मचा लेते हैं। यह हमारी राजनीति का बहुत ही कुदरती हिस्सा रहा है। अभी हाल ही में हिंसा के विरुद्ध दिल्ली में किए अभियान ‘दिल्ली - चुप्पी तोड़ो' में हम केवल 7 लोग फ्लायओवर के ऊपर थे, लेकिन हमें हजारों लोगों ने देखा। स्वास्थ्य अभियानों में भी 1980 से ही हमने यह कहा है कि गरीबी का कारण जनसंख्या नहीं, जबकि इसका उल्टा है। उस समय यह सुनने के लिए कोई राजी नहीं था। हमने खतरनाक गर्भनिरोधकों का भी विरोध किया और इसका भी कि किस तरह औरतों के शरीर को निशाना बनाया जा रहा- यह भी कोई सुनने को तैयार नहीं था, हम भी धीरे-धीरे वामपंथी समाजशास्त्री और प्रगतिशील लोगों को अपना नजरिया दिखाने के लिये मनवा सके और 25 साल बाद, लगभग सभी इस पर एकमत हैं कि हमें जनसंख्या नियंत्रण का विरोध करना है, इसलिए जब हम रणनीतिक गठबंधन - हम किनके साथ काम करते हैं, एक व्यापक दायरे के प्रगतिशील संगठनों के साथ मुद्दा आधारित गठबंधन की बात करते हैं। साम्प्रदायिकता में हम नागरिक एकता मंच, साम्प्रदायिकता विरोधी आन्दोलन, पीपुल्स मूवमेंट फार सेक्युलैरिज़म और अमन एकता मंच का हिस्सा थे। हम संयुक्त फोरम के साथ मिल कर काम करते हैं, अपनी नारीवादी राजनीति साथ लेकर जाते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "स्वायत्तता का दूसरा महत्वपूर्ण पहलू वित्तीय सहायता है। हम अपने काम के लिए व्यक्तिगत सहायता लेते हैं, स्वैच्छिक ताकत के सहारे काम करते हैं और संस्थागत वित्तीय मदद नहीं लेते - जिसकी हमने काफी गहरी समीक्षा की है। ऐसा नहीं है कि हमने कभी संस्थागत वित्तीय मदद नहीं ली है - हमने कुछ परियोजनाओं के लिए मदद ली है। इस पर भी हमने काफी बहस की थी। लेकिन पिछले 20 सालों से हमने अपने काम के लिए संस्थागत फंडिंग नहीं ली है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "संस्थागत वित्तीय मुद्दे के बारे में हमारी आलोचना एवं समीक्षा, संस्थागत नारीवाद की समीक्षा से निकल कर आई है - यह सरकार से आई हैं, फिर चाहें वह उत्तरप्रदेश या राजस्थान महिला विकास कार्यक्रम हो या महिला आयोग सेट-अप। इस सभागार में इन कार्यक्रमों से जुड़े कई लोग हैं और हम इस पर बहस व चर्चा जारी रखना चाहेंगे। हमारी समीक्षा व आलोचना का गलत मतलब भी निकाला गया है कि हम उन संस्थाओं के साथ काम नहीं करेंगे। लेकिन इस आलोचना के बावजूद हम साथ मिल कर काम करते हैं, चाहें वह राष्ट्रीय महिला आयोग हो या संयुक्त राष्ट्र या फिर बीजिंग प्रक्रियाएं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आज की चुनौतियां – साम्प्रदायिकता, सैन्यीकरण और बाज़ारी अर्थव्यवस्था की हमारे ज़िंदगियों पर गहरी छाया मंडरा रही है। क्या इन बड़ी-बड़ी ताकतों को देखते हुए हम कुछ बदलाव ला पाएंगे? उत्तर है एक बड़ी हामी। हम बदलाव अवश्य लाएंगे। हमारा यह विश्वास इसलिये है कि हम अपनी राजनीति को बड़े या छोटे के रूप में नहीं देखते, हमारे अपने नज़रिए, अपनी रणनीति, लड़ाई, मुद्दों के बारे में सोच बिल्कुल स्पष्ट है। हमारा विश्वास इसलिये भी है क्योंकि आप सब हमारे साथ हैं। हम साथ मिलकर बदलाव लाएंगे। और यह खुद अपने उपर हंसने का उपयुक्त बिंदु था। \"नारीवाद बहना धीरे-धीरे आई\"। फिर हमने गोरख पांडे के समाजवाद पर करारा चांटा जताने वाले \"समाजवाद बबुआ\" की नकल पर गीत बनाया, जिसके द्वारा हमने पाश्चात्य, शहरी लोगों, वित्तीय मदद लेनेवाली नारिवादियों, राजनीतिक पार्टियों और सरकार द्वारा सारे महिलाओं के मुद्दों को अपने ढंग से अपनाने का खूब मज़ाक बनाया। हमने साथ मिलकर काम करने का भी मज़ाक बनाया कि हमें शासित होने के खिलाफ एलर्जी है। हमने वामपंथी लोगों को भी नहीं छोड़ा- हमने उनके 'एल' अक्षर के प्रति डर पर भी व्यंग्य किया कि वे इसीलिए लेस्बियनों को हाशिए पर रखते हैं।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "नारीवाद बहना धीरे-धीरे आई"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नारीवाद बहना धीरे-धीरे आई, (2)"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इंग्लैंड से आई! अमरीका से आई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दिल्ली से आई ! मुंबई से आई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जनआंदोलन तो बन ही ना पाई। नारीवाद बहना धीरे-धीरे आई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वर्ल्ड बैंक से आईं। बैंक आर्थर से आई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आक्सफैम से आई ! नोरैडे से आई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फिर भी ऑटोनॉमस कहलाई!"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नारीवाद बहना धीरे-धीरे आई!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नफरत नेतागिरी से और दिक्कत है हायरार्की से !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पर कलेक्टिव ने सबको रुलाई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नारीवाद बहना धीरे-धीरे आई!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सरकार से आई। महिला आयोग से आई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यू.एन. से आई !बीजिंगवा से आई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सब मिलके खिचड़ी पकाई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नारीवाद बहना धीरे-धीरे आई !"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कांग्रेस ने उठाई। भाजपा भी उठाई।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मुलायम ने दोहराई !"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पर आरक्षण ने बैंड बजाई।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नारीवाद उनकी धीरे-धीरे आई!"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "निराशा लेफ्ट से पाई ! सात बहनें अपनाई!"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आठ मार्च अपनाई ! मोर्चा खूब चलाई!"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पर वह लेस्बियन सवाल से शरमाई।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह कैसी नारीवाद आई?"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नारीवाद बहना धीरे-धीरे आई!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नारीवाद बहना धीरे-धीरे आई!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तालियों की गड़गड़ाहट के साथ हम चाय के लिए बाहर आए जिसकी काफी जरूरत महसूस हो रही थी। और हम सब मिल-जुलकर काम करने पर एक हल्की-फुल्की नज़र डालने वापस आए। सहेली की सामूहिक प्रक्रिया की एक नकल उतारी गई जिसमें कार्यस्थल पर यौन उत्पीड़न के लिए एक नाटक बनाया जा रहा है। साप्ताहिक संगठनात्मक मीटिंग की एक्टिंग के दृश्य को देखकर कई पुराने मीटिंग में आनेवाले साथियों को पुरानी बातें याद आ गई और काफी हंसी हुई। और अंत में माहौल बदलना है नाटक का गीत जिसकी ताल में ताल मिलाकर खूब तालियां बजीं।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "सहेली के इतिहास दस्तावेज़ का लोकार्पण"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अक्षरा ने पिछले कुछ महीनों की सामूहिक प्रक्रिया को बताया कि किस तरह सहेली का इतिहास दस्तावेज बनाने में हम परेशान हो गए। हमने दैनिक डायरीज़ देखीं, पिछले 25 सालों की मीटिंगों के मिनिट्स देख। जो लोग सहेली में बाद में आये है उनके लिए पुरानी बातचीत पढ़ना एक रोचक अनुभव था। उन्होंने उन लोगों के बारे में सुना तो था लेकिन उनसे मिले नहीं थे। पुरानी सहेलियों के लिये वह उतना मज़ेदार नहीं था क्योंकि मिनिट बुक देख कर उनकी टिप्पणी थी, \"ओह, उस दिन मैंने ऐसा कहा था या \"मैंने ऐसा कब कहा था?\" कुछ नए लोगों का लगा कि वे तो वहां हैं ही नहीं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अक्षरा ने नवंबर 1981 के शुरू में पहली सति विरोधी रैली की पर्ची ढूंढ निकाल के उसके बारे में बताते हुए कहा, \"मुझे कल ही यह महसूस हुआ कि यहां इकट्ठे सब लोगों में सिर्फ मैं सहेली से कम उम्र की हूं इस पर खूब हंसी हुई। उसने बताया कि इतिहास दस्तावेज के लिए जानकारी का एक स्त्रोत पुरानी और नई सहेलियों से साक्षात्कार भी था। उसने आशिमा, जो दर्शकों के बीच चुपचाप बैठी हुई थी, उसकी ओर इशारा करते हुए बताया कि किस तरह पिछले कुछ महीनों में वही लोगों के जवाबों का फॉलोअप कर रही थी। उसके 'वी रिमाइंडर्स' का ही नतीजा है कि हमें इतने ढेर से प्रत्युत्तर मिले। हमने बहुत से लोगों से बात की और उन बहुत से लोगों से मिले जिनसे मिल सकते थे। उन्होंने हमें अपने ढंग से सहेली के इतिहास के बारे में बताया। और जैसा कि सभी इतिहास के साथ होता है, लोगों की अलग-अलग व्याख्या थी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमें बड़े अलग-अलग तरह के प्रत्युत्तर मिले। कुछ जवाब भावुक यादों के थे, कुछ अफसोस भरे, कुछ कड़वे। हमने उन सबको जोड़ कर एक दस्तावेज़ बनाया जिसमें स्वायत्त महिला आंदोलन के 25 वर्षों का मोटा मोटा वह इतिहास है जिसमें सहेली की भूमिका के बारे में बताया गया है। इसमें सब कुछ शामिल करना असंभव था और हम यह दावा भी नहीं करते हैं कि हमारे द्वारा प्रस्तुत इतिहास सबसे ज़्यादा सही व मान्य है। हमने इस इतिहास को यथासंभव ईमानदारी से सामने रखा है क्योंकि हमारी इतिहास बनाने की प्रक्रिया तब भी चल रही थी और आज भी चल रही है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अक्षरा ने जो कुछ बताया था, निधि ने उसका हिन्दी में अनुवाद किया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दीप्ति ने माइक पकड़ते हुए इस बात पर जोर दिया कि दस्तावेज़ को बहुत से लोगों ने मिलकर बनाया है और यह सच में एक सामूहिक प्रयत्न का नतीजा है। इसलिए इसका लोकार्पण भी सामूहिक होना चाहिए। मैं सहेली के संस्थापक सदस्यों को मंच पर बुलाना चाहूंगी-गौरी, चंद्रा, प्रवीण, मलिका, सविता, उर्मिला, एलीजाबेथ, जयश्री, नीलांजना, रंजना, रूनू, अजिता।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दो लोग जिनके बिना यह दस्तावेज़ बनना संभव ही नहीं था, जिन्होंने बहुत मेहनत की, हमारा मानसिक संतुलन बनाए रखने में मदद की और मुख्य जिम्मेदारी संभाली वे हैं, आशिमा और नलिनी। उनको विशेष धन्यवाद! कैमरे के सामने आने से बचने वाली सहेलियों को भी बुलाया गया - दिव्या, श्वेता, वाणी, सर्वेश, विमला, विद्या, सबला संघ से ज्योतिका, रजनी, कमल, राधा, जिनके बिना हम मंच पर नहीं हो सकते थे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "और जो भी सहेली में शामिल होना चाहती हैं कृप्या मंच पर आ जाएं और वाकई कोई आया ! दीप्ति ने यह भी बताया कि जो सहेली मंच पर हैं वह हमारी पूरी तस्वीर नहीं है, कुछ सहेली जो मौजूद नहीं हैं - सतनाम, जो बीमारी की वजह से नहीं आ सकी,  दवी डर्बन में है और लता लंडन में, इस मौके पर हमें उनकी कमी खल रही है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सब सहेलियों ने मंच पर हाथ पकड़कर एक गोला बनाया। कुछ बैंजनी रंग का इतिहास दस्तावेज़ हवा में लहराती हैं। हममें से कुछ को तो विश्वास ही नहीं हो रहा है कि वह छप गया है। अभी दो दिन पहले तो हम प्रूफ पढ़ रहे थे। और मंच पर फिर एक बार छिड़ा 'हे जी रे' गाना।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "अनुभव बांटने का समय"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वाणी ने कहा, 'अब हम आपसे सहेली के बारे में, आपके बारे में, दोस्ती, लड़ाई, काम, कार्रवाइयों सबके बारे में सुनना चाहते हैं। और शुरुआत करने के लिए सबसे उपयुक्त व्यक्ति कल्पना है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "संस्थापक सदस्य कल्पना ने सहेली को इतने साल चलाए रखने के लिए सबको मुबारकबाद दी और यह भी कहा कि आज काफी मुश्किल समय है, कई छोटी उम्र के लोगों का जुड़ाव कम हो गया है। बहुत से गैर-सरकारी संगठनों में चले गए हैं, वहां आप क्रांति भी ला सकती हैं और उसके लिए आपको पारिश्रमिक भी मिल सकता है। स्वैच्छिक काम बहुत कम हो गया है। हमें सोचना है कि इस परिदृश्य में हम कैसे आगे बढ़ें?  एक बदलाव यह भी आया है कि शुरू में हमें महिला आंदोलन के रूप में अपनी पहचान बनानी थी लेकिन आज के तेज़ी से बदलते माहौल और चुनौतियों को देखते हुए हमारी सबसे बड़ी चुनौती है - नारीवाद पूरे समाज में क्या नये आयाम जोड़ सकता है?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उसने इस बात पर अफसोस जताया कि दिल्ली और मुंबई वाले महानगरों से बाहर के मुद्दों को बिल्कुल ही देख-सुन नहीं रहे हैं। दुर्भाग्य से चूंकि सरकार दिल्ली में केंद्रित है, तो आंदोलन भी वहीं केंद्रित हो जाता है। दिल्ली के पास मीडिया, अदालतें, संपर्क मुद्दे उठाने के लिए कहीं ज्यादा संसाधन हैं। सहेली को छोटे शहरों के आंदोलनों को अपना समर्थन व सहारा देने की ज़रूरत है।"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "रुक्मिनी"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": ", जो सहेली की संस्थापक सदस्य थी 1980 में दिल्ली छोड़कर हैदराबाद में ग्रामीण महिलाओं के साथ काम करने चली गई थी। वह कल्पना की टिप्पणी से सहमत थी। \"हम सबको रोज़ी रोटी के लिए नौकरियां करनी पड़ती है। सहेली हमारी जिंदगी का एक अहम् हिस्सा है। हममें बहुत कहासुनी होती थी लेकिन हमें पता था हम जब चाहें ज़रूरत पड़ने पर उन्हें बुला सकते हैं। हममें बहुत प्यार और एक दूसरे का बहुत सहारा था।“ "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "स्वायत्तता के बारे में - एक तरफ हम स्वायत्त होना चाहते हैं, दूसरी ओर हम एक ऐसे समाज में रहते है जहां हम कहीं भी स्वायत्त नहीं हैं। कोलकाता सम्मेलन गैर सरकारी संगठनों से आई महिलाओं की महत्वाकांक्षा है कि वे स्वायत्त होकर काम करें। हमारी सहेली में जो समझ बनी, जिस तरह काम किया, मैं जहां भी गई उसी का इस्तेमाल किया। मैंने जो कुछ भी सीखा सहेली से सीखा,  सहेली मेरी प्रेरणा स्त्रोत है। संयुक्त संगठनों में हम महिलाओं का नेतृत्व और पुरुष साथियों की मदद से काम करना चाहते हैं। मैं यहां बहुत से युवा साथियों को देखकर बहुत खुश हूं। मुझे आशा है कि सहेली का उत्साह, जोश और साहस कायम रहेगा। \""
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "और तब बंगलोर की "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "सरस्वती"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " एक तितली के समान मंच पर आई। उसने कहा, \"जिस राजनीति की बात हो रही है वह मेरे लिए बहुत मूल्यवान है। मैं जो महसूस कर रही हूं उसे नाट्य रूप में बताउंगी। मेरे आदर्श तितली के समान हैं। वे हमें दिख तो रहे हैं पर पकड़ में नहीं आते और जब पकड़ में आ जाते हैं तो उन्हें भीतर ही रखना पड़ता है जहां वे पंख फड़फड़ाते रहते हैं। यह मैं बिना बोले दिखाना चाहती हूँ।\" वह मंच पर आई। उसने एक तितली पकड़ी और खुद एक तितली बन गई। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "मलिका"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " जब सहेली में शामिल हुई वह 21 वर्ष की थी और दिल्ली में आंदोलन का हिस्सा बनी। उसने कहा \"हमारी जड़े सहेली में हैं और फिर हमने अलग-अलग रास्ते पकडे... अपनी राजनीति को प्रयोग में लाने के लिए आगे बढ़े। पहाड़ों में रह रही मलिका, अपनी वन पंचायत की सरपंच है और एक महिला समूह 'माटी' की सदस्य भी है। अब हमारी लड़ाई दूसरी तरह की है। हम समझते हैं कि जो राजनैतिक हैं वह व्यक्तिगत भी है। पहाड़ के लोगों के साथ क्या हो रहा है? हमारी जिंदगी पहाड़ों, जंगलों, घास और पानी से जुड़ी हुई है। हमें वहां महिलाओं की जिंदगी पर भूमंडलीकरण का असर साफ दिखाई दे रहा है। कैसे? जब किन्हीं संसाधनों पर हमारा हक नहीं है तो जिंदगी और रोजी-रोटी दोनों की ही तबाही है। हम सहेली के पास वापस आते रहे हैं क्योंकि हमारी आशा है कि आप हमारे संघर्ष की आवाज़ हैं। उसका चेहरा है, उस रिश्ते को जिंदा रखने के लिए जो 25 साल पहले बना था और 50-100 साल तक बना रहेगा !"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "अपने अंदर, अपने संगठन में और समाज में हम अन्य लोगों के साथ मिलकर बदलाव लाने के लिए काम करते हैं - अपने अंदर, अपने संगठन में और समाज में"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "नैनीताल से "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "उमा भट्ट "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "एक चतुर्मासिक पत्रिका 'उत्तरा' निकालती हैं। 1993 में हुए कानपुर सम्मेलन से वापस आकर उन्होंने एक छोटी सी संस्था 'मैत्री' बनाई जो महिलाओं और सामाजिक मुद्दों पर काम कर रही हैं। 1994 में जब उत्तराखण्ड में अलग राज्य बनाने का संघर्ष चल रहा था 'मैत्री' भी उस आंदोलन से जुड़ी और उत्तराखण्ड महिला मंच बना। मंच की हालत बहुत अच्छी तो नहीं है। हम मिलते रहते हैं, बहसा-बहसी करते हैं, कभी-कभी उसे छोड़ देते हैं, कभी फिर से सम्मिलित हो जाते हैं। और यहां आने से हमें आशा है कि हमें नई ताकत मिलेगी, हमारा जोश व उत्साह बढ़ेगा, आपके साथ कुछ समय हंसी-खुशी से बिताएंगे। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "जमुना "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "ने अपनी बात तेलुगु में रखी जिसका रुक्मिनी साथ-साथ अनुवाद करती गई। 1986 में वह 40 किलोमीटर दूर गाज़ियाबाद से आती थी और अगर वह सहेली में एक घंटा भी बिता पाती थी तो वह उसे उपयोगी लगता था, अपना आना सार्थक लगता था। उसने अपनी एक राजनैतिक सचिव से नेता बनने की यात्रा के बारे में बताया, अपने स्वयं के संघर्ष से नारीवादी सोच बनने की बात बताई, अब वह हैदराबाद में एक महिला समूह 'ग्राम्या' चला रही है। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पुणे से आई जानीमानी नारीवादी लेखिका विद्या बाल ने जब यह कहा कि मेरे यहां आने के कई कारण हैं लेकिन सबसे प्रमुख कारण मेरी बेटी विनीता है, तो काफी लोग हंसे। उन्होंने कहा, \"आज मैं इस सभा में अपना परिचय विनीता की मां की तरह दूंगी। 20-30 साल पहले उसका परिचय मेरी बेटी की तरह दिया जाता था। और लोग पूछते थे की क्या वह भी लिखती है और वह दूसरे सवाल से बहुत चिढ़ती थी !\" विद्या ताई ने अपने संगठन 'नारी समता मंच' के अनुभव बताए जो अगले वर्ष अपने 25 वर्ष पूरे करने जा रहा है।"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "जागोरी की "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "कल्पना"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " (क्योंकि एक अलग सहेली की कल्पना है!) ने कहा, \"आज की सभा में हमारे संगठनों की संस्थापक मांएं हैं जो आकर बताती हैं कि युवा लोगों को देखकर बहुत अच्छा लगता है। हमारे जैसे लोग संस्थापक नहीं हैं और इतने युवा भी नहीं हैं। लेकिन यहां आये बहुत से लोग आंदोलन का हिस्सा हैं जो इस आंदोलन में ही बड़े हुए हैं। हमारी जगह कुछ और ही है। संस्थापक नहीं। बहुत जवान भी नहीं। मेरे लिए सहेली कई तरह से मेरी मित्र है, व्यक्तिगत एक्टिविस्टों में- साधना, रंजना, वाणी, लक्ष्मी हमारी मित्र रही हैं और हम कई आंदोलनों के बीच आगे बढ़े हैं। दिल्ली में जागोरी और सहेली दोनों महिला संगठन हैं। अगर कुछ होता है तो हम सबसे पहले सहेली को फोन करते हैं और हम आशा करते हैं कि सहेली भी हमें सबसे पहले फोन करेगी।\" (कोई धीरे से 'हां हां' हामी भरता है। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमें  एक महिला संगठन जो एक गैर सरकारी संगठन भी है- सहेली की तरह के समूह के साथ काम करते हमेशा पंजों के बल खड़ा रहना पड़ता है और सहेली ने इसी तरह की भूमिका निभाई है। कई बार उनकी बातें हमें उत्तेजित करती हैं, गुस्सा दिलाती हैं। लेकिन सहेली और उस जैसे दूसरे समूहों का होना बहुत अच्छा है जो बराबर हमारी राजनीति पर बहस करते रहते हैं और यह भी कि हम कैसे आंदोलन में आगे बढ़ रहे हैं। फिर जब कभी हम को हताश - निराश पाते हैं तो ईमानदारी से उस पर सोचते भी हैं। जागोरी और सहेली, और भी दूसरे समूहों के साथ जो भी इतिहास रहा हो, हमें ऐसी जगह की ज़रूरत है जहां हम मिल बैठकर सोचें कि हम कहां जा रहे हैं। हमारे मुददे क्या हैं? हमारी राजनीति क्या है?  हमारे गठबंधन क्या हैं?  जो भी कहा जाए सहेली आप हमारे प्रेरणास्त्रोत है और आपकी दोस्ती हमारे लिए बहुत मूल्यवान है।"
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "आभा "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने कहा, \"मेरी समझ में नहीं आ रहा है कि मैं क्या कहूं? आप सब हम में से एक हैं, यह समय बहसों और मुद्दों पर बात करने का नहीं है। हम सब इतिहास का एक बड़ा हिस्सा साथ लेकर चल रहे हैं और इस इतिहास को बनाए रखना और आगे बढ़ाना है। लेबनान के लिए युद्धविरोधी रैली के अपने अनुभव बताते हुए कहा, \"कितने कम विरोधी थे, हमें अपना दायरा बढ़ाना है और ज़्यादा मुद्दे शामिल करने हैं। और स्वायत्त राजनीति के बारे में, \"स्वायत्त राजनीति ठीक है लेकिन हमें अपनी आवाज़ को और भी मज़बूत बनाने के लिये उससे भी आगे जाना होगा। हम साथ-साथ मिलकर सोच विचार करना चाहते हैं कि कैसे एक आंदोलन का निर्माण करें।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "आभा ने सहेली की शनिवार मीटिंगों में आने की स्वेच्छा जताई (सहेली से अलग होने के बाद वह कभी सहेली की सीढियां नहीं चढ़ी।) और कहा, 'थोड़ा झुकना बुरा नहीं है, हमारी राजनीति के लिए, एक ज्यादा मजबूत, ज़्यादा व्यापक आंदोलन बनाने के लिए। हमें मुद्दों पर खुल कर बात करनी है, लेकिन हताश होने की ज़रूरत नहीं है। इस समय साथ मिल कर कुछ निर्माण करना है।\" फिर "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "गौरी"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने भी कहा कि वह शनिवार सभाओं में आना चाहेंगी। वाणी ने इसपर टिप्पणी की कि इस तरह के उपहारों से अच्छे कौन से उपहार हो सकते हैं? "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "आंचल"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": ", अब एक गैर सहायता प्राप्त संसाधन केंद्र 'कृति’ में है। अपने कालेज के प्रथम वर्ष में पहली बार सहेली में आई थी। उसने कहा, \"नारीवाद से मेरा पहला परिचय सहेली में हुआ - स्वायत्त राजनीति का नारीवाद। मैं एल. एस. आर. उसी नारीवाद को अपने साथ वापस लेकर गई। वहां महिला विकास सैल की स्थापना की। मेरे लिए सहेली वह जगह है जहां अलग-अलग व्यवसाय के लोग अपनी रचनात्मक शक्तियों और राजनीति का प्रयोग करके कुछ ठोस कर दिखाते हैं। सहेली एक ठोस महिला समूह के रूप में उभरा है, आंदोलन में और देश में। हमने 7 साल पहले कृति को एक स्वैच्छिक समूह कार्यकर्ताओं और चार कुर्सियों के साथ शुरू किया था। मुझे लगता है कि हम बिना अनुदान लिए अपनी शक्तियां लगाकर कुछ रचनात्मक कर सकते हैं जो सुंदर भी होगा और राजनैतिक रूप से मज़बूत भी। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "सरोजिनी"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " 7-8 साल पहले जागोरी में थी और अब 'समा' में है। अपने पहली बार सहेली में आने के अनुभव बताकर सबका खूब मनोरंजन किया। \"मैं जब पहली बार यहां 'दवा के नाम पर’ फिल्म देखने के लिए आई तो काफी घबराई हुई थी। मुझे पता नहीं था कि सीढ़ियां चढ़ कर कैसे ऊपर पहुंची। मैने सहेली की कल्पना के बारे में बहुत कुछ सुना था। मैं इतनी डरी हुई थी मानों सहेली में मुझे कोई कच्चा खा जाएगा। लेकिन फिल्म इतनी रोचक थी कि मेरा मन हल्का हो गया और मैं वापस चली गई। आभा ने मुझे सहेली के साथ मिलने व जनसंख्या और गर्भनिरोधक मुद्दों पर काम करने के लिए प्रोत्साहित किया। मैंने बहुत कुछ सीखा। कल्पना ने मुझे और भी ज्यादा जी-जान लगाकर काम करने को कहा और मुझे जोर देकर 'मल्टी सेंटर ट्रायल' पढ़वाए। अब मैं इनकी बहुत अच्छी आलोचना व समीक्षा कर सकती हूँ।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "प्रवीण"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने भी सामूहिकता पर जोर देते हुए कहा, \"सबसे पहले तो हमें एक दूसरे को बधाई देनी चाहिए। जिस अवधारणा से सहेली बना था, वह आज भी आगे बढ़ रही है। हमारे दरवाजे, हमारे मन हमेशा सब औरतों के लिए खुले रहेंगे। सफाई के मुद्दे पर गंभीरता से बात करते हुए कहा, \"मैं बहुत ईमानदारी से झाडू लगा सकती हूं (शायद मैं कन्या राशि की हूं इसलिये !) और गौरी भी कर लेगी। लेकिन बाकी हम सब लोग जगह को कूड़ेदान बनाकर छोड़ दे सकते हैं। एक बहुत बड़ी बहस है, क्यों सभी नारीवादी गंदे होते हैं और क्यों सभी नारीवादी अपनी मौवें नहीं बनाते ? और यह एक हमेशा चलने वाली बहस है।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "चयनिका"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " 'फोरम', मुंबई से सहेली और फोरम का रिश्ता जुड़वा संगठनों की तरह है। ऐसे जुड़वा जो अलग-अलग शहरों में, अलग-अलग ढंग से कार्य कर रहे हैं। हम एक दूसरे से बराबर संपर्क बनाए रखते हैं। सहेली से मतभेद होने पर हम बेचैन हो जाते हैं और सोचने को मज़बूर हो जाते हैं।“ "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "'निरंतर' और 'प्रिज्म' की "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "जया"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने भी सहेली को अच्छी बधाई दी। “सहेली के हर काम में बड़ी गहराई, जोश और कठिन मेहनत होती है। 'प्रिज्म' का सहेली से एक ख़ास रिश्ता है। ऐसे कम समूह हैं जो एक संस्था की तरह नहीं वरन एक मंच की तरह काम करते हैं। चुनौतियां बहुत सारी हैं - एक्टीविज़्म और रोज़मर्रा के दबावों - पैसे कमाने के साथ कैसे तालमेल बिठाया जाए?  सहेली एक ऐसा उदाहरण हैं कि ऐसा हो सकता है। सहेली के काम और राजनीति में समलैंगिक मुद्दे और इनके वर्ग, जाति व लिंग संबंधी रिश्ते स्पष्ट हैं। 'प्रिज़्म' और 'वायसेज़' के लिए सहेली का दफ्तर बहुत महत्वपूर्ण रहा है, वहां अनेक मीटिंगें होती हैं। सहेली एक ऐसी जगह है जो हमे अपनी सी लगती है। यहां हमें एक बाहरी की तरह नहीं लगता। इसलिए हम सहेली को धन्यवाद भी नहीं दे सकते क्योंकि सहेली हमारी अपनी जगह है।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "जयपुर से"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": " कविता श्रीवास्तव "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "ने अपने को ठेठ नारीवादी बुलाया। उसने अफसोस जाहिर करते हुए कहा, कभी-कभी मैं नारीवादी जगहों से अलग-अलग पड़ जाती हूं क्योंकि मैं नागरिक स्वातंत्र्य समूह जैसे संयुक्त मोर्चे के साथ काम कर रही हूं। सहेली नारीवादी विचारधारा के मूल स्त्रोत का प्रतिनिधित्व करती है जिससे हम सभी आकर्षित हुए हैं। हम सरकार द्वारा चलाए महिला विकास कार्यक्रम से जुड़े हुए हैं और अगर सहेली, जागोरी जैसे समूह न होते तो हम महिला आंदोलन से कभी नहीं जुड़ पाते। मुझे नारीवादी जगहों से प्यार है और मुझे वह सब भी बहुत प्यारा है सहेली जिसका प्रतिनिधित्व करती है। हमें यह देखने की ज़रूरत है कि वे कौन से धागे हैं जो गैर-नारीवादी प्रगतिवादियों को महिला आंदोलन से जोड़ते हैं। अब हमें दिल्लीवाली नारीवादियों से डर नहीं लगता। क्या इस मुहावरे में कोई फर्क आया है - क्या दिल्लीवाली नारीवादियों (जिसका सहेली प्रतिनिधित्व करती है) ने सचमुच इन बदलावों को आत्मसात किया है जो पूरे देश की नारीवादियां प्राप्त करने की कोशिश कर रही है?\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "'आवाज़-ए-निस्वां और फोरम से "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "हसीना"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने सहेली को जोर देकर कहा कि वे गुस्लिम औरतों के मुद्दो को समर्थन दे। क्या उनकी यह देखना ज़िम्मेदारी नहीं है कि 25 सालों में आंदोलन ने महिला मुद्दों को कहां तक छुआ है? "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "रंजना "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "ने अपनी राजनैतिक उलझन बांटते हुए कहा, \"मुझे अब बहुत तेजी से यह अहसास हो रहा है कि दुनिया बदल रही हैं - ऐसे बदलाव जो बेहद विनाशकारी हैं- टी.वी. के धारावाहिक आदि। मेरा पहले का उत्साह, जब मेरे पैर जमीन पर ही नहीं पड़ते थे - आज मुझे लगता है मानों मेरे पैरों तले की ज़मीन खिसक रही है। दिल्ली में फैक्टरियों के बंद होने से लाखों लोगों के विस्थापन के मुद्दे पर हाल में मैने एक मीटिंग में एक प्रगतिशील पुरुष द्वारा बहुत अच्छी प्रस्तुति के बारे में उमा को बताया। तो उमा ने कहा कि यह श्रम का लिंगीय विभाजन हैं, वे एक जगह विशेषज्ञ हो सकते हैं, हमें हर जगह होना है। साम्प्रदायिकता, सैन्यीकरण हर जगह महिलाओं के मुद्दों को उठाना है। हमारे सामने उनसे कहीं ज़्यादा चुनौतियां हैं जिनकी हम कल्पना भी नहीं कर सकते। सैद्धांतिक विवेचन नहीं कर सकते। हमें उनका लेखा-जोखा करना है। यह ईमानदारी नहीं होगी अगर मैं आपसे यह न बताऊँ कि आज मुझे लगता है कि मैं कहीं खो गई हूं।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "एक्शन इंडिया की "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "नसीम ने कहा"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": ", \"जो पुराना है वह सोना है। मुझे लगा कि मैंने आज बहुत कुछ सीखा - महिला आंदोलन के एक खास नज़रिये से मेरी पहचान हुई।  "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "दिल्ली विश्वविद्यालय के "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "प्रोफेसर मनोरंजन मोहंती"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने कहा, \"आज का यह अवसर अद्भुत है। पिछले कुछ महीनों में कलिंगनगर के हत्याकांड, सल्वा जुडूम से मुझे खूब आघात पहुंचा। लेकिन इस तरह के क्षण मुझे बड़ी ताकत देते हैं। मुझे आंदोलन से, सहेली और पी. यु. डी. आर. की तरह के संगठनों से बहुत फायदा मिला है। सहेली की तरह के स्वायत्त और राजनीतिक आंदोलन की यह खासियत है कि वे शासन और दमन के अब तक न दिखने वाले आयाम ढूंढ निकलती हैं।  यह महिला आंदोलन का योगदान है। उनका सैद्धांतिक और प्रणाली संबंध ती योगदान यह है कि हम अभी भी दमन के तमाम आयाम नहीं जानते। थ्री चीयर्स टू सहेली!\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "अंजलि"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने स्त्री अधिकार संगठन की ओर से शुभकामनाएं दीं। वह उत्तर प्रदेश में काम करने के दिनों से सहेली की मित्र रही है। "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "चंद्रा कांतिलाल"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " अब आंध्र प्रदेश में है। उसने कहा, \"इतने सारे नये चेहरे देखकर बहुत खुशी हुई। उसने यह सुझाव दिया कि सहेली अपने इस मंच से पूरे देश की ग्रामीण औरतों के अधिकार और रोज़गार के मुद्दों पर काम करे। "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "गौरी"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने शंका जताई, \"क्या एक्शन इंडिया, जो अब अपने कार्यकाल के 30 वर्ष पूरा करने जा रहा है. सहेली के समान संपन्न प्रस्तुतियां दे पाएगा? सच पूछो तो पूरी सुबह मुझे काफी ईर्ष्या होती रही है। मै सच में सोच रही हूं कि क्या हमारे पुराने रिश्ते फिर से कायम हो नहीं सकते?  लेकिन यह सच है कि वहां इस तरह का बहनापा नहीं है?  मुझे सचमुच बहुत ईर्ष्या हो रही है। इसलिये मैं शनिवार की भीटिंग में आऊंगी। मैं सहेली को क्या बधाई दूं, जब की मैं उसकी संस्थापक सदस्य हूँ?\" गौरी ने बताया कि उन्होंने सहेली को नहीं छोड़ा था। उन्हें सहेली या एक्शन इंडिया में से एक चुनने को कहा गया था। \"सहेली को कभी खंडित नहीं होना चाहिए। सवाल उन्हें राजनैतिक दृष्टी से जोड़ने का है। मैं सबला संघ को फिर से सहेली के साथ जुड़ा देखना चाहूंगी। इसे कैसे व्यापक बनाया जाए।  महिला पंचायत नैटवर्क, गैर सरकारी संगठनों के दूसरे नेता भी महिलाओं के मुद्दों पर ही बात कर रहे हैं। मेरा एक अनुरोध है-क्या जागोरी, -एक्शन इंडिया, सबला संघ और सहेली 8 मार्च मनाने में एक साथ नेतृत्व कर सकते हैं।\" "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "सबला संघ की "
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "विद्या"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने बताया कि, \"कुछ सहेलियां मेरा साक्षात्कार करने आई थीं। उनसे मैंने लड़ाई की थी कि जब हम 1984 में एक साथ काम कर रहे थे तो आज हम कैसे बंट सकते हैं? आप लोग हवा में काम कर रहे हो। जबतक आप ज़मीनी लोगों से जुड़कर काम नहीं कर सकते तो आप नारीवादी क्रांति कैसे ला सकती हैं? उसे कैसे फैला सकती है? यह मैंने काफी गुस्से और आवेश में पूछा था।\" फिर सबला संघ के सामूहिक गान ‘मैं तुमको विश्वास दूं तुम मुझको विश्वास दो’, पर सबने साथ मिलकर तालियां बजाईं।  "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अगला कार्यक्रम भोजन का था और सबने बढ़िया पूरी, सब्जी, पुलाव, रायते व गुलाब जामुन का आनंद लिया। सभी पुराने मित्रों के साथ बतियाते, दीवाल पर लिखे साक्षात्कारों के अंश पढ़ रहे थे, गपशप में कितना ही समय बीत गया। यह सिलसिला चलता ही जाता, अगर उनसे कुछ गंभीर चर्चाओं के लिए हाल के अंदर आने को नहीं कहा जाता।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article8 — image 1",
+              "hi": "लेख 8 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article8 — image 2",
+              "hi": "लेख 8 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article8 — image 3",
+              "hi": "लेख 8 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article8 — image 4",
+              "hi": "लेख 8 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article8 — image 5",
+              "hi": "लेख 8 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article8 — image 6",
+              "hi": "लेख 8 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article8 — image 7",
+              "hi": "लेख 8 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article8 — image 8",
+              "hi": "लेख 8 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article8 — image 9",
+              "hi": "लेख 8 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
 }

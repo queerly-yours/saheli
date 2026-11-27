@@ -1,0 +1,36 @@
+{
+  "sections": [
+    {
+      "type": "customYellowBox",
+      "items": [
+        {
+          "type": "subHeading",
+          "content": {
+            "en": "MANEKA GANDHI COZIES UP TO THE IMA"
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "The statement of Maneka Gandhi, Minister for Women and Child Development, that sex determination tests be made compulsory in order to ensure that a foetus is not aborted if it is female, drew flak from women organisations all over the country. Addressing a press conference she said, in direct contravention of the Pre-Conception and Pre-Natal Diagnostic Techniques (Prohibition Of Sex Selection) Act (PCPNDT Act), that not only should sex determination be compulsory but all results of such tests, that is, the sex of foetuses should be registered. The Act, which prevents medical practitioners from disclosing the sex of a foetus, places heavy penalties on doctors and hospitals which flout the law. Obviously, the Indian Medical Association responded with delight to Ms Gandhi's statement. After all, the strongest lobbies against the PCPNDT Act have been doctors and owners of diagnostic clinics etc. on whom the law places severe restrictions, and holds them accountable for abortions of female foetuses. If Ms Gandhi's proposal is ever to be implemented, they would reap significant financial gains from being 'compelled by law' to perform these tests. But it would be a massive blow to women's rights, drastically impacting our access to safe abortions, making us culpable and vulnerable to being solely prosecuted by the law, while letting the medical establishment off scot-free. Not to mention the fact that it would be a deeply regressive step, legitimising greater surveillance of every woman, pregnant or not by state and community. Faced with severe criticism from women's rights groups, the Minister backtracked saying that it was not a formal proposal but just an idea."
+          }
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "customYellowBox",
+        "items": [
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "महिला और बाल विकास मंत्रालय की मंत्री मेनका गांधी द्वारा हाल ही में जारी वक्तव्य, कि गर्भवती महिलाओं के भ्रूण की लिंग जाँच न केवल अनिवार्य रूप से कराई जाए, बल्कि उसके परिणामों को रजिस्टर भी कराया जाए, सरकार द्वारा बनाए गए कानून का सीधा उल्लंघन करता है जिसके अनुसार लिंग जांच एक दण्डनीय अपराध है। यह कानून हस्पतालों और मेडिकल चिकित्सकों को भ्रूण की लिंग जांच के परिणाम बताने के लिए सख्त कार्यवाही का प्रावधान करता है। मेनका गांधी के इस वक्तव्य का इण्डियन मेडिकल एसोसियशन ने खुलकर स्वागत किया। आखिरकार इस कानून के खिलाफ सबसे मज़बूत लॉबी डॉक्टरों और डायग्नोस्टिक क्लिनिकों की रही है, जिनपर भ्रूण जांच और मादा भ्रूण को गिराने पर कड़ी कार्यवाही की जा सकती है। अगर मेनका गांधी के प्रस्ताव को कभी भी स्वीकार किया गया तो इसी लॉबी को सबसे ज्यादा फायदा होगा क्यूँकि कानूनी रूप से उन्हें ये टेस्ट अनिवार्यतः करने होंगे। पर यह महिला अधिकारों पर बड़ा आघात होगा क्योंकि इससे वे सुरक्षित तरीके से गर्भपात के अधिकार का इस्तेमाल नहीं कर सकेंगी, क्योंकि उन पर कानूनी कार्यवाही की संभावनाएँ बढ़ जाऐंगी जबकि मेडिकल व्यवस्था पूरी तरह से बची रहेगी। इस बात को कहना भी जरूरी है कि यह एक बहुत ही प्रतिगामी कदम होगा क्योंकि इससे हर औरत, चाहे वह गर्भवती हो या न हो, पर राज्य और समुदायों की निगरानी बढ़ जाएगी। महिला संगठनों द्वारा तीखी आलोचना के चलते, मन्त्री ने अपनी बात को वापिस लेते हुए कहा कि यह केवल एक विचार है और कोई औपचारिक प्रस्ताव नहीं है।"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

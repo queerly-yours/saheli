@@ -1,0 +1,80 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Saheli Poster, December 2019"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Poster description:"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "INDIA 2019"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Article 370\t\t\tCAA\t\t\tNRC\t\t\tNPR"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "DAMNED IF YOU WANT TO BE"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "CITIZEN"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "DAMNED IF YOU DON’T!"
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "2019"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "ART"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "370\t\tCAA\t\tNRC\t\tNPR"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "नागरिक बनना भी मुश्किल,"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "न बनना भी मुश्किल!"
+        }
+      }
+    ]
+  }
+}

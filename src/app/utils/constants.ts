@@ -10,6 +10,7 @@ export const contentElement = {
     QUOTE: 'quote',
     IMAGE: 'image',
     LIST: 'list',
+    TABLE: 'table',
     POETRY: 'poetry',
     POETRYAUTHOR: 'poetryAuthor',
     PARAGRAPHCOMBO: 'paragraphCombo',

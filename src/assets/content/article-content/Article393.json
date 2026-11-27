@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "English Newsletter _ 2008 Sep Dec"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Remembering Suhas Kumar"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Suhas, a friend and co-worker of Saheli for almost two decades is no longer with us. She succumbed to health problems in May."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Suhas' earliest association with Saheli was during the making of our play on the hazardous hormonal contraceptive, Norplant, in 1992. She had earlier worked in Jagori and was already a feminist by the time we got to know her. Though mild in appearance, she was frank and fearless. She did not ask for help and support, but was always there to support the movement whenever the occasion arose. Over the years, she was always spontaneous in her contribution to Saheli and its work with her presence, inputs and excellent translations. She never let her problems overpower her. Whenever we met her, she had a calm and smiling face."
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "She regularly wrote on women's issues and was actively involved with the journal, "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "Naari Samvad"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ". She was one of the people who put some pressure on Saheli to maintain contact with supporters and sympathisers who are not on email, and not in the usual, English-speaking circuits. From the days when we used to invite people for meetings by hand written postcards, she was always the first to land up. She rightly considered herself a part of Saheli, and all of us in Saheli also thought of her in that way. In her death, we have lost a "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "saheli"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article393 — image 1",
+            "hi": "लेख 393 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सुहास, सहेली की दोस्त और सहकर्मी, आज हमारे बीच नहीं है। अपने गिरते हुए स्वास्थ्य के कारण मई में वह हमें छोड़कर चली गई।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सुहास, सहेली के साथ 1992 में जुड़ी जब हम एक खतरनाक हार्मोनल गर्भ निरोधक नारप्लाट पर नाटक तैयार कर रहे थे। इससे पहले वह 'जागोरी' के साथ काम कर चुकी थीं। 'सहेली' के साथ जुड़ने से पहले ही, उनकी नारीवादी सोच परिपक्व हो चुकी थी। दिखने में विनम्र, वह अत्यन्त निडर और बेबाक थी। अपने लिए चाहे वह कभी सहायता की मांग न करें पर आन्दोलन के लिए समर्थन जुटाने में हमेशा तत्पर रहती थी। सहेली के अनेक कार्यक्रमों, बैठकों और मुहिमों के दौरान वह नियमित और सहज रूप से उपस्थित रहीं और अपने विचार बाटती रहीं। सहेली के न्यूजलैटर और अन्य प्रकाशनों के लिए अनुवाद के काम में हमें उनका सहयोग लगातार मिलता रहा। उन्होंने अपनी समस्याओं को खुद पर कभी हावी नहीं होने दिया। जब भी मिलतीं, उनका चेहरा हमेशा शान्त और मुस्कान से भरा होता था।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिलाओं के मुद्दों पर वह नियमित रूप से लिखती रही और 'नारी संवाद' पत्रिका के साथ सक्रिय रूप से जुड़ी हुई थी। वह उन कुछ लोगों में थी जिन्होंने 'सहेली' पर लगातार इस बात का दबाव बनाया कि हम अपने उन समर्थको, जो कि ईमेल पर उपलब्ध नहीं हैं, के साथ सचेत रूप में संपर्क बनाएं। उन दिनों जब हम पोस्टकार्ड के माध्यम से अपनी इन बैठकों की सूचना देते थे, सुहास सबसे पहले पहुंचने वालों में से होती थीं। उन्होंने हमेशा खुद को 'सहेली का हिस्सा माना और 'सहेली' में हमने भी उनके बारे में हमेशा ऐसा ही सोचा। उनके देहान्त के बाद हमने एक सहेली को खो दिया है।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article393 — image 1",
+              "hi": "लेख 393 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
+}

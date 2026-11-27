@@ -17,7 +17,7 @@ function extractText(obj) {
       const val = node[key];
       if (key === 'en' || key === 'hi') {
         if (typeof val === 'string') parts.push(val);
-        else if (Array.isArray(val)) val.forEach(v => typeof v === 'string' && parts.push(v));
+        else if (Array.isArray(val)) val.forEach(v => typeof v === 'string' ? parts.push(v) : walk(v));
       } else {
         walk(val);
       }
@@ -35,8 +35,8 @@ const index = articlesSummary.map(article => {
   if (fs.existsSync(filePath)) {
     const json = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
     // Extract english and hindi separately for language-aware search
-    contentEn = extractTextForLang(json, 'en');
-    contentHi = extractTextForLang(json, 'hi');
+    contentEn = extractTextForLang(json.sectionsByLanguage?.en ?? json.sections, 'en');
+    contentHi = extractTextForLang(json.sectionsByLanguage?.hi ?? json.sections, 'hi');
   }
 
   return {
@@ -52,15 +52,21 @@ const index = articlesSummary.map(article => {
 
 function extractTextForLang(obj, lang) {
   const parts = [];
+  const languageValue = (value) => {
+    if (typeof value === 'string') parts.push(value);
+    else if (Array.isArray(value)) value.forEach(languageValue);
+    else walk(value);
+  };
   const walk = (node) => {
     if (!node || typeof node !== 'object') return;
     if (Array.isArray(node)) { node.forEach(walk); return; }
     for (const key of Object.keys(node)) {
       const val = node[key];
       if (key === lang) {
-        if (typeof val === 'string') parts.push(val);
-        else if (Array.isArray(val)) val.forEach(v => typeof v === 'string' && parts.push(v));
-      } else {
+        languageValue(val);
+      } else if (key === 'text' && typeof val === 'string') {
+        parts.push(val);
+      } else if (key !== 'en' && key !== 'hi') {
         walk(val);
       }
     }

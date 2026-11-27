@@ -1,0 +1,84 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "THE GOOD 'TRUMP’"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "SCREENING OF 'TURUP' THE FIRST FEATURE FILM"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "BY THE EKTARA COLLECTIVE"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In an age when the word 'Trump' conjures up images of the new American President, his misogyny, racism, Islamophobia, hate for immigrants, callousness towards healthcare and other such badic benefits, Saheli, along with Friends of the Ektara Collective in JNU organised a screening of their first feature film. An ambitious piece of work that, in a delicate manner, explores how casteism, communalism, Hindutva vigilantism and their famed attacks on 'love jihad', can meet their match in the quiet assertion of personal decisions around issues of class, religion, caste gender and sexuality. This 'Turup' is a real winner."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "For more on the film and the Ektara Collective, see www.facebook.com/ektaracollective/"
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article339 — image 1",
+            "hi": "लेख 339 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'तुरुप' को अंग्रेजी में 'ट्रम्प' बोलते हैं। इस ज़माने में ट्रम्प शब्द हमें अमरीकी राष्ट्रपति डोनाल्ड ट्रम्प और उनके औरत-विरोधी, अप्रवासी-विरोधी, इस्लाम-विरोधी, समाजिक सेवाएं विरोधी और रंग-भेद से भरी राजनीति की याद दिलाता हैं। पर इसी समय में, इसी नाम से एक अति-सुंदर फीचर फिल्म का निर्माण हुआ है जिसकी स्क्रीनिंग सहेली और एकतारा के दोस्तों ने की। एक फिल्म जो जातिवाद, कौमवाद, हिंदुत्व और उनके 'लवजिहाद' के कारनामों को सामने लाते हुए, संवेदनशीलता से वर्ग, धर्म, जाति, जेंडर और यौनिकता के सवाल उठाती है। एकतारा और 'तुरुप' को इसके लिए सलाम!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फिल्म और एकतारा कलेक्टिव के बारे में अधिक जानने के लिए देखें, www.facebook.com/ektaracollective/"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article339 — image 1",
+              "hi": "लेख 339 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
+}

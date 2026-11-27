@@ -1,0 +1,32 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Saheli – the first four years"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Last night as I sat in the train on the way to Hyderabad, I was very excited about our new women’s centre – suddenly I thought of a name – Saheli"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "\"You ask about Society - but which society are we talking about? I remember a society in which women were burnt on the pyres of their husbands, where a child was married, where caste and religion chained women. Where there were no doors, no windows open. Only darkness - boundaries. And another - not so blatantly cruel. But where a woman's status is still as secondary. Where she is taunted and abused, silenced, beaten. Her eyes downcast, her face bruised - carrying the burden of inequality. But yes, there is a third kind of society - which I have found here.......”"
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आप समाज के बारे में पूछते हैं - लेकिन हम किस समाज की बात कर रहे हैं? मुझे एक ऐसा समाज याद आता है, जहाँ औरतों को उनके पतियों की चिता पर जला दिया जाता था; जहाँ बच्चों की शादी कर दी जाती थी; जहाँ जाति और धर्म ने औरतों को बेड़ियों में जकड़ रखा था। जहाँ न कोई दरवाज़ा खुला था, न कोई खिड़की। बस अँधेरा ही अँधेरा - और सीमाएँ। और एक दूसरा समाज भी है - जो इतना ज़ाहिर तौर पर क्रूर तो नहीं है। लेकिन जहाँ औरतों को दूसरे दर्जे पर ही रखा जाता है। जहाँ उन्हें ताने दिए जाते हैं, गालियाँ दी जाती हैं; चुप करा दिया जाता है, पीटा जाता है। उनकी नज़रें झुकी, चेहरे पर चोट के निशान - और उस पर गैर बराबरी का बोझ है। लेकिन हाँ, एक तीसरे तरह का समाज भी है - जो मुझे यहाँ मिला है..."
+        }
+      }
+    ]
+  }
+}

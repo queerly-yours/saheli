@@ -29,20 +29,6 @@
       }
     },
     {
-      "type": "bannerImage",
-      "layout": "center",
-      "image": {
-        "url": "/1.jpeg",
-        "alt": {
-          "en": "",
-          "hi": ""
-        },
-        "credit": "",
-        "creditUrl": "",
-        "creditType": "text"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "We did not start with a manifesto. Too many groups had fallen apart on ideological differences before they could get started. There were (and are) different levels of feminist consciousness in our group, but all of us share a common concern. We had become acutely aware that our actions in cases of bride burning and rape, were undertaken when it was too late for the woman concerned. We felt the need to reach out and link our own personal struggles at work and in our families with those of other women seeking new ways of regaining their self worth and identity. Together we have gained confidence and strength in getting and giving support to one another.",
@@ -113,35 +99,313 @@
           {
             "type": "text",
             "url": "",
-            "text": "A larger short stay home to provide shelter to needy women."
+            "text": "A larger short stay home to provide shelter to needy women.",
+            "value": 1
           },
           {
             "type": "text",
             "url": "",
-            "text": "Referral centres in the different areas spread over North, South, East and West of Delhi."
+            "text": "Referral centres in the different areas spread over North, South, East and West of Delhi.",
+            "value": 2
           },
           {
             "type": "text",
             "url": "",
-            "text": "Special interest groups to research and produce material for educating women of their rights and creating public awareness on the womens question."
+            "text": "Special interest groups to research and produce material for educating women of their rights and creating public awareness on the womens question.",
+            "value": 3
           },
           {
             "type": "text",
             "url": "",
-            "text": "Building a network of volunteers ready to be on call for any action or investigation concerning injustice done to a woman."
+            "text": "Building a network of volunteers ready to be on call for any action or investigation concerning injustice done to a woman.",
+            "value": 4
           },
           {
             "type": "text",
             "url": "",
-            "text": "An employment and training information service."
+            "text": "An employment and training information service.",
+            "value": 5
           },
           {
             "type": "text",
             "url": "",
-            "text": "A creche for working mother`s children."
+            "text": "A creche for working mother`s children.",
+            "value": 6
+          }
+        ]
+      },
+      "start": 1,
+      "markerType": "decimal"
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article14 — newsletter illustration 2",
+            "hi": "लेख 14 — पत्रिका का चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "'स्त्री संघर्ष' और 'मानुषी' ने मिलकर तरविंदर कौर को उसके ससुराल में ज़िंदा जला दिए जाने के विरोध एक प्रदर्शन आयोजित किया था — जिसमें हममें से कई लोग 1 जून, 1979 को एक साथ आये।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस ज्वलंत मुद्दे पर जनता से बात करने के लिए हमने एक नुक्कड़ नाटक — \"ओम स्वाहा\" — तैयार किया। हमने दिल्ली के कॉलेजों और रिहायशी इलाकों में, अमीरों और गरीबों — दोनों के बीच — यह नाटक प्रस्तुत किया। हर बार, महिलाएँ आगे आकर अपनी निजी पीड़ाओं के बारे में बताती थीं। लेकिन, हम एक छोटा-सा \"चेतना-जागृति समूह\" थे, और हमारे पास ऐसा कोई ढाँचा नहीं था जिससे हम उनकी समस्याओं को व्यक्तिगत स्तर पर हल करने में उनकी मदद कर पाते।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "8 मार्च, 1980 को, हम कई और लोग साथ मिलकर सड़कों पर उतरे और 'मथुरा बलात्कार मामले' को वापस खोले जाने की माँग की। बंबई, बंगलौर, हैदराबाद, कानपुर और अहमदाबाद में हुए प्रदर्शन मथुरा को न्याय तो नहीं दिला पाए, लेकिन इस सब ने विधि आयोग को महिलाओं से जुड़े कानूनों की समीक्षा करने के लिए मजबूर कर दिया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अभियानों के बारे में सुनकर फिर से  महिलाएँ अपनी समस्याएं लेकर हमारे पास आने लगीं। हमें बहुत शिद्दत से यह महसूस होने लगा कि महिला आंदोलन द्वारा महिलाओं के लिए एक वैकल्पिक सहायता का ढाँचा उपलब्ध कराना ज़रूरी है, जिससे कि वे अपने जीवन के लिए रचनात्मक कदम उठा सकें।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अगस्त 1981 में, 8 महिलाओं ने साथ मिलकर सहेली की शुरुआत की।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शुरुआत में हमारा कोई घोषणापत्र नहीं था। हमने बहुत से समूहों को शुरू होने से पहले ही वैचारिक मतभेदों के कारण टूटते हुए देखा था। हमारे समूह में नारीवादी चेतना के अलग-अलग स्तर थे (और आज भी हैं), लेकिन हम सभी की चिंता एक ही थी। हमें इस बात का गहरा एहसास था कि दहेज के लिए जलाए जाने और बलात्कार के मामलों में, जो भी कदम उठाए जा रहे थे, उनमें संबंधित महिला के लिए बहुत देर हो चुकी होती थी। हमें ज़रूरत महसूस हुई कि हमें काम की जगह और अपने परिवारों में चल रहे अपने निजी संघर्षों को उन सभी महिलाओं के संघर्षों से जोड़ना चाहिए, जो अपने आत्म-सम्मान और पहचान को फिर से पाने के नए रास्ते तलाश रही थीं। एक-दूसरे को सहयोग देने और लेने से हमारे अंदर सामूहिक स्तर पर आत्मविश्वास और मज़बूती आई है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली में मुझे खुशी मिलती है। लेकिन बात सिर्फ़ इतनी ही नहीं है, क्योंकि और भी बहुत सी चीज़ें मुझे खुश करती हैं। बारिश, गीली मिट्टी की खुशबू, रंग, फूल — इसकी कोई गिनती नहीं है। मैं जिस खुशी के बारे में बात करना चाहती हूँ, वह कुछ खास है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यहाँ, मैं बिना किसी डर के अपने मन की सारी बातें कह पाई। किसी ने कुछ नहीं कहा। उन्होंने मेरी बात सुनी, न मुझ पर चिल्लाए, न मेरी बुराई की, और न ही मुझे कोई सलाह दी। पहली बार, मैंने — और किसी और ने नहीं — खुद के लिए यह फ़ैसला सुनाया कि \"मैं बेकसूर हूँ।\" और सबसे कमाल की बात यह थी कि वहाँ मौजूद सभी औरतें इस बात से सहमत थीं। अब मैं अकेली नहीं थी। जो बातें मुझे अपने अंदर अजीब या 'नॉर्मल' नहीं लगती थीं, वे यहाँ आकर बेहद स्वाभाविक और 'नॉर्मल' लगने लगीं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब भी मैं सहेली की सीढ़ियाँ चढ़ती हूँ, तो मेरा मन खुशी से भर जाता है। यह एहसास इतना गहरा है कि इसे शब्दों में बयाँ करना नामुमकिन है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली मुझे खुद से प्यार करना सिखाती है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "माया"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "... कहीं न कहीं मुझे लगता है कि ये मेरे असली रिश्तेदार हैं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अज़ीज़ा"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली से खुद को अलग करके यह सोचना मुश्किल है कि मैं यहाँ क्यों आती हूँ... यह एक व्यक्तिगत ज़रूरत है - अगर मैं खुद को एक नारीवादी मानती हूँ, तो जब तक मैं उन औरतों से खुद को जोड़ नहीं पाती जो ज़रूरी नहीं कि खुद को ऐसा मानती हों, तब तक मुझे इस बात पर सवाल उठाना पड़ेगा कि नारीवाद से मेरा क्या मतलब है। सहेली में, यह जुड़ाव - चाहे कितना भी सीमित क्यों न हो - एक वास्तविक संभावना बन जाता है..."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अमृता"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नारिवाद से मेरा परिचय ही था जिसने मुझे खुद को एक इंसान के तौर पर सोचने, अपने विश्वासों को चुनने और मानने, अपनी पहचान तलाशने का हक दिया।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली में, मैं दूसरी औरतों से मिलती हूँ, जो कई तरह से, बिल्कुल अलग हालात में एक जैसी बातें महसूस कर रही हैं और कह रही हैं...संघर्ष कर रही हैं, फेल हो रही हैं, फिर से उठ खड़ी हो रही हैं - एक-दूसरे के सहयोग से, मिलकर मजबूत हो रही हैं..."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "गौरी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "21 साल की उम्र में आखिरकार मुझे यह एहसास हुआ कि मैं एक बेचेहरा, बेनाम हस्ती हूँ - एक औरत - एक पत्नी! मेरे पास कोई अधिकार नहीं थे और न ही संवेदनशीलता का कोई हक; तब से लेकर अब तक, यह समझने के लिए एक लंबा और घटनापूर्ण संघर्ष रहा है कि सभी औरतें मेरी ही जैसी स्थिति में हैं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली सखियों के सहयोग की वजह से ही मैं थोड़ी-बहुत खुद बन पाई हूँ। विचारों और अनुभवों को साझा करने और सहेली में काम करने से हमारे आपसी सहयोग और मदद का दायरा और भी बढ़ गया है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रुक्मिणी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मैं एक अभागी माँ हूँ, उस लड़की की, जो लालच की बलि चढ़ गई। सहेली में आकर, दूसरों के दुख-दर्द सुनकर, इंसान अपने दुख भूल जाता है। कभी-कभी ऐसा लगता है, मानो पूरी दुनिया ने हमसे मुँह मोड़ लिया हो। लेकिन यहाँ हम एक नई दुनिया में आ गए हैं — हमें दहेज प्रथा को खत्म करने के लिए काम करना होगा, और महिलाओं को अपने पैरों पर खड़े होने में मदद करनी होगी।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सत्यरानी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब मैं अपने भविष्य के बारे में कोई फ़ैसला नहीं ले पाती, खुद को अकेला और बेसहारा पाती हूँ, और अपने ही किए-धरे के जाल में पूरी तरह फँसा हुआ महसूस करती हूँ, तो मुझे सहेली की याद आती है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली मुझे अपनेपन का एहसास देती है, और दुख-तकलीफ़ों का सामना करने के लिए सहारा और हिम्मत देती है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सविता"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अब मैं वह सीधी-सादी औरत नहीं रही। अगर उसे चोट लगी है, तो मुझे अफ़सोस है। लेकिन अब उसमें दोबारा आने की हिम्मत नहीं होगी।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दविंदर"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मैं अपनी पहचान और आज़ादी के लिए अकेले ही लड़ती थी। तब मुझे लगता था कि यह मेरी अपनी निजी लड़ाई है। लेकिन धीरे-धीरे यह साफ़ हो गया कि ये मूल्य, ये रीति-रिवाज, यह संस्कृति हमारे जीवन में बहुत गहराई तक जड़ जमाए हुए हैं। और इसे हिलाने के लिए हमें एक नहीं, बल्कि बहुत सारी औरतों की ज़रूरत है... मैं सहेली में आई जिससे कि दूसरी औरतों के साथ सीख सकूँ और अपनी कड़वाहट बाँट सकूँ। यहाँ मुझे हिम्मत और प्रेरणा मिलती है। यहाँ मैं दूसरी औरतों की लड़ाई में शामिल हो सकती हूँ।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "भारती"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मैं इसलिए आई क्योंकि मैं यहाँ की हूँ। यहाँ हमेशा प्यार और अपनापन ही नहीं मिलता, लड़ाइयाँ और कहा-सुनी भी होती है। यहाँ हमेशा वह काम नहीं होता जो मुझे लगता है कि मुझे करना चाहिए - लेकिन फिर भी मैं यहीं की हूँ, यहीं, बाकी सभी सहेलियों के साथ, और इसलिए मैं आती हूँ।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कल्पना"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक महिला होने के नाते, मैं हर महिला के दर्द को समझती हूँ - लंबे समय से मैं एक ऐसी जगह की तलाश में थी, जहाँ मैं दूसरी महिलाओं से बात कर सकूँ, उनसे मिल सकूँ और उनकी समस्याओं को सुलझाने के लिए कुछ कर सकूँ - और अब मुझे सहेली मिल गई है... जहाँ मैं रहती हूँ, वहाँ 8 महिलाएँ हैं जिनसे मैं अक्सर बात करती हूँ। हर शाम जब मैं घर लौटती हूँ - चाहे देर हो या जल्दी - वे मुझे घेर लेती हैं और मुझसे पूछती हैं कि आज सहेली में क्या हुआ, आज वहाँ कौन-कौन आया था..."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शारदा"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article14 — newsletter illustration 2",
+              "hi": "लेख 14 — पत्रिका का चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
           }
         ]
       }
-    }
-  ]
+    ]
+  }
 }

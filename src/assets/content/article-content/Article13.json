@@ -1,165 +1,98 @@
 {
   "sections": [
     {
-      "type": "bannerImage",
-      "layout": "center",
-      "image": {
-        "url": "/1.png",
-        "alt": {
-          "en": "",
-          "hi": ""
-        },
-        "credit": "",
-        "creditUrl": "",
-        "creditType": "text"
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "fs-italic",
+      "type": "subHeading",
       "content": {
-        "en": "Yes, we lost equipment, furniture, doors and windows, we lost books, published material documenting our ideas, debates and struggles, we lost our hand written notes to each other, we lost many important documents and many other things in the fire that engulfed Saheli office on that unbelievable morning of 13 May 2011 when a fire raged through the Defence Colony Flyover Market in New Delhi, reducing about 60 establishments to cinders. But what we have not lost is the fire inside us and the spirit to move forward.",
-        "hi": ""
+        "en": "A fire devastates the Saheli office. 13 May 2011"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "It was in the early hours of morning when we heard that there was a fire in the market. Doubtful of the intensity, certain that nothing but marginal damage could have occurred, we rushed to the office, thinking all the time about who could reach faster, who had the key to enter and assess the damage… but we found nothing but gaping holes where once there had been doors. Soot and smoke and black sludge as the firemen worked their way around the fire till late in the evening. Embers rising into small fires intermittently through the day. And through it all, our eager eyes searching to understand the damage, seeking what could be salvaged.",
-        "hi": ""
+        "en": "A FIRE DEVASTATES THE SAHELI OFFICE..."
+      },
+      "class": "fw-bold"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Newsletter Jan-Aug 2011"
+      },
+      "class": "fw-bold"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Yes, we lost equipment, furniture, doors and windows, we lost books, published material documenting our ideas, debates and struggles, we lost our hand written notes to each other, we lost many important documents and many other things in the fire that engulfed Saheli office on that unbelievable morning of 13 May 2011 when a fire raged through the Defence Colony Flyover Market in New Delhi, reducing about 60 establishments to cinders. But what we have not lost is the fire inside us and the spirit to move forward."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "It was in the early hours of morning when we heard that there was a fire in the market. Doubtful of the intensity, certain that nothing but marginal damage could have occurred, we rushed to the office, thinking all the time about who could reach faster, who had the key to enter and assess the damage… but we found nothing but gaping holes where once there had been doors. Soot and smoke and black sludge as the firemen worked their way around the fire till late in the evening. Embers rising into small fires intermittently through the day. And through it all, our eager eyes searching to understand the damage, seeking what could be salvaged."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "No doubt it has been devastating to see our colourful, 27 year old office, our walls, cupboards, filing cabinets, documents, files, reports and other publications, reduced to soot and ash… everything turned into shades of black. But over these last few weeks, we have been trying to come to terms with this ‘event’ in the life of Saheli and move on. Material that could be saved in whatever state it was, is being sorted and stored, some very basic repair of the office is already finished and we are soon hoping that it will be in some shape so we can use it for a while, till repair work from Public Works Department (PWD) gets over and we can think of a more permanent renovation of the office… but all this will take maybe six months or more.",
-        "hi": ""
+        "en": "No doubt it has been devastating to see our colourful, 27 year old office, our walls, cupboards, filing cabinets, documents, files, reports and other publications, reduced to soot and ash… everything turned into shades of black. But over these last few weeks, we have been trying to come to terms with this ‘event’ in the life of Saheli and move on. Material that could be saved in whatever state it was, is being sorted and stored, some very basic repair of the office is already finished and we are soon hoping that it will be in some shape so we can use it for a while, till repair work from Public Works Department (PWD) gets over and we can think of a more permanent renovation of the office… but all this will take maybe six months or more."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "As we chug along with various tasks that need to be done before we can get back to our ‘real’ work as activists, we are also dealing with our small/big but precious losses within this collective loss. The hand written minutes books and daily dairies, saved for 30 years, detailing... the political and personal journeys we’ve all made are the ones we will miss the most. These are documents that can never be recreated. Though we have managed to save some, most is lost… and rest we are hoping will not disintegrate with time… half burnt and smudged with water as they are.",
-        "hi": ""
+        "en": "As we chug along with various tasks that need to be done before we can get back to our ‘real’ work as activists, we are also dealing with our small/big but precious losses within this collective loss. The hand written minutes books and daily dairies, saved for 30 years, detailing... the political and personal journeys we’ve all made are the ones we will miss the most. These are documents that can never be recreated. Though we have managed to save some, most is lost… and rest we are hoping will not disintegrate with time… half burnt and smudged with water as they are."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "We will also miss all those letters and cards we used to get each year on Saheli day… in addition to all the small notes and messages we left in the  daily diary… loves, fights, fall-outs and make ups documented to reflect that ‘we feminists are human too’!",
-        "hi": ""
+        "en": "We will also miss all those letters and cards we used to get each year on Saheli day… in addition to all the small notes and messages we left in the  daily diary… loves, fights, fall-outs and make ups documented to reflect that ‘we feminists are human too’!"
       }
     },
     {
       "type": "subHeading",
       "content": {
-        "en": "Many hands holding it all up",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "mt-0", "content": {
-        "en": "But through all the loss, the support that we have received in the last few weeks has been incredible, amazing, humbling… and that’s what has kept us going.",
-        "hi": ""
-      }
-    },
-    {
-      "type": "bannerImage",
-      "layout": "center",
-      "image": {
-        "url": "/2.png",
-        "alt": {
-          "en": "",
-          "hi": ""
-        },
-        "credit": "",
-        "creditUrl": "",
-        "creditType": "text"
+        "en": "Many hands holding it all up"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "On that ‘fiery day’, as we like to remember it, as word of the disaster spread, along with many past, present and future Sahelis like Divya, Sree, Vani, Shweta, Sadhna, Ramani, Nalini, Janaki, Jaishree, Savita; a lot of others friends and supporters like Pooja, Rudra, Shomona, Suro, Gurjeet, Param and Pamela; Mukesh from Hazards Centre; Mario, Shalini, Anusha and Shubham from Nigah; Preeti, Anupriya from Jagori; Jaya from Nirantar; Sarojini, Binu, Anjali and Deepa from Sama… all showed up to help in whatever way they could. To hold our hand as we gazed upon the devastation in front of us, to share our shock, to weep with us, to determinedly start working our way through the rubble to salvage files, reports, almirahs… anything that could be saved, working tirelessly in that smoke filled office by torches and candlelight.",
-        "hi": ""
+        "en": "But through all the loss, the support that we have received in the last few weeks has been incredible, amazing, humbling… and that’s what has kept us going."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "Messages from friends and co-travellers poured in from wherever in the country or the globe they were at that point of time. Others showed up with food, water and love. Still others rushed to save the photographs from the red cupboard (and yes they did manage to save quite some!) And when we were too tired to handle any more soot filled, ash-ridden papers and ready to throw them all out to the kabadiwala, others quietly set us aside and made decisions on what must be preserved, or what decisions to discard must be delayed. Individuals, friends from other women’s groups, members of other NGOs, old Sahelis and new… on that very day, thanks to help from all of you, we managed to store and dry and stack our things in the office of Partners for Law in Development (PLD) in nearby Jangpura, a friend, Kajal’s basement in Nizamuddin and Ranjana’s garage. A ’Thank you’ is simply not enough!",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "In addition to the people who showed up that day, we have also had many emails and phone calls  from fellow feminists, comrades and friends expressing their grief... for us and also for themselves – for their own relationships with Saheli the group, the space, the idea.",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "So the last few weeks, have been a tizzy. Kalpana, Satnam and Janaki dashing to banks and chasing the accountant. Vani, Deepti and Kalpana finding structural engineers and people in PWD to evaluate the place. Jaishree, Nalini, Savita, Nidhi, Deepti and Sadhna running in circles around electricians and masons. Satnam meticulously keeping records of donations and receipts. Vineeta holding up the e-end of things and keeping everyone informed. Teena, Kriti, Harshita, Sadhna, Prabhat, Maya, Radha, Deepti, Lata, Rahul, Akshara, Shubham, Charan, Sophie, Anjali, Myna, Nandini, Susanna (NTUI), Elakshi, Shalini and so many more relentlessly breathing the soot-filled air and braving the exhausting summer heat as they separated documents destroyed by the fire or the water from the tenders, from those that can still be read/ stored/ handled!",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "In addition, many more Sahelis like Shweta, Ranjana,  Ashima,  Laxmi ,  Nilanjana and Davi have been offering to take on specifics t asks like making an inventory of  material  and raising funds, etc.  And at  this point ,  how can we not  mention the amazing support  we have got  from Dalip, Shaheen and Suresh of  Deez Biryani  just below our office!",
-        "hi": ""
-      }
-    },
-    {
-      "type": "bannerImage",
-      "layout": "center",
-      "image": {
-        "url": "/3.png",
-        "alt": {
-          "en": "",
-          "hi": ""
-        },
-        "credit": "",
-        "creditUrl": "",
-        "creditType": "text"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "An afternoon of collective energy, ideas, songs and determination!",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "class": "mt-0",
-      "content": {
-        "en": "Saheli had to move on. We thought that the best way for us to do this would be to actually reclaim the office with friends old and new for an afternoon of some singing, talking, chai and samosas under the flyover!",
-        "hi": ""
+        "en": "On that ‘fiery day’, as we like to remember it, as word of the disaster spread, along with many past, present and future Sahelis like Divya, Sree, Vani, Shweta, Sadhna, Ramani, Nalini, Janaki, Jaishree, Savita; a lot of others friends and supporters like Pooja, Rudra, Shomona, Suro, Gurjeet, Param and Pamela; Mukesh from Hazards Centre; Mario, Shalini, Anusha and Shubham from Nigah; Preeti, Anupriya from Jagori; Jaya from Nirantar; Sarojini, Binu, Anjali and Deepa from Sama… all showed up to help in whatever way they could. To hold our hand as we gazed upon the devastation in front of us, to share our shock, to weep with us, to determinedly start working our way through the rubble to salvage files, reports, almirahs… anything that could be saved, working tirelessly in that smoke filled office by torches and candlelight."
       }
     },
     {
       "type": "paragraphCombo",
-      "class": "mb-16",
+      "class": "",
       "content": {
         "en": [
           {
             "type": "paragraph",
+            "class": "",
             "content": {
-              "en": "So we invited our friends and supporters to come to Saheli on 28th May 2011... ",
-              "hi": ""
+              "en": "Messages from friends and co-travellers poured in from wherever in the country or the globe they were at that point of time. Others showed up with food, water and love. Still others rushed to save the photographs from the red cupboard (and yes they did manage to save quite some!) And when we were too tired to handle any more soot filled, ash-ridden papers and ready to throw them all out to the "
             }
           },
           {
             "type": "paragraph",
             "class": "fs-italic",
             "content": {
-              "en": "“to talk, to share, to sing, to feel our loss, to feel our strength together, to float ideas on how to plan for that mountain of a task called ‘rebuilding’ and even how we could collectively re-imagine those two rooms anew!”",
-              "hi": ""
+              "en": "kabadiwala"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": ", others quietly set us aside and made decisions on what must be preserved, or what decisions to discard must be delayed. Individuals, friends from other women’s groups, members of other NGOs, old Sahelis and new… on that very day, thanks to help from all of you, we managed to store and dry and stack our things in the office of Partners for Law in Development (PLD) in nearby Jangpura, a friend, Kajal’s basement in Nizamuddin and Ranjana’s garage. A ’Thank you’ is simply not enough!"
             }
           }
         ]
@@ -168,125 +101,2023 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Before people came, a major clean up of the office was done, we hired fans, durries and chairs from a tent house. We hung fancy, colourful fairy lights on the frame of the false ceiling that was hanging burnt, from the roof! We even got a new Saheli name board! As people started dropping in, we almost forgot the circumstances under which we were meeting… it seemed like any other Saheli event (only better organised!)… warm, crowded, noisy… all of us, together again!",
-        "hi": ""
+        "en": "In addition to the people who showed up that day, we have also had many emails and phone calls  from fellow feminists, comrades and friends expressing their grief... for us and also for themselves – for their own relationships with Saheli the group, the space, the idea."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "Starting with songs, many of those who came spoke as to what Saheli as a space has meant to them. The song …mein zindagi ka saath nibhata chala gaya…har fikr ko dhuyen mein udata chala gaya…. was sung with amusement at its pertinence to the moment.  Amidst fun and humour and feeling of togetherness we went on to discuss some practical things too. We talked about the issues of repairs within the office and dealing with government departments like PWD, MTNL and other agencies like the BSES, etc. and the need for human and financial resources. Many came with ideas as to how to start with the process of rebuilding and also volunteered to give time for anything from sitting in the office for repairs to sorting, to actually running around the government offices. Needless to say, the afternoon was light, full of humour…simply electrifying! And that’s just what we needed because the very next day, repair work was started in the office, the false ceiling frame was pulled down and used to make a door for the office, and we got temporary walls built to cover the space that was left after the broken down windows and the plumbing was repaired, amongst many other small, small things.",
-        "hi": ""
+        "en": "So the last few weeks, have been a tizzy. Kalpana, Satnam and Janaki dashing to banks and chasing the accountant. Vani, Deepti and Kalpana finding structural engineers and people in PWD to evaluate the place. Jaishree, Nalini, Savita, Nidhi, Deepti and Sadhna running in circles around electricians and masons. Satnam meticulously keeping records of donations and receipts. Vineeta holding up the e-end of things and keeping everyone informed. Teena, Kriti, Harshita, Sadhna, Prabhat, Maya, Radha, Deepti, Lata, Rahul, Akshara, Shubham, Charan, Sophie, Anjali, Myna, Nandini, Susanna (NTUI), Elakshi, Shalini and so many more relentlessly breathing the soot-filled air and braving the exhausting summer heat as they separated documents destroyed by the fire or the water from the tenders, from those that can still be read/ stored/ handled!"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "We are hopeful that in the coming weeks, we’ll have some basics in place so we’ll be able to use the office soon. We have already started opening the place for our Wednesday meetings and Saturdays.",
-        "hi": ""
-      }
-    },
-    {
-      "type": "bannerImage",
-      "layout": "center",
-      "image": {
-        "url": "/5.png",
-        "alt": {
-          "en": "",
-          "hi": ""
-        },
-        "credit": "",
-        "creditUrl": "",
-        "creditType": "text"
+        "en": "In addition, many more Sahelis like Shweta, Ranjana,  Ashima,  Laxmi ,  Nilanjana and Davi have been offering to take on specifics t asks like making an inventory of  material  and raising funds, etc.  And at  this point ,  how can we not  mention the amazing support  we have got  from Dalip, Shaheen and Suresh of  Deez Biryani  just below our office!"
       }
     },
     {
       "type": "subHeading",
       "content": {
-        "en": "Some obituaries",
-        "hi": ""
+        "en": "An afternoon of collective energy, ideas, songs and determination!"
       }
     },
     {
       "type": "paragraph",
-      "class": "mt-0",
       "content": {
-        "en": "Oh, famed red file and white chair from our very first office, we used you and often just abused you … you were a constant presence at all our meetings… many a times you protested and wanted to be ‘set free’ but every time some Saheli or the other pulled you out of the dustbin or from the kabariwala’s stack. Goodbye beloveds, rest easy or whatever it is that a file and a chair are supposed to do!",
-        "hi": ""
+        "en": "Saheli had to move on. We thought that the best way for us to do this would be to actually reclaim the office with friends old and new for an afternoon of some singing, talking, chai and samosas under the flyover!"
       }
     },
     {
-      "type": "imageCombo",
-      "content": [
-        {
-          "type": "image",
-          "url": "/4.png",
-          "alt": {
-            "en": "",
-            "hi": ""
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "So we invited our friends and supporters to come to Saheli on 28th May 2011... "
+            }
           },
-          "credit": "The white cane chair in our first office",
-          "creditUrl": "",
-          "creditType": "text"
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "“to talk, to share, to sing, to feel our loss, to feel our strength together, to float ideas on how to plan for that mountain of a task called ‘rebuilding’ and even how we could collectively re-imagine those two rooms anew!”"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Before people came, a major clean up of the office was done, we hired fans, durries and chairs from a tent house. We hung fancy, colourful fairy lights on the frame of the false ceiling that was hanging burnt, from the roof! We even got a new Saheli name board! As people started dropping in, we almost forgot the circumstances under which we were meeting… it seemed like any other Saheli event (only better organised!)… warm, crowded, noisy… all of us, together again!"
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Starting with songs, many of those who came spoke as to what Saheli as a space has meant to them. The song …"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "mein zindagi ka saath nibhata chala gaya…har fikr ko dhuyen mein udata chala gaya"
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "…. was sung with amusement at its pertinence to the moment.  Amidst fun and humour and feeling of togetherness we went on to discuss some practical things too. We talked about the issues of repairs within the office and dealing with government departments like PWD, MTNL and other agencies like the BSES, etc. and the need for human and financial resources. Many came with ideas as to how to start with the process of rebuilding and also volunteered to give time for anything from sitting in the office for repairs to sorting, to actually running around the government offices. Needless to say, the afternoon was light, full of humour…simply electrifying! And that’s just what we needed because the very next day, repair work was started in the office, the false ceiling frame was pulled down and used to make a door for the office, and we got temporary walls built to cover the space that was left after the broken down windows and the plumbing was repaired, amongst many other small, small things."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We are hopeful that in the coming weeks, we’ll have some basics in place so we’ll be able to use the office soon. We have already started opening the place for our Wednesday meetings and Saturdays."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "Some obituaries"
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "",
+      "content": {
+        "en": [
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "Oh, famed red file and white chair from our very first office, we used you and often just abused you … you were a constant presence at all our meetings… many a times you protested and wanted to be ‘set free’ but every time some Saheli or the other pulled you out of the dustbin or from the "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "fs-italic",
+            "content": {
+              "en": "kabariwala’s "
+            }
+          },
+          {
+            "type": "paragraph",
+            "class": "",
+            "content": {
+              "en": "stack. Goodbye beloveds, rest easy or whatever it is that a file and a chair are supposed to do!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "You six young wall mounted fans had the big responsibility of keeping us hot headed Sahelis cool! We marvelled at how you moved around every time we pulled a string… wishfully thinking how wonderful if you could turn the same magic to stir the many other things we are constantly trying to move, at the pull of a string! Now you are gone and a new pedestal fan is trying to take your place. Beware, fading memory!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "A blue fridge with an identity crisis was the storer of many a packets of chips, mithai, roohafza and keys! When we first gifted you to ourselves in 2005, it brought much joy and cheers to the lives of sweat-drenched and heat-hit Sahelis. Breaking down was not an option because you had overheard the fate of the previous fridge that was turned into a file storage cabinet! But, no matter how badly we treated you, you never once protested! How ironic that you, the maker of ice, melted."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We could write many many more about the various filing cabinets, the newsletter rack, the bottle rack, and the computer (oh, our comp with its overcrowded desktop) but let us say no more!"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "And an ode to some survivors!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The red laminate had sizzled to a crisp, but shades of it still peeped through the black crust. The cupboard is opened tentatively. A hand goes in to explore in the dark. Shelves and shelves of hardened spines. Amid them a cool, soft package. Pudgy, synthetic.  We step out into the balcony to see what’s in it. A safe, clean packet of sanitary towels. Periods, anyone?"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In another old wooden shelf, remnant of an officious table that once occupied a large part of the office, we struggle to open a drawer. Inside, everything looks glisteningly new and clean (all things being relative, you see!). An untouched roll of scotch tape… still sticky and workable, tumbles out... mocking us?! Or was it the good-as-new red and black marker pens that were having the last laugh?"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Out of an old Burma teak box, our stock of posters largely survives relentless water-hosing by the firemen. Saved by a mattress which used to be on top of it. As we sort, out come a set of colourful masks – from the queer pride march last year!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "And then, we venture into the toilet, built in 1995 after many years of feminist practice of holding bladders and suchlikes. The roof is burnt. The walls are fragile. The water tank has melted, as has the flush tank. But behold the green and white buckets and mug! Pristine. Glistening. Survivors."
+      }
+    },
+    {
+      "type": "customYellowBox",
+      "items": [
+        {
+          "type": "paragraphCombo",
+          "class": "",
+          "content": {
+            "en": [
+              {
+                "type": "paragraph",
+                "class": "fs-italic",
+                "content": {
+                  "en": "‘Bhaisahib’"
+                }
+              },
+              {
+                "type": "paragraph",
+                "class": "",
+                "content": {
+                  "en": ", we ask the fireman watching our  manic scrambling in amusement – a bunch of women and men desperately searching mounds of burnt paper for stuff to salvage, "
+                }
+              },
+              {
+                "type": "paragraph",
+                "class": "fs-italic",
+                "content": {
+                  "en": "“Ye kaisi ajeeb si aag hai?” "
+                }
+              },
+              {
+                "type": "paragraph",
+                "class": "",
+                "content": {
+                  "en": "(What kind of weird fire is this?). He replies with a laugh: “"
+                }
+              },
+              {
+                "type": "paragraph",
+                "class": "fs-italic",
+                "content": {
+                  "en": "I’ve been doing this for twenty five years, and I still haven’t understood fire.”..."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "Neither have we, brother, neither have we!"
+          }
         }
       ]
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "You six young wall mounted fans had the big responsibility of keeping us hot headed Sahelis cool! We marvelled at how you moved around every time we pulled a string… wishfully thinking how wonderful if you could turn the same magic to stir the many other things we are constantly trying to move, at the pull of a string! Now you are gone and a new pedestal fan is trying to take your place. Beware, fading memory!",
-        "hi": ""
+        "en": "Saheli office had been a place for friendly chat and discussion and of course the rounds of tea and samosas. But we shall overcome."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Neeraj Malik"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "A blue fridge with an identity crisis was the storer of many a packets of chips, mithai, roohafza and keys! When we first gifted you to ourselves in 2005, it brought much joy and cheers to the lives of sweat-drenched and heat-hit Sahelis. Breaking down was not an option because you had overheard the fate of the previous fridge that was turned into a file storage cabinet! But, no matter how badly we treated you, you never once protested! How ironic that you, the maker of ice, melted.",
-        "hi": ""
+        "en": "Shocked is all I can say right now. It is horrible news. Under the flyover has been an address that all of us feel such a belonging to and needless to say we shall rebuild it again for all our sakes."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Chayanika Shah"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "We could write many many more about the various filing cabinets, the newsletter rack, the bottle rack, and the computer (oh, our comp with its overcrowded desktop) but let us say no more!",
-        "hi": ""
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "And an ode to some survivors!",
-        "hi": ""
-      }
+        "en": "I have no words to express the shock. I feel a very important part of me also has gone with the other things that Saheli lost in the fire."
+      },
+      "class": "fs-italic"
     },
     {
       "type": "paragraph",
-      "class": "mt-0",
       "content": {
-        "en": "The red laminate had sizzled to a crisp, but shades of it still peeped through the black crust. The cupboard is opened tentatively. A hand goes in to explore in the dark. Shelves and shelves of hardened spines. Amid them a cool, soft package. Pudgy, synthetic.  We step out into the balcony to see what’s in it. A safe, clean packet of sanitary towels. Periods, anyone?",
-        "hi": ""
+        "en": "Runu Chakraborty"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "In another old wooden shelf, remnant of an officious table that once occupied a large part of the office, we struggle to open a drawer. Inside, everything looks glisteningly new and clean (all things being relative, you see!). An untouched roll of scotch tape… still sticky and workable, tumbles out... mocking us?! Or was it the good-as-new red and black marker pens that were having the last laugh?",
-        "hi": ""
+        "en": "No fire can stop us from being a Saheli let us plan together for the future."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Lots of Love in Sisterhood"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Rukmini Rao"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "Out of an old Burma teak box, our stock of posters largely survives relentless water-hosing by the firemen. Saved by a mattress which used to be on top of it. As we sort, out come a set of colourful masks – from the queer pride march last year!",
-        "hi": ""
+        "en": "I was in Delhi when Saheli was set up and have many memories of trying to build a broad platform of women’s groups. Then patriarchy was a bad word. It was tough to build broad platform, many efforts were from Saheli. Those were struggles for meanings."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Meera Velayudhan"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "And then, we venture into the toilet, built in 1995 after many years of feminist practice of holding bladders and suchlikes. The roof is burnt. The walls are fragile. The water tank has melted, as has the flush tank. But behold the green and white buckets and mug! Pristine. Glistening. Survivors.",
-        "hi": ""
+        "en": "Dear friends,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Saheli has been one of the most inclusive spaces, full of warmth, laughter, singing and jokes, where you feel a distinct sense of belonging and stop feeling like an outsider. We in the queer community understand how valuable such spaces are to us. It’s terrible that Delhi has lost the space and history which Saheli holds.  We at Nigah extend our support to everyone at Saheli."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The Nigah team"
       }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We as FAOW never had place neither any documentation... and hence always found solace that all that is important is there in Saheli.... So this is great collective loss to all of us... But, may be this will give us opportunity to resolve towards creating more history, making even more vital contributions to feminist movement..."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Sandhya Gokhale"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "I am sure Saheli will be on its feet soon. I pray to a non-existent god that this happens fast."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Hannah Jayapriya"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "I ask myself many times what is lost. I ask myself many times what can be restored. I ask myself many times how long will it take to finally dim the image of the terrible fire licking up all those precious docs and papers and files and registers and publications. And I still persist to ask what has it taken away... Really. And I tell myself there is no fire really that can rip apart what saheli has given to us all."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Love n tears thru a big smile,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Ranjana Padhi"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "I feel like I have lost something precious of mine too even though I haven’t been a volunteer for long enough."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Roshni Kochhar"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We are deeply shocked with this news. The Saheli office has been such a happening place. There are just so many memories. The loss of documents and files etc is going to be irreplaceable. This is a huge loss not only for all of you but the entire movement."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Arti and Kiran"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Terrible news. Many of you have spent half your lives under that flyover!! I wish you strength and know that the spirit of Saheli can never be gutted! In Solidarity,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Meena Saraswathi Seshu"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "... just want to say that you are most welcome to use our space at Jagori for whatever you may  want to do - meet, write, make calls, send materials, etc. and we will only be too happy to support in ways you wish best."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Loves,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Suneeta Dhar"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "How are you guys holding up?  From so far off, one can only imagine what the situation is like and share in the grief... Take care all. Love,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Nilanjana Biswas"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We are so sorry to hear your sad news... We will pray for you all and to rebuild your office... let us know how we can help."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "All of us at Burmese Women Delhi"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Can a movement be gutted by a fire? Can a collective be gutted by a fire? Can our space/s be gutted by a fire? Definitely not. On the contrary, the fact that recorded memories are gutted by the fire may provide an opportunity for all or force all Sahelis and the rest of us to reflect and jog memories and put down a history/her stories together looking back from where we stand today rather than merely a static history or just moving on and on. Love,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Albertina Almeida"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Peoples who have functioned for years in hot summers under the flyover with no coolers and no loo - indomitable spirit! Saheli will rise like the Phoenix from the ashes to confront misogynist patriarchal forces! In solidarity,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Rakesh Shukla"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "I still remember the first time I visited the place and how welcoming it is. With you in these difficult times."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Vrishnika Singh"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "All of us out-of-towners awaiting orders from under the flyover.. yes, it still exists..charred maybe, but bouncing back. I am sure it is still too overwhelming to plan and delegate tasks, but the sooner that happens, the sooner the momentum will carry the organization forward. The support pouring in is so heartwarming..."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Laxmi Murthy"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "What a wonderful idea!!  If you need someone to host a small workshop for this. Count on all of us at Krantijyoti Savitribai Phule Women’s Studies Centre. Pune University campus is lovely  in monsoons and it could be  a  wonderful time to think thru   ‘History and Labour of memory’..."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Vidyut, Sharmila, Swati and Anagha"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "... so I was wondering if we could use this moment, all of us, particularly those who remember the early history of Saheli, its campaigns, its publications, to record in writing or on tape, what we remember, to do it individually and collectively, and to make this then part of Saheli’s new archive - a remembered history, but a history nonetheless."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The Zubaan Team"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "I want to say how very sad I’m feeling... PRISM meetings, Voices meetings, mourning the death of friends in the movement, celebrations... but I am sure the new Saheli space will grow to be as wonderful..."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Jaya Sharma"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "You all are simply wonderful—so full of love, enthusiasm, passion and integrity. It makes me believe that this is just a new beginning..."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Neha Kagal"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Dear all at Saheli, For many of us, like me, who may not have been to the Saheli office very often, just knowing that it was there, doing all that it has been doing, the site of a history to be proud of, felt like having a rock to lean on. Always,"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Mukul Mangalik"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Even if it seems so ephemeral and vulnerable now, please regain the confidence that it’s there in all our hearts, our work, our offices, our struggles on the streets, in homes and in courts, everywhere."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Jashodhara Das"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "For many of us Saheli has been a space which nurtured us, and also which has been such an integral part of the Women’s movement. Yes, the loss of documents means the loss of a generation of activism’s records. Well, one needs to look at it perhaps philosophically. Saheli lives on in the hearts and minds of so many. You people have a tough task at hand..."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Jaya Srivastava"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Really sorry to read this. I am afraid can’t help in what has been lost. You are most welcome to use Anhad office and telephone internet etc as base till things settle down."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Shabnam Hashmi"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "It’s a disaster if all the historic documents are lost! All I can contribute is to go through my albums and copy my old photographs, - and I believe I have some posters, reports, etc. -"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Rønnaug Hartz"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Sahelis, I’m not in Delhi, and it’s all much more worrying when you’re far away... Lots of love and hugs, Saheli means too too much, yaar, to all of us! Thank the goddess nobody was hurt."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Nivedita Menon"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "I am attaching Saheli related documents that we have at our centre — a small contribution towards a movement of sorts in retrieving our collective history... Love"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Mary John"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Its important to document the history of the women’s movement and the organisations while we still have our faculties. Loss can occur even without fire or floods.."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Lakshmi Menon`"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "This is a sad news. I hope it was really an accident."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Dhruv Mankad"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Never mind the hazy pix, but it is good to see some old faces, some familiar ones and some new ones who I have never met."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Ashima Roychowdhury"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Yesterday at Saheli was wonderful; before we change its look back to a Saheli office we really should do a disco party since it looks like a very stylish New York bar at the moment and that too will pass into history— pretty soon we hope when we repair the premises."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Much feeling—of all kinds"
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Uma Chakavarti"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "This is an immeasurable loss for all of us. Please hang on in there and tell us what we can do."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Anuja and RAHI team"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Very sorry to hear about this grave loss. remembering when NBA office in Vadodara being gutted down twice in past by mob and we helplessly  watching burning of files. Very sorry to hear this."
+      },
+      "class": "fs-italic"
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Arundhati  Dhuru"
+      }
+    },
+    {
+      "type": "customYellowBox",
+      "items": [
+        {
+          "type": "subHeading",
+          "content": {
+            "en": "FUND RAISING APPEAL"
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "Given the damage to our office, equipments, documents and so on, our expenses towards restoration and reprinting of important documents, etc., are expected to be pretty substantial. If you can make a donation - cash or personal cheques - however small or big, it will be most welcome."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "Cheques need to be made in the name of ‘Saheli Women’s Resource Centre’ and sent with  a covering letter stating they are meant for “Rebuilding Saheli” along with your name, address and phone number/email contact to our address: Saheli, Above Shop Nos. 105-108, Defence Colony Flyover Market, New Delhi 110024. Cash donations, you can give to any Saheli you know or meet. However, if its easier for you to do a bank transfer, do drop us an email for details at saheliwomen@gmail.com"
+          }
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article13 — image 1",
+            "hi": "लेख 13 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article13 — image 2",
+            "hi": "लेख 13 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.png",
+          "alt": {
+            "en": "Article13 — image 3",
+            "hi": "लेख 13 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/4.png",
+          "alt": {
+            "en": "Article13 — image 4",
+            "hi": "लेख 13 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.png",
+          "alt": {
+            "en": "Article13 — image 5",
+            "hi": "लेख 13 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/6.png",
+          "alt": {
+            "en": "Article13 — image 6",
+            "hi": "लेख 13 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article13 — image 7",
+            "hi": "लेख 13 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article13 — image 8",
+            "hi": "लेख 13 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article13 — image 9",
+            "hi": "लेख 13 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article13 — image 10",
+            "hi": "लेख 13 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/11.jpg",
+          "alt": {
+            "en": "Article13 — image 11",
+            "hi": "लेख 13 — चित्र 11"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/12.jpg",
+          "alt": {
+            "en": "Article13 — image 12",
+            "hi": "लेख 13 — चित्र 12"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/13.jpg",
+          "alt": {
+            "en": "Article13 — image 13",
+            "hi": "लेख 13 — चित्र 13"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/14.jpg",
+          "alt": {
+            "en": "Article13 — image 14",
+            "hi": "लेख 13 — चित्र 14"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/15.jpg",
+          "alt": {
+            "en": "Article13 — image 15",
+            "hi": "लेख 13 — चित्र 15"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/16.jpg",
+          "alt": {
+            "en": "Article13 — image 16",
+            "hi": "लेख 13 — चित्र 16"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images",
+      "content": [
+        {
+          "type": "image",
+          "url": "/17.jpg",
+          "alt": {
+            "en": "Article13 — image 17",
+            "hi": "लेख 13 — चित्र 17"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/18.jpg",
+          "alt": {
+            "en": "Article13 — image 18",
+            "hi": "लेख 13 — चित्र 18"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     }
-  ]
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हां, हमने सामान, फर्नीचर, खिड़कियां और दरवाजे खो दिए। अपनी किताबें, हमारे विचारों, विवादों और संघर्षों को पिरोने वाली प्रकाशित सामग्री, और एक दूसरे को हाथ से लिखे संदेश भी खो दिए। 13 मई 2011 की उस सुबह जब डिफेन्स कॉलोनी फ्लाईओवर मार्केट में आग लगी और 60 प्रतिष्ठान उसमें नष्ट हो गए, तब सहेली के दफ़्तर से हमने भी बहुत सी और चीज़ों के साथ कई ज़रूरी दस्तावेज खो दिए। पर जो नहीं बुझा वो था हमारा जुनून और आगे बढ़ने की ज़िद।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अभी सुबह हुई ही थी जब हमें पता चला कि मार्केट में आग लग गई है। पता नहीं क्यों पर हमारा ख्याल था कि आग बहुत तेज़ नहीं होगी और ज़्यादा नुकसान नहीं हुआ होगा। बस इसी उधेड़बुन में थे कि चाबी किसके पास है और कौन जल्दी से जल्दी पहुंचकर ऑफिस खोलकर नुकसान का अदांजा लगा सकता है। लेकिन जिन तालों की चाबियां लिए हम पहुंचे वो ताले हमें मिले ही नहीं। मिला सिर्फ धुंआ और हवा में ठहरी कालिख, रूक रूक कर अंगारों से आग भभकती रही। जिसे बुझाने के लिए शाम तक पानी डाला जाता रहा और फर्श पर राख का कीचड़ बनता रहा और इस सब में नुकसान का असली दायरा समझने के लिए हम आंखें भींचे, स्याह अंधरें में कुछ अपना बचाने की कोशिश करते रहे। इसमें कोई शक नहीं कि 27 साल पुराने अपने दफ़्तर की दीवारों, अलमारियों, कैबिनेट, दस्तावेज़, फाइलें, रिपोर्ट और प्रकाशित सामग्री से बिखरते अलग-अलग रंगों को, राख के एक स्याह काले रंग में तबदील होते देखना, हम सबके लिए एक बड़ा सदमा था। पर पिछले कुछ हफ्तों में हम सहेली के जीवन में घटी इस 'घटना' से समझौता कर, आगे बढ़ने की कोशिश कर रहे हैं। अच्छी या अधजली अवस्था में जो कुछ सामान हम बचा पाए हैं उसे व्यवस्थित तरीके से संभाल कर रख रहे हैं। दफ़्तर का कुछ मूल मरम्मत का काम भी पूरा हो गया है। वैसे दफ़्तर में सारा काम नए सिरे से करवाने की ज़रूरत है। लेकिन इसके लिए हमें दिल्ली के लोक निर्माण विभाग (पीडब्ल्यूडी) की मरम्मत का काम पूरा होने का इंतजार करना होगा, जिसमें अभी छः महीने से ज़्यादा का समय लग सकता है। हमें उम्मीद है कि जल्द ही वो इस स्थिति में होगा कि हम उसे कुछ दिनों के लिए इस्तेमाल कर सकें।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आंदोलन से जुड़े ‘असली काम' को दोबारा शुरू करने से पहले जिन्दगी को पटरी पर लाने के लिए जो कई काम हम सब कर रहे हैं, उनमें संगठन को हुए नुकसान के साथ-साथ अपने छोटे-बड़े पर बहुमूल्य घाटों का लेखा-जोखा भी शामिल है। हमारी बैठकों और रोज़मर्रा के काम के हाथ से लिखे ब्यौरे (मिनट्स), जिनमें हमारी व्यक्तिगत और राजनीतिक सोच के सफर का इतिहास छुपा था, हमें सबसे ज़्यादा याद आएंगे, इन दस्तावेजों को दोबारा बनाया नहीं जा सकता, इनमें से कुछ को तो हम बचा पाए हैं, लेकिन अधिकांश खो गया है। उम्मीद बस इतनी है कि बचे में भी जो अधजला या पानी से गला है वो समय के साथ खत्म ना हो जाए ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हर साल सहेली दिवस के दिन आने वाली वो चिट्ठियां और कार्ड भी बहुत याद आएंगे... और डेली डायरी में छोड़े गए छोटे-छोटे संदेश... प्यार, तकरार, झगड़े और दोस्ती की दास्तानें जिनका ब्यौरा यह याद दिलाता था कि 'आखिरकार हम नारीवादी महिलाएं भी इंसान ही हैं' !"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "जाने कितने बाज़ू अपने बाहों में लिए"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इतना सब खोने के बीच हमें पिछले हफ्तों में कुछ मिला भी...बहुत सारा समर्थन... जिसकी बदौलत ही हम चलते रहने की ऊर्जा जुटा पाए हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आग की खबर फैलते ही कई पुरानी, नई सहेलियां जैसे दिव्या, श्री, वाणी, श्वेता, साधना, रमणी, नलिनी, जयश्री, सविता और कई दोस्त और समर्थक जैसे पूजा, रुद्र, शोमोना, पमेला, हैज़ार्ड सेंटर से मुकेश, निगाह से मारिओ, शालिनी, अनुशा और शुभम, परम और गुरजीत; जागोरी से प्रीति और अनुप्रिया; निरंतर से जया; समा से सरोजिनी और दीपा.. मदद करने के लिए पहुंच गए। हमारे जलते दफ़्तर के सामने हमारा हाथ पकड़ हमें हिम्मत देने के लिए, हमारा सदमा बांटने के लिए, हमारे साथ आंसू बहाने के लिए और धुएं से भरे दफ़्तर में मोमबत्तियों और टॉर्च की रोशनी में मलबा से समान को छांटने के लिए। ताकि कुछ कागज़ात तो बचाये जा सके..."
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस दौरान देश और दुनिया के अलग-अलग कोनों से दोस्तों और साथियों के संदेश आते रहें। जो दिल्ली में थे, वो खुद आए, खाना, पानी और प्यार के साथ। किसी ने लाल अलमारी से तस्वीरें निकालने की कोशिश की (और कई तस्वीरें बचा ली गईं), तो कुछ ने जब हम राख और धुंए से थककर सब अधजला सामान रद्दीवाले को देने लगे, तब चुपचाप हमें हटाकर उस सामान को छांटने की जिम्मेदारी ली... तय किया कि क्या रखने लायक है और किसे अभी रखकर बाद में फैसला लेना चाहिए। उस दिन सबकी मदद से हम अपना सामान जंगपुरा में पार्टनर्स फॉर लॉ इन डेवलपमेंट (पीएलडी) के दफ़्तर, काजल के घर और रंजना के गैराज में रख पाए। इस सबके लिए महज़ 'शुक्रिया' कहना नाकाफी होगा !"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ईमेल और फोन के ज़रिए भी स्त्रीवादी आंदोलन से जुड़े कई साथियों और दोस्तों ने हिम्मत बढ़ाई... कुछ हमारे लिए, कुछ अपने लिए... और खोने का दर्द बाँटने के लिए... एक संगठन और जगह के तौर पर जो सहेली सबके लिए क्या मायना रखती है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तो पिछले कुछ हफ़्ते दौड़भाग में गुज़रे हैं। कल्पना, सतनाम और जानकी, बैंक के अकांउटेंट के पीछे लगने के साथ-साथ बैंक के चक्कर लगाते रहे हैं। वाणी, दीप्ति और कल्पना इंजीनियर्स और पीडब्ल्यूडी के अधिकारियों से मरम्मत के काम का अदांजा लेते रहे हैं। जयश्री, नलिनी, सविता, निधि, दीप्ति और साधना इलेकेट्रीशियन और प्लंबर के पीछे दौड़ते रहे हैं। सतनाम के हिस्से अनुदान और उसकी रसीदों का हिसाब रहा और ये सब कब और कैसे हो रहा है, ये जानकारी इंटरनेट के जरिए पहुंचाने की जिम्मेदारी थी विनीता की। टीना, कृति, हर्शिता, साधना, प्रभात, माया, राधा, दीप्ति, लता, राहुल, अक्षरा, वाणी, शुभम, दिव्या, चरण, सोफी, पूजा, अंजलि, मैना, नंदिनी, सुझाना (एनटीयूआई), इलाक्षी, शालिनी और कितने ही और लोगों ने चिलचिलाती गर्मी और उड़ती राख में आग से झुलसे और पानी से तर हमारे कागज़ात छांटे- क्या नष्ट हो गया है और क्या पढ़ा और रखा जा सकता है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस सबके साथ कई सहेलियों जैसे श्वेता, रंजना, आशिमा, लक्ष्मी, निलांजना और देवी ने कुछ खास कामों का बीड़ा उठाया, जैसे सामान सूची तैयार करना और अनुदान जुटाना इत्यादि। आखिर में... इस दौरान डीज़ बिरयानी के दलिप और शाहीन से मिली मदद का जिक्र करना भी बेहद जरूरी है।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "संगठित ऊर्जा, विचारों, गानों और हौसले की दोपहर"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली को इस सदमें से बाहर निकलना ही था। हमें लगा कि इसका बेहतरीन तरीका होगा, स्याह दीवारों वाले अपने दफ़्तर को पहले की तरह रंगों से भर देना। पुराने और नए दोस्तों के साथ चाय, समोसे और कुछ गीत।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तो 28 मई 2011 का दिन तय हुआ। अपने साथियों को हमने न्यौता भेजा... “आइए, बातें करने, गीत गाने, हमारा गम महसूस करने और संगठित ताकत के अहसास के लिए। आइए, नए विचारों के साथ कि कैसे सहेली का 'पुनर्निर्माण' हो और दफ़्तर के दोनों कमरों का प्रारूप कैसा हो।\""
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सब लोगों के आने से पहले, दफ़्तर की खूब साफ-सफाई हुई। पंखे किराए पर लिए गए, टेंट हाउस से दरियां और कुर्सियां लाई गईं और फिर हमने छत से लटक रही जली हुई नकली सीलिंग पर रंगीन फेयरी लाइट्स लगाईं! सहेली के नाम का एक नया बोर्ड भी बनाया गया! जैसे-जैसे लोग आना शुरू हुए, हम एक पल के लिए भूल ही गए कि ये बैठक किन हालातों में की जा रही है.... ऐसा लगा मानो ये सहेली की एक आम बैठक ही है (लेकिन ज्यादा सुनियोजित !)... क्योंकि ढेरों दोस्तों की आवाज़ों की गर्मी से गूंज रहा था भरा-पूरा सा हमारा दफ़्तर ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शुरुआत कुछ गीतों के साथ हुई और फिर कई लोगों ने बताया कि सहेली का दफ़्तर क्यों उनके लिए एक जगह से कहीं ज्यादा मायने रखता है। ग़म को दरकिनार करते हुए, 'मैं ज़िदगी का साथ निभाता चला गया... हर फिक्र को धुएं में उड़ाता चला गया...', गीत भी गाया गया। लेकिन मस्ती, मज़ाक और अपनेपन के इस मिलेजुले अहसास में कुछ व्यावहारिक बातें करना भी जरूरी था। दफ़्तर की मरम्मतों के बारे में चर्चा करते हुए हमने सरकारी विभागों, जैसे पीडब्ल्यूडी, एमटीएनएल और अन्य एजेंसियां जैसे बीएसईएस से काम करवाने के अपने अनुभव बांटे। इस सबके लिए दोस्तों के समय और आर्थिक मदद की जरूरत की चर्चा भी की। कई साथियों ने पुनर्निर्माण के लिए नए विचार दिए और उनके क्रियान्वयन के लिए समय देने की इच्छा भी जताई। मसलन मरम्मत करवाने के लिए दफ़्तर में बैठना, बचाए गए दस्तावेजों को छांटना या सरकारी दफ्तरों के चक्कर लगाना। ज़ाहिर है इस दोपहर ने हमें नई ऊर्जा दी, और अगले दिन से ही मरम्मत का काम जोर-शोर शुरू हो गया। छत से नकली छत की अधजली बल्लियों से दफ़्तर का एक दरवाज़ा बनवाया गया। दरवाज़ों और खिड़कियों के टूटने से जो हिस्सा खाली हो गया था, उसे ढकने के लिए एक अस्थायी दीवार बनवाई गई। कई और छोटे-छोटे कामों के साथ बिजली, पानी और नलों को भी दुरूस्त करवाया गया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमें उम्मीद है कि आनेवाले हफ्तों में हम इतना इंतजाम कर लेंगे कि दफ़्तर को इस्तेमाल कर पाए। वैसे हमने दफ़्तर को नियमित रूप से शनिवार को खोलना शुरू कर दिया है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हे, मशहूर लाल फाइल और सफेद कुर्सी, हमने तुम्हारा प्रयोग भी किया और कई बार दुरुपयोग भी... पर सन 1981 में तुम हमारी हर बैठक की साक्षी थीं... कई बार तुमने विरोध जताने की कोशिश की, कहना चाहा कि तुम भी 'आजाद' होना चाहती हो, लेकिन हर बार किसी सहेली ने कभी कूड़ेदान से तो कभी कबाड़ी के झोले से तुम्हें निकाल लिया। अलविदा प्रियतमों, अब तुम चैन की नींद सो सकते हो, या वो और कुछ भी, जो एक फाइल और कुर्सी करना चाहती होंगीं ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दीवार पर टंगे छः पंखों के कंधों पर बड़ी जिम्मेदारी थी, हम गर्म-दिमाग सहेलियों को नर्म रखने की! हमें आश्चर्य होता था कि कैसे एक डोरी खींचने से तुम हमारे मन-माफिक चल पड़ते थे... काश! ऐसा ' जादू तुम उन सब लोगों, चीज़ों और मुद्दों पर चला देते जिन्हें हम झकझोड़ना, बदलना या समझाना चाहते हैं। सोचो ये सब एक डोरी खींचने जैसा आसान हो जाए... लेकिन अब तुम्हारी जगह ज़मीन पर रखा पंखा लेने की कोशिश कर रहा है... सावधान, ओ धुंधली होती यादें!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक नीला फ्रिज भी था जिसे अपनी पहचान के बारे में अक्सर भ्रम होता था, हो भी क्यों ना, हम उसमें मिठाई और रुहअफज़ा से लेकर चिप्स और चाबियां जो रखते थे! जब हम साल 2005 में खुद के लिए तुम्हें एक तोहफे के रूप में लाए तो गर्मी से त्रस्त और पसीने से लथ-पथ प्यासी सहेलियों के जीवन में मानो ठंडी हवा का झौंका सा आया, और जैसे ही तुम्हें पता चला कि खराब होने पर पिछला फ्रिज फाइलें रखने के लिए इस्तेमाल किया गया था, वैसे ही तुम समझ गए कि ये विकल्प तुम्हारे पास है ही नहीं। पर हमने तुम्हारा जितना भी शोषण किया, तुमने एक बार भी उफ ! तक नहीं कहा... कैसी विडम्बना है, ओ पानी को जमा देने वाले फ्रिज आग ने तुम्हें ही पिघाल दिया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम लिखते जा सकते हैं उन कई और फाइलिंग कैबिनेट्स, न्यूजलेटर के रैक, पानी की बोतलें रखने की अलमारी और कम्प्यूटर (ओह, हमारा कम्प्यूटर जिसका डेस्कटॉप हमेशा जरूरत से ज़्यादा भरा रहता था) से जुड़ी हमारी यादों के बारे में, पर नहीं, अब और नहीं, कुछ और नहीं कह पाएंगे!"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "दो शब्द उनके नाम जो ज़िन्दा बच निकले !"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लाल सनमाइका वाली लकड़ी की अलमारी जल के कोयले जैसे हो गई थी। बस कहीं-कहीं से उसका लाल रंग झांक रहा था। डरते-डरते उसे खोला, अंदर क्या बचा है इसे टटोलने के लिए हाथ बढ़ाया, तो हाथ में सिर्फ जल के सख्त हो गई किताबों की जिल्द आई। फिर अचानक कुछ ठंडा, मुलायम, नर्म सिन्थेटिक सा छुआ। हम बालकोनी की रोशनी में उसे लाए तो वो सैनिटरी नैपकिन का साफ-सुथरा बंद पैकेट था। किसी को ज़रूरत हो तो वो हाजिर है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक और लकड़ी की अलमारी, जिसे हम मेज़ की तरह इस्तेमाल करते थे। बड़ी जद्दोजहद से उसका दराज़ खोलते हैं, तो अंदर सब नया, साफ, सुंदर पाते हैं (वैसे भी उस माहौल में साफ और सुंदर के मायने भी बदल से गए थे!)। हाथ में आती है टेप जो खुली तक नहीं है और अब भी चिपकाने का काम बखूबी करने के लायक है... जैसे हमारा मज़ाक उड़ा रही हो?"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बर्मा की सागौन की लकड़ी के एक पुराने बक्से में रखे हमारे पोस्टर भी काफी हद तक सलामत रहे। वैसे तो उस बक्से पर आग बुझाने के लिए खूब पानी डाला गया, लेकिन उसपर रखे गद्दे ने पोस्टर्स की जान बचा ली। उन्हें निकालते हुए हमें कुछ रंगीन मुखौटे भी मिले -  पिछले साल की क्वीयर प्राइड मार्च के !"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कई सालों तक अपने मूत्राशय/वस्ति पर दबाव की राजनीति से नियंत्रण रखने के बाद, आखिरकार 1995 में हमने सहेली के दफ़्तर में बाथरूम बनवाया। इस आग में हमारे प्रिय बाथरूम की दीवारें तो काली हुई हीं, हाथ धोने का वॉशबेसिन, पॉट और पानी की टंकी सब नष्ट हो गए, पर हैरानी तब हुई जब धुंआ छंटने पर दिखा कि चमचमाती हरी और सफेद बाल्टियां और एक मग्गा बच गए। प्लास्टिक के होने के बावजूद ऐसा कैसे... बूझो तो जानें !!"
+        }
+      },
+      {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "तिरछी मुस्कान के साथ एक अग्निशमक कर्मी, जले हुए कागजों के ढेर के इर्द-गिर्द हमें हैरान परेशान होता देख रहा था। हमने उससे पूछा, “भाईसाहब, ये कैसी आग है?\" तो कुछ हंसते हुए वो बोला “मैं यह काम पच्चीस साल से कर रहा हूं, लेकिन आज तक आग को नहीं समझ पाया हूं”।\nसमझे तो हम भी नहीं हैं, मेरे भाई, समझे तो हम भी नहीं !"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली के दफ़्तर में खुलकर होती थी गपशप और चर्चा, चाय और समोसों के साथ। हम फिर होंगे कामयाब ।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नीरज मालिक"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सदमें में हूं। बस यही कह सकती हूं अभी। ये बहुत बुरी खबर है। फ्लाईओवर के नीचे का पता हम सबको हमेशा अपना सा लगता है। ये कहने की जरूरत नहीं कि हम उसे फिर वैसा ही बनाएंगे।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "चयनिका"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस सदमे की चोट बयां करने के लिए मेरे पास शब्द नहीं है। ऐसा लग रहा है जैसे और चीज़ों के साथ इस आग में मेरा एक खास अंश भी खो गया है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रुनु चक्रबर्ती"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कैसी भी आग हो, वो हमें एक सहेली होने से नहीं रोक सकती! चलो, मिलकर आगे की योजना बनाते हैं। बहनापे में बहुत प्यार के साथ"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रुक्मिणी राव"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब सहेली की शुरुआत हुई तब मैं दिल्ली में थी। उस दौरान महिला संगठनों का एक विस्तृत समूह बनाने की कई कोशिशों की यादें मेरे जहन में हैं। सहेली ने भी इसमें बहुत योगदान दिया था। उस समय पितृसत्ता एक बहुत बुरा शब्द था, इसलिए ये सब और भी मुश्किल था। उस दौर में संघर्षों का कुछ उद्देश्य था।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मीरा वेलायुधन"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्यारे दोस्तों !  सहेली ऐसी जगह रही है जिसमें सभी को शामिल होने की आजादी है। एक स्नेहपूर्ण, मस्ती से भरा, संगीत और चुटकलों के माहौल में, जहां इतना अपनापन है कि बाहरी होने का अहसास काफूर हो जाता है। समलैंगिक समाज का हिस्सा होने की वजह से ऐसी जगहों की अहमियत हमारे लिए और भी ज्यादा है। ये दुर्भाग्यपूर्ण है कि दिल्ली ने सहेली की ये जगह और इतिहास को खो दिया है। सहेली के सभी साथियों को निग़ाह की ओर से हमारा पूरा समर्थन है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "निग़ाह टीम"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "... बस इतना कहना चाहती हूं कि जागोरी का दफ़्तर आपके लिए खुला है, आप जैसे चाहें हमारी जगह का उपयोग करें- मिलने, लिखने-पढ़ने, फोन या ईमेल का इस्तेमाल करने वगैरह... जैसे सबसे उपयोगी हो, वैसे आपका सहयोग करने में हमें बेहद खुशी होगी। सप्रेम"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सुनीता धर"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारे संगठन, फोरम अगेन्स्ट ऑप्रेशन ऑफ वुमेन, के पास ना कभी दफ़्तर जैसी कोई जगह थी ना ही दस्तावेजों का संग्रह... और इसी लिए ये सोच कर अच्छा लगता था कि जो कुछ जरूरी है वो सहेली में मौजूद है... तो ये हम सब के लिए बहुत बड़ी क्षति है.... पर शायद ये मौका भी है, संकल्प लेने का, कि हम महिला आंदोलन में और महत्वपूर्ण योगदान कर फिर इतिहास बनाएं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "संध्या गोखले"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ये खबर सुनकर हम सदमे में हैं। सहेली दफ़्तर में हमेशा इतनी गहमागहमी रही है और उससे इतनी यादें जुड़ी हैं। अब अनमोल दस्तावेज़ और फाइलें नष्ट हो गईं। तो ये आप सबका नुकसान नहीं है बल्कि पूरे आंदोलन को ही बड़ी क्षति हुई है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आरती और किरण"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ये कितनी दुर्भाग्यपूर्ण खबर है.. आप में से कई ने तो अपना आधा जीवन ही फ्लाईओवर के नीचे बिताया है! मैं कामना करती हूं कि आप सबको हिम्मत मिले और जानती भी हूं कि सहेली का जुनून कभी खाक नहीं हो सकता! आपके साथ,"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मीना सरस्वती सेशु"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मुझे विश्वास है कि सहेली फिर से अपने पैरों पर खड़ी होगी। ईश्वर जो है नहीं, उससे मैं प्रार्थना करती हूं कि ऐसा जल्दी हो ।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हाना जयाप्रिया"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मेरे सबसे प्यारे दोस्तों"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मैं अपने आप से कई बार पूछ रही हूं कि क्या खोया है। ये भी पूछ रही हूं कि कितनी मरम्मत हो सकती है, क्या वापस लाया जा सकता है। मैं अपने आप से पूछ रही हूं कि उन अनमोल दस्तावेज़ों, कागज़ों, फाइलों, रजिस्टर और प्रकाशित सामग्री की निगलती आग की लपटों के दृश्य को धुंधला होने में कितना समय लगेगा लेकिन फिर मैं पूछती हूं कि आखिरकार आग हमारा क्या ले गई... और फिर मैं खुद को समझाती हूं कि सहेली ने हम सब को जो कुछ दिया है और सहेली जो कुछ हमारे लिए है, उसे कोई भी आग हमसे नहीं ले जा सकती। ये हम सब के लिए एक नाजुक और अहम् समय है। हम हमेशा की तरह मजबूत हैं शायद संकट की स्थिति होने की वजह से और भी ज्यादा। अब हमें आगे ही बढ़ना है ...."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बड़ी सी मुस्कान में से झांकते आंसुओं और प्यार के साथ"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रंजना पाड़ी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तुम सब इस स्थिति से कैसे जूझ रहे हो। इतनी दूर से मैं कल्पना ही कर सकती हूं और गम बांट सकती हूं... अपना ख्याल रखना। सप्रेम,"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "निलान्जना बिस्वास"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आपकी इस बुरी खबर के बारे में सुनकर हमें बहुत अफसोस  हुआ... हम आपके लिए दुआ करेंगे.... आपके दफ़्तर की मरम्मत के लिए हम क्या कर सकते हैं, ये जरूर बताइएगा।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बर्मीज़ वुमेन, दिल्ली"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "क्या किसी आंदोलन को आग से भस्म किया जा सकता है, क्या किसी संगठन को जलाकर राख किया जा सकता है, क्या हमारी सोच-विचार और बहस करने की जगहों को जलाया जा सकता है, बिल्कुल नहीं। बल्कि इसके विपरीत, यादों के इस अभिलेख के आग में खत्म होने की वजह से शायद ये सभी सहेलियों को और हमें भी एक मौका दे या विवश करे कि हम सब अपनी यादों को टटोले। फिर उन यादों को अपने वर्तमान के परिपेक्ष में समझें और नया अभिलेख बनाएं। जो खो गया उससे समझौता कर बस आगे ना बढ़ जाएं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ऐलबर्टीना अलमीदा"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वो साथ जिन्होंने सालों साल फ्लाईओवर के नीचे तपते दफ़्तर में, कूलर और शौचालय के बगैर काम किया है-उसी ना झुकने वाले जज़्बे को सलाम! फीनिक्स (अमर पक्षी) की तरह सहेली भी राख से उभरेगी, दोबारा महिलाओं से नफ़रत करने वाली पितृसत्तात्मक ताकतों को चुनौती देने के लिए!  एकता में,"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "राकेश शुक्ला"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आप सब लोग बस अद्भुत हैं-प्यार, उत्साह, जुनून से भरे और अपने काम के प्रति ईमानदार। इसी लिए मुझे विश्वास होता है कि ये एक नई शुरुआत भी है ...."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नेहा कगाल"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दिल्ली से बाहर रह रहे हम सब लोग, फ्लाईओवर के नीचे से निर्देश आने का इंतजार कर रहे हैं.. हां, वो अब भी है... राख और कालिख से पुता है पर दोबारा जीवंत हो रहा है। मैं समझ सकती हूं कि इतना सब होने के बाद फौरन काम की फहरिस्त बनाकर साथियों में जिम्मेदारियां बांटने की क़वायद मुश्किल है। पर ये जितनी जल्दी होगी, इसकी ऊर्जा ही हमारे संगठन को आगे ले जाएगी। इस बीच चारों ओर से मिल रहे समर्थन ने दिल छू लिया है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लक्ष्मी मूर्ति"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक बेहतरीन ख्याल है! अगर आप इस सब पर एक छोटी वर्कशॉप आयोजित करवाना चाहें तो क्रांतिज्योति सावित्रीबाई फुले वुमेन्स स्टडीज़ सेंटर में हमें याद कीजिएगा। मॉनसून के समय पुणे विश्वविद्यालय का परिसर बहुत हसीन होता है, यादों की पीड़ा और उनके इतिहास के बारे में सोच-विचार करने का बेहतरीन वक्त...."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "विद्युत, शर्मिल, स्वाति और अनघा"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "...तो मैं सोच रही थी कि इस पल का उपयोग किया जाए। खासतौर पर हम लोग, जो सहेली के शुरुआती दिनों के अभियानों और प्रकाशित सामग्री से वाकिफ हैं। हमें जो कुछ याद हो, वो लिखें या टेप पर रिकॉर्ड करें, सामूहिक तौर पर या व्यक्तिगत रूप में, सहेली का नया पुरालेख बनाने के लिए—यादों के जरिए ही सही, इतिहास तो इतिहास ही होगा ना।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "श्वेता वाचानी, अनीता रॉय, प्रीति गिल, श्वेता तिवारी, रोज़लिन डीमेलो, एल्सी पॉल,"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "निर्मला चौधरी, सतीश शर्मा और संतोष सिंह की ओर से ऊर्वशी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मुझे अब भी याद है वो पहली बार सहेली के दफ़्तर आना। ऐसा लगा जैसे बिना किसी शर्त के मुझे भी उस जगह ने सम्मिलित कर लिया। इस मुश्किल वक्त में आप सबके साथ।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वृश्निका सिंह"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अभी सब चाहे क्षणिक, कमज़ोर और असुरक्षित लग रहा है, कोशिश कर फिर से वो विश्वास ले आइए कि सब सलामत है- हम सब के दिलों. हमारे काम, हमारे दफ़्तरों, हमारे आंदोलनों में, सड़कों पर, घरों और अदालतों में सलामत हैं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जशोधरा दास"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्रिय सहेलियों, मेरे जैसे कितने ही लोगों के लिए, जो सहेली दफ़्तर कम जाया करते थे, सिर्फ ये जानना कि सहेली है और वो सब कर रही हैं जो उसे करना है, अपनेआप में एक बहुत बड़ा सहारा है जिस पर कभी भी निर्भर किया जा सकता हो । एक ऐसी जगह जिसका इतिहास गर्वान्वित कर देता है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मुकुल मांगलिक"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली, महिला आंदोलन का अभिन्न अंग रहा है और हम में से बहुतों के लिए वो जगह, जहां हमारे विचार परिपक्व हुए। हां, दस्तावेजों के नष्ट हो जाने से मानों आंदोलनकारियों की एक पीढ़ी का इतिहास खो गया है। लेकिन दार्शनिक ढंग से देखें तो सहेली अनेकों के दिल और दिमाग में जीवंत है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जया श्रीवास्तव"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ये जानकर बहुत बुरा लगा। जो खो गया उसको वापस लाने में तो हम मदद नहीं सकते, लेकिन जब तक आपका दफ़्तर सामान्य रूप से इस्तेमाल के काबिल नहीं हो जाता, आप अनहद के दफ़्तर में टेलिफोन, इंटरनेट वगैरह का इस्तेमाल कर बेझिझक अपना काम कर सकते हैं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शबनम हाशमी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अगर सभी ऐतिहासिक दस्तावेज़ नष्ट हो गए होंगे तो ये त्रासदी से कम नहीं होगा। मैं सिर्फ इतना कर सकता हूं कि अपने पुराने एल्बम छांटू और कुछ पुरानी तस्वीरों की प्रति बना लूं। और मेरे ख्याल से मेरे पास कुछ पोस्टर्स और रिपोर्ट्स वगैरह भी हैं ..."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "रोनौग हार्ट्ज़"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेलियों, मैं दिल्ली में नहीं हूं, और दूर रहकर मुझे और भी ज़्यादा चिंता हो रही है... ढेर सारा प्यार और जफ्फियां । सहेली हम सबके लिए बहुत बहुत ज्यादा मायने रखता है यार। देवी का शुक्र है कि कोई घायल नहीं हुआ ।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "निवेदिता मेनन"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारे सेंटर में सहेली के जिन दस्तावेज़ों की प्रतिलिपियां हैं, मैं उन्हें इस ईमेल में अटैचमेंच के तौर पर जोड़ कर भेज रही हूं-हमारे संगठित इतिहास को दोबारा संजोने के अभियान में एक छोटा सा योगदान... सप्रेम"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मेरी जॉन"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस नुकसान के बारे में जानकर बहुत दुख हुआ । साथ ही याद भी आया वो नजारा, जब वडोदरा में दो बार एनबीए के दफ़्तर में उत्तेजित भीड़ ने आग लगा दी थी और हम लाचार होकर जलती फाइलों को देखते रहे। सहेली की आग के बारे में सुनकर बहुत बुरा लगा।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अरुंधति धुरू"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम सबके लिए ये ऐसा नुकसान है जिसका मूल्यांकन नहीं किया जा सकता। बस डटे रहिए और हमें बताइए कि हम क्या कर सकते हैं।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अनुता और राही की टीम"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ये बहुत बुरी खबर है। मैं उम्मीद करता हूं कि ये सचमुच हादसा ही हो।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ध्रुव मनकड़"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कल जो सहेली में हुआ वो अद्भुत था। कल वो न्यूयॉर्क के किसी बार से कम नहीं लग रहा था, इससे पहले कि ये भी इतिहास का हिस्सा बन जाए और हम उस जगह को फिर से सहेली के दफ़्तर की शक्ल दें (उम्मीद है जल्द ही मरम्मत करवाकर), हमें वहां एक डिस्को पार्टी करनी चाहिए। मन में कई अहसासों के साथ..."
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उमा चक्रवर्ती"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब तक हमारे अंदर सोचने-समझने की शक्ति है, हमें महिला आंदोलन और उससे जुड़े संगठनों के इतिहास का अभिलेख जरूर बनाना चाहिए। नुकसान तो बिना आग या बाढ़ के भी हो सकता है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लक्ष्मी मेनन"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तस्वीरें धुंधली हैं पर उन्हें देखकर अच्छा लगा। कुछ पुराने, कुछ जाने-पहचाने और कुछ नए चेहरे जिनसे मैं कभी नहीं मिली ।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ऑशिमा रॉय चौधरी"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "customYellowBox",
+        "items": [
+          {
+            "type": "subHeading",
+            "content": {
+              "hi": "धन्यवाद !"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "13 मई 2011 को लगी आग में सहेली दफ़्तर और दफ़्तर में रखे हुए सामान, फर्नीचर, कम्प्यूटर और अनेकों महत्वपूर्ण दस्तावेज़ पूरी तरह से जल गये। व्यक्तिगत सम्पर्क, फोन, ई-मेल और अपने अंग्रेजी न्यूज़लेटर के माध्यम से सहेली के पुनःनिर्माण के लिए भेजी अपीलों के जवाब में हमारे दोस्तों और हमारे काम में विश्वास रखने वालों से हमें काफी आर्थिक मदद मिली है। आप सभी को तहेदिल से धन्यवाद ।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "हमारी एकजुटता ज़िन्दाबाद !"
+            },
+            "class": "fs-italic"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कुछ घंटो बाद, बाहर का दृश्य"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कंप्यूटर और फ्रिज का अवशेष"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सफाई करते हुए"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अपने दफ्तर तो दुबारा अपनाने की तैयारी"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दोस्तों के साथ, आगे बढ़ने की कोशिश"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारे सफ़ेद कुर्सी, सहेली के पहले दफ्तर में"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पहले ऐसा था सहेली का दफ्तर"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आग के बाद"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जो कुछ बचा है"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "छांटते, समेटते, और सहेजते हुए"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली की नयी दीवार और दरवाज़े"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दफ्तर में वापस, जब पी डब्लू दी न निकाले"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article13 — image 1",
+              "hi": "लेख 13 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article13 — image 2",
+              "hi": "लेख 13 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article13 — image 3",
+              "hi": "लेख 13 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/4.png",
+            "alt": {
+              "en": "Article13 — image 4",
+              "hi": "लेख 13 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.png",
+            "alt": {
+              "en": "Article13 — image 5",
+              "hi": "लेख 13 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/6.png",
+            "alt": {
+              "en": "Article13 — image 6",
+              "hi": "लेख 13 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article13 — image 7",
+              "hi": "लेख 13 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article13 — image 8",
+              "hi": "लेख 13 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article13 — image 9",
+              "hi": "लेख 13 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/10.jpg",
+            "alt": {
+              "en": "Article13 — image 10",
+              "hi": "लेख 13 — चित्र 10"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/11.jpg",
+            "alt": {
+              "en": "Article13 — image 11",
+              "hi": "लेख 13 — चित्र 11"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/12.jpg",
+            "alt": {
+              "en": "Article13 — image 12",
+              "hi": "लेख 13 — चित्र 12"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/13.jpg",
+            "alt": {
+              "en": "Article13 — image 13",
+              "hi": "लेख 13 — चित्र 13"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/14.jpg",
+            "alt": {
+              "en": "Article13 — image 14",
+              "hi": "लेख 13 — चित्र 14"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/15.jpg",
+            "alt": {
+              "en": "Article13 — image 15",
+              "hi": "लेख 13 — चित्र 15"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/16.jpg",
+            "alt": {
+              "en": "Article13 — image 16",
+              "hi": "लेख 13 — चित्र 16"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images",
+        "content": [
+          {
+            "type": "image",
+            "url": "/17.jpg",
+            "alt": {
+              "en": "Article13 — image 17",
+              "hi": "लेख 13 — चित्र 17"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/18.jpg",
+            "alt": {
+              "en": "Article13 — image 18",
+              "hi": "लेख 13 — चित्र 18"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
 }

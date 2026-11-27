@@ -1,0 +1,142 @@
+{
+  "sections": [
+    {
+      "type": "customYellowBox",
+      "items": [
+        {
+          "type": "paragraphCombo",
+          "class": "",
+          "content": {
+            "en": [
+              {
+                "type": "paragraph",
+                "class": "fw-bold",
+                "content": {
+                  "en": ""
+                }
+              },
+              {
+                "type": "paragraph",
+                "class": "",
+                "content": {
+                  "en": "\nDear Mrs. Gandhi,"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "You are not doubt aware of the increasing incidents of bride burning. We place before you the figures as obtained from police records of women burnt to death in Delhi, given in Annexure 'A'."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "In the last five years only 12 convictions have been made from a total of 2273 deaths by burning. We strongly feel that such crimes, and violence against women within marriage and the family is rising at such an alarming rate because the husband and in-laws are confident that they will get away without being punished."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "The recent reversal of judgement in the Sudha Goel case by the Delhi High Court was a further set back to this cause. However, it proved beyond doubt that the investigative machinery as it functions today, is totally inadequate to bring any culprit to book."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "We attach here Annexure 'B' and also photocopies of police records from all districts in Delhi given in Annexure C, with an analysis of the details of cases lodged in Delhi in the month of June/July 1982 from Police records. A careful study shows the complete inaccuracy and callousness of the investigative machinery in dealing with crimes of such a serious nature."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "Do we have to see two young brides die each day while Parliament debates the Dowry Bill? Can new laws change the age-old tradition of giving and taking dowry, or the phenomenon of consumerism? Perhaps, all these deaths are not due to dowry demand. But the fact remains that the majority of women between 18-25 years of age, have been subjected to mental and physical torture and harassment by the in-laws, leading to their deaths, be it murder or suicide."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "We are not willing to sit back and accept this apathy, or throw up our hands in the face of wide spread corruption. As our Prime Minister, we demand that you ask for an immediate review of the last five years' cases, and give this matter some urgency. We enclose here the details of some cases as presented by the parents who have come here in support of the Bhukhartal by a bereaved mother in search of justice."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "In the last year, the Delhi Police Commissioner and the anti- dowry cell have called upon women’s organisations seeking their cooperation in investigating such crimes. However, decisions taken at the top and suggestions given by women’s organisations do not seem to filter down to the local police stations. We are faced with \"Procedures\", having no \"locus. standi\" legally etc."
+          }
+        },
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "We could appreciate a convenient time to discuss the above matter."
+          }
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "customYellowBox",
+        "items": [
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "प्रिय श्रीमती गांधी,"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "आप निस्संदेह वधुओं को जलाए जाने की बढ़ती घटनाओं से अवगत होंगी। हम आपके सामने दिल्ली में जलकर जान गंवाने वाली महिलाओं के पुलिस रिकॉर्ड से प्राप्त आंकड़े प्रस्तुत कर रहे हैं, जो परिशिष्ट 'ए' में दिए गए हैं।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "पिछले पाँच वर्षों में, जलने से हुई कुल 2273 मौतों में से केवल 12 मामलों में ही सज़ा हो पाई है। हमारा दृढ़ विश्वास ​​है कि विवाह और परिवार में महिलाओं के विरुद्ध ऐसे अपराध और हिंसा इतनी चिंताजनक दर से इसलिए बढ़ रहे हैं, क्योंकि पति और ससुराल वालों को यह पूरा भरोसा है कि उन्हें कोई सज़ा नहीं होने वाली।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "हाल में सुधा गोयल मामले में दिल्ली उच्च न्यायालय द्वारा दिए गए विपरीत फैसले से इस उद्देश्य को एक और झटका लगा है। हालाँकि, इससे यह बात निस्संदेह साबित हो गई है कि आज जिस तरह से हमारी कानूनी जाँच-पड़ताल की व्यवस्था  काम कर रही है, वह किसी भी अपराधी को सज़ा दिलाने में पूरी तरह से नाकाम है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "हम इसके साथ परिशिष्ट 'बी' संलग्न कर रहे हैं, और साथ ही दिल्ली के सभी ज़िलों के पुलिस रिकॉर्ड की फोटोकॉपी भी दे रहे हैं (जो परिशिष्ट 'सी' में हैं); इनमें जून/जुलाई 1982 के महीनों में दिल्ली में पुलिस रिकॉर्ड में दर्ज किए गए मामलों का विश्लेषण भी शामिल है। इन रिकॉर्ड्स के गहन अध्ययन से यह स्पष्ट हो जाता है कि इतने गंभीर अपराधों से निपटने के लिए हमारी जाँच-पड़ताल की व्यवस्था में कितनी गलतियाँ और संवेदनहीनता है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "क्या हम रोज़ दो युवा दुल्हनों को मरते हुए देखते रहें, जबकि संसद दहेज बिल पर बस बहस ही करती जा रही है? क्या नए कानून दहेज देने और लेने की पुरानी परंपरा, या उपभोगवाद की प्रवृत्ति को बदल सकते हैं? शायद, ये सभी मौतें दहेज की मांग के कारण न हुई हों। लेकिन यह सच है कि 18-25 साल की उम्र की ज़्यादातर महिलाओं को उनके ससुराल वालों द्वारा मानसिक और शारीरिक यातना और उत्पीड़न का शिकार बनाया गया है, जिसके कारण उनकी मौत हो जाती है - चाहे वह हत्या हो या आत्महत्या।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "हम चुपचाप बैठकर इस उदासीनता को स्वीकार करने, या व्यापक भ्रष्टाचार के सामने हार मानकर हाथ खड़े करने को तैयार नहीं हैं। हमारे प्रधानमंत्री के तौर पर, हम आपसे मांग करते हैं कि आप पिछले पाँच सालों के मामलों की तत्काल समीक्षा करवाएँ और इस मामले को कुछ गंभीरता से लें। हम यहाँ कुछ मामलों का विवरण संलग्न कर रहे हैं, जैसा कि उन माता-पिता ने प्रस्तुत किया है जो न्याय की तलाश में एक शोकाकुल माँ द्वारा की जा रही भूख हड़ताल के समर्थन में यहाँ आए हैं।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "पिछले साल, दिल्ली पुलिस कमिश्नर और दहेज-विरोधी सेल ने ऐसे अपराधों की जाँच में सहयोग के लिए महिला संगठनों से अपील की थी। हालाँकि, शीर्ष स्तर पर लिए गए निर्णय और महिला संगठनों द्वारा दिए गए सुझाव स्थानीय पुलिस स्टेशनों तक पहुँचते दिखाई नहीं दे रहे। हमें \"प्रक्रियाओं\" का सामना करना पड़ता है, और कानूनी तौर पर हमें कोई \"कानूनी अधिकार\" भी नहीं है।"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "हम आपसे अनुरोध करते हैं कि उपरोक्त मामले पर चर्चा के लिए कोई सुविधाजनक समय दिया जाए।"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "English Newsletter _ 2006 Jan April"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "A WELCOME FOR GEORGE!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "When Bush came visiting, Delhi arose in welcome - of a different kind. Thousands of demonstrators took to the streets on March 1, telling George Bush in no uncertain terms to \"Quit India\". The Queer movement in Delhi turned out in pink triangles, and asserted \"No More Bush-it!!!\". Slogans like \"Sonagachi Se Sangli Tak; Humne Apni Mang Li Hakk!\" (in solidarity with sex workers, whose rights were being severely affected by Bush's policies), \"George Bush hai hail\", \"Queer Movement march on!\", \"Manmohan tumne kya kiya, Gandhi ko badnaam kiya\", \"George Bush pyaar ka dushman hai hai, meri jaan ka dushman hai hai hai hai\" and \"Hum hain rahi pyaar ke, humse kuch na boliye\". rent the air."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "NO TO BUSH! NO TO US FUNDING! NO TO SILENCE AROUND SEXUALITY!"
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "\"GEORGE BUSH HAI- HAI\""
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article401 — image 1",
+            "hi": "लेख 401 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब अमरीकी राष्ट्रपति जार्ज बुश भारत यात्रा पर पहुँचें, तो दिल्ली ने उनका पुरज़ोर स्वागत किया-अलबत्ता एक दूसरे अंदाज़ में 1 मार्च को हज़ारों प्रदर्शनकारी सड़कों पर उतर आए और बुश को स्पष्ट शब्दों में बताया \"भारत छोड़ो\" । दिल्ली का \"क्वीयर\" अभियान, गुलाबी त्रिकोणों में निकल कर आया और ऐलान किया कि \"बुश नीति नहीं चाहिए\" ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "\"सोनागाची से सांगली तक हमने अपनी मांग ली हक\": \"जार्ज बुश हाय-हाय \"; \"मनमोहन तुमने क्या किया, गांधी को बदनाम किया\"; \"जार्ज बुश प्यार का दुश्मन, हाय-हाय\" और \"हम हैं राही प्यार के हमसे कुछ न बोलिये' जैसे नारे हवा में गूँज रहे थे ।"
+        }
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "बुश को 'ना' ! अमरीकी सहायता को 'ना' ! यौनिकता पर चुप्पी को 'ना' ! 'जार्ज बुश, हाय-हाय"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article401 — image 1",
+              "hi": "लेख 401 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
+}

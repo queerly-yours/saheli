@@ -16,7 +16,7 @@ export const cardDetailsList: cardDetails[] = [
         subtitle: "A FIRE DEVASTATES THE SAHELI OFFICE...",
         date: "2011",
         category: "ABOUT US",
-        image: '../../../../assets/home/articles-slider/2.png'
+        image: '../../../../assets/home/articles-slider/22.png'
     },
     {
         id: "Article27",

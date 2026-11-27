@@ -1,0 +1,22 @@
+{
+  "reviewed": 35,
+  "verified": 25,
+  "changed": 19,
+  "jsonFiles": 514,
+  "prosePreserved": 19,
+  "selectedReferences": 237,
+  "idempotent": true,
+  "browserChecks": {
+    "Article14": {
+      "en": "2.jpg loaded, natural width1287",
+      "hi": "2.jpg loaded, natural width1287"
+    },
+    "Article172": {
+      "en": "6\u20139.jpg loaded",
+      "hi": "1\u20135.jpg loaded"
+    },
+    "Article317": {
+      "hi": "2\u20137.jpg loaded"
+    }
+  }
+}

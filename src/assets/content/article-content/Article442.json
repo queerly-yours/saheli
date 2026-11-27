@@ -1,164 +1,239 @@
 {
-    "sections": [
-        {
+  "sections": [
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Saheli was set up six years ago in 1981, by a small group of women. Our experiences with anti-dowry campaigns and issues related to rape, women's health and legal rights, through the seventies, made us aware of the urgent need to provide space and opportunity to individual women to rebuild their lives. The brutality and violence against women prevalent in our society, deprive women of the right to live with dignity and self-respect. Changing patterns of family, clash of values, compounded by economic pressures have made women victims of growing mental and physical torture.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Saheli Women's Resource Centre is a place women come to, to find the means to live a dignified life. Over 500 women have come to us in the last six years, seeking help. Our attempt is to share our experiences, and collectively seek solutions to our problems. A woman's desire to confront her situation and assert herself, is half the battle. We give courage to every woman struggling to emerge from the crisis in her life, to stand on her own, in the knowledge that she is not alone.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Providing support to individual women takes up a substantial portion of our time. In addition, in the coming year we intend to do the following:",
+        "hi": ""
+      }
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "class": "hide-marker",
+      "items": {
+        "en": [
+          {
+            "type": "text",
+            "url": "",
+            "text": "★ Hold discussions, talks and seminars on women’s right and status."
+          },
+          {
+            "type": "text",
+            "url": "",
+            "text": "★ Research into the working conditions of women employed in the informal sector."
+          },
+          {
+            "type": "text",
+            "url": "",
+            "text": "★ Campaign around issues of health, emphasizing a woman’s right to make conscious choices."
+          },
+          {
+            "type": "text",
+            "url": "",
+            "text": "★ Find out attitudes towards domestic violence, so as to create awareness on this issue."
+          },
+          {
+            "type": "text",
+            "url": "",
+            "text": "★ Involve ourselves in civil rights issues."
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "With these activities we hope to reach out to women in the neighbouring slums, to university students, working women and housewives, and hope to raise their awareness.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "When we started, we had no money. With donations of Rs. 80/- and contributions from friends, and volunteers giving their time, we struggled to keep Saheli open six days a week. We functioned from a garage donated by a volunteer.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Since then we have grown, and so have our needs for funds. While a number of us are contributing our time and money for Saheli work, we still need money for our office and five full time workers.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Since the beginning, we have relied on individual support rather than institutional, foreign and governmental funds for carrying out our activities. This we feel helps us remain responsible to all who contribute their resources. It also helps us to remain independent of various pressures on our values which are invariably exerted by institutional donors, including that of making us complacent.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "For the coming year, we need Rs. 10,000/- a month to pay office rent, support five full time workers and to meet administrative and other expenses. We need your financial support for this cause. We value every rupee you give with sympathy and concern.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Contributions to Saheli are eligible for exemption u/s 80G of the Income Tax Act, 1961.",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraphCombo",
+      "class": "mb-0",
+      "content": {
+        "en": [
+          {
             "type": "paragraph",
             "content": {
-                "en": "Saheli was set up six years ago in 1981, by a small group of women. Our experiences with anti-dowry campaigns and issues related to rape, women's health and legal rights, through the seventies, made us aware of the urgent need to provide space and opportunity to individual women to rebuild their lives. The brutality and violence against women prevalent in our society, deprive women of the right to live with dignity and self-respect. Changing patterns of family, clash of values, compounded by economic pressures have made women victims of growing mental and physical torture.",
-                "hi": ""
+              "en": "Cheques and bank drafts should be made out to",
+              "hi": ""
             }
-        },
-        {
+          },
+          {
             "type": "paragraph",
+            "class": "fw-light-bold",
             "content": {
-                "en": "Saheli Women's Resource Centre is a place women come to, to find the means to live a dignified life. Over 500 women have come to us in the last six years, seeking help. Our attempt is to share our experiences, and collectively seek solutions to our problems. A woman's desire to confront her situation and assert herself, is half the battle. We give courage to every woman struggling to emerge from the crisis in her life, to stand on her own, in the knowledge that she is not alone.",
-                "hi": ""
+              "en": "SAHELI",
+              "hi": ""
             }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Providing support to individual women takes up a substantial portion of our time. In addition, in the coming year we intend to do the following:",
-                "hi": ""
-            }
-        },
-        {
-            "type": "list",
-            "style": "bullet",
-            "class": "hide-marker",
-            "items": {
-                "en": [
-                    {
-                        "type": "text",
-                        "url": "",
-                        "text": "★ Hold discussions, talks and seminars on women’s right and status."
-                    },
-                    {
-                        "type": "text",
-                        "url": "",
-                        "text": "★ Research into the working conditions of women employed in the informal sector."
-                    },
-                    {
-                        "type": "text",
-                        "url": "",
-                        "text": "★ Campaign around issues of health, emphasizing a woman’s right to make conscious choices."
-                    },
-                    {
-                        "type": "text",
-                        "url": "",
-                        "text": "★ Find out attitudes towards domestic violence, so as to create awareness on this issue."
-                    },
-                    {
-                        "type": "text",
-                        "url": "",
-                        "text": "★ Involve ourselves in civil rights issues."
-                    }
-                ]
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "With these activities we hope to reach out to women in the neighbouring slums, to university students, working women and housewives, and hope to raise their awareness.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "When we started, we had no money. With donations of Rs. 80/- and contributions from friends, and volunteers giving their time, we struggled to keep Saheli open six days a week. We functioned from a garage donated by a volunteer.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Since then we have grown, and so have our needs for funds. While a number of us are contributing our time and money for Saheli work, we still need money for our office and five full time workers.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Since the beginning, we have relied on individual support rather than institutional, foreign and governmental funds for carrying out our activities. This we feel helps us remain responsible to all who contribute their resources. It also helps us to remain independent of various pressures on our values which are invariably exerted by institutional donors, including that of making us complacent.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "For the coming year, we need Rs. 10,000/- a month to pay office rent, support five full time workers and to meet administrative and other expenses. We need your financial support for this cause. We value every rupee you give with sympathy and concern.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "content": {
-                "en": "Contributions to Saheli are eligible for exemption u/s 80G of the Income Tax Act, 1961.",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraphCombo",
-            "class": "mb-0",
-            "content": {
-                "en": [
-                    {
-                        "type": "paragraph",
-                        "content": {
-                            "en": "Cheques and bank drafts should be made out to",
-                            "hi": ""
-                        }
-                    },
-                    {
-                        "type": "paragraph",
-                        "class": "fw-light-bold",
-                        "content": {
-                            "en": "SAHELI",
-                            "hi": ""
-                        }
-                    }
-                ]
-            }
-        },
-        {
-            "type": "paragraph",
-            "class": "fw-light-bold mb-0",
-            "content": {
-                "en": "Saheli Women’s Resource Centre",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "class": "mb-0 mt-0",
-            "content": {
-                "en": "Office above shop 105–108",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "class": "mb-0 mt-0",
-            "content": {
-                "en": "Under Defence Colony Flyover",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "class": "mb-0 mt-0",
-            "content": {
-                "en": "New Delhi – 110024",
-                "hi": ""
-            }
-        },
-        {
-            "type": "paragraph",
-            "class": "mb-0 mt-0",
-            "content": {
-                "en": "Phone: 616485",
-                "hi": ""
-            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "fw-light-bold mb-0",
+      "content": {
+        "en": "Saheli Women’s Resource Centre",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "mb-0 mt-0",
+      "content": {
+        "en": "Office above shop 105–108",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "mb-0 mt-0",
+      "content": {
+        "en": "Under Defence Colony Flyover",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "mb-0 mt-0",
+      "content": {
+        "en": "New Delhi – 110024",
+        "hi": ""
+      }
+    },
+    {
+      "type": "paragraph",
+      "class": "mb-0 mt-0",
+      "content": {
+        "en": "Phone: 616485",
+        "hi": ""
+      }
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "छः साल पहले 1981 में कुछ औरतों ने मिलकर \"सहेली \" की शुरुआत की। दहेज व बलात्कार विरोधी अभियानों के दौरान हमें सहेली की जरूरत महसूस हुई, जहां जरूरत होने पर किसी औरत की अपनी जिंदगी फिर से बनाने के लिए शक्ति मिल सके। आज हमारे समाज में औरतों के प्रति विशिष्ट हिंसा प्रचलित है, जिसके रहते उनसे इज्जत भरी जिंदगी जीने का अवसर छिना हुआ है। यह हिंसा बढ़ते हुए आर्थिक दबावों के कारण नया रूप धारण कर रही है और औरतों की मानसिक व शारिरिक यातनाएँ भी उसी से बढ़ रही है।"
         }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली वह जगह है जहाँ औरतें सम्मान पूर्वक जिंदगी जीने के साधन ढूंढने आती हैं। हमारी शुरूआत से लेकर अब तक पांच सौ से अधिक औरतें हमारे पास मदद के लिए आ चुकी हैं। हमारी कोशिश यही रहती है कि सामूहिक रूप से हम उनके साथ अपने अनुभव बांटे व साथ मिलकर समस्याओं का हल ढूंढें। समाज में औरतों की समानता की लड़ाई का आधा हिस्सा है एक औरत का अपनी परिस्थिति से संघर्ष। इस संघर्ष में हमारी एक ही ख़ास भूमिका रहती है - वह है उस औरत को अहसास दिलाने की कि अब अकेली नहीं है, न तो उसकी समस्याए अनोखी हैं न ही उसे यह सुनना होगा कि \"तुम गलत हो तुम शर्म करो,\" - अब वह आगे कदम बढ़ाएगी तो उसके साथ देने के लिए कोई है:"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "आने वाले साल में हम संकटग्रस्त औरतों के साथ काम बढाने की कोशिश में हम नीचे दिए गए मुद्दों पर काम करने की योजना बना रहे हैं -"
+        }
+      },
+      {
+        "type": "list",
+        "style": "bullet",
+        "class": "",
+        "items": {
+          "hi": [
+            {
+              "type": "text",
+              "class": "",
+              "text": "सरकारी नीति में परिवार नियोजन का तकरीबन पूरा भार औरतों पर होने व नए नुकसानदेय तरीकों के प्रचलन के खिलाफ संघर्ष"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "प्रचार व प्रसार माध्यमों द्वारा औरत की गरिमा कम करने व उनसे सम्बन्धित पिछड़े हुए मूल्यों को कायम रखने के खिलाफ संघर्ष"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "पारिवारिक हिंसा को कम करने के लिए उसे परिवार के दायरे के बाहर का मुद्दा बनाने के लिए प्रयत्न"
+            },
+            {
+              "type": "text",
+              "class": "",
+              "text": "सामयिक मुद्दों पर दूसरे संगठनों के साथ मिलकर संघर्ष - अपने काम द्वारा हम बस्तियों, कालिज की छात्रायो, गृहणियों व कामकाजी महिलाओं तक पहुँचने की उम्मीद रखते हैं। हमारा लक्ष्य होगा अपने काम द्वारा सामूहिक चेतना बढ़ाना।"
+            }
+          ]
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अपना काम शुरू करते समय हमारे पास से ही दिए हुए कुल 80 रुपये थे व नौकरी व घर के काम से बचा हुआ थोड़ा समय था। इस छोटी सी शुरूआत में हमारी यही कोशिश रही कि कम-से कम खर्चे के साथ हम ज्यादा से ज्यादा काम कर सकें। तब हमारा दफ्तर भी एक गैरिज में था जहाँ हमें किराया भी नहीं देना पड़ता था।जरुरत है जो अपना पूरा समय सहेली में लगाती हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "पर तब से आज के काम में जमीन आसमान का फर्क है। आज अपना काम ठीक तरह से चलाने के लिए हमें ऐसी औरतों की जरुरत पड़ती है जिन्हें अपना पूरा समय सहेली को देना पड़ता है। आज भी हम अपने पैसे व मुफ्त मेहनत से काफी काम सहेली के लिए कर रहे हैं पर अब हमें उन सदस्यों के खर्चे के लिए पैसों की ज़रुरत है जो अपना पूरा समय सहेली में लगाती हैं। इसके साथ टेलीफोन, किराया व अन्य प्रशासनिक खर्चे के लिए आने वाले साल में हमें तकरीबन 10000 रु० प्रति महीना चाहिए होंगे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इतने पैसों को इकट्ठा करने के लिए हमारे पास एक रास्ता यह भी है कि हम सरकारी या विदेशी संस्था की मदद ले। ऐसी मदद से हम पर जरूर ऐसे दबाव पड़ेंगे कि हम पूरी स्वंतंत्रता के साथ अपने मूल्यों पर डटे नहीं रह पाएंगे। इसलिए शुरुआत से लेकर अब तक हमने अपने मूल्यों व काम के समर्थकों के सहयोग ही अपना काम चलाना जरूरी समझा है। इसके अलावा हम यह पाते हैं कि हमारी आर्थिक मदद करने वाले हमारे काम को दूसरी तरह से भी बढ़ाते हैं व मदद चाहने वाली औरतों का सम्पर्क हमसे सक्रियता से कराते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इसलिए पाठकों से हमारी अपील है कि हमें चंदा देकर सहेली को आगे बढ़ाने में हमारी मदद करें। आपके दिया हुए योगदान पर आयकर नहीं लगेगा। अपना पैसा चेक या ड्राफ्ट द्वारा \"सहेली” के नाम पर बनाकर हमें जरूर भेजे।"
+        }
+      }
     ]
+  }
 }

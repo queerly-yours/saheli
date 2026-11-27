@@ -1,0 +1,112 @@
+{
+  "sections": [
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "UNISHE APRIL"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We are happy to screen 'Unishe April', winner of this year's Swarn Kamal the National Award for the best feature film. A Bengali film that sensitively portrays the complex relationship between a mother and daughter, now relating to each other as women. In doing so, it breaks new ground in its exploration of changing equations within the family. At another level, the film also recognises and affirms every woman's need to fulfil her aspirations."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The two central characters of the film are brilliantly portrayed by Aparna Sen and Debashree Roy. In fact, Debashree's performance has won her the award for the Best Actress."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "For producer Renu Roy, founder and executive director of Spandan, a cultural organisation, Unishe April is her first film. Director Rituparno Ghosh has moved into films from the world of advertising. This is his second directorial venture in feature films, after 'Hirer Angti'."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We are immensely grateful to the entire team for giving us the opportunity to premiere the film in Delhi for our fund-raising activity. They have lent invaluable support to our organisation and our work."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "9th September, 1995"
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article491 — image 1",
+            "hi": "लेख 491 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    }
+  ],
+  "sectionsByLanguage": {
+    "hi": [
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमें \"उन्नीशे एप्रिल\" को आपके समक्ष प्रदर्शित करते हुए खुशी हो रही है, जिसे इस साल सर्वोत्तम फीचर फिल्म के लिए 'स्वर्ण कमल' का राष्ट्रीय पुरस्कार मिला है। मूल बंगला में निर्मित यह फिल्म एक ऐसी मां और बेटी के जटिल संबंधों की मार्मिक कहानी है, जो आज एक-दूसरे के साथ औरतों के रूप में तादम्य बिठाने के लिए प्रयत्नशील हैं। इस क्रम में इसने बदलते पारिवारिक रिश्तों के अनछुए आयामों को उद्घाटित किया है। दूसरे स्तर पर यह फिल्म हर औरत की आकांक्षाओं की पूर्ति की जरूरत को स्वीकार करती है और उस पर जोर देती है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अपर्णा सेन और देवश्री राय ने फिल्म के दो केन्द्रीय पात्रों को अपने अभिनय के जरिए बखूबी उभारा है। दरअसल, देबश्री राय को अपने अभिनय के लिए सर्वोत्तम अभिनेत्री का पुरस्कार भी मिला।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "स्पन्दन नामक सांस्कृतिक संस्था की संस्थापिका और कार्यकारी निर्देशिका रेणु राय की एक दिग्दर्शक के रूप में यह पहली फिल्म है। निर्देशक रितुपर्ण घोष विज्ञापन की दुनिया से फिल्म के क्षेत्र में आए हैं। एक निर्देशक के रूप में 'हीरेर अंगति' के बाद यह उनका दूसरा प्रयास है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हम पूरी टीम के अत्यंत आभारी हैं कि उन्होंने दिल्ली में इस फिल्म के प्रथम प्रदर्शन का हमें मौका दिया। उन्होंने हमारे संगठन और हमारे काम की अमूल्य मदद की है।"
+        },
+        "class": "fs-italic"
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "9 सितंबर 1995"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article491 — image 1",
+              "hi": "लेख 491 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      }
+    ]
+  }
+}
