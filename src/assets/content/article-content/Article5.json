@@ -5,7 +5,7 @@
       "class": "fw-bold",
       "content": {
         "en": "Statement issued on 27 September 2019.",
-        "hi": "27 सितंबर 2019 को जारी वक्तव्य\nनई दिल्ली | न्यूयॉर्क"
+        "hi": "नई दिल्ली | न्यूयॉर्क"
       }
     },
     {
@@ -13,7 +13,7 @@
       "class": "fw-bold",
       "content": {
         "en": "NEW DELHI. NEW YORK",
-        "hi": "27 सितंबर 2019 को जारी वक्तव्य\nनई दिल्ली | न्यूयॉर्क"
+        "hi": "नई दिल्ली | न्यूयॉर्क"
       }
     },
     {
@@ -5556,13 +5556,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "paragraph",
-        "class": "fw-bold",
-        "content": {
-          "hi": "27 सितंबर 2019 को जारी वक्तव्य"
-        }
-      },
       {
         "type": "paragraph",
         "class": "fw-bold",

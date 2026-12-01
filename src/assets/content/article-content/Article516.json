@@ -1,12 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "Birth pangs"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Saheli started in a garage.... 16 women volunteered to keep the centre open from 10 a.m. to 1 p.m. and 6 p.m. to 8p.m. on weekdays and Sunday mornings."
@@ -3568,13 +3562,6 @@
               "class": "fw-bold",
               "content": {
                 "hi": "शाम 6 बजे।"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             },
             {
@@ -7229,13 +7216,6 @@
               "class": "fw-bold",
               "content": {
                 "hi": "पिछले कुछ दिनों में इतना कुछ हो गया है कि मुझे लग रहा है जैसे कई साल बीत गए हों, और मैं रोज़ की डायरी में भी कुछ लिख नहीं पाई हूँ। सबसे पहले, मैं आपको रजनी"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             },
             {

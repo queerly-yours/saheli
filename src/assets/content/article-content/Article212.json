@@ -1,31 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "SEXUAL HARASSMENT AT THE WORKPLACE"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "SEXUAL HARASSMENT AT THE WORKPLACE And The Supreme Court Guidelines:"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "A Case Study"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Sep 1998"
-      },
-      "class": "fs-italic"
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "A year ago, on August 13, 1997 the Supreme Court of India laid down guidelines on Sexual Harassment at Work place - pronouncing it a cognizable offence. This move, initiated in response to an active campaign by women’s groups was widely hailed as a significant positive step towards providing a safe and more conducive working environment for women. We present here a case study that we have been involved with, which gives several insights into the working of the Supreme Court Guidelines."
@@ -253,23 +228,9 @@
             },
             {
               "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "fs-italic",
               "content": {
                 "hi": "यदि यौन उत्पीड़न के लिए कोई बाहरी व्यक्ति या कोई तीसरा व्यक्ति जिम्मेदार हो तो नियोक्ता या प्रभारी उत्पीड़ित महिला को समर्थन देने और कार्रवाई में सहायता के लिए सभी आवश्यक एवं समुचित कदम उठायेगा।"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             }
           ]
@@ -297,13 +258,6 @@
               "class": "fw-bold",
               "content": {
                 "hi": "दिशानिर्देश:"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             },
             {
@@ -393,13 +347,6 @@
               "class": "fw-bold",
               "content": {
                 "hi": "दिशानिर्देश:"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             },
             {

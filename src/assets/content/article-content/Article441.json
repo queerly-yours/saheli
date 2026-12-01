@@ -1,18 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "March 8th"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "An Open Letter to the Minister"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "To,"

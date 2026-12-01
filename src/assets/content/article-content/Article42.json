@@ -3,31 +3,6 @@
     {
       "type": "subHeading",
       "content": {
-        "en": "BREAKING SILENCES. TALKING ISSUES. SINGING PERSPECTIVES…"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "BREAKING SILENCES. TALKING ISSUES. SINGING PERSPECTIVES…"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Evolving new languages of resistance."
-      },
-      "class": "fw-bold"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Sep-Dec 2010"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
         "en": "Two Saheli presentations at the IAWS regional meet"
       }
     },
@@ -64,14 +39,26 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "A rocking start to the day with Kamla Bhasin, Gouri Chowdhary, Jaya Srivastav, Runu and others rewinding to the earliest days, the first songs and the first ditties of the movement, and it was a hard act to follow! Satnam and Vani began the Saheli presentation by recalling a similar session on the songs of the movement that everyone had shared on the 26th anniversary of Saheli in August of 2009. Recalling the use of songs in various campaigns, protests, demonstrations, awareness generation programmes, Women’s Day programmes and so on as a way to reach out, they talked more about how various songs were created, where they drew their sources and energies from; how they had been adapted from socialist"
+        "en": "A rocking start to the day with Kamla Bhasin, Gouri Chowdhary, Jaya Srivastav, Runu and others rewinding to the earliest days, the first songs and the first ditties of the movement, and it was a hard act to follow! Satnam and Vani began the Saheli presentation by recalling a similar session on the songs of the movement that everyone had shared on the 26th anniversary of Saheli in August of 2009. Recalling the use of songs in various campaigns, protests, demonstrations, awareness generation programmes, Women’s Day programmes and so on as a way to reach out, they talked more about how various songs were created, where they drew their sources and energies from; how they had been adapted from socialist classics, radical poetry, film songs and folk ditties, and how they had been re-used, re-contextualised and re-adapted with the changing times."
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "classics, radical poetry, film songs and folk ditties, and how they had been re-used, re-contextualised and re-adapted with the changing times."
-      }
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Cartoon of a woman singing out",
+            "hi": "खुलकर गाती हुई महिला का व्यंग्यचित्र"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text",
+          "displayWidth": 230
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -246,7 +233,25 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Illustration of three women singing together",
+            "hi": "साथ गाती हुई तीन महिलाओं का चित्र"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text",
+          "displayWidth": 340
+        }
+      ]
+    },
+    {
+      "type": "subHeading",
       "content": {
         "en": "‘Playing’ it in different ways."
       },
@@ -573,6 +578,24 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Cartoon captioned “monologue… is my dialogue”",
+            "hi": "“मेरा एकालाप ही मेरा संवाद है” शीर्षक वाला व्यंग्यचित्र"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text",
+          "displayWidth": 280
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -595,56 +618,11 @@
             "type": "paragraph",
             "class": "",
             "content": {
-              "en": "has been actively adapted and performed by a Saheli – Akshara and other students in Hyderabad University, with a monologue added on the discrimination faced by students from the North East. All in all, it was a superbly exciting day of sharing and re-thinking our own cultural journey and learning from those of others.~ conferences"
+              "en": "has been actively adapted and performed by a Saheli – Akshara and other students in Hyderabad University, with a monologue added on the discrimination faced by students from the North East. All in all, it was a superbly exciting day of sharing and re-thinking our own cultural journey and learning from those of others."
             }
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article42 — image 1",
-            "hi": "लेख 42 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article42 — image 2",
-            "hi": "लेख 42 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article42 — image 3",
-            "hi": "लेख 42 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -702,28 +680,236 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Cartoon of a woman singing out",
+              "hi": "खुलकर गाती हुई महिला का व्यंग्यचित्र"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text",
+            "displayWidth": 230
+          }
+        ]
+      },
+      {
+        "type": "paragraphCombo",
         "content": {
-          "hi": "बहनचारे की शक्ति पर गाने, जैसे, ‘उठ जाग मेरी बहना’, कटाक्षपूर्ण गाने जैसे ‘हिंदू मंदिर मंदिर बोल’, ‘मुस्लिम मस्जिद मस्जिद बोल’ और कुछ अन्य जैसे ‘कैसी नीति ये’ - यह गाने आम इंसान से कठिन, संवेदनशील एवं जटिल मुद्दों पर साधारण भाषा में बात करने के तरीके बन गए, जिनमें सांप्रदायिकता की राजनीति से लेकर नई आर्थिक नीति जैसे मुद्दे शामिल थे। इस पेशकश में हमने समय समय पर गानों के अंश भी गाए, जिसमें श्रोताओं ने भी हमारा साथ दिया। हमने पुराने गानों में जोड़े गए नए अंतरों का इतिहास भी पेश किया, जैसे ‘इसलिए राह संघर्ष की हम चुनें’... गाना जो 1984 के सिख दंगों के दौरान बनाया गया था और हाल ही में इसे अपने समाज से बाहर शादी करने वाले लोगों की इज्ज़त के नाम पर की जा रही हत्याओं के विरुद्ध भी इस्तेमाल किया गया।"
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "बहनचारे की शक्ति पर गाने, जैसे, ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "उठ जाग मेरी बहना"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’, कटाक्षपूर्ण गाने जैसे ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "हिंदू मंदिर मंदिर बोल"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’, ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "मुस्लिम मस्जिद मस्जिद बोल"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’ और कुछ अन्य जैसे ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "कैसी नीति ये"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’ - यह गाने आम इंसान से कठिन, संवेदनशील एवं जटिल मुद्दों पर साधारण भाषा में बात करने के तरीके बन गए, जिनमें सांप्रदायिकता की राजनीति से लेकर नई आर्थिक नीति जैसे मुद्दे शामिल थे। इस पेशकश में हमने समय समय पर गानों के अंश भी गाए, जिसमें श्रोताओं ने भी हमारा साथ दिया। हमने पुराने गानों में जोड़े गए नए अंतरों का इतिहास भी पेश किया, जैसे ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "इसलिए राह संघर्ष की हम चुनें"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’... गाना जो 1984 के सिख दंगों के दौरान बनाया गया था और हाल ही में इसे अपने समाज से बाहर शादी करने वाले लोगों की इज्ज़त के नाम पर की जा रही हत्याओं के विरुद्ध भी इस्तेमाल किया गया।"
+              }
+            }
+          ]
         }
       },
       {
-        "type": "paragraph",
+        "type": "paragraphCombo",
         "content": {
-          "hi": "हमने ऐसे गानों की भी चर्चा की, जिनकी समय के अनुसार पुनः रचना करनी पड़ी है, जो अपने समय में बंधे रह गए हैं। एक ऐसा उदाहरण है, ‘संगठित हो’... जिसमें 1970 के दशक की महंगाई से लेकर दहेज - विरोध से सती - विरोध से लेकर शाह बानो फैसले जैसे आंदोलन प्रमुख समय- स्तंभ शामिल हैं। लेकिन समय के साथ हमें अहसास हुआ कि इस गाने के बोल तथा भाषा आज के संदर्भ में इतने उपयुक्त नहीं हैं। अतः इस गाने के अलग अलग अंतरों के बीच में आंदोलन के इतिहास की चर्चा को जोड़कर यह आंदोलन के विभिन्न चरण पेश करने का एक अच्छा साधन बन गया है।"
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "हमने ऐसे गानों की भी चर्चा की, जिनकी समय के अनुसार पुनः रचना करनी पड़ी है, जो अपने समय में बंधे रह गए हैं। एक ऐसा उदाहरण है, ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "संगठित हो"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’... जिसमें 1970 के दशक की महंगाई से लेकर दहेज - विरोध से सती - विरोध से लेकर शाह बानो फैसले जैसे आंदोलन प्रमुख समय- स्तंभ शामिल हैं। लेकिन समय के साथ हमें अहसास हुआ कि इस गाने के बोल तथा भाषा आज के संदर्भ में इतने उपयुक्त नहीं हैं। अतः इस गाने के अलग अलग अंतरों के बीच में आंदोलन के इतिहास की चर्चा को जोड़कर यह आंदोलन के विभिन्न चरण पेश करने का एक अच्छा साधन बन गया है।"
+              }
+            }
+          ]
         }
       },
       {
-        "type": "paragraph",
+        "type": "paragraphCombo",
         "content": {
-          "hi": "‘समझे ये ज़माना’ जैसे गाने जिन्हें हमने यौन उत्पीड़न पर बनाए अपने नाटक 'माहौल बदलना है' के लिए रचा, अब अपने आप में अकेले भी पेश किए जाते हैं। हमारा प्रसिद्ध गाना ‘डाउन डाउन’, जो बच्चों की एक मशहूर हिंदी फिल्म के गाने से अपनाया था, में सड़क पर प्रताड़ित करने वालों, पुलिस प्रताड़ना, उदासीन विश्वविद्यालय प्रशासन और शहर के मूक नागरिकों को लज्जित करता है, के विषय पर भी चर्चा हुई। हाल ही के एक उदाहरण से हमने बताया कि कैसे पुराने गानों के माध्यम से कुछ नए उभरते मुद्दों पर ध्यान आकर्षित किया जा सकता है - उदाहरण के लिए, 2 जुलाई 2009 को जब एलजीबीटी समुदाय समलैंगिकता के गैर-आपराधीकरण के फैसले की पहली वर्षगांठ मना रहा था, हमने आगे के लंबे संघर्ष की ओर फिर से ध्यान आकर्षित करते हुए गाया - ‘मशालें ले कर चलना’... जिसमें समलैंगिकता के विरुद्ध अकारण भय, पुलिस प्रताड़ना, सामाजिक भेदभाव, समलैंगिक महिलाओं की आत्महत्याएं, पितृ सत्ता जैसे मुद्दों को उठाया गया।"
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "समझे ये ज़माना"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’ जैसे गाने जिन्हें हमने यौन उत्पीड़न पर बनाए अपने नाटक 'माहौल बदलना है' के लिए रचा, अब अपने आप में अकेले भी पेश किए जाते हैं। हमारा प्रसिद्ध गाना ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "डाउन डाउन"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’, जो बच्चों की एक मशहूर हिंदी फिल्म के गाने से अपनाया था, में सड़क पर प्रताड़ित करने वालों, पुलिस प्रताड़ना, उदासीन विश्वविद्यालय प्रशासन और शहर के मूक नागरिकों को लज्जित करता है, के विषय पर भी चर्चा हुई। हाल ही के एक उदाहरण से हमने बताया कि कैसे पुराने गानों के माध्यम से कुछ नए उभरते मुद्दों पर ध्यान आकर्षित किया जा सकता है - उदाहरण के लिए, 2 जुलाई 2009 को जब एलजीबीटी समुदाय समलैंगिकता के गैर-आपराधीकरण के फैसले की पहली वर्षगांठ मना रहा था, हमने आगे के लंबे संघर्ष की ओर फिर से ध्यान आकर्षित करते हुए गाया - ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "मशालें ले कर चलना"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’... जिसमें समलैंगिकता के विरुद्ध अकारण भय, पुलिस प्रताड़ना, सामाजिक भेदभाव, समलैंगिक महिलाओं की आत्महत्याएं, पितृ सत्ता जैसे मुद्दों को उठाया गया।"
+              }
+            }
+          ]
         }
       },
       {
-        "type": "paragraph",
+        "type": "paragraphCombo",
         "content": {
-          "hi": "हमने अपनी पेशकश का अंत एक हलके नोट पर, लेकिन हमारे पसंदीदा गाने से किया - ‘नारीवाद बहना धीरे धीरे आई’... जिसमें हमने अपने ही नारीवाद तथा सामूहिकता का उपहास करते हुए 'स्वायत्त' महिला आंदोलन में आर्थिक सहयोग से चलाए जा रहे कार्यक्रमों, बिना संस्थागत फण्डिंग के काम करने वाले संगठनों की आलोचना की है, और कैसे जाति और यौनिकता के मुद्दों पर आंदोलन में विभाजन हो गया है आदि पर सवाल उठाए हैं।"
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "हमने अपनी पेशकश का अंत एक हलके नोट पर, लेकिन हमारे पसंदीदा गाने से किया - ‘"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "fs-italic",
+              "content": {
+                "hi": "नारीवाद बहना धीरे धीरे आई"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": "’... जिसमें हमने अपने ही नारीवाद तथा सामूहिकता का उपहास करते हुए 'स्वायत्त' महिला आंदोलन में आर्थिक सहयोग से चलाए जा रहे कार्यक्रमों, बिना संस्थागत फण्डिंग के काम करने वाले संगठनों की आलोचना की है, और कैसे जाति और यौनिकता के मुद्दों पर आंदोलन में विभाजन हो गया है आदि पर सवाल उठाए हैं।"
+              }
+            }
+          ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Illustration of three women singing together",
+              "hi": "साथ गाती हुई तीन महिलाओं का चित्र"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text",
+            "displayWidth": 340
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -797,6 +983,24 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Cartoon captioned “monologue… is my dialogue”",
+              "hi": "“मेरा एकालाप ही मेरा संवाद है” शीर्षक वाला व्यंग्यचित्र"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text",
+            "displayWidth": 280
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अपने पेशकश के बीच बीच में नाटक के अंशों को पेश करते हुए, वाणी ने बताया कि जहां इस नाटक का स्वरूप हमें दर्शकों के साथ एक संबंध स्थापित करने में मदद करता है, वहीं कुछ चुनौतियां भी पेश करता है। इसे एक समूह के रूप में पेश करना मुश्किल है, और एक दर्शक के रूप में देखना और भी चुनौतीपूर्ण। चूंकि इस नाटक में कई प्रकार के मुद्दे उठाए गए हैं जैसे जाति, धर्म, समुदाय, यौनिकता, सामुदायिक नियंत्रण के रूप में उपयोग की जाने वाली यौन हिंसा, यह नाटक जितना उत्तेजक है उतना ही चुनौतीपूर्ण भी। लेकिन फिर भी, सहेली की पुरानी सदस्या, अक्षरा ने अपने कुछ अन्य साथियों के साथ मिलकर इस नाटक में पूर्वोत्तर राज्यों से आई छात्राओं पर होने वाली प्रताड़ना का एक प्रकरण जोड़कर इसे हैदराबाद विश्वविद्यालय में पेश किया।"
@@ -807,51 +1011,6 @@
         "content": {
           "hi": "अंततः यह दिन हमारे लिए बेहद उत्तेजक रहा जिसमें हमें अपने ही सांस्कृतिक स्वरूप को देखने और उसका विश्लेषण करने के साथ साथ अन्य संगठनों के सांस्कृतिक सफर का हिस्सा बनने का भी मौका मिला।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article42 — image 1",
-              "hi": "लेख 42 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article42 — image 2",
-              "hi": "लेख 42 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article42 — image 3",
-              "hi": "लेख 42 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

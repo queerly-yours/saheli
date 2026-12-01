@@ -1,15 +1,9 @@
 {
   "sections": [
     {
-      "type": "subHeading",
+      "type": "paragraph",
       "content": {
-        "en": "Bhopal"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Bhopal; Dec. 3, 1984"
+        "en": "Dec. 3, 1984"
       }
     },
     {
@@ -202,9 +196,9 @@
   "sectionsByLanguage": {
     "hi": [
       {
-        "type": "subHeading",
+        "type": "paragraph",
         "content": {
-          "hi": "भोपाल: दिसंबर 3, 1984"
+          "hi": "दिसंबर 3, 1984"
         }
       },
       {

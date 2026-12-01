@@ -1,31 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "The Indo-Pak Hostilities: Citizens speak out against war"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "The Indo-Pak Hostilities:"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Citizens speak out against war"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter July 1999"
-      },
-      "class": "fs-italic"
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Over the last few months, Indo-Pak hostilities have culminated into a virtual war. The government and the media have been echoing a new found nationalistic fervour. Everyone, from residential societies to corporate houses have jumped into the race to prove their patriotism. It would seem that such jingoism is the order of the day."
@@ -104,12 +79,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "न्यूज़लेटर, जुलाई 1999"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

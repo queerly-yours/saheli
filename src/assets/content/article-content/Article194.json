@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "REPORT OF A HISTORIC EVENT"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "REPORT OF A HISTORIC EVENT"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Net-En case comes to a close on 24 August 2000"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "On 24th August was the final hearing after which the Net En case has finally come to a close. This was the historic case against the injectable contraceptives Net En filed by Stree Shakti Sanghatana, Saheli and others in 1986."
@@ -70,12 +52,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "24 अगस्त 2000 को नेट-एन का मुकदमा समाप्त हुआ"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "QUAKING VOICES FROM THE KASHMIR VALLEY"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "QUAKING VOICES FROM THE KASHMIR VALLEY"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Sept-Dec 2005"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "The massive earthquake that shook the Kashmir Valley on 8 October 2005 was one more devastating experience in the lives of Kashmiris already reeling under almost two decades of conflict. Measuring 7.6 on the Richter scale, the quake, with its epicenter was at Rawalakot (near Muzaffarabad in Pakistan) completely devastated not only Muzaffarabad district in Pakistan but also caused large-scale damage on the Indian side of the LOC. The worst affected areas in the State of Jammu and Kashmir are Karna Tahsil in Kupwara district and Uri."
@@ -53,13 +35,6 @@
             "class": "fw-bold",
             "content": {
               "en": "October, 2005."
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": " "
             }
           },
           {

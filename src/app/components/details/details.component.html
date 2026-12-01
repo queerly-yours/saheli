@@ -20,12 +20,13 @@
     @if (!viewByDecade) {
     @if (type === paramTypes.Article) {
     <div class="article-content">
-        <span class="article-title {{'title-'+[currentLang]}}">{{categoryData?.title[currentLang] |
-            customCapitalize:['Net-En']}}</span>
-        @if (categoryData?.subtitle?.[currentLang]) {
+        <app-temporary-article-navigation [articleId]="categoryData?.id" />
+        <span class="article-title {{'title-'+[currentLang]}}">{{editorialPilotHeader?.title ?? (categoryData?.title[currentLang] |
+            customCapitalize:['Net-En'])}}</span>
+        @if (editorialPilotHeader ? editorialPilotHeader.subtitle : categoryData?.subtitle?.[currentLang]) {
         <span class="article-subtitle {{'subtitle-'+[currentLang]}}">
             {{
-            currentLang === 'en'
+            editorialPilotHeader ? editorialPilotHeader.subtitle : currentLang === 'en'
             ? (categoryData?.subtitle[currentLang] | uppercase)
             : (categoryData?.subtitle[currentLang] )
             }}

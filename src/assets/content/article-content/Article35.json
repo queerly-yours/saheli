@@ -1,30 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "ATTACK ON DALIT STUDENTS"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "ATTACK ON DALIT STUDENTS"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Atrocities in a Medical College in Delhi"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter July 1999"
-      }
-    },
-    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -109,18 +85,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "दिल्ली के एक मेडिकल कॉलेज में अत्याचार"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "न्यूज़लेटर, जुलाई 1999"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

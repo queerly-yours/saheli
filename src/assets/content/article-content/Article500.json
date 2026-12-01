@@ -1,12 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "SESSION 3. AUTONOMOUS CHALLENGES TO THE STATE"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "We were all engaging deeply with the ideas and discussions, but at the same time, we were getting super anxious about the ticking of the clock! After all, it was almost time for us to finish for the day, and we still had a whole session to go. Our hearts were specially going out to Vineeta Bal from Saheli who had taken on the unenviable task of trying to keep us on time. But as she recalls, ‘Yes, “trying to” is the correct way to describe it, but “failing miserably” is the truth!’"
@@ -186,12 +180,6 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": " "
-      }
-    },
-    {
       "type": "subHeading",
       "content": {
         "en": "MUSLIM, BAHUJAN, TRANS*, KASHMIRI AND BLACK LIVES MATTER"
@@ -206,7 +194,7 @@
     {
       "type": "subHeading",
       "content": {
-        "en": "Glimpses from Session 3: Autonomous Challenges to the State"
+        "en": "Glimpses from Session 3"
       }
     },
     {
@@ -506,7 +494,7 @@
     {
       "type": "subHeading",
       "content": {
-        "en": "Glimpses from Session 3: Autonomous Challenges to the State"
+        "en": "Glimpses from Session 3"
       }
     },
     {
@@ -981,12 +969,6 @@
         }
       },
       {
-        "type": "subHeading",
-        "content": {
-          "hi": "राजकीय सत्ता को स्वायत्त चुनौतियां"
-        }
-      },
-      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -1246,13 +1228,6 @@
             },
             {
               "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "fs-italic",
               "content": {
                 "hi": "जब वहां धारा 370 को रद्द कर दिया गया, जम्मू और कश्मीर राज्य को भंग कर दिया गया, और सभी मानव अधिकारों और स्वतंत्रता को पूरी तरह से खत्म कर दिया गया।) "
@@ -1297,13 +1272,6 @@
               "class": "fw-bold",
               "content": {
                 "hi": "उस समय हॉल में जो सन्नाटा छा गया था, उसे इतने सालों बाद आज महसूस किया जा सकता है। परवीना के साधारण शब्दों ने हमें उनके एक ऐसे क्षेत्र में जीवन की झलकी दी, जो कि दुनिया में सैन्य बलों से घिरा सबसे बड़ा क्षेत्र माना जाता है। उन्होंने हमें याद दिलाया कि किसी राजनीतिक मुद्दे, जिसे एक प्रादेशिक मुद्दे की तरह पेश किया जा रहा हो, की मानवीय कीमत क्या हो सकती है।"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             }
           ]
@@ -1607,12 +1575,6 @@
         "type": "paragraph",
         "content": {
           "hi": "सत्र 3 की कुछ झलकियां:"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "राजकीय सत्ता को स्वायत्त चुनौतियां"
         }
       },
       {

@@ -1,12 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "The citizen's got to do what the citizen's got to do!"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "As we gear up for general elections in 2019, we know that the BJP led government, in its typical predictable manner, will raise the boogey of threats that the nation faces from internal and external forces. So anyone who asks questions, dissents or doubts what the government is doing is labelled anti-national, urban-naxal, anti-development and so on. Not surprisingly, we've seen a spate of arrests of lawyers, professors, democratic rights' defenders, writers, public intellectuals and trade unionists... a systematic way to crush voices of dissent and courage."
@@ -173,13 +167,6 @@
               "class": "fw-bold",
               "content": {
                 "hi": "\"हम नफरत के खिलाफ प्यार से लड़ेंगे। हम हिंसा का मुकाबला शांति से करेंगे।"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             },
             {

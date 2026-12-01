@@ -1,27 +1,9 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "THREE YEARS AFTER 2012: WOMEN STILL"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "STRUGGLE FOR JUSTICE & FREEDOM FROM FEAR"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "It has been three years since the brutal gangrape case of 16th December 2012 mobilised thousands to speak out against violence on women. A range of issues began to be debated surrounding sexual assault and safety and justice for women. As feminists we spoke out on a variety of issues, like the injustice and ineffectiveness of the death penalty for rape, impunity faced by perpetrators of custodial and military sexual assault, rape in conflict zones and the hypocrisy of greater surveillance as a tool to curb violence, among many others. December 2015 saw the announcement of events surrounding the subject of sexual assault and violence against women. Saheli along with other progressive and feminist groups released the following statement to remember and revive the issues that emerged, and those that still remain."
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "STATEMENT BY WOMEN, STUDENTS AND OTHER PROGRESSIVE GROUPS"
       }
     },
     {
@@ -254,13 +236,6 @@
               "class": "fs-italic",
               "content": {
                 "hi": "सहेली समेत 100 से अधिक संगठनों ओर व्यक्तियों द्वारा जारी "
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": "\t\t"
               }
             }
           ]

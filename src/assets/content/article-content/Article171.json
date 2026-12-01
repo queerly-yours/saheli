@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "OUR STRUGGLE AGAINST COMMUNALISM"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "OUR STRUGGLE AGAINST COMMUNALISM"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Forefronting Women’s Rights"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Souvenir 2006"
@@ -1374,13 +1356,6 @@
             },
             {
               "type": "paragraph",
-              "class": "fs-italic",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "",
               "content": {
                 "hi": "रैलियां, प्रदर्शन, कानूनी दखल और सार्वजनिक संवाद। कभी-कभी, तीव्र विरोध के कारण प्रदर्शन करने का फ़ैसला वापस ले लिया गया। \"हमारे लिए, यह एक बहुत अलग स्थिति थी – "
@@ -1677,13 +1652,6 @@
               "class": "fs-italic",
               "content": {
                 "hi": "ऐने रणसिंहे"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "fw-bold fs-italic",
-              "content": {
-                "hi": " "
               }
             }
           ]

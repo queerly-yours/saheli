@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "CONDEMNING CRACKDOWN ON WOMEN ACTIVISTS IN DELHI"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "CONDEMNING CRACKDOWN ON WOMEN ACTIVISTS IN DELHI"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "1,100 + FEMINISTS ACROSS RELIGION, CLASS, CASTE, ETHNICITY, ABILITY, SEXUALITY AND GENDERS ISSUE SOLIDARITY STATEMENT"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "DENOUNCE false narratives that try to link anti-CAA protests with the violence in Delhi."
@@ -270,13 +252,6 @@
           },
           {
             "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": " "
-            }
-          },
-          {
-            "type": "paragraph",
             "class": "fw-bold",
             "content": {
               "en": "feminist rights activists"
@@ -324,13 +299,6 @@
             "class": "fw-bold",
             "content": {
               "en": "celebrated"
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": " "
             }
           },
           {
@@ -393,13 +361,6 @@
           },
           {
             "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": " "
-            }
-          },
-          {
-            "type": "paragraph",
             "class": "",
             "content": {
               "en": "Mangai, Niranjini Iyer and Maya Rao;"
@@ -447,13 +408,6 @@
             "class": "",
             "content": {
               "en": "Aparna Sen, Mahasweta Burma, Shiba Chachi, Fathima Nisaruddin,"
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": " "
             }
           },
           {
@@ -687,13 +641,6 @@
               "class": "",
               "content": {
                 "hi": "।"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
               }
             }
           ]

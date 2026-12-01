@@ -1,12 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "SECOND SAHELI SUBMISSION ON LAW COMMISSION QUESTIONNAIRE ON UNIFORM CIVIL CODE"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "July 6, 2018"
@@ -178,13 +172,6 @@
             "class": "",
             "content": {
               "en": "In view of the above,"
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": " "
             }
           },
           {

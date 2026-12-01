@@ -1,31 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "CAMPAIGN UPDATE ON DOMESTIC VIOLENCE BILL"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "UPDATE ON DOMESTIC VIOLENCE BILL"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "NEW SCENARIO POSES NEW CHALLENGES"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter May - Aug 2002"
-      },
-      "class": "fs-italic"
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "In the last issue of the Saheli Newsletter (Jan-April 2002) we had discussed two Bills on Domestic Violence, one prepared by the Lawyers’ Collective and the other by the Government of India."
@@ -199,12 +174,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "घरेलू हिंसा विधेयक की मौजूदा स्थिति"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

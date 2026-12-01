@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "AMENDMENTS TO RAPE LAWS"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "AMENDMENTS TO RAPE LAWS: PROBLEMS AND POSSIBILITIES"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Jan - Apr 2002"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Almost two decades after the nation-wide campaign of the women’s movement resulted in some changes in the laws relating to rape, change is again on the anvil. Many of the old issues remain, while important issues have emerged relating to the low rate of reporting and conviction in sexual assault crimes."
@@ -533,13 +515,6 @@
             },
             {
               "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "fw-bold",
               "content": {
                 "hi": "राइट्स सेल: इंडिया सेंटर फॉर ह्यूमन राइट्स एंड लॉ,"
@@ -837,13 +812,6 @@
               "class": "fw-bold",
               "content": {
                 "hi": "वूमेन्स"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             },
             {

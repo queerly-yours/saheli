@@ -1,18 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "On the Pandemic: Notes from"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "my History Scrapbook. Uma Chakravarti"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "As the concerns around Covid-19 began to surface in mid-March, and the lockdown began to be implemented, I found myself confused and unable to absorb the new moment we were all suddenly confronted with. The incomprehension itself was compounded by the series of events that had preceded it: first the NRC and the huge crisis in the north-eastern states followed quickly by the CAA assault upon us. the response to the CAA had led directly to the crackdown on protesting students at Jamia and Aligarh, and then the protests at Shaheen Bagh drew large numbers of Muslim women into an extraordinary protest that the government could not directly crackdown upon. Shaheen Baghs multiplied across Delhi and other cities all over India. it was a heady moment, especially for feminists to see these protests sweep the country, which the government was unable to stop."
@@ -503,13 +491,6 @@
         "class": "",
         "content": {
           "hi": [
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
-              }
-            },
             {
               "type": "paragraph",
               "class": "fw-bold",

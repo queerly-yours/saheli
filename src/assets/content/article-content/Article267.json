@@ -1,18 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "Violence against Women"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Violence Against Women"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Newsletter March 1984"
@@ -355,23 +343,9 @@
             },
             {
               "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "",
               "content": {
                 "hi": "पोस्ट मार्टम"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
               }
             },
             {
@@ -383,13 +357,6 @@
             },
             {
               "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "",
               "content": {
                 "hi": "किए जाने की सूचना नहीं है, उनमें 4 मामलों में यह स्पष्ट नहीं है कि क्यों नहीं किया गया और 20 में, परिवार के अनुरोध पर, आमतौर पर पति, पिता या भाई जैसे किसी पुरुष रिश्तेदार के अनुरोध पर, पोस्ट मार्टम"
@@ -397,23 +364,9 @@
             },
             {
               "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "",
               "content": {
                 "hi": "नहीं किया"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
               }
             },
             {

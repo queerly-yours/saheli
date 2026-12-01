@@ -1,25 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "81st Amendment Bill: Reserving Opinion"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "81st Amendment Bill: Reserving Opinion"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Mar 1997"
-      },
-      "class": "fw-bold"
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "The issue of reservation for women in Parliament, a matter of much public discussion needs to be viewed in the context of the reality of women’s lives in India, and how much real change it can be expected to bring."
@@ -40,7 +21,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Common objections to reservation for women relate mainly to lack of education, the ‘fact’ that men in their families will ultimately wield the power, and that women are not ‘used’ to politics, etc. One of the facts overlooked in such denigration of women’s potential is that women have been isolated within the confines of their home, the entire responsibility of household duties and child rearing is thrust upon them, and ‘en have ensured that the realm of the ‘outside’ world is theirs alone. The issue of reservation for backward castes has served to further cloud the issue, but what has become increasingly apparent is that men in power feel extremely threatened at the mere idea of sharing that power, especially with women."
+        "en": "Common objections to reservation for women relate mainly to lack of education, the ‘fact’ that men in their families will ultimately wield the power, and that women are not ‘used’ to politics, etc. One of the facts overlooked in such denigration of women’s potential is that women have been isolated within the confines of their home, the entire responsibility of household duties and child rearing is thrust upon them, and men have ensured that the realm of the ‘outside’ world is theirs alone. The issue of reservation for backward castes has served to further cloud the issue, but what has become increasingly apparent is that men in power feel extremely threatened at the mere idea of sharing that power, especially with women."
       }
     },
     {
@@ -56,6 +37,24 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Cartoon about seats reserved for women on a bus",
+            "hi": "बस में महिलाओं के लिए आरक्षित सीटों पर व्यंग्यचित्र"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text",
+          "displayWidth": 440
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Another limitation of the Bill is the absence of any recommendations to increase the number of women in the decision-making bodies of political parties. If such a step is not ensured, decisions on issues to be taken up, and the choice of candidates to whom tickets are give, etc., will remain outside the control of the women members of these parties. In the present scenario, women are marginalised within all political parties, with no party willing to field women candidates on their merit. Resistance from within the parties also came to the fore during the current session of the Parliament when male members across party lines walked out of the House. Simultaneously the mere introduction of reservation could lead to a ghettoising of women’s issues where men may completely shrug off the responsibility of raising women’s issues. Further, the existence of reservation would contribute to the idea that women should contest elections from reserved constituencies alone, and the possibilities of women being given tickets from general constituencies seem pretty remote. This attitude is reflected in men’s hostility in the smallest of everyday matters like when women occupy seats in buses other than the 4-5 ‘ladies’ seats."
@@ -64,7 +63,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "The overall benefit of reservation for women needs to be viewed in the context of how much real change it will bring to womens lives in general. While it would certainly ensure that a few women enter the arena of electoral politics, the impact of such participation has to be gauged in how much it will change the day-to day realities for women. The nature of present day politics, dominated by goondas and corrupt power hungry elites, itself needs to be challenged. The steady erosion of the institutions of governance and the mechanisms of democratic functioning has made a mockery of people’s representation. What is needed is a massive overhaul of the entire system, and not piecemeal changes that will make hardly any dent."
+        "en": "The overall benefit of reservation for women needs to be viewed in the context of how much real change it will bring to women’s lives in general. While it would certainly ensure that a few women enter the arena of electoral politics, the impact of such participation has to be gauged in how much it will change the day-to day realities for women. The nature of present day politics, dominated by goondas and corrupt power hungry elites, itself needs to be challenged. The steady erosion of the institutions of governance and the mechanisms of democratic functioning has made a mockery of people’s representation. What is needed is a massive overhaul of the entire system, and not piecemeal changes that will make hardly any dent."
       }
     },
     {
@@ -82,91 +81,105 @@
     {
       "type": "subHeading",
       "content": {
-        "en": "DECISION-MAKING IN POLITICAL PARTIES: DO WOMEN HAVE A VOICE?"
+        "en": "Decision-making in political parties: Do women have a voice?"
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Party                Committee                         No.                       Total Members                 % of Women"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "of Women"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "CPI(M)              Politburo                             0                              15                                  0"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Central Comm.                    5                              70                                  7"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "CPI                   Secretariat                          0                              9                                   0"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "National Exec.                     3                              31                                 10"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "National Council                   6-7*                         125                                5"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "JD                     Pol. Affairs Comm.              0                             15                                  0"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Parliamentary Board             0**                           15                                 0"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "National Exec.                     11                            75                                  15"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "UF                     Steering Comm.                  0                             15-17***                         0"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "BJP                 Parliamentary Board               1                              9                                   11"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Election Comm.                      2                             17                                 12"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Cong.             Working Comm.                      2                             19                                 11"
+      "type": "table",
+      "rows": {
+        "en": [
+          [
+            "Party",
+            "Committee",
+            "No. of women",
+            "Total members",
+            "% of women"
+          ],
+          [
+            "CPI(M)",
+            "Politburo",
+            "0",
+            "15",
+            "0"
+          ],
+          [
+            "",
+            "Central Comm.",
+            "5",
+            "70",
+            "7"
+          ],
+          [
+            "CPI",
+            "Secretariat",
+            "0",
+            "9",
+            "0"
+          ],
+          [
+            "",
+            "National Exec.",
+            "3",
+            "31",
+            "10"
+          ],
+          [
+            "",
+            "National Council",
+            "6-7*",
+            "125",
+            "5"
+          ],
+          [
+            "JD",
+            "Pol. Affairs Comm.",
+            "0",
+            "15",
+            "0"
+          ],
+          [
+            "",
+            "Parliamentary Board",
+            "0**",
+            "15",
+            "0"
+          ],
+          [
+            "",
+            "National Exec.",
+            "11",
+            "75",
+            "15"
+          ],
+          [
+            "UF",
+            "Steering Comm.",
+            "0",
+            "15-17***",
+            "0"
+          ],
+          [
+            "BJP",
+            "Parliamentary Board",
+            "1",
+            "9",
+            "11"
+          ],
+          [
+            "",
+            "Election Comm.",
+            "2",
+            "17",
+            "12"
+          ],
+          [
+            "Cong.",
+            "Working Comm.",
+            "2",
+            "19",
+            "11"
+          ]
+        ]
       }
     },
     {
@@ -186,23 +199,6 @@
       "content": {
         "en": "***Total number of members vary due to visitors."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article12 — image 1",
-            "hi": "लेख 12 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -244,6 +240,24 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Cartoon about seats reserved for women on a bus",
+              "hi": "बस में महिलाओं के लिए आरक्षित सीटों पर व्यंग्यचित्र"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text",
+            "displayWidth": 440
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "विधेयक की एक अन्य कमजोरी है कि यह राजनैतिक दलों के संगठन के स्तर पर महिलाओं के संरक्षण का प्रावधान नहीं करता। ऐसा न करने का अर्थ हैं कि मुद्दों पर क्या निर्णय लिए जाने है, चुनावों के लिए किन उम्मीदवारों को चुना जाना है, इत्यादि निर्णयों पर महिलाओं का कोई प्रभाव नहीं रहेगा। वर्तमान समय में राजनैतिक दलों में औरतों की संख्या अत्यन्त कम है और चुनाव में कौन उम्मीदवार होंगे, इस सम्बन्ध में उनके विचारों का निर्णय का कोई महत्व नहीं है।"
@@ -280,357 +294,101 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "दल"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "समिति"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "महिलाओं की संख्या"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कुल सदस्य"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "महिलाओं का प्रतिशत"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "सी.पी.आई. (एम)"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "पोलित ब्यूरो"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "15"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "केन्द्रीय समिति"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "5"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "70"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "7"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "सी.पी.आई"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "सचिवालय"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "9"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "राष्ट्रीय कार्यकारिणी"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "3"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "31"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "10"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "राष्ट्रीय समिति"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "6-7*"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "125"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "5"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "जनता दल"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "राज. मामलों की समिति"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "15"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "संसदीय बोर्ड"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0**"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "15"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "राष्ट्रीय समिति"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "11"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "75"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "15"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "संयुक्त मोर्चा"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "संचालन समिति"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "15-17***"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "0"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "भारतीय जनता पार्टी"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "संसदीय बोर्ड"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "1"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "9"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "11"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "चुनाव समित"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "2"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "17"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "12"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कांग्रेस"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कार्यकारी समिति"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "2"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "19"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "11"
+        "type": "table",
+        "rows": {
+          "hi": [
+            [
+              "दल",
+              "समिति",
+              "महिलाओं की संख्या",
+              "कुल सदस्य",
+              "महिलाओं का प्रतिशत"
+            ],
+            [
+              "सी.पी.आई. (एम)",
+              "पोलित ब्यूरो",
+              "0",
+              "15",
+              "0"
+            ],
+            [
+              "",
+              "केन्द्रीय समिति",
+              "5",
+              "70",
+              "7"
+            ],
+            [
+              "सी.पी.आई",
+              "सचिवालय",
+              "0",
+              "9",
+              "0"
+            ],
+            [
+              "",
+              "राष्ट्रीय कार्यकारिणी",
+              "3",
+              "31",
+              "10"
+            ],
+            [
+              "",
+              "राष्ट्रीय समिति",
+              "6-7*",
+              "125",
+              "5"
+            ],
+            [
+              "जनता दल",
+              "राज. मामलों की समिति",
+              "0",
+              "15",
+              "0"
+            ],
+            [
+              "",
+              "संसदीय बोर्ड",
+              "0**",
+              "15",
+              "0"
+            ],
+            [
+              "",
+              "राष्ट्रीय समिति",
+              "11",
+              "75",
+              "15"
+            ],
+            [
+              "संयुक्त मोर्चा",
+              "संचालन समिति",
+              "0",
+              "15-17***",
+              "0"
+            ],
+            [
+              "भारतीय जनता पार्टी",
+              "संसदीय बोर्ड",
+              "1",
+              "9",
+              "11"
+            ],
+            [
+              "",
+              "चुनाव समित",
+              "2",
+              "17",
+              "12"
+            ],
+            [
+              "कांग्रेस",
+              "कार्यकारी समिति",
+              "2",
+              "19",
+              "11"
+            ]
+          ]
         }
       },
       {
@@ -642,13 +400,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "** जनता दल की महिला शाखा के राज्य अध्यक्ष को बैठक में आने और सुझाव देने का अधिकार है परन्तु वोट देने का"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "नहीं । यह निमन्त्रण भी दल के अध्यक्ष या संसदीय बोर्ड के अध्यक्ष की इच्छा पर निर्भर करता है।"
+          "hi": "** जनता दल की महिला शाखा के राज्य अध्यक्ष को बैठक में आने और सुझाव देने का अधिकार है परन्तु वोट देने का नहीं । यह निमन्त्रण भी दल के अध्यक्ष या संसदीय बोर्ड के अध्यक्ष की इच्छा पर निर्भर करता है।"
         }
       },
       {
@@ -656,23 +408,6 @@
         "content": {
           "hi": "*** आमंत्रितों के कारण कुल सदस्यों की संख्या में तब्दीली हो सकती है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article12 — image 1",
-              "hi": "लेख 12 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

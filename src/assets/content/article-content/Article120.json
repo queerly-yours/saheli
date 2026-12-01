@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "International Women’s Day"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "International Women’s Day March 8th 1989 "
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Dec 1989"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Women’s organisations in India have been celebrating March 8, International Women’s Day far many years. In Delhi this year, Saheli and fourteen other organisations got together and celebrated it jointly. The last time we got together was as far back as 1980 when a successful struggle was launched for a change in the rape 1aws."
@@ -149,13 +131,6 @@
               "class": "",
               "content": {
                 "hi": "भारत में महिला संगठनों द्वारा कई वर्षों से 8 मार्च, अंतर्राष्ट्रीय महिला दिवस, मनाया जाता रहा है। इस वर्ष दिल्ली में ‘सहेली’"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
               }
             },
             {

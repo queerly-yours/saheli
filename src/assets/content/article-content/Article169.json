@@ -1,18 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "Our Organisation"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Sahelis On Saheli"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "In the process of this venture, collecting advertisements, writing articles and compiling this souvenir, we felt it would be good to share more about Saheli, the organisation. We are over twenty active members, with many more in the wider network. Working as a collective, with open membership and being non-funded is tough and yet most important to us."
@@ -511,13 +499,6 @@
               "class": "fs-italic",
               "content": {
                 "hi": "उस सहेली के साथ, जो हर मुश्किलों के खिलाफ लड़ती रही है और उन सिद्धांतों पर डटी रही है, जिनकी मैं कद्र करती हूं।"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": "    "
               }
             }
           ]

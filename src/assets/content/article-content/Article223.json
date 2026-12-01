@@ -3,27 +3,8 @@
     {
       "type": "subHeading",
       "content": {
-        "en": "STOP THE SHAMEFUL ATTEMPT TO PIN BLAME FOR THE TERRIBLE VIOLENCE IN DELHI ON WOMEN AND ALL THE PEACEFUL PROTESTORS AGAINST NPR-CAA-NRC"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
         "en": "STATEMENT BY WOMEN’S GROUPS & INDIVIDUALS"
       }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "STOP THE SHAMEFUL ATTEMPT TO PIN BLAME FOR THE TERRIBLE VIOLENCE IN DELHI ON"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "WOMEN AND ALL THE PEACEFUL PROTESTORS AGAINST NPR-CAA-NRC."
-      },
-      "class": "fw-bold"
     },
     {
       "type": "subHeading",
@@ -257,13 +238,6 @@
       "class": "",
       "content": {
         "en": [
-          {
-            "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": " "
-            }
-          },
           {
             "type": "paragraph",
             "class": "fw-bold",

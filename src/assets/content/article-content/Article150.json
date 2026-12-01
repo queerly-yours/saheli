@@ -1,31 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "NCW: Not Quite the Commission We Sought"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "not quite the commission we had sought"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "consistently campaigning for a better ncw!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Sep 2013 - Aug 2014"
-      },
-      "class": "fs-italic"
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Since its inception, the National Commission for Women (NCW) has given women’s organisations many causes for concern. Over time, with its lackadaisical functioning in regards to addressing violence against women, gender inequities and injustice, women victims of state and non-state violence; and its skewed composition in terms of the Chairperson being a political nominee of the ruling government with no history of working on women’s issues - it has been felt that the NCW has largely failed to fulfil the role for which it was created."
@@ -80,23 +55,9 @@
           },
           {
             "type": "paragraph",
-            "class": "fw-bold fs-italic",
-            "content": {
-              "en": " "
-            }
-          },
-          {
-            "type": "paragraph",
             "class": "",
             "content": {
               "en": "advisory, monitoring and watchdog body, the NCW is expected to play a proactive role in the struggles of women"
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "fw-bold fs-italic",
-            "content": {
-              "en": " "
             }
           },
           {

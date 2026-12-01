@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "Violence against Women"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Violence Against Women"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter March 1984"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "EACH morning we open our newspapers to find one or two women, “burnt while cooking food\" or “heating milk\". These incidents have been popularly referred to as “dowry deaths\". These burnings are an extreme form of violence."
@@ -177,18 +159,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मार्च 1984"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "सहेली न्यूज़ लेटर"
-        }
-      },
       {
         "type": "paragraph",
         "content": {
@@ -355,23 +325,9 @@
             },
             {
               "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "",
               "content": {
                 "hi": "पोस्ट मार्टम"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
               }
             },
             {
@@ -383,13 +339,6 @@
             },
             {
               "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "",
               "content": {
                 "hi": "किए जाने की सूचना नहीं है, उनमें 4 मामलों में यह स्पष्ट नहीं है कि क्यों नहीं किया गया और 20 में, परिवार के अनुरोध पर, आमतौर पर पति, पिता या भाई जैसे किसी पुरुष रिश्तेदार के अनुरोध पर, पोस्ट मार्टम"
@@ -397,23 +346,9 @@
             },
             {
               "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "",
               "content": {
                 "hi": "नहीं किया"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
               }
             },
             {

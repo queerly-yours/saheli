@@ -163,6 +163,17 @@ a:active {
   margin: 5px;
 }
 
+.editorial-verse {
+  margin: 24px 0;
+  font-style: italic;
+  .article-poetry { margin: 0; line-height: 1.8; white-space: pre-wrap; }
+}
+
+.image-combo.editorial-figure {
+  margin: 24px 0;
+  img { max-width: 100%; height: auto; }
+}
+
 .article-poetry-author {
   font-style: italic;
 }

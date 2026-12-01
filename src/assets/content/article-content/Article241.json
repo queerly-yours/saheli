@@ -1,36 +1,11 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "THE NATO ATTACKS ON YUGOSLAVIA: THE US DOES IT AGAIN!"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "THE NATO ATTACKS ON YUGOSLAVIA:"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "THE US DOES IT AGAIN"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "!"
       },
       "class": "fw-bold fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter July 1999"
-      },
-      "class": "fs-italic"
     },
     {
       "type": "paragraph",
@@ -88,12 +63,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "न्यूज़लेटर, जुलाई 1999"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

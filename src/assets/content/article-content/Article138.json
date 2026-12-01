@@ -1,25 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "MANUFACTURING CONSENT Delhi Dialogues"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "MANUFACTURING CONSENT: Delhi Dialogues"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Sept - Dec 2005"
-      },
-      "class": "fs-italic"
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Since the IWHM due to its own constraints could not provide the space and time for an in-depth discussion on the issues raised in the presentation, Saheli decided to hold a meeting for Delhi based women’s and other organisations working specifically on the issues of women’s health, in order to take the discussion forward. On 15 October 2005 a meeting was held in Indian Social Institute. The discussion that followed highlighted the concerns and questions in the minds of many grassroots activists and women who have been associated with the women’s movement for about thirty years now."
@@ -103,12 +84,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "न्यूज़लेटर, सितंबर–दिसंबर 2005"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

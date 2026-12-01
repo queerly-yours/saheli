@@ -1,24 +1,10 @@
 {
   "sections": [
     {
-      "type": "subHeading",
+      "type": "paragraph",
       "content": {
-        "en": "A fire devastates the Saheli office. 13 May 2011"
+        "en": "13 May 2011"
       }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "A FIRE DEVASTATES THE SAHELI OFFICE..."
-      },
-      "class": "fw-bold"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Jan-Aug 2011"
-      },
-      "class": "fw-bold"
     },
     {
       "type": "paragraph",

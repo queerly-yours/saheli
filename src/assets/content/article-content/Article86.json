@@ -1,30 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "Enough is enough"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "ENOUGH IS ENOUGH"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "the crime capital gets worse"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter May - Aug 2005"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Fresh rays of the new morning sun streaming through the windows, sipping hot chai and reading the newspaper! Just another day? Until you turn to the City Page & Trrrrrrrrrrrrrrrrringggggg!! One look at the newspaper is enough to set the alarm bells ringing… once again! “Teenage Girl Raped by Six Men in a Blueline Bus”, “Minor Gangraped in Bus”… scream the headlines on August 11, 2005… and we want to scream too. The madness continues… whether it’s day or night, in moving vehicles or stationary houses."
@@ -128,12 +104,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "बस, अब बहुत हुआ !"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

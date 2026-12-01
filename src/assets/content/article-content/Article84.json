@@ -7,25 +7,6 @@
       }
     },
     {
-      "type": "subHeading",
-      "content": {
-        "en": "nomore"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "a pre-election citizen’s campaign"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Sept 2013 - Aug 2014"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "In the run up to the general elections 2014, Saheli was part of a campaign platform called NoMore that set out to challenge the politics of hate and division by communal parties like the BJP and their leaders. “NoMore hate politics. NoMore skewed development. NoMore corporatisation. NoMore forced land acquisition. NoMore stalking of women. NoMore stifling of dissent. NoMore lies about development models. NoMore communal politics. NoMore quashing of the rights of minorities. NoMore enforcement of majority culture. NoMore. NoMore. NoMore!” we said."
@@ -331,13 +312,6 @@
           },
           {
             "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": " "
-            }
-          },
-          {
-            "type": "paragraph",
             "class": "fs-italic",
             "content": {
               "en": "on condoms as morals won’t catch their attention.” "
@@ -487,13 +461,6 @@
             "class": "fs-italic",
             "content": {
               "en": "As no police complaint has"
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": " "
             }
           },
           {

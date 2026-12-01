@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "National Conference on Women, Religion And Family Laws"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "National Conference on Women, Religion And Family Laws"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter December 1989"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "The National Conference on Women, Religion and Family Laws organized by the Women’s Centre and the All India Council of Christian Women, was held in Bombay from Jan 2l-23, 1989. Over 130 participants representing all major religious groups from all over India attended the conference."
@@ -218,13 +200,6 @@
             },
             {
               "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": " "
-              }
-            },
-            {
-              "type": "paragraph",
               "class": "",
               "content": {
                 "hi": "में पारित प्रस्ताव"
@@ -249,13 +224,6 @@
               "class": "",
               "content": {
                 "hi": "1."
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": "  "
               }
             },
             {

@@ -1,52 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "FLASHES: FROM THE NORTH EAST"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "FLASHES:"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "FROM THE NORTH EAST"
-      }
-    },
-    {
-      "type": "paragraphCombo",
-      "class": "",
-      "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": "Newsletter May - Aug 2010"
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": " "
-            }
-          }
-        ]
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "The State Triggers Further Tensions In Manipur And Nagaland"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Events in the north eastern states of independent India, more especially Manipur and Nagaland, constantly seem to play themselves out as a series of flashpoints. Instances of violence, outbursts and suppressions. Experiences of anger, pain, denial, desperation and loss. Memories of alienation further entrenched on all sides of the divides."
@@ -298,13 +252,6 @@
             "content": {
               "en": "Dr Manmohan Singh told the people of Kashmir!"
             }
-          },
-          {
-            "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": " "
-            }
           }
         ]
       }
@@ -400,13 +347,6 @@
                 "content": {
                   "en": "SUB: Appeal for Urgent Action to Diffuse the Situation in the Border Areas of Manipur And Nagaland, following Firing on Unarmed Citizens causing Several Casualties And Injuries"
                 }
-              },
-              {
-                "type": "paragraph",
-                "class": "",
-                "content": {
-                  "en": " "
-                }
               }
             ]
           }
@@ -471,13 +411,6 @@
                 "content": {
                   "en": "Human Rights Alert is a Manipur based human rights organisation. The Asian Human  Rights Commission is a regional non-governmental organisation monitoring and lobbying human rights issues in Asia."
                 }
-              },
-              {
-                "type": "paragraph",
-                "class": "",
-                "content": {
-                  "en": " "
-                }
               }
             ]
           }
@@ -504,13 +437,6 @@
                 "content": {
                   "en": "BOX 3"
                 }
-              },
-              {
-                "type": "paragraph",
-                "class": "",
-                "content": {
-                  "en": " "
-                }
               }
             ]
           }
@@ -532,13 +458,6 @@
                 "class": "fw-bold",
                 "content": {
                   "en": "DELHI BASED CIVIL SOCIETY GROUPS DEMAND THE REPEAL OF AFSPA."
-                }
-              },
-              {
-                "type": "paragraph",
-                "class": "",
-                "content": {
-                  "en": " "
                 }
               }
             ]

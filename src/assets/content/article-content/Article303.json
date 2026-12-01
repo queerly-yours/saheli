@@ -1,12 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "The Kashmir Lockdown One Year On."
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "At 11:15 am on 5 August 2019, Home Minister Amit Shah announced that the President had already passed orders effectively abrogating Article 370 1 , by extending all the provisions of the constitution to the state of Jammu and Kashmir (J&K). Through convoluted and unconstitutional processes and amendments, he then introduced the J&K Reorganisation Bill in the Parliament - a power that the Parliament would not have been allowed to under the unamended Article 370. Amid loud protests and disruption, the Bill was passed bifurcating the state into two Union Territories: Ladakh, and Jammu and Kashmir. The UT of Ladakh is under the direct control of the Union Government through the Lt. Governor, while the UT of J&K has a Legislative Assembly of its own with extremely limited powers, and is also overall under the Lt. Governor."
@@ -1444,13 +1438,6 @@
         "class": "",
         "content": {
           "hi": [
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
-              }
-            },
             {
               "type": "paragraph",
               "class": "fw-bold",

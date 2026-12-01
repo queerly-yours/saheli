@@ -1,37 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "WOMEN’S MOVEMENT: Trends and Dilemmas"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "WOMEN’S MOVEMENT: Trends and Dilemmas"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Report of a Seminar Organized by Saheli"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "On the Occasion of International Women's Day"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter July 1999"
-      },
-      "class": "fs-italic"
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "March 8th is a historical day, a symbol of the struggle waged against exploitation and oppression by women all over the world, for over a century. It is a day to express and demonstrate our collective strength and to renew our struggle for equality and justice. This year we decided to get together to analyse the various trends within the women's movement in India, and the challenges and dilemmas we face today."
@@ -1098,12 +1067,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अंतरराष्ट्रीय महिला दिवस पर सहेली द्वारा आयोजित गोष्ठी की रिपोर्ट — न्यूज़लेटर, जुलाई 1999"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

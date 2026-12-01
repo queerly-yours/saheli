@@ -22,15 +22,27 @@ import { heroChevronLeft, heroChevronRight } from '@ng-icons/heroicons/outline';
 import { ArticleComponent } from '../article/article.component';
 import { ArchiveSliderComponent } from '../shared/archive-slider/archive-slider.component';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TemporaryArticleNavigationComponent } from './temporary-article-navigation.component';
 
 @Component({
   selector: 'app-category',
-  imports: [AccordionComponent, ArticleSummaryComponent, HeaderLinesComponent, CategoryPopComponent, NgClass, CapitalizePipe, UpperCasePipe, NgIcon, ArticleComponent, ArchiveSliderComponent],
+  imports: [AccordionComponent, ArticleSummaryComponent, HeaderLinesComponent, CategoryPopComponent, NgClass, CapitalizePipe, UpperCasePipe, NgIcon, ArticleComponent, ArchiveSliderComponent, TemporaryArticleNavigationComponent],
   templateUrl: './details.component.html',
   styleUrl: './details.component.scss',
   providers: [provideIcons({ heroChevronLeft, heroChevronRight })]
 })
 export class DetailsComponent {
+  // Pilot wording is explicit: automatic title casing damages acronyms such as IWHM.
+  readonly editorialPilotHeaders: Record<string, { title: string; subtitle: string }> = {
+    Article6: { title: "10th International Women's Health Meet (IWHM), Delhi", subtitle: 'Sharing thoughts and experiences' },
+    Article12: { title: '81st Amendment Bill', subtitle: 'Reserving opinion' },
+    Article42: { title: 'Breaking silences. Talking issues. Singing perspectives…', subtitle: 'Evolving new languages of resistance.' },
+    Article471: { title: 'The weapon', subtitle: '' },
+  };
+
+  get editorialPilotHeader() {
+    return this.currentLang === 'en' ? this.editorialPilotHeaders[this.categoryData?.id] : undefined;
+  }
 
   categoryData!: any;
   private destroyRef = inject(DestroyRef);

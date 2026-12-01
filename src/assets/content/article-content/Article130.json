@@ -1,40 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "LOOKING AT DOMESTIC VIOLENCE"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "LOOKING AT DOMESTIC VIOLENCE: A SAHELI PRESENTATION"
-      }
-    },
-    {
-      "type": "paragraphCombo",
-      "class": "",
-      "content": {
-        "en": [
-          {
-            "type": "paragraph",
-            "class": "fs-italic",
-            "content": {
-              "en": "Newsletter Jan - Apr 2002"
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "fw-bold",
-            "content": {
-              "en": " "
-            }
-          }
-        ]
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "There are several organisations fighting against violence on women at various levels. It was felt that co-ordination among such women’s organisations, exchange of ideas and experiences will help in formulating the strategies to fight violence against women in a more sustained and consolidated way too. Stree Chetna of Nagpur made an effort in this"

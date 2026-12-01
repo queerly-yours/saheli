@@ -13,18 +13,6 @@
       }
     },
     {
-      "type": "subHeading",
-      "content": {
-        "en": "That is many a question"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Jan- Apr 2004"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "A letter on an e-list last September titled “PUBLIC INTEREST ALERT: Delhi Times promotes pornography and alcoholism” became the trigger for a fresh debate within Saheli on issues of censorship, morality, pornography and representation of women in the media. While the letter urged readers to approach women's groups to “take up the issue on a large scale”, it drew responses from many other quarters debating censorship vs. freedom of speech, and expressing concerns that often conflated sex work with trafficking, consuming alcohol with alcoholism, and sexually explicit material with pornography that directly led to violence against women."
@@ -558,13 +546,6 @@
             "class": "",
             "content": {
               "hi": [
-                {
-                  "type": "paragraph",
-                  "class": "",
-                  "content": {
-                    "hi": ""
-                  }
-                },
                 {
                   "type": "paragraph",
                   "class": "fw-bold",

@@ -1,24 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "OPENING UP NEW ISSUES, RE-OPENING OLD DEBATES"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "OPENING UP NEW ISSUES, RE-OPENING OLD DEBATES"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter July 2000"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "In different places and in different ways, in groups and as individuals, women and women’s groups are addressing a spectrum of issues. At Saheli, we believe that there is much to be learnt from the diversity of these experiences. At the same time, because we locate our own struggles within wider struggles for social change, we also believe it is important to draw connections between one struggle and another, and collectively debate strategies."
@@ -128,12 +110,6 @@
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "नए मुद्दों पर रोशनी और पुरानी बहसों पर पुनर्विचार"
-        }
-      },
       {
         "type": "paragraph",
         "content": {

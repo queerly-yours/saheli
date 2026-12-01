@@ -1,25 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "From Fukushima to Jaitapur: Time to rethink nuclear"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "FROM FUKUSHIMA TO  JAITAPUR: TIME  TO  RETHINK  NUCLEAR"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Jan - Aug 2011"
-      },
-      "class": "fw-bold"
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "It has been more than 4 months since a major nuclear accident took place in Fukushima, Japan in the wake of a very powerful earthquake followed by tsunami. The process of evaluation of damage and consequences continues. Three other major accidents had taken place until then in nuclear power plants - at Mayak in USSR in 1957, Three Mile Island in the U.S. in 1979 and Chernobyl in USSR in 1986. Only after a few weeks, unable to contain the damage, Fukushima accident was also rated 7 – the most damaging category by IAEC (International Atomic Energy Commission) making it as serious as the disaster in Chernobyl which the world is still coming to terms with."
@@ -181,13 +162,6 @@
             "class": "",
             "content": {
               "en": "After the Fukushima disaster the protests intensified and assumed an all India character."
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "fs-italic",
-            "content": {
-              "en": " "
             }
           },
           {

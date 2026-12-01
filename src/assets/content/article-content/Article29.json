@@ -1,30 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "ANYTHING GOES...IN THE NAME OF NATIONAL SECURITY"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "ANYTHING GOES...IN THE NAME OF NATIONAL SECURITY"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Case Study of a Tribal Woman in the Clutches of Chhattisgarh Police: Soni Sori"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Sep 2011 - Apr 2012"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "Unfortunately, Soni Sori is not a name we are likely to forget in a hurry."
@@ -652,12 +628,6 @@
   "sectionsByLanguage": {
     "hi": [
       {
-        "type": "subHeading",
-        "content": {
-          "hi": "सोनी सोरी की आपबीती"
-        }
-      },
-      {
         "type": "paragraph",
         "content": {
           "hi": "दुर्भाग्यवश, सोनी सोरी, ऐसा नाम नहीं है जिसे हम जल्दबाजी में भुला बैठें। याद है मथुरा, 16 साल की आदिवासी लड़की, - जिसका 1974 में, महाराष्ट्र के चंदरपुर जिले में देसई गंज पुलिस थाने में दो पुलिसकर्मियों द्वारा बलात्कार किया गया था, उसके रिश्तेदार बाहर बैठे न्याय के लिए इंतज़ार कर रहे थे... और सुप्रीम कोर्ट द्वारा दोषियों को यह कहकर दोष मुक्त कर दिया गया था कि मथुरा के शरीर पर कोई 'चोट के निशान नहीं थे, जिससे पता चले कि उसने यौनिक हमले का विरोध किया हो, और उसे देखकर लगता है कि 'वह सेक्स की आदी' है।"
@@ -948,13 +918,6 @@
                   "class": "",
                   "content": {
                     "hi": "पूरे दो दिन तक यह दल एक अधिकारी से दूसरे अधिकारी तक चक्कर लगाता रहा। हर अधिकारी कोई भी निर्णय लेने या अनुमति न देने का"
-                  }
-                },
-                {
-                  "type": "paragraph",
-                  "class": "fs-italic",
-                  "content": {
-                    "hi": " "
                   }
                 },
                 {

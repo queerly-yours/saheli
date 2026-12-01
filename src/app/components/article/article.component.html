@@ -3,7 +3,8 @@
     <div class="image-combo" [ngClass]="combo.class">
         @for (item of combo.content; track $index) {
         <div class="image-combo-item">
-            <img [src]="imageURL + articleId + item.url" [alt]="item.alt[currentLang]" [class]="item.class" />
+            <img [src]="imageURL + articleId + item.url" [alt]="item.alt[currentLang]" [class]="item.class"
+                [style.width.px]="item.displayWidth ?? null" />
             @if(item.creditType === elements.TEXT){
             <span class="credit">
                 <span [innerHTML]="item.credit | articleLinks"></span>
@@ -195,7 +196,7 @@
 
     <!--- POETRY --->
     @case (elements.POETRY) {
-    <div>
+    <div [ngClass]="section.class" [attr.lang]="currentLang">
         @for(item of section.content[currentLang]; track $index) {
         <div class="article-poetry"><span [innerHTML]="item | articleLinks"></span></div>
         }

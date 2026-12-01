@@ -1,0 +1,63 @@
+{
+  "jsonFilesParsed": 514,
+  "pilotChecks": [
+    {
+      "article": 6,
+      "language": "en",
+      "imageReferencesPreserved": true
+    },
+    {
+      "article": 6,
+      "language": "hi",
+      "imageReferencesPreserved": true
+    },
+    {
+      "article": 12,
+      "language": "en",
+      "imageReferencesPreserved": true
+    },
+    {
+      "article": 12,
+      "language": "hi",
+      "imageReferencesPreserved": true
+    },
+    {
+      "article": 42,
+      "language": "en",
+      "imageReferencesPreserved": true
+    },
+    {
+      "article": 42,
+      "language": "hi",
+      "imageReferencesPreserved": true
+    },
+    {
+      "article": 471,
+      "language": "en",
+      "imageReferencesPreserved": true
+    },
+    {
+      "article": 471,
+      "language": "hi",
+      "imageReferencesPreserved": true
+    }
+  ],
+  "verseLinesPreserved": {
+    "en": 20,
+    "hi": 20
+  },
+  "hindiSongParagraphTextPreserved": true,
+  "tableRowsIncludingHeader": 13,
+  "build": "passed; stylesheet budget warning 11.51kB / 10kB",
+  "browserChecks": [
+    "Article12 English and Hindi tables",
+    "Article42 English and Hindi image loading and widths",
+    "Article42 Hindi song visibility and italics",
+    "Article471 English and Hindi mobile verse at 390px"
+  ],
+  "limitations": [
+    "Pilot not full bilingual editorial sign-off",
+    "Article471 original PDF unavailable",
+    "Other 509 existing catalogue articles not visually reviewed in this pass"
+  ]
+}

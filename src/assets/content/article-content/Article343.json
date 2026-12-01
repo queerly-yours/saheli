@@ -1,18 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "TAKING EXCEPTION TO THE EXCEPTION"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "MARITAL RAPE AND THE LAW IN INDIA"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "It was one of those January mornings. A weak, wintry sun was trying to make its presence felt. The odd- even road experiment of the Delhi government to control vehicular pollution on the streets of Delhi had just come to a close over the weekend and the streets were jammed once again to the gills. But there we were, dashing off to Gargi College for a seminar we were invited to speak at by the Department of Philosophy titled Marital Rape: Philosophical Issues in Violence, part of its annual festival, DIALECTICA 2016. Invited panelists to the event besides Saheli were Dr. Mrinal Satish, Associate Professor of Law, National Law University, Delhi and member Justice Verma Committee (JVC) and Dr Manohar Kumar, Post Doctoral Fellow, IIT, Delhi."
@@ -302,13 +290,6 @@
               "class": "fw-bold",
               "content": {
                 "hi": "*"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " "
               }
             }
           ]

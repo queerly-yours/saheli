@@ -1,36 +1,6 @@
 {
   "sections": [
     {
-      "type": "subHeading",
-      "content": {
-        "en": "TIME FOR ETHICAL QUESTIONS ABOUT MEDICAL ETHICS"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "TIME FOR ETHICAL QUESTIONS ABOUT MEDICAL ETHICS?"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "A Critique and Some Recommendations on the ICMR Consultative Document"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "On Ethical Guidelines of Medical Research"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Newsletter Jan 2000"
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "For almost fifteen years now, we have been working in the area of women's health and have consistently raised questions about unethical practices in biomedical research by governmental and non-governmental agencies. We have drawn attention to the fact that ordinary (and most often, poor and unaware) women and men, have had to pay a steep price in terms of their health and well-being for the sake of such research. In fact, there is adequate evidence to show that in many such research studies, especially contraceptive research, basic requirements of Informed Consent have not been fulfilled, adequate information has not been satisfactorily communicated to trial subjects, sufficient precautions have not been taken to rule out contraindications and the follow-up, monitoring and/or treatment of side effects has been abysmal. In addition, coercion of trial subjects has also been a key area of concern."
@@ -105,13 +75,6 @@
             "class": "fw-bold",
             "content": {
               "en": "1."
-            }
-          },
-          {
-            "type": "paragraph",
-            "class": "",
-            "content": {
-              "en": "         "
             }
           },
           {
