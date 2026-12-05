@@ -79,6 +79,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article23 — image 1",
+            "hi": "लेख 23 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Rape of dalit and adivasi women and girls, who are most vocal and active in struggles, has become a strong weapon in the hands of those in opposition. In 2007, we saw the rape and murder of Tapasi Mallick, a young activist woman who was very active in the struggle at Nandigram in West Bengal. It is for all these reasons that we urgently appeal to the National Commission for Women to directly intervene in this situation and ensure the safety and protection of the women and children from the police and the company goons."
@@ -184,23 +201,6 @@
       "content": {
         "en": "Signed on behalf of: Saheli, Stree Adhikar Sangathan, People’s Union for Democratic Rights, Kashipur Solidarity Group, Jagori, Nirantar Centre for Gender Education, INSIGHT Foundation, Chengara Solidarity."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article23 — image 1",
-            "hi": "लेख 23 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -276,6 +276,23 @@
         "content": {
           "hi": "संघर्ष क्षेत्र के लोग ज्यादातर दिहाड़ी मजदूरी पर अपना पेट पालते हैं। यहां जिन लोगों ने नाकाबंदी कर रखी है, वे काम की खोज में निकली महिलाओं के साथ गौखिक व शारीरिक दुर्व्यवहार करते हैं। कंपनी के गुंडे अकसर इन महिलाओं को रास्ते में रोककर बदतमीजी करते हैं और पुलिस इन महिलाओं को हिरासत में ले लेती है। पिछले कुछ दिनों में बच्चों को स्कूल जाने से भी रोका जा रहा है। लड़कियों को भी क्षेत्र से बाहर निकलने पर शारीरिक और मौखिक रूप से प्रताड़ित किया जा रहा है। हमारे कुछ साथी, जो इस क्षेत्र से आए हैं, उन्होंने बताया कि एक महिला को अत्यंत असुरक्षित स्थिति में अपने बच्चे को जन्म देना पड़ा क्योंकि वह बाहर नहीं जा पाई। प्राथमिक स्वास्थ्य सेवा और दवाइयों की कमी के कारण जिंदगी दूभर हो गई है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article23 — image 1",
+              "hi": "लेख 23 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -373,23 +390,6 @@
           "hi": "हस्ताक्षरित द्वारा सहेली, स्त्री अधिकार संगठन, पीपल्स यूनियन फार डैमोक्रेटिक राइट्स, काशीपुर सौलिडैरिटि ग्रुप, जागोरी, निरंतर, सैन्टर फार जेंडर एण्ड ऐजुकेशन, इनसाइट फाउन्डेशन, चंगरा सौलिडेरिटि ।"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article23 — image 1",
-              "hi": "लेख 23 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -29,10 +29,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article360 — image 1",
+            "hi": "लेख 360 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The memory of the violence on Ambedkar Jayanti is still fresh in our minds, as we woke to the arrest of the leadership of All India Union of Forest Working People. On 30 June 2015, as the workers of the organisation prepared themselves for a rally against illegal land acquisition and looting of natural resources, the office was raided by the Uttar Pradesh police without a search warrant and subjected the workers to abuses and insults. Roma and Sokalo Gond were arrested on the basis of three FIRs, none of which mentioned their names. They were brought before the local court and their bail has been denied. Yet another instance of the State targeting activists through indiscriminate arrests."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article360 — image 2",
+            "hi": "लेख 360 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -57,48 +91,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "PG 9"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "IMAGE 1 : Protest rally against the harassment of Teesta Setalvad and Javed Anand. Mumbai. 20 July 2015"
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article360 — image 1",
-            "hi": "लेख 360 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article360 — image 2",
-            "hi": "लेख 360 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -112,6 +106,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "PG 9"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "IMAGE 1 : Protest rally against the harassment of Teesta Setalvad and Javed Anand. Mumbai. 20 July 2015"
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -146,6 +152,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article360 — image 1",
+              "hi": "लेख 360 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -173,6 +196,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article360 — image 2",
+              "hi": "लेख 360 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -204,42 +244,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "Protest rally against the harassment of Teesta Setalvad and Javed Anand. Mumbai. 20 July 2015"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article360 — image 1",
-              "hi": "लेख 360 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article360 — image 2",
-              "hi": "लेख 360 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -253,6 +259,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "Protest rally against the harassment of Teesta Setalvad and Javed Anand. Mumbai. 20 July 2015"
+        }
       }
     ]
   }

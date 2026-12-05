@@ -90,6 +90,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article445 — image 1",
+            "hi": "लेख 445 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "-M. K. Krishnan, Secretary, National Council, CPI."
@@ -166,23 +183,6 @@
       "content": {
         "en": "-M. P. Wakf Board."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article445 — image 1",
-            "hi": "लेख 445 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -196,7 +196,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "मेहमूना खातून, व्याख्याता, अमरावती विश्वविद्यालय क्या यह ( पति से खर्चा पाना ) मेरा हक नहीं है ? उसने मेरी जिंदगी तबाह कर दी ( दो महीने का गर्भ रहते तलाक देकर ) जबकि मेरी कोई गलती नहीं थी ? क्या उसे अपने किये की थोड़ी भी कीमत नहीं अदा करनी चाहिए ?\""
+          "hi": "मेहमूना खातून, व्याख्याता, अमरावती विश्वविद्यालय क्या यह ( पति से खर्चा पाना ) मेरा हक नहीं है? उसने मेरी जिंदगी तबाह कर दी ( दो महीने का गर्भ रहते तलाक देकर ) जबकि मेरी कोई गलती नहीं थी? क्या उसे अपने किये की थोड़ी भी कीमत नहीं अदा करनी चाहिए?\""
         }
       },
       {
@@ -240,6 +240,23 @@
         "content": {
           "hi": "\"यह विधेयक कोई उत्तराधिकार में मिला कानून तो है नहीं । यह तो एक नया अधिनियम है जो मानवीय और मौलिक अधिकारों पर सीधी चोट है\" यह सिर्फ मुसलमान औरतों के लिए ही नहीं बल्कि देश की सभी औरतों और न्याय प्रिय नागरिकों के लिए एक चुनोती है ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article445 — image 1",
+              "hi": "लेख 445 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -306,23 +323,6 @@
         "content": {
           "hi": "\" वक्फ बोर्ड केन्द्र सरकार से पैसों की मांग करेगा...हमारी माली हालत इतनी खस्ता है कि इसके सिवाय हमारे पास कोई चारा नहीं ।\""
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article445 — image 1",
-              "hi": "लेख 445 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

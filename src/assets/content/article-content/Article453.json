@@ -85,6 +85,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article453 — image 1",
+            "hi": "लेख 453 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -483,23 +500,6 @@
       "content": {
         "en": "Translated from the original poem, Baap ki Topi by Moradabad-based teacher and poet, Shanti Yadav in Dalit Nirvachit Kavitaein. Published by Itihaasbodh Prakashan, 2006."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article453 — image 1",
-            "hi": "लेख 453 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -557,6 +557,23 @@
         "content": {
           "hi": "रजनी ने अपनी बात सहेली में सक्रिय रहे समय की याद करते हुए रखी। दो दशक पहले अपने शुरूआती दिनों में 'सहेली' के साथ काम करते हुए उसे अक्सर लगता कि मार्क्सवादी नारीवादी और जातिवादी संघर्षो से जुड़े सवाल महिला समूहों में भी क्यों नहीं उठाए जाते । और आज जब उनके काम का केन्द्र दलित महिलाएं हो गया है, वह अब भी महसूस करती है कि जाति, वर्ग और जेन्डर किस प्रकार मिल कर काम करते हैं, लेकिन आन्दोलन में व्याप्त बौद्धिक दृष्टिकोण अभी भी महिलाओं पर जाति आधारित हिंसा और भेदभाव के साथ उसके सम्बन्ध को नहीं देख पा रहे हैं। रजनी के अनुसार फिर भी सच्चाई यही है कि उत्पीड़ित महिलाओं के नाते आज हमारे इकट्ठा होकर काम करने की जरूरत पहले से कहीं और बढ़ गई है । यह भी सही है कि महिला आन्दोलन ने जाति / समुदाय आधारित हिंसा के कई मामलों को उठाया है-जैसे खैरलांजी मामला, या फिर 24 नवम्बर 2007 को गुवाहाटी में हुआ मामला जिसमें आदिवासी प्रदर्शनकारियों का स्थानीय निवासियों के साथ झगड़ा हुआ और इस दौरान भीड़ ने एक युवा आदिवासी महिला को खुलेआम नंगा कर उसके गुप्तांगों पर पैरों और हाथों से प्रहार किया। जब वह डरी हुई महिला अपने बचाव में शहर भर में दौड़ रही थी तो बहुत से पुरुषों ने इस सब की फोटो खींची। कई महिला संगठनों ने इसका विरोध किया, लेकिन क्या हम सच में इस मामले को दलित और आदिवासी महिलाओं पर सदियों से हो रही हिंसा, यानि कि औरतों को नंगा कर सार्वजनिक रूप से घुमाना के प्रतिबिम्ब के रूप में समझते हैं? रजनी का सवाल था ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article453 — image 1",
+              "hi": "लेख 453 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -881,23 +898,6 @@
         "content": {
           "hi": "टोपी का ताज ।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article453 — image 1",
-              "hi": "लेख 453 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

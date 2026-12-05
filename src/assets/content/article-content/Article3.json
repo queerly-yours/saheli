@@ -1,42 +1,12 @@
 {
   "sections": [
     {
-      "type": "bannerImage",
-      "layout": "center",
-      "image": {
-        "url": "/1.png",
-        "alt": {
-          "en": "Kaun Jaat performance at Hyderabad Central University",
-          "hi": ""
-        },
-        "credit": "",
-        "creditUrl": "",
-        "creditType": "text"
-      }
-    },
-    {
       "type": "paragraph",
       "class": "fs-italic",
       "content": {
         "en": "In 2009, we created a play titled ‘Kaun Jaat’ on the hold of caste, community and religious identity on women’s lives, sexuality and autonomy. It was a complex and rich process, which resulted in a play structured around monologues of women who share their experiences of being single, Dalit, in an interreligious marriage, lesbian, victims of sexual assault during conflict and so on. We have consequently also used the play as a tool in presentations etc. to open up the issues for discussion. Later the same year, one of our members, Akshara, moved to Hyderabad Central University for further studies. What follows is her account of how Kaun Jaat happened at HCU.",
         "hi": "देर रात जब मैं और मेरी एक दोस्त अपने हौस्टल जा रहे थे, तो सड़क पर लगे एक बिजली के खम्बे से आती रोशनी को देख हमने यूंही कहा कि ये जगह नुक्कड़ नाटक करने के लिए कितनी बढ़िया है। बस, ये सब तभी शुरू हुआ। उस दौरान विश्वविद्यालय में हो रही घटनाएं हमें परेशान कर रही थीं। हम इसी उधेड़बुन में थे कि इनसे उपजते सवालों को कैसे उठाया जाए। मुख्य तौर पर हमें लग रहा था कि एक स्पष्ट स्त्रीवादी आवाज़ का सामने आना ज़रूरी है। जो जाति के मुद्दे पर छिड़ी बहस में एक नया दृष्टिकोण रखने में और कैम्पस में दक्षिणपंथी विचारधारा की बढ़ती उपस्थिति के खिलाफ उठ रहे विरोध में जुड़ने के लिए अहम होगी। वर्ष 2007 में सहेली ने विवाह, साम्प्रदायिकता, जाति और पहचान के मुद्दों की समीक्षा कर एक रिपोर्ट निकाली थी ‘वॉयसिज़ फ्रॉम विदिन’। हमने इसी रिपोर्ट को आधार बनाकर सहेली के नाटक ‘कौन जात?' का मंचन करने का फैसला किया। मोनोलॉग यानि एकालाप और गीतों के माध्यम से इस नाटक में जाति और आरक्षण से लेकर संघर्ष की स्थिति में महिलाओं के अनुभवों तक, कई मुद्दों को उठाया गया।"
       }
-    },
-    {
-      "type": "imageCombo",
-      "content": [
-        {
-          "type": "image",
-          "url": "/2.png",
-          "alt": {
-            "en": "Kaun Jaat street-play performance",
-            "hi": ""
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     },
     {
       "type": "paragraph",
@@ -76,7 +46,23 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "imageCombo",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Kaun Jaat street-play performance",
+            "hi": ""
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
+      "type": "subHeading",
       "class": "fw-bold",
       "content": {
         "en": "Some of the actors shared their experiences:",
@@ -100,14 +86,14 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "“It wasn’t the easiest thing to match our levels of seriousness and dedication to the play from the outset. My first jolt out of my passive attitude towards some of these issues related to violence against women was reading the Saheli report, and the discussions that followed around it amongst us. What followed was a deep dive into an emotional journey. Initially, each session was dedicated to creating story that was further fleshed out through interrogations and questions about the character itself. Slowly I saw the life of Meenakshi seep into me over the days of practice. And not just Meenakshi, but Bilkis, Rashida, Sapna, everybody..almost like we were a bunch of women living together, laughing together, going over our lives together and finding the strength to voice it and fight against it.”",
+        "en": "“It wasn’t the easiest thing to match our levels of seriousness and dedication to the play from the outset. My first jolt out of my passive attitude towards some of these issues related to violence against women was reading the Saheli report, and the discussions that followed around it amongst us. What followed was a deep dive into an emotional journey. Initially, each session was dedicated to creating a story that was further fleshed out through interrogations and questions about the character itself. Slowly I saw the life of Meenakshi seep into me over the days of practice. And not just Meenakshi, but Bilkis, Rashida, Sapna, everybody..almost like we were a bunch of women living together, laughing together, going over our lives together and finding the strength to voice it and fight against it.”",
         "hi": "“वैसे हम नाटक के प्रति शुरुआत से ही इतने संजीदा और समर्पित नहीं थे। महिलाओं के खिलाफ हिंसा से जुड़े मुद्दों पर मेरी जानकारी और समझ सहेली की रिपोर्ट पढ़ने से और फिर उस पर आपस में चर्चा करने से ही बनी। इसके बाद तो जैसे हम एक भावनात्मक सफर पर निकल पड़े। पहले बैठक में एक कहानी गढ़ी जाती और फिर उसके पात्र के सभी पहलुओं पर चर्चा कर उसे और निखारा जाता। अभ्यास करते-करते मैंने मीनाक्षी को अपने ज़हन में उतरते देखा। और फिर मीनाक्षी ही नहीं, पर बिल्किस, रशीदा, सपना सभी को... जैसे हम सब महिलाएं एक साथ ही रहती हों, सुख-दुख बांटती हों और अपने हकों के लिए आवाज़ उठाने की हिम्मत रखती हों।\""
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "“For me, Kaun Jaat was surely was an experience of speaking out. But what made it enriching was discovering and understanding why it was so essential to speak out – within the university space and in the context outside of it, starting from my family to the local bar. I can never forget how we didn’t even need cues to break into contagious chants collectively, irrespective of whether it was a bus stop or the shopping complex - ‘Farak padta hai humein is liye farak hum layenge’ (It makes a difference to us so we will bring about the change)! The collective energy that ran through the six of us was bustling and brimming and overflowing. Every night for those few months, we friends would walk down empty corridors to that open enclosure we practiced at. It often resounds of Meenakshi, Rashida, Leena, Sapna, Bilkis, Surekha. I drowned worries of pending assignments in laughter and character play, reclaiming unknown parts of me, tying myself with common threads of feelings with friends and generations of women.",
+        "en": "“For me, Kaun Jaat surely was an experience of speaking out. But what made it enriching was discovering and understanding why it was so essential to speak out – within the university space and in the context outside of it, starting from my family to the local bar. I can never forget how we didn’t even need cues to break into contagious chants collectively, irrespective of whether it was a bus stop or the shopping complex - ‘Farak padta hai humein is liye farak hum layenge’ (It makes a difference to us so we will bring about the change)! The collective energy that ran through the six of us was bustling and brimming and overflowing. Every night for those few months, we friends would walk down empty corridors to that open enclosure we practiced at. It often resounds of Meenakshi, Rashida, Leena, Sapna, Bilkis, Surekha. I drowned worries of pending assignments in laughter and character play, reclaiming unknown parts of me, tying myself with common threads of feelings with friends and generations of women.",
         "hi": "‘कौन जात?' के जरिए मैं अपनी आवाज़ उठाने का साहस जुटा पाई। लेकिन शायद उससे भी ज़रूरी था ये समझ पाना कि आवाज़ उठाना ज़रूरी क्यों है, विश्वविद्यालय के अंदर और बाहर दोनों दुनिया में। मेरे परिवार से लेकर शराब पीने के बार तक में। मैं कभी नहीं भूल सकती कैसे, बस स्टॉप हो या शॉपिंग कॉम्पलेक्स, हम एक-दूसरे से बिना कुछ कहे ही एक साथ बोल पड़ते थे- “फर्क पड़ता है हमें इसलिए फर्क हम लाएंगे”। हम छह महिलाओं की सामूहिक ऊर्जा उबल-उबल के छलकती रहती थी। उन कुछ महीनों के दौरान, हम रोज़ रात खाली गलियारों से होते हुए उस कोने तक जाते थे जिसे हमने नाटक के अभ्यास के लिए चुना था। अब भी वहां से मीनाक्षी, रशीदा, लीना, सपना, बिल्किस और सुरेखा की आवाज़ें गूंज उठती हैं। उन दिनों मैंने अपने पाठ्यक्रम से जुड़े काम की चिंता को दोस्तों की हंसी और पात्रों की आवाज़ों में डुबो दिया था। दोस्तों और अलग पीढ़ी की महिलाओं के साथ अपने दिल के तार जोड़ने और खुद को दोबारा समझने का वक्त दिया था।"
       }
     },
@@ -129,41 +115,11 @@
   "sectionsByLanguage": {
     "hi": [
       {
-        "type": "bannerImage",
-        "layout": "center",
-        "image": {
-          "url": "/1.png",
-          "alt": {
-            "en": "Kaun Jaat performance at Hyderabad Central University",
-            "hi": ""
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      },
-      {
         "type": "paragraph",
         "class": "fs-italic",
         "content": {
           "hi": "देर रात जब मैं और मेरी एक दोस्त अपने हौस्टल जा रहे थे, तो सड़क पर लगे एक बिजली के खम्बे से आती रोशनी को देख हमने यूंही कहा कि ये जगह नुक्कड़ नाटक करने के लिए कितनी बढ़िया है। बस, ये सब तभी शुरू हुआ। उस दौरान विश्वविद्यालय में हो रही घटनाएं हमें परेशान कर रही थीं। हम इसी उधेड़बुन में थे कि इनसे उपजते सवालों को कैसे उठाया जाए। मुख्य तौर पर हमें लग रहा था कि एक स्पष्ट स्त्रीवादी आवाज़ का सामने आना ज़रूरी है। जो जाति के मुद्दे पर छिड़ी बहस में एक नया दृष्टिकोण रखने में और कैम्पस में दक्षिणपंथी विचारधारा की बढ़ती उपस्थिति के खिलाफ उठ रहे विरोध में जुड़ने के लिए अहम होगी। वर्ष 2007 में सहेली ने विवाह, साम्प्रदायिकता, जाति और पहचान के मुद्दों की समीक्षा कर एक रिपोर्ट निकाली थी ‘वॉयसिज़ फ्रॉम विदिन’। हमने इसी रिपोर्ट को आधार बनाकर सहेली के नाटक ‘कौन जात?' का मंचन करने का फैसला किया। मोनोलॉग यानि एकालाप और गीतों के माध्यम से इस नाटक में जाति और आरक्षण से लेकर संघर्ष की स्थिति में महिलाओं के अनुभवों तक, कई मुद्दों को उठाया गया।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "content": [
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Kaun Jaat street-play performance",
-              "hi": ""
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       },
       {
         "type": "paragraph",
@@ -192,6 +148,22 @@
         "content": {
           "hi": "नाटक करने के फैसले से नाटक के मंचन तक का अनुभव अदभुत था। हम सब के लिए ये एक निजी सफर था जिसमें नित नए सवालों से जूझना पड़ा। हम साथ आए भी इसी वजह से थे कि इन सवालों को विश्वविद्यालय में उठाएंगे, साथ ही इनकी पेचीदगियों पर अपनी समझ बेहतर करेंगे।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Kaun Jaat street-play performance",
+              "hi": ""
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",

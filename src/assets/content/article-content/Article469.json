@@ -55,6 +55,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article469 — image 1",
+            "hi": "लेख 469 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "K: \"The question really is of what kind of organisation is needed in this context-what our role should be. Should we continue working in the same manner?\""
@@ -103,6 +120,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article469 — image 2",
+            "hi": "लेख 469 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "P: \"Or is that women are coming out because there are women's organisations to support them....\""
@@ -145,6 +179,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article469 — image 3",
+            "hi": "लेख 469 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The women who come may or may not approve of our culture, but we do not impose it on them. What is most important to a woman who comes to Saheli is that she knows we will stand by her.\""
@@ -173,6 +224,23 @@
       "content": {
         "en": "M: \"But in terms of the decisions they take regarding their problems - don't we impose our point of view; don't we make judgements?\""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article469 — image 4",
+            "hi": "लेख 469 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -217,6 +285,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article469 — image 5",
+            "hi": "लेख 469 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "G: \"It comes down almost to the individual policeman. They vary from being extremely cooperative, to hostile and corrupt.\""
@@ -253,6 +338,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article469 — image 6",
+            "hi": "लेख 469 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "R: \"I feel we do spend a lot of time with the women who come to Saheli-but yes the quantum of work has increased enormously I guess it’s bound to affect things.\""
@@ -287,6 +389,23 @@
       "content": {
         "en": "S: \"So, if we feel we need to now move towards more extensive work, how are we going to do it? Apart from working with the women who come to Saheli at a different level, I mean.\""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article469 — image 7",
+            "hi": "लेख 469 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -347,107 +466,6 @@
       "content": {
         "en": "R: \"Remember, our first priority is helping women. Whether individually, or on a wider scale. That has been the basis of our work and it must continue to be so.\""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article469 — image 1",
-            "hi": "लेख 469 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article469 — image 2",
-            "hi": "लेख 469 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article469 — image 3",
-            "hi": "लेख 469 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article469 — image 4",
-            "hi": "लेख 469 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article469 — image 5",
-            "hi": "लेख 469 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article469 — image 6",
-            "hi": "लेख 469 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article469 — image 7",
-            "hi": "लेख 469 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -502,6 +520,23 @@
           "hi": "स: \"और यह सिर्फ़ महिलाओं के लिए ही नहीं है। हर तरफ़ हिंसा है - सबसे खुली और ज़ाहिर किस्म की हिंसा, और क्रूरता है। नागरिक आज़ादियों का छिनना, बढ़ता हुआ आर्थिक दबाव - मुझे सचमुच बहुत उदासी महसूस होती है। सब कुछ इतना बेकार और बेमतलब सा लगता है।\""
         },
         "class": "fw-bold"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article469 — image 1",
+              "hi": "लेख 469 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -598,6 +633,23 @@
         "class": "fw-bold"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article469 — image 2",
+              "hi": "लेख 469 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "ग: \"हाँ, हम उच्च वर्ग से हैं, अंग्रेज़ी बोलती हैं - हम पश्चिमी शैली के कपड़े पहनती हैं। लेकिन पुरुषप्रधान समाज में एक महिला के तौर पर हमारे अस्तित्व के लिए ये बातें बाहरी हैं।"
@@ -625,6 +677,23 @@
         "class": "fw-bold"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article469 — image 3",
+              "hi": "लेख 469 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "न: \"ठीक है, लेकिन सहेली में हमने एक-दूसरे के साथ बराबरी का रिश्ता बनाना सीखा है - चाहे वे किसी भी वर्ग की औरतें हों। चाहे ऑफिस में साथ बैठना हो, अपनी परेशानियाँ आपस में बाँटना हो, या फिर प्रदर्शनों में साथ-साथ मार्च करना हो। हम साथ गाते हैं - साथ नाचते हैं और साथ हँसते हैं। हमारे बीच कई जज़्बाती पुल बने हुए हैं...\""
@@ -650,6 +719,23 @@
           "hi": "अ: \"सबसे ज़रूरी बात यह है कि अगर कोई औरत हमारी राय से अलग कोई फ़ैसला करती है, तब भी हम उसका साथ नहीं छोड़ते। बल्कि, वह जिस भी हालात को चुनने का फ़ैसला करती है, उसका सामना करने के लिए हम उसे और मज़बूत बनाने की कोशिश करते हैं।\""
         },
         "class": "fw-bold"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article469 — image 4",
+              "hi": "लेख 469 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -685,6 +771,23 @@
         "class": "fw-bold"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article469 — image 5",
+              "hi": "लेख 469 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "ग: \"हर एक पुलिसवाले की बात अलग हो जाती है। वे बहुत ज़्यादा सहयोग करने वाले भी हो सकते हैं, और दुश्मन जैसा बर्ताव करने वाले या भ्रष्ट भी।\""
@@ -715,6 +818,23 @@
           "hi": "र: \"मुझे लगता है कि ऐसा इसलिए है क्योंकि हम उन्हें ऐसी गतिविधियों में शामिल नहीं कर पाए हैं, जिनसे वे अपनी समस्याओं को एक बड़े संदर्भ में देख सकें। वे अब भी अपनी समस्याओं को सिर्फ़ अपनी निजी, व्यक्तिगत समस्या ही मानती हैं।\""
         },
         "class": "fw-bold"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article469 — image 6",
+              "hi": "लेख 469 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -748,6 +868,23 @@
           "hi": "स: \"हम आपस में मिलने और नियमित सत्र आयोजित करने की कोशिश भी कर सकते हैं - ऐसे मंच जहाँ महिलाएँ अपनी समस्याओं को सामूहिक रूप से देख सकें, और अपनी भावनाओं को सामूहिक रूप से व्यक्त करना सीख सकें। शायद इससे एक नई चेतना जागेगी।\""
         },
         "class": "fw-bold"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article469 — image 7",
+              "hi": "लेख 469 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -829,107 +966,6 @@
         "content": {
           "hi": "-----------------------x---------------------------------------------------------------x----------------------------"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article469 — image 1",
-              "hi": "लेख 469 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article469 — image 2",
-              "hi": "लेख 469 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article469 — image 3",
-              "hi": "लेख 469 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article469 — image 4",
-              "hi": "लेख 469 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article469 — image 5",
-              "hi": "लेख 469 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article469 — image 6",
-              "hi": "लेख 469 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article469 — image 7",
-              "hi": "लेख 469 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

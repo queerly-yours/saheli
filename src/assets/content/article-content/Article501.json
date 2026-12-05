@@ -25,6 +25,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article501 — image 1",
+            "hi": "लेख 501 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "The speakers in this session were:"
@@ -63,6 +80,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article501 — image 2",
+            "hi": "लेख 501 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Farah also expressed her frustration at the manner in which the present government is using the language of Beti Bachao (Save the Girl Child). ‘Earlier when governments used the vocabulary of women’s movement, it was felt that they are appropriating our language, but if it works for women, it could still be fine. Within this landscape, however, this kind of apolitical rhetorical sloganeering around women’s issues has robbed it of all meaning, and it is even more important for us to talk to each other without being judgmental.’"
@@ -87,6 +121,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article501 — image 3",
+            "hi": "लेख 501 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "‘The women workers are within the age group of 18-40 years and most have very little education. Coming from the fields to the factories, they are mostly first generation workers for this kind of employment. I mention this here because they are not aware of the concept of unions or organising. That makes it a very big challenge for us to organise them.’"
@@ -105,6 +156,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article501 — image 4",
+            "hi": "लेख 501 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "unions, management and the government” to consider the matter. This resulted in a hike of Rs 1500 in wages in 2014. So now it has become Rs 7500 per month. We hope that by 2017, it will increase to Rs 12,000, which is the minimum wage.’ Pratibha also recollected the events of 18- 19 April 2015, when lakhs of garment workers came out on the streets to protest against the new Provident Fund Amendment which the Central government had passed, and as a result of this protest, the government rolled back the amendment!"
@@ -121,6 +189,23 @@
       "content": {
         "en": "‘Another clear understanding is any people’s movement should be without funding. We have not always worked fully as an autonomous entity – for four years we took funding. From 2010, we are managing our union without any funding, without taking any institutional funding, though it is a challenge to sustain this. We have a small office for Rs 3000 per month. We somehow manage salaries of some full-time workers, which is like an honorarium of just Rs 7000-8000, even lower than the wages of garment workers! Interestingly, all our full timers are leaders of the workers who were targeted by the management and dismissed from their work. So they came to organise and strengthen the workers in the unions, and hence accept this minimum honorarium.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article501 — image 5",
+            "hi": "लेख 501 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -154,6 +239,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article501 — image 6",
+            "hi": "लेख 501 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Reshma congratulated Saheli on behalf of the whole Sahiyar team for completing 35 years. She also remembered Trupti, and said that in a sense she is representing the work and vision of Trupti and others, which is personally a big challenge. And we all knew what she meant, because Trupti was a long time comrade and saathi of many of us in the room."
@@ -179,6 +281,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article501 — image 7",
+            "hi": "लेख 501 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Deepali took over from Reshma saying, ‘If you work in Vadodara, then, not to work on communalism and questions related to the environment is being in denial of reality. There has been a history of communal tensions and violence in the city, and Muslims are a minority community. So our work against communalism has involved two kinds of strategies – one for times of violence, and another in times of peace. During the peace times, we focus on issues of gender, environment and communalism with both, Hindu and Muslim girls working together at every level, in every programme. At the time of communal violence, we see to it that women remain protected and their issues are addressed – that is our core dual strategy.’"
@@ -195,6 +314,23 @@
       "content": {
         "en": "‘Our other work is quite varied. Once in a year, we also take children to churches, temples, mosques and gurudwaras, and we’ve been doing this for many years now. We also organise discussions on those who do not follow any religion. Sometimes we organise meetings on activists like Irom Sharmila to talk about the issues she fought for. In this way, we address issues, but try to do them differently, not necessarily as ‘campaigns’. When we are called in to extend solidarity to other struggles, we demand that those movements also step up and support our politics as well. That is our very clear stand. We may not be large in numbers but we will not compromise our position on these critical issues. We know our direction, and even if we were to take funds from someone, we would not promote their agenda, our focus would not change. We strategize in a manner that we are able to incorporate our issues in whatever we do and convince the funders about our perspective and approach to these issues. We never shirk from talking openly about our issues. And of course, it helps that we have learnt to work with less money,’ she said with a laugh."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article501 — image 8",
+            "hi": "लेख 501 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -219,6 +355,23 @@
       "content": {
         "en": "Chayanika from LABIA – A queer feminist LBT Collective was invited to speak next. She began by saying, ‘When we set up as Stree Sangam in 1995, we did not have the choice about whether to be autonomous or not. We weren’t recognised by anyone other than the women’s movement. At that time, neither the state was supporting us, nor were funders or political parties. So there was no need for struggle for autonomy as they were not even looking at us, we did not exist for them, and probably they even did not know that people like us exist at all. So, because of all this, by default we became autonomous.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article501 — image 9",
+            "hi": "लेख 501 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -246,10 +399,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article501 — image 10",
+            "hi": "लेख 501 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Coming specifically to LBT issues and LABIA itself, Chayanika said, ‘1995 looks so remote, so different from the present times when there is so much talk on sexuality. But there was a time when there was no one talking and it was at that time that we came into existence. As I have said earlier, we became autonomous because we came from autonomous women’s movement. That was our history but that was also our need. We felt a need to sit and talk to each other, to break the invisibilisation and address our concerns, but it was very difficult to get a space for this. I don’t think this was as much of a challenge for feminist groups in 1980s. Of course, now we have come a long way and many changes have taken place. Many times some funders approach us to fund our work, but we have always refused them. But this helped open the issue amongst us as to whether we need funding, and how, we, as an evolving group, think about it. It is very important to understand that after 1995, when we were able to make space for ourselves, we understood there is a need to create space for others too. And we couldn’t deny the need for certain services – be it counselling, legal or other kinds of help, so we needed to figure that out. It was crucial to talk about spaces where women could meet. Remember, we don’t have cruising parks, gay bars, or other such spaces. So it really became a difficult question as to where we can meet. In the present times, though, there are some spaces available for people of a certain class. With the internet too, our ways of interacting and working have changed. In the last 20 years, the focus of our work has been to make LBT communities stronger, and make other people aware of our existence and issues.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/11.png",
+          "alt": {
+            "en": "Article501 — image 11",
+            "hi": "लेख 501 — चित्र 11"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -275,6 +462,23 @@
       "content": {
         "en": "between these two extremes – where there is no one to take care of us but we have to be present for others, especially those within the family – is something we really don’t know how to deal with yet.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/12.jpg",
+          "alt": {
+            "en": "Article501 — image 12",
+            "hi": "लेख 501 — चित्र 12"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -314,9 +518,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/13.jpg",
+          "alt": {
+            "en": "Article501 — image 13",
+            "hi": "लेख 501 — चित्र 13"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "‘Let me give you all some background to this, ‘ Kiran continued. ‘USangramU started working with sex workers like me in 1990-91 on the issue of HIV. In their organisation, there are about 5500 women from three districts of Maharashtra and two districts of Karnataka. When they started working with us they told us about condoms, why they should be used, how they are good for health, how it will save us from HIV, abortions, etc to which we paid no heed. But once a member, Kamla Mausi and a pregnant woman had a fight and they both went to the police station. The police treated the pregnant woman respectfully, and asked Kamla to stand outside while she was requesting them to take her complaint. Meena Sesshu (from Sangram) got to know about this and came to police station, but since she looked like an educated, homely type of ‘madam’, they asked her to come in and treated her with respect. But Meena said that unless they let Kamla in and take her complaint, she will also not come. That was the first time that we understood that we can get support and for that we need to get together, so that we can fight for our rights. If we are on our own, talking about individual rights, people don’t listen to us, but as a collective we can be much stronger.’"
+        "en": "‘Let me give you all some background to this, ’ Kiran continued. ‘Sangram started working with sex workers like me in 1990-91 on the issue of HIV. In their organisation, there are about 5500 women from three districts of Maharashtra and two districts of Karnataka. When they started working with us they told us about condoms, why they should be used, how they are good for health, how it will save us from HIV, abortions, etc to which we paid no heed. But once a member, Kamla Mausi and a pregnant woman had a fight and they both went to the police station. The police treated the pregnant woman respectfully, and asked Kamla to stand outside while she was requesting them to take her complaint. Meena Sesshu (from Sangram) got to know about this and came to police station, but since she looked like an educated, homely type of ‘madam’, they asked her to come in and treated her with respect. But Meena said that unless they let Kamla in and take her complaint, she will also not come. That was the first time that we understood that we can get support and for that we need to get together, so that we can fight for our rights. If we are on our own, talking about individual rights, people don’t listen to us, but as a collective we can be much stronger.’"
       }
     },
     {
@@ -339,6 +560,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/14.jpg",
+          "alt": {
+            "en": "Article501 — image 14",
+            "hi": "लेख 501 — चित्र 14"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "AIDS is in this name, it means that we are working only on AIDS, but is that the only work we do? The answer was no, hence AIDS was changed to Anyay (injustice). So the Veshya AIDS Mukti Parishad runs the state program on AIDS, while Veshya Anyay Mukti Parishad works autonomously on issues that affect us. ‘"
@@ -347,7 +585,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "‘Our organisation is like our family, even though we are all from different villages, districts etc. But we are together, we are one, we are there for each other. Because even today, our voices are not heard. For example, in the context of latest Uanti-trafficking billU, we raised the issue of consultations with sex workers when a law is being made for and about them, but yet we have not been included in the process. Because the truth of the world we live in is, that when we die, nobody even comes to bury us, so we don’t wait for anybody to come and do our last rites. We just do them ourselves. ‘ There was not a single dry eye in the room when Kiran closed with a simple message, ‘We are already fighting for our rights, all we need is your solidarity!’"
+        "en": "‘Our organisation is like our family, even though we are all from different villages, districts etc. But we are together, we are one, we are there for each other. Because even today, our voices are not heard. For example, in the context of latest anti-trafficking bill, we raised the issue of consultations with sex workers when a law is being made for and about them, but yet we have not been included in the process. Because the truth of the world we live in is, that when we die, nobody even comes to bury us, so we don’t wait for anybody to come and do our last rites. We just do them ourselves. ’ There was not a single dry eye in the room when Kiran closed with a simple message, ‘We are already fighting for our rights, all we need is your solidarity!’"
       }
     },
     {
@@ -361,6 +599,23 @@
       "content": {
         "en": "A vibrant and animated discussion followed, with many questions and comments, and a lot of sharing of individual experiences. Most speakers asserted that funding alone is not the key factor in defining autonomy. ‘The age-old definition of autonomy from funders and political parties is not valid any longer,’ said a couple of speakers. ‘There are ways in which organisations can take funding but still negotiate with the funders in maintaining their stand and policies, rather than simply succumbing to the pressures,’ said others. ‘Do you all think we are so weak that we cannot resist the pressure?’; ‘We are tired of being judged for taking funding,’ said other voices in the room. On a more positive note, several friends opined that ‘The collective spirit is more important than simple binaries of funded versus non-funded work.’‘ It was also pointed out that practical issues of working as autonomous collectives and autonomous mass movements are different. Trade unions, in that sense, are mass movements and not collectives. While defining autonomy, ‘are we also talking about bodily autonomy, autonomy from socially oppressive status, or just from financial constraints?’ It was also suggested that historically and socially discriminated sections of the society, be they Dalits, LGBTQI+, and sex workers etc, may have a more difficult time working in unfunded ways, but it is possible that they are more likely to move towards autonomy which is transformational in nature… though whether they succeed or not is a moot point."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/15.jpg",
+          "alt": {
+            "en": "Article501 — image 15",
+            "hi": "लेख 501 — चित्र 15"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -398,219 +653,6 @@
       "content": {
         "en": "So the order for lunches kept increasing, from 70 to 100 to 140! ”Bhaiyya, please keep those yummy idli-vada- sambhars rolling in’ we kept calling Chidambaram’s to say. And thankfully they did."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article501 — image 1",
-            "hi": "लेख 501 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article501 — image 2",
-            "hi": "लेख 501 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article501 — image 3",
-            "hi": "लेख 501 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article501 — image 4",
-            "hi": "लेख 501 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article501 — image 5",
-            "hi": "लेख 501 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article501 — image 6",
-            "hi": "लेख 501 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article501 — image 7",
-            "hi": "लेख 501 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article501 — image 8",
-            "hi": "लेख 501 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article501 — image 9",
-            "hi": "लेख 501 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/10.jpg",
-          "alt": {
-            "en": "Article501 — image 10",
-            "hi": "लेख 501 — चित्र 10"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/11.png",
-          "alt": {
-            "en": "Article501 — image 11",
-            "hi": "लेख 501 — चित्र 11"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/12.jpg",
-          "alt": {
-            "en": "Article501 — image 12",
-            "hi": "लेख 501 — चित्र 12"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/13.jpg",
-          "alt": {
-            "en": "Article501 — image 13",
-            "hi": "लेख 501 — चित्र 13"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/14.jpg",
-          "alt": {
-            "en": "Article501 — image 14",
-            "hi": "लेख 501 — चित्र 14"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/15.jpg",
-          "alt": {
-            "en": "Article501 — image 15",
-            "hi": "लेख 501 — चित्र 15"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -648,6 +690,23 @@
         "content": {
           "hi": "'सहेली के कुछ शुरुआती वर्षों के कुछ मामलों को छोड़कर, हम ज़्यादातर ऐसे लोगों के दान पर निर्भर रहे हैं जिन्हें हमारे काम और हमारे राजनीतिक आयोजनों पर विश्वास है। इस आर्थिक स्वायत्तता का मतलब है कि हम आलोचनात्मक विश्लेषण कर पाए कि किस प्रकार वित्तपोषक - प्रेरित एजेंडाओं ने विभिन्न अभियानों के काम को दिशा दी है, और किस प्रकार परियोजना आधारित काम ने मुद्दों पर हो रहे लंबे संघर्षों को प्रभावित किया है। दूसरी ओर, इसके कारण हम कई “जोखिम” ले पाये जहां हम ऐसे अभियानों का हिस्सा बने जो राजकीय सत्ता, और यथास्थिति को खुली चुनौती देते हैं। हमारी स्वायत्तता, जो कि संस्थागत वित्तपोषण से हमारी स्वतंत्रता से गहराई से जुड़ी हुई है, के लिए हमें कीमत भी चुकानी पड़ी है। हमारा आम लोगों के बीच कोई आधार नहीं है, कोई ऐसे समुदाय नहीं हैं जिनके बीच हम काम करते हैं और नई सहेलियां मुश्किल से जुड़ पाती हैं और उससे भी मुश्किल होता है उनका हमारे साथ जुड़े रह पाना क्योंकि उन पर अपना जीवन व्यतीत करने, करियर बनाने, शिक्षा आदि का भार रहता है। कुछ समय से हम आंदोलन के एहसास की भी कमी महसूस कर रहे हैं, खासकर जब हम \"व्यक्तिगत\" स्तर पर जुड़े लोगों के अभियानों में खुद को एकमात्र समूह के रूप में पाते हैं। समूहों के बीच चलन कि वे अपने \"व्यक्तिगत\" सदस्यों के समर्थन में खड़े नहीं रह पाते, इससे जुड़ी अलग ही कुंठाएं, और चिंताएं हैं।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article501 — image 1",
+              "hi": "लेख 501 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -725,6 +784,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article501 — image 2",
+              "hi": "लेख 501 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "वर्तमान सरकार जिस प्रकार 'बेटी बचाओ' की भाषा का उपयोग करती है, उस पर भी फ़राह ने अपनी निराशा व्यक्त की। 'पहले जब सरकारें महिला आंदोलन की भाषा का उपयोग करती थीं, तो हमें लगता था कि वे हमारी भाषा हड़प रहे हैं, लेकिन अगर वह औरतों के लिए काम करती थी, तो ठीक ही था। लेकिन आज कि पृष्ठभूमि के अंतर्गत, महिला मुद्दों पर इस प्रकार की अराजनीतिक शब्दाडंबर भरी नारेबाजी ने उसका मतलब ही खत्म कर दिया है, और इसलिए अब हमारे लिए आपस में बात करना और भी ज़रूरी हो गया है, एक-दूसरे पर आरोप लगाए बिना।'"
@@ -777,6 +853,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article501 — image 3",
+              "hi": "लेख 501 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "'महिला मजदूरों की उम्र 18-40 वर्ष के बीच रहती है और ज़्यादातर बहुत कम शिक्षित हैं। खेतों से आकर फैक्ट्रियों में काम करने वाली वे इस प्रकार के काम करने वाली पहली पीढ़ी हैं। मैं यह बात यहां इसलिए कह रही हूं क्योंकि उन्हें यूनियनों या संगठनों के बारे में पता नहीं होता।'"
@@ -793,6 +886,23 @@
         "content": {
           "hi": "'अधिकतर, ब्रांड कंपनियां ज़्यादा व्यावहारिक हो रही हैं क्योंकि वे नहीं चाहतीं कि उनकी प्रतिष्ठा पर कोई आंच आए, तो वे हमारी बात सुनने को तैयार हैं। तो हम उन पर दबाव बनाते हैं कि मजदूरों के लिए कुछ लाभ प्राप्त कर सकें। गाटवू वर्ष 2012 से कर्नाटक न्यूनतम मजदूरी सलाहकार बोर्ड का सदस्य है। मजदूरी के मुद्दे पर हम वर्ष 2007 से लड़ रहे हैं। उस समय मजदूरी केवल रु.101.7 प्रति दिन थी, जो महीने का रु.3,000 बनती थी। आज मजदूरों को प्रतिदिन का लगभग रु.292 मिलता है, जो कि महीने में लगभग रु.5,700 होता है। यह मजदूरी भी बहुत कम है। लेकिन वर्ष 2007 में जो बदलाव आया, वो कपड़ा उद्योग के पिछले 40 सालों में पहली बार हुआ। 1979 से 2007 के बीच मजदूरी केवल 2-3 बार ही बढ़ाई गई थी। कानूनन, इसे हर 3-5 वर्षों में बढ़ाया जाना चाहिए, लेकिन ऐसा नहीं हुआ क्योंकि वहां इनका कोई प्रतिनिधित्व नहीं था, और केन्द्रीय यूनियनें अनौपचारिक क्षेत्र के मजदूरों के मुद्दे उठाते ही नहीं थीं। वर्ष 2007 में, हमने न्यूनतम मजदूरी अभियान शुरू किया। परिणामस्वरूप एक अधिसूचना जारी की गई, लेकिन बाद में सरकार ने बड़े मुनाफाखोरों और उत्पादकों की पैरवी के कारण उसे वापस ले लिया। हमने उच्च न्यायालय में लड़ाई जारी रखी, और हमें मजदूरों के पक्ष में"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article501 — image 4",
+              "hi": "लेख 501 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -830,6 +940,23 @@
         "content": {
           "hi": "'एक अन्य स्पष्ट समझ है कि कोई भी जन आंदोलन वित्तपोषित नहीं होना चाहिए। हम हमेशा पूरी तरह से स्वायत्त इकाई के रूप में काम नहीं करते - चार वर्षों के लिए हमने अनुदान सहयोग लिया। 2010 से, हम अपनी यूनियन को बिना अनुदान सहयोग के चला रहे हैं, बिना किसी संस्थागत वित्तपोषण के, हालांकि इसे बनाए रखना चुनौतीपूर्ण है। हमारा एक छोटा-सा कार्यालय है जिसका किराया रु.3,000 प्रति माह है। हम किसी तरह से कुछ पूर्णकालिक सदस्यों के लिए वेतन का जुगाड़ कर लेते हैं, जो कि मानदेय के बराबर है जिसकी राशि रु.7,000-8,000 होती है, और यह तो कपड़ा मजदूरों के न्यूनतम वेतन से भी कम है! दिलचस्प बात यह है कि हमारे सारे पूर्णकालिक कार्यकर्ता मजदूरों के लीडर हैं जिन्हें प्रबंधन ने निशाना बनाया और उन्हें काम से निकाल दिया। इसलिए वे यूनियनों में मजदूरों को जोड़ने और सशक्त करने के लिए आए, और इसलिए वे यह न्यूनतम मानदेय स्वीकार कर लेते हैं।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article501 — image 5",
+              "hi": "लेख 501 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -871,6 +998,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article501 — image 6",
+              "hi": "लेख 501 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -916,8 +1060,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "'सहियर की स्थापना 1984 में वडोदरा में एक स्वायत्त समूह के रूप में हुई थी, और 'सहियर' गुजराती शब्द का मतलब होता है दोस्त', रेशमा ने हम सब को बताया। 'हम अपने आप को 1970 के दशक में शुरू हुए स्वायत्त महिला आंदोलन का हिस्सा मानते हैं। हमारी परिकल्पना एक ऐसा समाज बनाना है जहां कोई शोषण, कोई दमन, कोई जाति आधारित भेदभाव, कोई लिंग-चुनाव आधारित गर्भसमापन, कोई सांप्रदायिकता और कोई हिंसा न हो। हमने महिला हिंसा से संबंधित कानूनों पर भी काम किया है लेकिन उससे भी ज़रूरी है, कि हमने जिला और राज्य स्तर पर इन कानूनों के क्रियान्वयन पर काम किया है। हमारा एक महिला सलाह केंद्र है जहां प्रति वर्ष लगभग 250 औरतें सहायता लेने के लिए आती हैं। हमने विशाखा दिशा-निर्देशों के अनुरूप स्कूल और कॉलेजों की आंतरिक शिकायत कमिटियों के गठन पर काम किया है, पुलिस द्वारा हिरासत में बलात्कार के मामलों पर, और वडोदरा जिले के छोटा उदयपुर तालुका के रंगपुर आश्रम के तथाकथित 'सामाजिक कार्यकर्ता' हरीवल्लभ पारिख द्वारा एक आदिवासी लड़की के बलात्कार के मामले पर भी। हमने एक तथ्यान्वेषण किया और प्रभावकारी हस्तक्षेप करने में सफल रहे, और वह एक शक्तिशाली व्यक्ति होने के बावजूद, उसे हिरासत में लिया गया। हमने एक अन्य तरीके से भी इस मामले में इतिहास रचा, क्योंकि 1996 के समय में बलात्कार के मामले अक्सर पीड़िता के नाम से जाने जाते थे, लेकिन हमने इस प्रथा को बदला, क्योंकि यह मामला बलात्कारी के नाम से जाना गया, न कि पीड़िता के ! इसी प्रकार, सहियर देश के कुछ गिने-चुने नारीवादी समूहों में से एक है जो कि विकास और पर्यावरण के मुद्दों पर काम करते हैं। वर्ष 2010 में हम अन्ना हजारे के आंदोलन इंडिया अगेन्स्ट करप्शन से भी जुड़े। राष्ट्रीय महिला आंदोलन की संगोष्ठियों के आयोजन और भागीदारी में हम निरंतर जुड़े रहे हैं।'"
+          "hi": "'सहियर की स्थापना 1984 में वडोदरा में एक स्वायत्त समूह के रूप में हुई थी, और 'सहियर' गुजराती शब्द का मतलब होता है दोस्त', रेशमा ने हम सब को बताया। 'हम अपने आप को 1970 के दशक में शुरू हुए स्वायत्त महिला आंदोलन का हिस्सा मानते हैं। हमारी परिकल्पना एक ऐसा समाज बनाना है जहां कोई शोषण, कोई दमन, कोई जाति आधारित भेदभाव, कोई लिंग-चुनाव आधारित गर्भसमापन, कोई सांप्रदायिकता और कोई हिंसा न हो। हमने महिला हिंसा से संबंधित कानूनों पर भी काम किया है लेकिन उससे भी ज़रूरी है, कि हमने जिला और राज्य स्तर पर इन कानूनों के क्रियान्वयन पर काम किया है। हमारा एक महिला सलाह केंद्र है जहां प्रति वर्ष लगभग 250 औरतें सहायता लेने के लिए आती हैं। हमने विशाखा दिशा-निर्देशों के अनुरूप स्कूल और कॉलेजों की आंतरिक शिकायत कमिटियों के गठन पर काम किया है, पुलिस द्वारा हिरासत में बलात्कार के मामलों पर, और वडोदरा जिले के छोटा उदयपुर तालुका के रंगपुर आश्रम के तथाकथित 'सामाजिक कार्यकर्ता' हरीवल्लभ पारिख द्वारा एक आदिवासी लड़की के बलात्कार के मामले पर भी। हमने एक तथ्यान्वेषण किया और प्रभावकारी हस्तक्षेप करने में सफल रहे, और वह एक शक्तिशाली व्यक्ति होने के बावजूद, उसे हिरासत में लिया गया। हमने एक अन्य तरीके से भी इस मामले में इतिहास रचा, क्योंकि 1996 के समय में बलात्कार के मामले अक्सर पीड़िता के नाम से जाने जाते थे, लेकिन हमने इस प्रथा को बदला, क्योंकि यह मामला बलात्कारी के नाम से जाना गया, न कि पीड़िता के! इसी प्रकार, सहियर देश के कुछ गिने-चुने नारीवादी समूहों में से एक है जो कि विकास और पर्यावरण के मुद्दों पर काम करते हैं। वर्ष 2010 में हम अन्ना हजारे के आंदोलन इंडिया अगेन्स्ट करप्शन से भी जुड़े। राष्ट्रीय महिला आंदोलन की संगोष्ठियों के आयोजन और भागीदारी में हम निरंतर जुड़े रहे हैं।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article501 — image 7",
+              "hi": "लेख 501 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -964,6 +1125,23 @@
         "content": {
           "hi": "धर्म को नहीं मानते। कभी-कभी हम इरोम शर्मिला जैसे कार्यकर्ताओं पर बैठकें आयोजित करते हैं और उन मुद्दों के बारे में बात करते हैं जिनके लिए वे लड़ीं। इस प्रकार, हम मुद्दों को संबोधित करते हैं, लेकिन कुछ अलग तरीके से, ज़रूरी नहीं है कि 'अभियान' के रूप में। जब हमें अन्य संघर्षों के साथ एकजुटता के लिए बुलाया जाता है, तो हम मांग रखते हैं कि वे भी आगे बढ़कर हमारी राजनीति का समर्थन करें। यह हमारा स्पष्ट मत है। हमारी संख्या भले ही ज़्यादा न हो लेकिन हम इन महत्वपूर्ण मुद्दों पर अपने मत पर कभी समझौता नहीं करेंगे। हमें अपनी दिशा पता है, और अगर हमें किसी से वित्तपोषण लेना भी पड़े, तो हम उनके एजेंडा को बढ़ावा नहीं देंगे, हमारे काम पर से हमारा ध्यान नहीं हटेगा। हम इस प्रकार से रणनीति बनाते हैं कि हम जो भी करें उसमें अपने मुद्दे शामिल कर सकें और वित्तपोषकों को इन मुद्दों पर हमारे नज़रिये और दृष्टिकोण के बारे में आश्वस्त कर सकें। हम अपने मुद्दों पर खुल कर बात करने से कभी नहीं शर्माते। और हां, इसमें इस बात से मदद मिलती है कि हमने कम पैसे के साथ काम करना सीखा है, उन्होंने हंसते हुए कहा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article501 — image 8",
+              "hi": "लेख 501 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1014,6 +1192,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article501 — image 9",
+              "hi": "लेख 501 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "क्योंकि वे हमारी तरफ देख ही नहीं रहे थे, हम उनके लिए मौजूद ही नहीं थे, और शायद वे जानते भी नहीं थे कि हमारे जैसे लोग भी होते हैं। तो इस सब के कारण, हम अपने आप ही स्वायत्त बन गए।'"
@@ -1043,6 +1238,23 @@
         "content": {
           "hi": "इससे जुड़े हुए मुद्दों पर अपनी बात बढ़ाते हुए, चयनिका ने कहा, 'नालसा फैसले के माध्यम से, हम ट्रांसजेन्डर मुद्दों को समझने की कोशिश कर रहे हैं, लेकिन यह एक बेहद जटिल प्रक्रिया रही है। जैसा कि बिट्टू ने कल कहा था, यह देखने में आसान लगता है लेकिन है बेहद कठिन - हम सब को लगता है कि हम मुद्दों को समझते हैं, लेकिन ऐसा नहीं है। उदाहरण के लिए, हम स्पष्ट नहीं हैं कि हम व्यक्तियों को कैसे संबोधित करें, इन मुद्दों के बारे में बात कैसे करें, और इनके अन्य नारीवादी संघर्षों से जुड़ाव कैसे देखें। अभी भी कई ऐसी चुनौतियां हैं जिनसे हमें और सीखने और समझने की ज़रूरत है। उदाहरण के लिए, हिजड़ों के लिए सहयोग नेटवर्क मौजूद हैं, लेकिन उनकी मौजूदगी को नागरिक अधिकारों के दृष्टिकोण से नहीं देखा जाता। जैसे कि हसीना पहले कह रही थीं, नालसा के कारण यह मुद्दे धीरे-धीरे सामने आ रहे हैं। अब, लंबे समय के बाद, एल.जी.बी.टी. संस्थाओं में स्वायत्तता की आवाज़ें उठने लगी हैं। अभी देखना बाकी है कि वे कहां जाएंगी, इन आवाज़ों का नेतृत्व कौन कर रहा है, कौन-सा दल/या व्यक्ति उनका नेतृत्व कर रहा है, ये ऐसे मुद्दे और चुनौतियां हैं जिन पर विचार किया जाना चाहिए।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/10.jpg",
+            "alt": {
+              "en": "Article501 — image 10",
+              "hi": "लेख 501 — चित्र 10"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -1086,6 +1298,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/11.png",
+            "alt": {
+              "en": "Article501 — image 11",
+              "hi": "लेख 501 — चित्र 11"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "'जैसे कि प्रतिभा ने कहा, वे अन्य संस्थाओं और समूहों की मदद से आगे बढ़े, हमने भी सोचा था कि हम उपलब्ध जगहों का उपयोग करेंगे और नई जगहें नहीं बनाएंगे। तो हमने महिलाओं के साथ काम करने वाली संस्थाओं से लेसबियन, बाईसेक्शुअल औरतों के साथ काम करने को कहा; और अन्य संस्थाओं में पुरुषों के साथ, हमने उन पर ज़ोर डाल कि वे अपनी जगह को महिला - और एल.बी.टी. - मैत्रीपूर्ण बनाएं, उन्हें महिलाओं और एल.बी.टी. लोगों के लिए सुरक्षित बनाएं और उपलब्ध कराएं। इन संवादों का फल मिला। आज हमारे पास मोबाईल फोन हैं जो हमें कुछ हद तक सुरक्षा का बोध कराते हैं क्योंकि पहले के फोन घरों में होते थे, जिनके कारण हम जैसे लोगों का फोन पर बात करना असुरक्षित था। मोबाईल फोन के आने से, हेल्पलाइन सेवाएं देना भी बहुत आसान हो गया। हमें लेसबियन औरतों और उनके माता-पिता से भी फोन आते हैं। ज़्यादातर माता-पिता कहते हैं कि किसी लड़की ने उनकी बेटी का अपहरण कर लिया है, तो कृपया कुछ करिए। कभी-कभी लड़कियां आकर हमें बताती हैं कि उनकी सहेली को घर में कैद कर दिया गया है और फिर हम उनकी मदद करने की कोशिश करते हैं। और अगर मिलने की ज़रूरत होती है, तो अन्य संस्थाओं के ऑफिस हैं जिनका उपयोग किया जा सकता है, तो हम पुलिस के स्पेशल सेल जैसी जगहों पर जाने से बचते हैं, जहां माता-पिता पुलिस के साथ बैठ कर बच्चों (अक्सर वयस्क!) को धमकाते और उन पर दबाव डालते हैं कि वे सुधर जाएं। चूंकि अब कुछ ऐसी संस्थाएं हैं जो ऐसे मामलों में मदद करती हैं, हम भी उनके साथ काम करने की कोशिश करते हैं, क्योंकि हम मानते हैं कि कभी-कभी, कुछ जटिल मामलों में, संभव है कि समूह उन्हें अच्छे से न संभाल पाएं, और हमें अपनी सीमाएं पता हैं।'"
@@ -1107,8 +1336,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "वित्तपोषण के सवाल पर वापस आते हुए, चयनिका ने हम सब को एक किस्सा सुनाया। 'हमने ज़्यादातर वित्तपोषण के लिए मना ही किया है, लेकिन एक बार हमने सोचा कि एक ज़रूरी काम के लिए हम अनुदान ले सकते हैं। हम सलाहकारों का एक समूह बनाने की सोच रहे थे। तो जब हम उसके लिए प्रस्ताव बनाने के लिए बैठे, तो एक सदस्य ने कहा कि वे एक गैर-सरकारी संस्था में काम करते हैं और वहां सारा दिन वे प्रस्ताव बनाते रहते हैं और वह ऐसा काम था जो वो वहां नहीं करना चाहते थे। फिर धीरे - धीरे सब ने कहना शुरू किया कि उन्हें पैसे के बारे में बात करने में समस्या और असहजता महसूस हो रही है, तो हमने उसे छोड़ दिया। उसके बाद, हमने सोचा कि हमें ऐसी चीजें लिख लेनी चाहियें जिन्हें हमें सरल और व्यवस्थित बनाना है, जैसे कि सभी समूह और संस्थाएं करती हैं। हम जो करना चाहते थे उन सब चीज़ों की एक सूची निर्धारित की, और कौन किसकी ज़िम्मेदारी लेगा, और हम सब को ऐसे काम लिखने थे, जिसके लिए हम अनुदान लेना चाहते थे, लेकिन किसी ने उस पर अपना नाम नहीं लिखा !' इस पर हॉल में बैठे लोग खूब हंसे!"
+          "hi": "वित्तपोषण के सवाल पर वापस आते हुए, चयनिका ने हम सब को एक किस्सा सुनाया। 'हमने ज़्यादातर वित्तपोषण के लिए मना ही किया है, लेकिन एक बार हमने सोचा कि एक ज़रूरी काम के लिए हम अनुदान ले सकते हैं। हम सलाहकारों का एक समूह बनाने की सोच रहे थे। तो जब हम उसके लिए प्रस्ताव बनाने के लिए बैठे, तो एक सदस्य ने कहा कि वे एक गैर-सरकारी संस्था में काम करते हैं और वहां सारा दिन वे प्रस्ताव बनाते रहते हैं और वह ऐसा काम था जो वो वहां नहीं करना चाहते थे। फिर धीरे - धीरे सब ने कहना शुरू किया कि उन्हें पैसे के बारे में बात करने में समस्या और असहजता महसूस हो रही है, तो हमने उसे छोड़ दिया। उसके बाद, हमने सोचा कि हमें ऐसी चीजें लिख लेनी चाहियें जिन्हें हमें सरल और व्यवस्थित बनाना है, जैसे कि सभी समूह और संस्थाएं करती हैं। हम जो करना चाहते थे उन सब चीज़ों की एक सूची निर्धारित की, और कौन किसकी ज़िम्मेदारी लेगा, और हम सब को ऐसे काम लिखने थे, जिसके लिए हम अनुदान लेना चाहते थे, लेकिन किसी ने उस पर अपना नाम नहीं लिखा!' इस पर हॉल में बैठे लोग खूब हंसे!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/12.jpg",
+            "alt": {
+              "en": "Article501 — image 12",
+              "hi": "लेख 501 — चित्र 12"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1174,6 +1420,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/13.jpg",
+            "alt": {
+              "en": "Article501 — image 13",
+              "hi": "लेख 501 — चित्र 13"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "pullQuote",
         "layout": "left",
         "content": {
@@ -1189,8 +1452,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "उदाहरण के लिए, 2013 में, सातारा में, पुलिस ने ऐसे ही हमारे दो सदस्यों को पकड़ लिया और उन्हें पीटने लगे। उनमें से एक चार महीने की गर्भवती थी और पुलिस ने कहा ' वैश्याएं मांएं नहीं हो सकतीं।' हमने एक रैली निकाली, पर्चे बांटे, कलेक्टर से मिले और अन्य महिला समूहों से सहयोगी बयान लिए। इसका परिणाम यह हुआ कि उस पुलिस वाले का एक छोटे से गांव में तबादला कर दिया गया!' किरण ने संतोषपूर्वक याद करते हुए बताया ! फिर वापस व्यावहारिकता पर आते हुए कहा, 'हमारे दो ढांचे हैं - एक परियोजनाएं चलाने के लिए और दूसरा विरोध करने और राजनीतिक एकजुटता के लिए - और वे दोनों एक-दूसरे से स्वतंत्र हैं। लेकिन हमें पैसे की भी ज़रूरत है, तो हम सब अपनी कमाई में से योगदान करते हैं। जब हम 1997 में संग्राम के साथ एच. आई. वी. पर काम कर रहे थे, तब हमने वैश्या एड्स मुक्ति परिषद के रूप में अपना पंजीकरण करवाया। फिर हमने चर्चा की कि अगर इस नाम में एड्स है, तो इसका मतलब है कि हम केवल एड्स पर काम करते हैं, लेकिन क्या हम केवल यही काम करते हैं? जवाब था नहीं, तो एड्स को बदल कर अन्याय कर दिया गया। तो वैश्या एड्स मुक्ति परिषद एड्स की राजकीय परियोजना पर काम करता है, जबकि वैश्या अन्याय मुक्ति परिषद स्वायत्त रूप से हमें प्रभावित करने वाले मुद्दों पर काम करता है।'"
+          "hi": "उदाहरण के लिए, 2013 में, सातारा में, पुलिस ने ऐसे ही हमारे दो सदस्यों को पकड़ लिया और उन्हें पीटने लगे। उनमें से एक चार महीने की गर्भवती थी और पुलिस ने कहा ' वैश्याएं मांएं नहीं हो सकतीं।' हमने एक रैली निकाली, पर्चे बांटे, कलेक्टर से मिले और अन्य महिला समूहों से सहयोगी बयान लिए। इसका परिणाम यह हुआ कि उस पुलिस वाले का एक छोटे से गांव में तबादला कर दिया गया!' किरण ने संतोषपूर्वक याद करते हुए बताया! फिर वापस व्यावहारिकता पर आते हुए कहा, 'हमारे दो ढांचे हैं - एक परियोजनाएं चलाने के लिए और दूसरा विरोध करने और राजनीतिक एकजुटता के लिए - और वे दोनों एक-दूसरे से स्वतंत्र हैं। लेकिन हमें पैसे की भी ज़रूरत है, तो हम सब अपनी कमाई में से योगदान करते हैं। जब हम 1997 में संग्राम के साथ एच. आई. वी. पर काम कर रहे थे, तब हमने वैश्या एड्स मुक्ति परिषद के रूप में अपना पंजीकरण करवाया। फिर हमने चर्चा की कि अगर इस नाम में एड्स है, तो इसका मतलब है कि हम केवल एड्स पर काम करते हैं, लेकिन क्या हम केवल यही काम करते हैं? जवाब था नहीं, तो एड्स को बदल कर अन्याय कर दिया गया। तो वैश्या एड्स मुक्ति परिषद एड्स की राजकीय परियोजना पर काम करता है, जबकि वैश्या अन्याय मुक्ति परिषद स्वायत्त रूप से हमें प्रभावित करने वाले मुद्दों पर काम करता है।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/14.jpg",
+            "alt": {
+              "en": "Article501 — image 14",
+              "hi": "लेख 501 — चित्र 14"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1222,6 +1502,23 @@
         "content": {
           "hi": "कुछ और लोगों का कहना था। सकारात्मक रुख लेते हुए, कुछ दोस्तों ने मत दिया कि 'वित्तपोषित बनाम गैर- वित्तपोषित की द्विधुरियों के बजाए, सामूहिक भावना ज़्यादा ज़रूरी है।' यह भी ध्यान दिलाया गया कि स्वायत्त समूहों और स्वायत्त आंदोलनों के रूप में काम करने के व्यावहारिक मुद्दे अलग हैं। ट्रेड यूनियनें व्यापक आंदोलन हैं, समूह नहीं। स्वायत्तता को परिभाषित करते हुए, 'हम शारीरिक स्वायत्तता, सामाजिक रूप से दमनकारी स्तर से स्वायत्तता की भी बात कर रहे हैं, या सिर्फ आर्थिक बाधाओं से स्वायत्तता की?’ यह भी कहा गया कि ऐतिहासिक और सामाजिक रूप से जिन समुदायों के साथ भेदभाव होता रहा है, चाहें वे दलित हों, एल.जी.बी.टी.क्यू.आई. हों, या यौन कर्मी आदि हों, उन्हें संभवत: बिना वित्तपोषण के काम करने में ज़्यादा मुश्किल आती हो, लेकिन संभव है कि वे स्वायत्तता की तरफ ज़्यादा आसानी से जा सकते हैं क्योंकि स्वायत्तता की प्रवृत्ति परिवर्तनकारी होती है ... हालांकि वे सफल होंगे या नहीं यह एक विवादास्पद मुद्दा है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/15.jpg",
+            "alt": {
+              "en": "Article501 — image 15",
+              "hi": "लेख 501 — चित्र 15"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1286,219 +1583,6 @@
         "content": {
           "hi": "Page 73 image 3 -5: जोशपूर्ण चर्चा"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article501 — image 1",
-              "hi": "लेख 501 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article501 — image 2",
-              "hi": "लेख 501 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article501 — image 3",
-              "hi": "लेख 501 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article501 — image 4",
-              "hi": "लेख 501 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article501 — image 5",
-              "hi": "लेख 501 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article501 — image 6",
-              "hi": "लेख 501 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article501 — image 7",
-              "hi": "लेख 501 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article501 — image 8",
-              "hi": "लेख 501 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article501 — image 9",
-              "hi": "लेख 501 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/10.jpg",
-            "alt": {
-              "en": "Article501 — image 10",
-              "hi": "लेख 501 — चित्र 10"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/11.png",
-            "alt": {
-              "en": "Article501 — image 11",
-              "hi": "लेख 501 — चित्र 11"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/12.jpg",
-            "alt": {
-              "en": "Article501 — image 12",
-              "hi": "लेख 501 — चित्र 12"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/13.jpg",
-            "alt": {
-              "en": "Article501 — image 13",
-              "hi": "लेख 501 — चित्र 13"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/14.jpg",
-            "alt": {
-              "en": "Article501 — image 14",
-              "hi": "लेख 501 — चित्र 14"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/15.jpg",
-            "alt": {
-              "en": "Article501 — image 15",
-              "hi": "लेख 501 — चित्र 15"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

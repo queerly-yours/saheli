@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article113 — image 1",
+            "hi": "लेख 113 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "PATH-ICMR Vaccination Project – The project under enquiry"
@@ -148,6 +165,23 @@
       "content": {
         "en": "About the 7 deaths that occurred in the course of the study, the experts stated that only in two cases post mortem had been performed which established cause of death as unrelated to the vaccine.  The rest of the cases were also declared as unrelated even though they were not dealt with properly, with neither the treatment regimen nor the accompanying symptoms recorded."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article113 — image 2",
+            "hi": "लेख 113 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -302,34 +336,6 @@
       "content": {
         "en": "In a joint memorandum with other groups we have raised many of these matters with the Ministry. Now we need to campaign to make sure that our critique gets due attention."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article113 — image 1",
-            "hi": "लेख 113 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.png",
-          "alt": {
-            "en": "Article113 — image 2",
-            "hi": "लेख 113 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -363,6 +369,23 @@
         "content": {
           "hi": "अमेरिका में लाइसेंस मिलते ही जून 2006 में बिल एंड मिलिंडा गेट्स फाउंडेशन ने पाथ, अमेरिका की एक गैर-सरकारी संस्था, को इस शोध के लिए अनुदान दिया कि कैसे एचपीवी टीकों का चार विकासशील देशों में त्वरित प्रवेश कराया जा सके। भारत इन चार देशों में से एक था। 2007 में आयसीएमआर व पाथ के बीच करार हुआ जिसमें एवीडेंस फॉर इम्पेक्ट स्टडी (असर के सबूत का अध्ययन) होना तय हुआ । आयसीएमआर के साथ पहले पाथ ने फॉर्मेटिव (रचनात्मक) अध्ययन किया जिसमें टीके के प्रति मनोवृत्ति व व्यवहार को लेकर गुजरात व आंध्र प्रदेश के टीके की पात्र लड़कियों, गांव वालों, स्वास्थ्य कर्मियों व नीति निर्धारकों के बीच अध्ययन हुआ। गाँव वालों को यह विश्वास चाहिये था कि टीका सुरक्षित था और उसे सरकार सही मानती थी। साथ ही क्योंकि इसे किशोरियों को लगाना था वे इस बात का भी आश्वासन चाहते थे कि लड़कियों की प्रजनन क्षमता पर इसका कोई प्रभाव नहीं होगा। इस अध्ययन में स्वास्थ्य तंत्र की क्षमता को भी देखा गया कि क्या ये टीकों से जनित दुष्प्रभावों के बारे में जानकारी एकत्रित करने में सक्षम हैं। इस व्यवस्था को बहुत ही कमजोर पाया गया। फॉर्मेटिव रिसर्च का एक तीसरा पहलू भी था कि टीकों की पैरवी की क्या रणनीति हो कि उनके हक में भारत सरकार का फैसला आए (हमारी दृष्टि में यह पैरवी अनैतिक है) आयसीएमआर व पाथ के करार की अगली गतिविधि थी डिमॉस्ट्रेशन प्रोजेक्ट (प्रदर्शन परियोजना) करार करते समय आयसीएमआर ने इस टीके की निरापदता व असरकारिता पर शोध करने का इरादा किया था। पर इसके पहले ही भारतीय औषधि नियंत्रक ने 2008 में बगैर उचित व पर्याप्त शोध के गार्डासिल व सर्वेरिक्स दोनों को लाइसेंस दे दिया। उसके बाद दोनों कम्पनियों ने टीकों की मार्केटिंग के नए-नए तरीके निकाले व आयसीएमआर की शोध की योजना को मार्ग से परे हटा दिया गया। गार्डासिल पर तीसरे चरण की शोध लाइसेंस दिए जाने के बाद शुरू हुई व सर्वेरिक्स की किशोरियों के बीच शोध कभी हुई ही नहीं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article113 — image 1",
+              "hi": "लेख 113 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -500,6 +523,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article113 — image 2",
+              "hi": "लेख 113 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "रिपोर्ट ने इस तथ्य पर भी ध्यानाकर्षण किया है कि मुफ्त में टीके पाकर प्रोजेक्ट में दोनों कम्पनियों की अनैतिक भागीदारी सी हो गई व कम्पनियों का निहित स्वार्थ सिद्ध हो सकता है, क्योंकि सरकार का फैसला प्रोजेक्ट पर निर्भर करेगा।"
@@ -628,34 +668,6 @@
         "content": {
           "hi": "दूसरे समूहों के साथ हमने उपरोक्त में से कई बिंदु शामिल करके सरकार को एक ज्ञापन दिया है। अब हमें यह प्रयास करना होगा कि हमारे तर्कों पर समुचित ध्यान दिया जाए।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article113 — image 1",
-              "hi": "लेख 113 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article113 — image 2",
-              "hi": "लेख 113 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

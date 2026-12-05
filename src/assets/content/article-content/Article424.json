@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article424 — image 1",
+            "hi": "लेख 424 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "This booklet is primarily meant for women, and for field level activists working in the area of health and/or women's issues. It is 68 pages, written in an easy-to-read style with clear illustrations and an attractive layout."
@@ -77,23 +94,6 @@
       "content": {
         "en": "If in the world women have a right on very little besides contraception - no food, no education, no housing, no employment... the struggle against the population policy of the government becomes increasingly important. Especially since the safety of the methods it promotes are hazardous to women's health and well-being. And we believe that it is impossible to carry out such a campaign if we are not well-informed. This Saheli booklet is a small step in that direction."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article424 — image 1",
-            "hi": "लेख 424 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -127,6 +127,23 @@
         "content": {
           "hi": "इस परिप्रेक्ष्य में हमने सहेली में यह सोचा कि गर्भ निरोधक तकनीकों से सम्बन्धित सारी जानकारी को एक लगह इकट्ठे कर और सरल भाषा में लिखकर अधिक से अधिक लोगों तक पहुँचाऐं जो कि सरकार के परिवार नियोजन कार्यक्रम और इन गर्भनिरोधकों का मुख्य लक्ष्य हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article424 — image 1",
+              "hi": "लेख 424 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -172,23 +189,6 @@
             "content": {
               "hi": "इन परिस्थितियों में जबकि औरतों के पास गर्भनिरोधकों के इलावा किसी भी क्षेत्र, जैसेकि मकान, शिक्षा, रोजगार इत्यादि में कोई  विशेष अधिकार नहीं है, सरकार की जनसंख्या नीति का विरोध अत्यन्त आवश्यक है। विशेष रूप से जबकि जिन गर्भनिरोधकों का प्रचार किया जा रहा हैं वे औरत के स्वास्थ्य के लिए अत्यन्त खतरनाक है। हमारा यह विश्वास है कि जानकारी के अभाव में किसी भी अभियान को आगे बढ़ाना कठिन है। सहेली की यह पुस्तिका इसी दिशा में एक छोटा सा प्रयास है।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article424 — image 1",
-              "hi": "लेख 424 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

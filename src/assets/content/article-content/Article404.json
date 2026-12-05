@@ -56,10 +56,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article404 — image 1",
+            "hi": "लेख 404 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "\"Ah-aa\", reply the now-not-at-all-mystified feminists, \"Shiv - the ultimate man trying to take over women's day - more than twenty-five years after the Indian Women's Movement began?! Will women celebrate manhood on a day that is supposed to celebrate womanhood? Oh no, dear Almighty, we'll do this thing just as we do everything - OUR WAY. With a few wonderful slogans to get us going. So join us all as we go›››"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article404 — image 2",
+            "hi": "लेख 404 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -140,6 +174,34 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article404 — image 3",
+            "hi": "लेख 404 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article404 — image 4",
+            "hi": "लेख 404 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -167,6 +229,34 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article404 — image 5",
+            "hi": "लेख 404 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article404 — image 6",
+            "hi": "लेख 404 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -197,90 +287,6 @@
       "content": {
         "en": "HAPPY WOMEN'S DAY!!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article404 — image 1",
-            "hi": "लेख 404 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article404 — image 2",
-            "hi": "लेख 404 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article404 — image 3",
-            "hi": "लेख 404 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article404 — image 4",
-            "hi": "लेख 404 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article404 — image 5",
-            "hi": "लेख 404 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article404 — image 6",
-            "hi": "लेख 404 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -320,7 +326,7 @@
           {
             "type": "paragraph",
             "content": {
-              "hi": "शिव की वजह से महिला दिवस नही रुक पाया !"
+              "hi": "शिव की वजह से महिला दिवस नही रुक पाया!"
             }
           }
         ]
@@ -331,13 +337,13 @@
           {
             "type": "paragraph",
             "content": {
-              "hi": "पितृसत्ता नहीं चलेगी !"
+              "hi": "पितृसत्ता नहीं चलेगी!"
             }
           },
           {
             "type": "paragraph",
             "content": {
-              "hi": "शिवरात्रि 8 मार्च पर हावी नहीं होगी !"
+              "hi": "शिवरात्रि 8 मार्च पर हावी नहीं होगी!"
             }
           }
         ]
@@ -374,7 +380,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "हांलाकि यह भी सही है कि पिछले कुछ सालों से महिला दिवस एक रिवाज़ की तरह हो गया है लेकिन इससे उसकी महिमा बहनचारे, संघर्ष व प्रतिरोध के प्रतीक के रूप में कम नहीं होती। चूंकि इस बार शिवरात्रि 8 मार्च पर पड़ी, लोगों ने बताया कि महिलाएं व्रत रखने के कारण कमजोरी महसूस करेंगी व उस दिन रैली में हिस्सा नहीं ले पाएगी ! इसलिए महिलाओं की संयुक्त रैली 7 मार्च को हुई। हमने उसमें भी भाग लिया और शिवरात्रि की चुनौती स्वीकार करके 8 मार्च को भी अपना दिवस मनाने का तय किया। हमें कोई व्रत वगैरह तो रखना नहीं था। \"आवाज़ दो हम अद्भुत है\" और कोई आश्चर्य नहीं कि कई महिला संगठनों ने हमारे साथ उत्सव मनाया। 7 मार्च की बड़ी रैली में मुख्य मुद्दा रोज़गार गांरटी का था। साथ में दिल्ली मास्टर प्लान के रोज़ रोड़ बदलने से निर्धन व मज़दूर वर्गो का विस्थापन भी था। रैली में हमने एकता और बहनचारे को मजबूत बनाया। महिलाओं के खिलाफ भेदभाव व हिंसा पर नारे लगाए। 'हमने भारतीय दंड संहिता की धारा 377 के खिलाफ भी नारे लगाए जिसमें \"अप्राकृतिक यौन संभोग\" तों अपराध माना गया है।"
+          "hi": "हांलाकि यह भी सही है कि पिछले कुछ सालों से महिला दिवस एक रिवाज़ की तरह हो गया है लेकिन इससे उसकी महिमा बहनचारे, संघर्ष व प्रतिरोध के प्रतीक के रूप में कम नहीं होती। चूंकि इस बार शिवरात्रि 8 मार्च पर पड़ी, लोगों ने बताया कि महिलाएं व्रत रखने के कारण कमजोरी महसूस करेंगी व उस दिन रैली में हिस्सा नहीं ले पाएगी! इसलिए महिलाओं की संयुक्त रैली 7 मार्च को हुई। हमने उसमें भी भाग लिया और शिवरात्रि की चुनौती स्वीकार करके 8 मार्च को भी अपना दिवस मनाने का तय किया। हमें कोई व्रत वगैरह तो रखना नहीं था। \"आवाज़ दो हम अद्भुत है\" और कोई आश्चर्य नहीं कि कई महिला संगठनों ने हमारे साथ उत्सव मनाया। 7 मार्च की बड़ी रैली में मुख्य मुद्दा रोज़गार गांरटी का था। साथ में दिल्ली मास्टर प्लान के रोज़ रोड़ बदलने से निर्धन व मज़दूर वर्गो का विस्थापन भी था। रैली में हमने एकता और बहनचारे को मजबूत बनाया। महिलाओं के खिलाफ भेदभाव व हिंसा पर नारे लगाए। 'हमने भारतीय दंड संहिता की धारा 377 के खिलाफ भी नारे लगाए जिसमें \"अप्राकृतिक यौन संभोग\" तों अपराध माना गया है।"
         }
       },
       {

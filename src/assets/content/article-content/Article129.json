@@ -57,6 +57,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article129 — image 1",
+            "hi": "लेख 129 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Secondly, the ‘Mitakshara’ system has not been totally abolished. As a result of this, in many states the share of widow in ancestral property of the family would decrease in comparison with the daughter’s share. Bina Agarwal, one of leading researchers on the issue, who has done in-depth study of the rights of women in landed property has recommended that ‘Mitakshara’ system should be totally abolished."
@@ -91,23 +108,6 @@
       "content": {
         "en": "In view of the above, many organisations and individuals have decided to send a memorandum to the government demanding improvement in the rights of Muslim women in inheritance by amending the Muslim Personal Law (Shariat) 1937, with a view to bring in agricultural land within its purview. It also asks for codification of customary laws of tribal communities on the basis of gender equality. The goals of gender justice and equality and the livelihood and empowerment needs of women make it mandatory for government to initiate above mentioned measures."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article129 — image 1",
-            "hi": "लेख 129 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -156,6 +156,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article129 — image 1",
+              "hi": "लेख 129 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "परिपेक्ष में यह सम्भावना लगातार बनी रहेगी कि जेन्डर पूर्वाग्रहों के रहते वसीयत के ज़रिए बेटियों को सम्पत्ति से वंचित किया जाता रहे।"
@@ -164,7 +181,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "दूसरे, 'मिताक्षरा' व्यवस्था को पूरी तरह समाप्त नहीं किया गया है जिस वजह से कई राज्यों में पारिवारिक सम्पत्ति में विधवा का हिस्सा बेटी के हिस्से से कम हो जाएगा। बीना अग्रवाल, जिन्होंने औरतो के ज़मीनी सम्पत्ति के अधिकारों पर गहन अध्ययन किया है, ने 'मिताक्षरा' व्यवस्था को पूरी तरह से समाप्त करने का सुझाव दिया है !"
+          "hi": "दूसरे, 'मिताक्षरा' व्यवस्था को पूरी तरह समाप्त नहीं किया गया है जिस वजह से कई राज्यों में पारिवारिक सम्पत्ति में विधवा का हिस्सा बेटी के हिस्से से कम हो जाएगा। बीना अग्रवाल, जिन्होंने औरतो के ज़मीनी सम्पत्ति के अधिकारों पर गहन अध्ययन किया है, ने 'मिताक्षरा' व्यवस्था को पूरी तरह से समाप्त करने का सुझाव दिया है!"
         }
       },
       {
@@ -203,23 +220,6 @@
         "content": {
           "hi": "इन समस्याओं को देखते हुए कई संगठनों और व्यक्तियों ने सरकार को एक मांग पत्र भेजने की सोची है। मुस्लिम और आदिवासी औरतों के उत्तराधिकार के अधिकारों को बेहतर करने के लिए मांग-पत्र में सरकार को मुस्लिम निजी कानून (शरीयत) 1937 में संशोधन कर कृषि भूमि को इस कानून के दायरे में लाने की मांग की है। साथ ही आदिवासी क्षेत्रों में इस सम्बन्ध में प्रचलित प्रथाओं को कानूनबद्ध करने की मांग भी की है। जेन्डर न्याय और समानता के उद्देश्यों को ध्यान में रखते हुए और औरतों के जीविकोपार्जन और सशक्तिकरण की ज़रूरतों को करने के लिए इन प्रथाओं को कानूनबद्ध करना समय की मांग है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article129 — image 1",
-              "hi": "लेख 129 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

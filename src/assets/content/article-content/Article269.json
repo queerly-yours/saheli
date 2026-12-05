@@ -51,6 +51,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article269 — image 1",
+            "hi": "लेख 269 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "An important aspect brought out in the memorandum was that of mental health and well-being of same-sex desiring individuals. Section 377 has meant that gross violations, such as those entailed in reparative therapies (therapies aimed to change the sexual orientation of a patient through the administration of nausea inducing drugs and shock therapy), are not even recognised as human rights violations. The National Human Rights Commission rejected the petition filed in the case of a patient from All India Medical Institute for Medical Sciences who reported experiencing serious emotional and psychological trauma as a result of the reparative therapy conducted on him. The response of a representative of NHRC to demands for justice was ‘homosexuality is an offence under IPC, isn’t it?’ This illustrates how Section 377 is used to deny legal recourse to non-heterosexual people, even in cases of human rights violations."
@@ -73,23 +90,6 @@
       "content": {
         "en": "[Voices Against 377: Amnesty International India, Talking about Reproductive and Sexual Health Issues (TARSHI), Creating Resources for Empowerment and Action (CREA), PRISM – A Sexuality Rights Advocacy Group, Nirantar -- Resource Centre for Gender and Education, Sama – Resource Centre for Women and Health, Jagori – Women’s Training and Documentation Resource Centre, Partners for Law in Development (PLD), Saheli Women’s Resource Centre, Anjuman JNU Queer Students Collective, Nigah Media Collective, Haq Centre for Child Rights, Breakthrough – Media and Human Rights organisation.]"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article269 — image 1",
-            "hi": "लेख 269 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -132,9 +132,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article269 — image 1",
+              "hi": "लेख 269 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "ज्ञापन में समलैंगिक व्यक्तियों की बेहतरी और मानसिक स्वास्थ्य के सवाल के महत्वपूर्ण पहलू को भी उठाया गया। धारा 377 का एक और परिणाम यह है कि इसके चलते कई एक सुधारवादी चिकित्सा उपायों द्वारा इन लोगों की जिंदगियो में गम्भीर अतिक्रमण किए जाते हैं। जिन्हें मानव अधिकार उल्लंघन का दर्जा तक नहीं मिलता (इन चिकित्सा उपायों में मतली पैदा करने वाली दवाइयों और शॉक दिया जाना शामिल है)। राष्ट्रीय मानव अधिकार आयोग ने आल इंडिया इंस्टीटयूट ऑफ मेडिकल सांइसिस के एक मरीज का केस ठुकरा दिया जो सुधारवादी इलाज के चलते गंभीर भावनात्मक और मानसिक यातना से गुजर रहा था। न्याय की मांग को लेकर राष्ट्रीय मानवाधिकार आयोग का जवाब था, \"समलैंगिकता आई. पी. सी. के तहत एक अपराध है, नहीं क्या ?\" इस तरह यह स्पष्ट हो जाता हैं कि कैसे धारा 377 का इस्तेमाल गैर विषमलैंगिक लोगों के लिए मानव अधिकारों के उल्लंघन के मामलों तक में न्याय हासिल करने में बाधक बन सकता है।"
+          "hi": "ज्ञापन में समलैंगिक व्यक्तियों की बेहतरी और मानसिक स्वास्थ्य के सवाल के महत्वपूर्ण पहलू को भी उठाया गया। धारा 377 का एक और परिणाम यह है कि इसके चलते कई एक सुधारवादी चिकित्सा उपायों द्वारा इन लोगों की जिंदगियो में गम्भीर अतिक्रमण किए जाते हैं। जिन्हें मानव अधिकार उल्लंघन का दर्जा तक नहीं मिलता (इन चिकित्सा उपायों में मतली पैदा करने वाली दवाइयों और शॉक दिया जाना शामिल है)। राष्ट्रीय मानव अधिकार आयोग ने आल इंडिया इंस्टीटयूट ऑफ मेडिकल सांइसिस के एक मरीज का केस ठुकरा दिया जो सुधारवादी इलाज के चलते गंभीर भावनात्मक और मानसिक यातना से गुजर रहा था। न्याय की मांग को लेकर राष्ट्रीय मानवाधिकार आयोग का जवाब था, \"समलैंगिकता आई. पी. सी. के तहत एक अपराध है, नहीं क्या?\" इस तरह यह स्पष्ट हो जाता हैं कि कैसे धारा 377 का इस्तेमाल गैर विषमलैंगिक लोगों के लिए मानव अधिकारों के उल्लंघन के मामलों तक में न्याय हासिल करने में बाधक बन सकता है।"
         }
       },
       {
@@ -155,23 +172,6 @@
           "hi": "वॉएसिस अगेन्स्ट 377, अमनेस्टी इंटनेशनल इंडिया, टाकिंग अबाइट रप्रोडक्टिव एंड सेक्सुअल इशूस (तारशी) क्रिएटिंग रिसोर्सिस फॉर एंपावरमेंट एंड एक्शन (सी.आर.ई.ए.), प्रिज्म - यौनिकता अधिकार हिमायती समूह,  निरंतर, लैंगिकता और शिक्षा के लिए स्त्रोत केन्द्र, सभा -- महिला और स्वास्थ्य के लिए स्त्रोत केन्द्र, जागोरी महिला प्रशिक्षण और दस्तावेज स्त्रोत केन्द्र, पार्टनर्स फॉर लॉ इन डिवेलपमेंट (पी.एल.डी.), सहेली - महिला स्त्रोत केन्द्र, अंजुमन, जे.एन.यू. क्वीर स्टूडेंट्स कलेक्टिव, निगाह, मीडिया कलेक्टिव, हक - बच्चो के अधिकारों के लिए केन्द्र, ब्रेक थ्रू - मीडिया और मानव अधिकार संगठन।"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article269 — image 1",
-              "hi": "लेख 269 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

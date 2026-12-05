@@ -75,6 +75,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article131 — image 1",
+            "hi": "लेख 131 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We pooled in our own money, printed a brochure and set our in our own neighbourhoods to introduce Saheli, which then functioned from a garage. Each of us put in a few hours of our time every week to keep the office clean.",
@@ -97,11 +114,45 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article131 — image 2",
+            "hi": "लेख 131 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The fear of judgment is so strong, that often women hide or distort the truth to gain sympathy. A husband who has a drink or two may get portrayed as a drunkard which society understands. But a woman will find it much more difficult to talk about mental cruelty or sexual incompatibility because society does not expect her to have a sense of self. This distortion is not new for Saheli but that does not make it easy for us to do anything. However we need to proceed on the basis of trust, making it clear that decisions and their conseqeuences rest on the woman alone. This helps to clarify issues and bring out the truth. Our jobs is to help clarify and discuss alternatives with her which will restore her dignity. Many a times, we are called marriage breakers, we are not. Most women with marital problems come to us after the marriage has reached a point of no return. After her family and friends have made attempts to keep it going and have failed. Even in such situations, sometimes we have been able to restart a dialogue if the woman has so decided. Our success at this is not because we are special, it is an outcome of an unbiased third party intervention. But this does not mean that we advocate continuation of a dead marriage against the wishes of the woman. The decision is entirely hers.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article131 — image 3",
+            "hi": "लेख 131 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -126,11 +177,45 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article131 — image 4",
+            "hi": "लेख 131 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "For us, using the law enforcement machinery is the last resort. In Saheli, we are talking to the second party. This not only helps in ascertaining the truth but also in arriving at settlements. Using social pressure against the man is yet another way out. Custody of children, settlement of maintenance etc, are best done out of court. Divorce is the easiest when sought by mutual consent.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article131 — image 5",
+            "hi": "लेख 131 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -162,6 +247,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article131 — image 6",
+            "hi": "लेख 131 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Police attitude varies from officer but is never without patriarchal biases. There is little or no sympathy for a battered or raped woman. Even after knowing that the husband is violent, they compel a woman to go back to him. Medical examination is done perfunctorily for most medico-legal cases, including rape, even as police hospitals. The attitude of the police, compounded by the cumbersome procedures, make the victim undergo sheer agony. Incomplete records mean injustice for the victim in the courts. Rather than enforcing the law according to its spirit the police tries to dissipate the issue by assuming the role of a moralistic counselor.",
@@ -191,6 +293,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article131 — image 7",
+            "hi": "लेख 131 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Employment",
@@ -201,7 +320,7 @@
       "type": "paragraph",
       "class": "mt-0",
       "content": {
-        "en": "We get a lot of requests for ayahs, cooks, etc , some for typists, receptionists and sometimes for a field investigator. Some are factory jobs, mainly in garment export companies. Hence there seems to be a strong prejudice that marital problems occur more frequently with the poorer women. This aspect of our work is really very weak. But it is difficult to strengthen it. Most people who approach us with jobs are themselves ready to exploit women with less pay, long hours of work etc. We have made attempts at income generation for riot victims but that too was not economically viable. Women mostly do not have any marketable skills. For us it is really difficult to place middle-aged middle class women in jobs. This is not surprising because the rate of unemployment, among the eligible population itself, is so high, that jobs probably need to be created rather than referred to.",
+        "en": "We get a lot of requests for ayahs, cooks, etc, some for typists, receptionists and sometimes for a field investigator. Some are factory jobs, mainly in garment export companies. Hence there seems to be a strong prejudice that marital problems occur more frequently with the poorer women. This aspect of our work is really very weak. But it is difficult to strengthen it. Most people who approach us with jobs are themselves ready to exploit women with less pay, long hours of work etc. We have made attempts at income generation for riot victims but that too was not economically viable. Women mostly do not have any marketable skills. For us it is really difficult to place middle-aged middle class women in jobs. This is not surprising because the rate of unemployment, among the eligible population itself, is so high, that jobs probably need to be created rather than referred to.",
         "hi": ""
       }
     },
@@ -221,11 +340,45 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article131 — image 8",
+            "hi": "लेख 131 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Campaigns, agitations, awareness raising: From the beginning, we have tried to maintain some balance between stress on individual women’s problems and issue-oriented work. These two aspects of our work are vitally linked. We begin many of our campaigns from individual instances. Wife battering, police inaction are examples of this. This is not the basis for all work. Our understanding and demands are rooted in reality, some work is grounded in the environment: EP drugs, NET-EN, sati, Muslim Women’s Act, etc. The rest comes from our understanding of strategy and issues requiring sustained work and awareness raising. Many of these campaigns are being reported in this souvenir along with what we see as our perspective.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article131 — image 9",
+            "hi": "लेख 131 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -248,135 +401,6 @@
         "en": "But this is not enough. Our own volunteers have been in utter states of dejection with court cases running for 6-7 years. We can see women returning to violence even after being offered shelter and a job. For a long time we have felt that the very concept of help has to be changed drastically. We need to develop stronger links among women who need support. Since work and housing is scarce, Saheli cannot offer adequate solutions to individual women. We have to find answers in structural change.",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article131 — image 1",
-            "hi": "लेख 131 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article131 — image 2",
-            "hi": "लेख 131 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article131 — image 3",
-            "hi": "लेख 131 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article131 — image 4",
-            "hi": "लेख 131 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article131 — image 5",
-            "hi": "लेख 131 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article131 — image 6",
-            "hi": "लेख 131 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article131 — image 7",
-            "hi": "लेख 131 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article131 — image 8",
-            "hi": "लेख 131 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article131 — image 9",
-            "hi": "लेख 131 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -463,6 +487,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article131 — image 1",
+              "hi": "लेख 131 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हमने अपना पैसा लगाकर, सहेली के बारे में एक पर्चा छपवाया और आस-पड़ोस में सहेली का परिचय देना आरम्भ किया। उन दिनों सहेली हममें से एक औरत के गैरिज में चला करती थी। रोज़, एक-एक कर कुछ घण्टे हम इस काम में लगाते थे ताकि सहेली का कार्यालय रोज़ चलता रह सके।"
@@ -481,10 +522,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article131 — image 2",
+              "hi": "लेख 131 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "उनमें, दूसरा व्यक्ति \"उनकी बात को कैसे समझेगा\", का डर इतना अधिक होता है कि वे सहानुभूति पाने के लिये सच को छिपाती हैं या उल्टे-सीधे ढंग से कहती हैं। मानसिक क्रूरता और यौनिक असंगत की बात करना एक औरत के लिये बहुत मुश्किल है क्योंकि समाज यह मानने को तैयार नहीं कि एक औरत की भी अपनी समझ हो सकती है। यह समस्या सहेली के लिये कोई नई बात नहीं है पर इस समझ से ही कुछ करना आसान नहीं हो जाता। हम तो विश्वास के आधार पर ही आगे चल सकते हैं। हमारे इस विश्वास को स्पष्ट कर देने से कि \"तुम अपने फैसले और उनके नतीजों के लिये खुद जिम्मेदार होगी\", सही बात सामने आने और वास्तविकता समझने का माहौल बनता है। जिस तरह भी औरत का सम्मान बने, उन विकल्पों पर बात करके उन्हें समझाना ही हमारा काम है। कई बार हमें 'शादी तुड़वाने वाली संस्था' कहा जाता है पर यह सच नहीं है। बहुत सी औरतें अपनी वैवाहिक समस्या लेकर हमारे पास तब ही आती हैं जब कुछ बात बनना सम्भव नहीं रह चुका होता। वे हमारे पास तब आती हैं जब परिवार व मित्रों के सारे प्रयत्न असफल हो चुके होते हैं। ऐसी स्थिति में भी जब कभी औरतों ने चाहा है तब हम नये सिरे से बातचीत शुरू करने में भी सफल हुए हैं। ऐसे मामलों में हमारी सफलता इसलिये नहीं हुई है कि हममें कोई खास बात है, बल्कि वह इसीलिये हुई है कि हम निष्पक्ष रहते हैं, न बेमतलब औरत की बात ढँकते हैं न अपने मूल्यों को दूसरों पर थोपते हैं। पर इसका यह अर्थ भी नहीं कि हम एक औरत की मर्ज़ी के खिलाफ़ उसे हर तरह से खत्म हो चुकी शादी को बनाये रखने को कहेंगे। कुछ औरतें अक्सर अपना फैसला बदलती हैं और ढुलमुल लगती हैं। उनकी इस ढुलमुलता से तब बहुत हतोत्साहन होता है जब यह उसके पति से चल रही बातचीत में व्यक्त होती है। पर हम समझते हैं कि सालों से चुपचाप रहने वाली औरत के लिये तुरन्त सक्रिय हो जाना और सब कुछ एक लीक से हट कर करने की जिम्मेदारी लेना सम्भव नहीं। कभी-कभी गुस्से के आवेश में ऐसा फैसला हो जाता है जो सारी बात समझ आने पर अनुचित लगता है। क्योंकि कोई भी रास्ता स्पष्ट या दर्द रहित नहीं, इसीलिये पैर डगमगाते ही हैं और फैसले तक पहुँचना मुश्किल ही है। अधिकांश औरतों के लिये अकेले रह कर दुनिया का सामना करना उतना ही डरावना है जितना एक बुरे पति के साथ रहना। जब खाने और रहने का ठिकाना निश्चित नहीं तब विवाह तोड़ कर बच्चों को साथ रखना उतना ही कठिन है जितना उन्हें पति के पास छोड़ देना।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article131 — image 3",
+              "hi": "लेख 131 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -497,6 +572,34 @@
         "content": {
           "hi": "परिवार सम्बन्धी सभी कानून औरतों कि विरुद्ध पूर्वाग्रहपूर्ण हैं। अदालत के रास्ते औरतों को कुछ मिल पाना मुश्किल ही है। बार-बार तारीख पड़ना और ऊँचे कोर्ट में अपील करना कानूनी लड़ाई का अन्तहीन रास्ता है। अब सहेली के द्वारा औरतें सही कानूनी सलाह व अच्छे व मुफ्त वकील पा सकती हैं पर गैर-बराबरी से भरे कानून में ये गैर-बराबरों के बीच की लड़ाई एक मुसीबत ही है। हम ईमानदार और लायक वकील तो दिलवा सकते हैं परन्तु अदालत में जाने के बाद मामला हमारे भी हाथ से बाहर हो जाता है। विवाह टूटने के बाद एक औरत को अपनी रहने की जगह बदलनी पड़ती है और अधिकांश नई नौकरी में होती हैं जहाँ अदालत के चक्कर लगाने के लिये समय नहीं मिल पाता। पिछले सालों में नारी आन्दोलन से कुछ कानूनों में बदलाव आया है और कुछ फैसलों में नई मिसालें आईं हैं पर इनसे कानूनी लड़ाई पर कोई खास फर्क नहीं पड़ा है। कई कानूनों में परिवर्तन हुआ है पर रुख में कोई फर्क नहीं हुआ है। बलात्कार के विरुद्ध कानून को बढ़िया बनाया जा सकता है पर \"विवाहित औरत इतनी नासमझ नहीं कि कोई उसके साथ जबरदस्ती करे\" जैसी बात कह कर भी बलात्कार के मुकदमें को समाप्त किया जा सकता है। दहेज को लेकर हुई हत्या का मुकदमा यह कहकर समाप्त किया जा सकता है कि \"एक शिक्षित महिला ऐसा अत्याचार कैसे सह सकती है।\" इसी तरह पति द्वारा भरण-पोषण का खर्च देने का कानून भी आसानी से लागू नहीं हो पाता। औरत के पक्ष में फैसला हो जाने पर भी उसे लागू करवाने की व्यवस्था नहीं है पर अधिकांश मुकदमों में तो फैसला ही नहीं हो पाता क्योंकि एक औरत के लिये पति की आमदनी का सबूत देना ही असंभव हो जाता है। टैक्स की चोरी, रोज़गार का रिकार्ड और खेतिहर आमदनी की मात्रा इत्यादि साबित करने में ही सारा केस फँसा रह जाता है। ये तो थोड़े से ही उदाहरण हैं, अन्य प्रकार के मुकदमों में क्या होता है यह भी किसी से छिपा नहीं है। \nहम, कानून लागू करने वाली संस्थाओं के पास अन्त में ही जाते हैं। सहेली में हम दूसरे पक्ष से बात करने की कोशिश करते हैं। इससे सच्चाई तक पहुँचने और निर्णय लेने में सहायता मिलती है। हम सामाजिक दबाव का भी इस्तेमाल करते हैं। बच्चों की जिम्मेदारी व भरण-पोषण के खर्च के मामले बिना अदालत के निपटाना ही अच्छा होता है। तलाक, यदि आपसी समझ से लिया जाय, तो ही आसान रहता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article131 — image 4",
+              "hi": "लेख 131 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article131 — image 5",
+              "hi": "लेख 131 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -527,6 +630,23 @@
         "content": {
           "hi": "हर पुलिस अफसर का अपना-अपना रुख है परन्तु सब में पितृसत्तात्मक प्रवृति निहित है। मारपीट या बलात्कार से शिकार औरत के प्रति सहानुभूति उनमें या तो है नहीं या बहुत कम है। यह मालूम होते हुए भी कि पति हिंसक है, औरत को उसके साथ वापिस जाने पर मजबूर किया जाता है। बलात्कार जैसे व अन्य 'मेडिको लीगल' केसों के सम्बन्ध में डाक्टरी जाँच-पड़ताल पुलिस अस्पतालों में भी लापरवाही से की जाती है। पुलिस का रुख, और उसकी बोझिल कार्यप्रणाली सिर्फ यंत्रणा देती है। पुलिस के त्रुटिपूर्ण रिकार्ड अदालत में भी औरत को न्याय से वंचित कर देते हैं। कानून को उसके सही अर्थों में लागू करने के बजाय पुलिस महत्वपूर्ण मामलों को उपदेश देकर उड़ाने का प्रयत्न करती है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article131 — image 6",
+              "hi": "लेख 131 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -599,7 +719,7 @@
                 {
                   "type": "text",
                   "class": "",
-                  "text": "पढ़ाई और रोज़गार के बाद अब आई रोटी पे मार, कौन है इसका जिम्मेदार - यह सरकार ! यह सरकार !"
+                  "text": "पढ़ाई और रोज़गार के बाद अब आई रोटी पे मार, कौन है इसका जिम्मेदार - यह सरकार! यह सरकार!"
                 },
                 {
                   "type": "text",
@@ -629,6 +749,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article131 — image 7",
+              "hi": "लेख 131 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "हमारी राजनीतिक समझ:"
@@ -639,6 +776,23 @@
         "content": {
           "hi": "हम अपने काम को \"समाज सेवा\" नहीं समझते हैं। हम एक राजनीतिक ढाँचे के अन्तर्गत काम करते हैं। संक्षेप में हम यह कह सकते हैं कि (1) हम एक समूह के रूप में अपने को दूसरों के लिये परोपकार या समाज-सेवा करने वाले के रूप में नहीं देखते। हम दूसरी औरतों का सहयोग करते हुए अपने-अपने जीवन का संघर्ष भी चलाते हैं। हमारी समझ यह है कि आज के समाज में सभी वर्गों की औरतें उत्पीड़ित हैं और हम खुद अपनी लड़ाई भी लड़ रहे हैं। हम सब लगातार यौनिक अत्याचार, काम में गैर-बराबरी और पारिवारिक हिंसा के डर में जीते हैं। इस संदर्भ में, एक औरत को व्यक्तिगत सहयोग देना भी महत्व रखता है। औरत की मान-मर्यादा बनाये रखने के लिये सामाजिक मूल्यों में परिवर्तन और हर एक औरत के साथ सहयोग, दोनों की ही आवश्यकता है। (2) हमारे पास किसी समस्या का कोई तैयार हल नहीं है। औरतों की समस्याओं को व्यापक सामाजिक प्रक्रिया से जोड़ना ज़रूरी है। यह समझ ही औरतों को अपनी समस्याओं को सही परिप्रेक्ष्य में देखने में, और सामूहिक संघर्ष की आवश्यकता को समझने में सहायक हो सकती है। (3) पूँजीवादी व्यवस्था में औरतों की समस्याओं का कोई वास्तविक समाधान हो सकना हमें संभव नहीं लगता। कुछ उच्च व मध्यम वर्ग की औरतों को काम और आर्थिक सुरक्षा जैसे कुछ लाभ मिल सकते हैं पर अपने समाज में से असमानता को समाप्त करने के लिये इसके ढाँचे में बड़े व्यापक परिवर्तनों के लिये काम करना है। न सिर्फ औरतों के विरुद्ध पक्षपात को खत्म करना है बल्कि हर वर्ग और जाति के मर्दों एवम् औरतों की रोज़गार, शिक्षा व अन्य राष्ट्रीय साधनों तक पहुँच को समान बनाना है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article131 — image 8",
+              "hi": "लेख 131 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -767,6 +921,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article131 — image 9",
+              "hi": "लेख 131 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पर ये सब पर्याप्त नहीं है। हमारी अपनी सदस्याएँ भी छः सात सालों तक खिंचने वाले अदालती मुकदमों से निराश हो चुकी हैं। हमने देखा है कि इस तरह कि निराशा के कारण, औरतें आश्रय और रोज़गार मिलने के बावजूद हिंसात्मक वातावरण में लौटी हैं। लम्बे समय से हम सोच रहे हैं कि सहायता के तरीके में बुनियादी परिवर्तन की ज़रूरत है। जिन औरतों को सहयोग चाहिये, उन औरतों के आपसी संबंध ज्यादा मज़बूत बनाने की जरूरत है। हमने अपनी संख्या में भी बढ़ोत्तरी की ज़रूरत महसूस की है क्योंकि पिछले सालों में सहेली की आवश्यकता बढ़ती रही है।"
@@ -800,7 +971,7 @@
         "type": "pullQuote",
         "layout": "left",
         "content": {
-          "hi": "\nआठ मार्ग का है यह नारा, सात का हर दिन हो हमारा\nनहीं मजूर जलकर मरना , दहेज हो या सती बनना\nविकने का सामान नहीं है, नारी भी इन्सान है\nअन्धे कानून वौपट न्याय, बलात्कारी पुलिस को जज बचाये"
+          "hi": "\nआठ मार्ग का है यह नारा, सात का हर दिन हो हमारा\nनहीं मजूर जलकर मरना, दहेज हो या सती बनना\nविकने का सामान नहीं है, नारी भी इन्सान है\nअन्धे कानून वौपट न्याय, बलात्कारी पुलिस को जज बचाये"
         }
       },
       {
@@ -856,135 +1027,6 @@
         "content": {
           "hi": "हम भारत की तारी हैं, फूल नहीं बिगारी है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article131 — image 1",
-              "hi": "लेख 131 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article131 — image 2",
-              "hi": "लेख 131 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article131 — image 3",
-              "hi": "लेख 131 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article131 — image 4",
-              "hi": "लेख 131 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article131 — image 5",
-              "hi": "लेख 131 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article131 — image 6",
-              "hi": "लेख 131 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article131 — image 7",
-              "hi": "लेख 131 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article131 — image 8",
-              "hi": "लेख 131 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article131 — image 9",
-              "hi": "लेख 131 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

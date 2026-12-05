@@ -15,7 +15,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Most women instinctively tune in to danger: some freeze with fear and embarrassment, others try to find a way out of the situation. Self-defence training is an important skill that young women can learn to deal with situations of potential threat. Feminist self-defence, or Wenlido, which translates as ‘Women’s Path of Strength’ aims to help women to connect with their strength, overturning centuries of conditioning which convinces women that they are the ‘weaker sex’. As much as techniques of physical self-defence, Wenlido training involves the evolution of a woman’s self-image into that ofa strong, capable individual who controls her own life."
+        "en": "Most women instinctively tune in to danger: some freeze with fear and embarrassment, others try to find a way out of the situation. Self-defence training is an important skill that young women can learn to deal with situations of potential threat. Feminist self-defence, or Wenlido, which translates as ‘Women’s Path of Strength’ aims to help women to connect with their strength, overturning centuries of conditioning which convinces women that they are the ‘weaker sex’. As much as techniques of physical self-defence, Wenlido training involves the evolution of a woman’s self-image into that of a strong, capable individual who controls her own life."
       }
     },
     {
@@ -29,6 +29,23 @@
       "content": {
         "en": "In addition the programme included information and discussion on personal safety issues, applying awareness and avoidance; using assertiveness effectively; women, self-defence and the law; and sexual assault and family violence."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article297 — image 1",
+            "hi": "लेख 297 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -68,7 +85,7 @@
             "type": "paragraph",
             "class": "",
             "content": {
-              "en": " Includes methods to release choking holds, front and back; a variety ofarm and shoulder holds; holds that involve pushing or pulling; various body holds,"
+              "en": " Includes methods to release choking holds, front and back; a variety of arm and shoulder holds; holds that involve pushing or pulling; various body holds,"
             }
           }
         ]
@@ -151,23 +168,6 @@
       "content": {
         "en": "Along with campaigning against violence, we also feel that some practical steps are immensely useful. We are hoping that a Wenlido instructor’s training will take place soon in order to sustain the work of feminist self-defence."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article297 — image 1",
-            "hi": "लेख 297 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -183,6 +183,23 @@
         "content": {
           "hi": "दिसम्बर और जनवरी में वेन लीडो की कई वर्कशॉप दिल्ली और लखनऊ में सहेली द्वारा आयोजित की गई। इस दो दिवसीय ट्रेनिंग में सिखाया गया - मौखिक वार से सुरक्षा, पकड़ से छूटना, जवाबी बार और शारीरिक हथियारों का प्रयोग करना (मुट्ठी, हाथ, कोहनी और घुटना) और अन्य कई मानसिक, मौखिक और शारीरिक तरीके जो हर प्रकार की हिंसा - चाहे वह सड़क पर हो, बसों में, घर या परिवार के बीच से जूझने में उपयोग की जा सके। इन तरीकों में स्थिति के अनुसार हास्य के प्रयोग से लेकर स्तम्भित कर देने वाले वार शामिल थे। इसके अलावा, इस ट्रेनिंग में कई चर्चाएं हुई, जैसे कि आत्मसुरक्षा के मुद्दों पर, सावधानी बरतने पर मजबूती से बात करने पर, कानून पर, यौन हिंसा और पारिवारिक हिंसा पर। मौखिक या बातों द्वारा आत्मसुरक्षा, पकड़ से छूटना, जवाबी हमला करना और शारीरिक हथियार का इस्तेमाल करना सीधे हमले से बचना और हथियारों से अपनी सुरक्षा करना भी इस ट्रेनिंग में शामिल है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article297 — image 1",
+              "hi": "लेख 297 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -201,23 +218,6 @@
         "content": {
           "hi": "हिंसा के खिलाफ आन्दोलन चलाने के अलावा, हमें लगता है कि कुछ व्यावहारिक कदम भी लाभदायक रहेंगे। हमें उम्मीद है कि वेन लीडो वर्कशॉप चलानेवालों के लिए ट्रेनिंग जल्द ही होगी, ताकि नारीवादी आत्मसुरक्षा का काम लगातार चल सके।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article297 — image 1",
-              "hi": "लेख 297 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

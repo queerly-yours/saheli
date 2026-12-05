@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article408 — image 1",
+            "hi": "लेख 408 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Selection of themes for the WSF public meeting also came up at the subsequent meeting of the Women's Caucus, where more themes emerged. Some of these were imperialism, globalisation, invisible wars against women (also war as an industry), along with its patriarchal analysis. Imperialist wars as a theme was being covered as a focus or general theme, but the need was felt to stress the inter-linkages. Several titles for the public meeting were suggested like 'war, peace and humanity'; 'women, war, peace and resistance'; 'liberation for women and for all', etc. The final selection was 'Wars against Women: Women against Wars'. Suggestions for speakers were: Nawal el Sadawi, women from Rawa, Asma Jehangir, Hanan Ashrafi, Women from Cuba, Amina Mama. Arundhati Roy's name was suggested as chairperson. Besides sessions, themes and speakers, discussions centred on the forms we could use to create 'space' for our concerns, and reflect the voices of women's movements from all over the world which would be present at WSF 2004."
@@ -29,6 +46,23 @@
       "content": {
         "en": "Coming back to the NNAWG meeting, the idea of having a 'women's space', or 'women's tent', while appealing, was not found feasible, given that only four tents were being allotted for social movements, and different movements would have to book time slots to occupy any available tent. Another idea was the allocation of about 30 adjacent stalls so that they would be visible as a unit in the WSF and other events could be held in these stalls. It was proposed that these stalls could then be taken by feminist groups and networks from different continents to represent the range of feminist movements the world over. However, feedback from the Latin American groups suggested that many groups would not be able to come and bring many materials to occupy the stall, and would not be able to manage the stall at all times. It was felt that this may be true of the other groups as well, and hence the idea of 30 stalls together was also not pursued."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article408 — image 2",
+            "hi": "लेख 408 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -59,34 +93,6 @@
       "content": {
         "en": "More about WSF 2004 can be found from their website www.wsfindia.com"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article408 — image 1",
-            "hi": "लेख 408 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.png",
-          "alt": {
-            "en": "Article408 — image 2",
-            "hi": "लेख 408 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -116,6 +122,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article408 — image 1",
+              "hi": "लेख 408 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "महिला गुट की अगली बैठक में विश्व सामाजिक मंच की सार्वजनिक सभा के लिए और विषय उभर कर आये । ये थे साम्राज्यवाद, वैश्वीकरण, महिलाओं पर अदृश्य युद्ध (तथा युद्ध एक उद्योग की तरह) और इन सब में पितृसत्ता की भूमिका | साम्राज्यवादी युद्धों को भी एक केन्द्रिय या सामान्य विषय के रूप में रखने का सुझाव था लेकिन उपर्युक्त विषयों के परस्पर संबंध पर जोर देने की आवश्यकता समझी गई। सार्वजनिक सभा के लिए विभिन्न शीर्षकों के जो सुझाव  आए वे थे : युद्ध, शांति और मानवता', 'नारी, युद्ध, शांति और प्रतिरोध', 'मुक्ति नारी की, सभी की विमुक्ति, आदि । अंतत: 'महिलाओं के खिलाफ युद्ध युद्ध के खिलाफ महिलाएं शीर्षक चुना गया। वक्ताओं में नवल अल सदावी, रावा और क्यूबा की महिलाएं, असमा जहांगीर अमीना मामा, एवं हनान अशरफी के नाम सुझाए गए। अरुन्धती राय को बैठक की अध्यक्षता के लिए आमंत्रण देने की सोची गयी । नेटवर्क की बैठकों में वक्ताओं, सेशनों और विषयों के अलावा इस बात पर भी चर्चा हुई कि इस मौके को हम अपनी चिन्ताओं पर ध्यान आकर्षित कराने के लिए कैसे इस्तेमाल करें और किस प्रकार विश्व सामाजिक मंच 2004 में विश्व भर से उपस्थित महिला आंदोलनों की आवाज़ बुलंद की जा सके।"
@@ -126,6 +149,23 @@
         "content": {
           "hi": "नेटवर्क की बैठक में महिलाओं के टैन्ट का विचार भी आया, जिसे हालांकि सबने पसन्द किया, लेकिन कई कारणों से व्यावहारिक नहीं लगा । विश्व सामाजिक आन्दोलनों को केवल चार ही टैन्ट दिए जा रहे हैं और विभिन्न आंदोलनों को उपलब्ध टैन्ट में अपने सेशन के लिए समय बुक कराना होगा। करीबन 30 स्टॉल का एक साथ उपयोग करने का विचार भी उभरा कि यह स्टॉल विश्व के अनेक नारीवादी समूहों और आंदोलनों का प्रतिनिधित्व करेंगें। किंतु लातिनी अमरिका के समूहों ने बताया कि कई समूह शायद आ नहीं पायेंगे। ना ही इतना सामान ला पायेंगे जो एक स्टॉल के लिए काफी हो। और स्टॉल की देख-रेख हर वक्त नहीं हो पायेगी । ऐसा और समूहों के साथ भी हो सकता है यह सोचकर इकट्ठे तीस स्टॉलों का विचार छोड़ दिया गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article408 — image 2",
+              "hi": "लेख 408 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -179,36 +219,8 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "There is no honour in murder !"
+          "hi": "There is no honour in murder!"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article408 — image 1",
-              "hi": "लेख 408 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article408 — image 2",
-              "hi": "लेख 408 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

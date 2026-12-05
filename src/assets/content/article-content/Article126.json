@@ -58,6 +58,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article126 — image 1",
+            "hi": "लेख 126 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The question of the differently-abled is a complex one. In present society, all over the world, caring for children, sick and elderly, is the responsibility of the family, especially that of women. A few changes have come about in the so-called welfare states where the State has taken on some of these responsibilities. It is in this context that the State then gains the ‘right’ to decide how to allocate costs, and thus decide that the burden of bringing disabled people into the world is too much for it to bear."
@@ -70,10 +87,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article126 — image 2",
+            "hi": "लेख 126 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In India, seriously tackling the broader issues related to NRT has not been possible because of the more immediate threat of sex-determination tests. As part of the diagnostic procedure for detecting sex-linked genetic diseases, these pre-natal tests are also meant to detect the sex of the foetus. This is thought to be necessary both for the rational management of the disorders, and for counseling the parents. It is this aspect of the procedure that has been widely misused for sex-determination followed by abortion of the foetus if it is female. Further, there are some pre-natal diagnostic procedures, which, apart from the function of detecting foetal abnormalities, may also find wide use in general gynecological and obstetric practice. For instance, ultrasonography can be used for detection of congenital malformation as well as for detecting intra-uterine growth deviations, and establishing placental implantation. The sex of the foetus can also be determined by ultrasonsography. Similarly, foetoscopy, a sophisticated technique of foetal visualisation and intervention also has a potential to be misused for sex-determination. Pre-natal diagnostic tests have been a boon to the profit-hungry, who are making full capital of the craze for sons in our society. Pseudo-concern about health has increasingly become a big business, and sex-determination tests have the potential for a fast buck. After all, if even a quack pronounces the foetus as female, no one desperate for a son would hesitate to have an abortion."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article126 — image 3",
+            "hi": "लेख 126 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -94,6 +145,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article126 — image 4",
+            "hi": "लेख 126 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "What is alarming is the acceptability and legitimacy given to this form of violence. There has been vocal support for sex-selective abortion on grounds that it is better not to bring forth another female into the world, rather than have her murdered for dowry 20 years later. This sort of perverted logic encourages eliminating the victim rather than the problem. Further this same argument goes on to suggest that once there are fewer females, demand for them will increase, consequently enhancing their status. But already India, with its skewed sex-ratio, its increasing rate of crimes against women and their secondary status in general, presents enough evidence that such pseudo-economic logic holds no water."
@@ -112,10 +180,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article126 — image 5",
+            "hi": "लेख 126 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In order to pressurise the State, one of the planks of the campaign has been the demand for legislation to curb the proliferation and misuse of sex-determination tests. Maharashtra was the first state to come out with a law in 1986, after pressure from the Forum Against Sex-Determination and Preselection in Bombay. Rajasthan and Punjab have passed similar legislation. Goa and Gujurat also debated the issue in the Assembly. Simultaneously there was a demand for a comprehensive central legislation. Around 1986-87, a countrywide campaign demanding a central law, was launched by autonomous women’s groups. It involved signature campaigns, sending thousands of postcards, representations to Parliamentarians, lobbying the Committees set up for the purpose of drafting the legislation and keeping the issue alive in the media. It needs to be mentioned, however, that women’s groups have found these laws to be full of loopholes, and almost impossible to implement. It is a testimony to this fact, that there has not been a single prosecution in Maharashtra under this law. This is a result of gaping loopholes in the implementation of the machinery, desultory functioning of the Vigilance Committees set up for the purpose and the fact that women undergoing the tests are also liable for punishment. This last factor has been a deterrent to women’s groups in registering violation of the law, rather than a deterrent to money-making doctors performing the tests. We are not optimistic enough to interpret lack of prosecution under the Act as a complete halt of sex-determination tests. The reality is too grim for us to nurture this hope."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article126 — image 6",
+            "hi": "लेख 126 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -137,6 +239,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article126 — image 7",
+            "hi": "लेख 126 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Simultaneously, it has been important for us to distinguish our position from that of the orthodox, moral right which is anti-abortion per se. We have been unequivocally fighting for accessible and safe abortion on demand, as a back up measure in case of failure of birth control. However, we feel that sex-selective abortion is a violence against the female gender, with no attempts made by the proponents of such measures to change the material conditions in society which result in females being an ‘unwanted species’."
@@ -154,6 +273,23 @@
       "content": {
         "en": "*The Pre-Natal Diagnostic Techniques (Regulation and Prevention of Misuse) Bill, 1991, passed by the Parliament in July 1994, is sill awaiting implementation. Women’s groups, health and democratic rights groups once again got together to appeal to the President to include our recommendations (submitted in 1992), and withhold assent until these provisions are included. We are convinced that the Law as it stands will address the problem only in a token and superficial manner."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article126 — image 8",
+            "hi": "लेख 126 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -178,6 +314,23 @@
       "content": {
         "en": "*Effective implementation of the law seems a near impossibility. Preventing information about the sex of the foetus from being communicated, is not practical, given the fact that those getting the test done, will obviously be interested in knowing the results. By creating a common interest among the providers and users of the facility to evade detection, the task of checking the practice is made more difficult."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article126 — image 9",
+            "hi": "लेख 126 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -221,135 +374,6 @@
         "en": "Discriminatory inheritance laws, limited educational and job opportunities, and family, community & caste structures that perpetuate the secondary status of women, all need drastic change. Social attitudes denigrating female children will change only with a transformation of conditions towards a more egalitarian and less exploitative social order."
       },
       "class": "fw-bold"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article126 — image 1",
-            "hi": "लेख 126 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article126 — image 2",
-            "hi": "लेख 126 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article126 — image 3",
-            "hi": "लेख 126 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article126 — image 4",
-            "hi": "लेख 126 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article126 — image 5",
-            "hi": "लेख 126 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article126 — image 6",
-            "hi": "लेख 126 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article126 — image 7",
-            "hi": "लेख 126 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article126 — image 8",
-            "hi": "लेख 126 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article126 — image 9",
-            "hi": "लेख 126 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -377,10 +401,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article126 — image 1",
+              "hi": "लेख 126 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "समाज में बच्चों, बीमारों और बूढ़े लोगों की ज़िम्मेदारी परिवार और विशेषतः स्त्रियों की रही है। आज यह ज़िम्मेदारी कुछ हद तक तथाकथित कल्याणकारी राज्य ने सम्भाली है। इस ज़िम्मेदारी के साथ-साथ राज्य ने यह तय करने का हक़ भी ले लिया है कि विकलांग बच्चों को जन्म लेने दिया जाय या नहीं। आज किसी भी तरह से असमान्य या विकृत भ्रूण को खत्म किया जा सकता है। जिन समाजों में विकिरण एवं रासायनिक प्रदूषण की वजह से जन्म-जात विकृतियां सबसे ज्यादा हैं, वहीं नई प्रजनन तकनीकों का अधिकतम विकास हुआ है। इन विकृतियों के कारणों के बारे में कुछ किए बगैर, इन तकनीकों से समस्या का समाधान नहीं निकल सकता। भारत में इन तकनीकों को इस परिप्रेक्ष्य में देखना ज़रूरी है कि यहां सरकार विकलांगों की मदद के लिए न के बराबर काम करती है। सरकार द्वारा संचालित इक्के-दुक्के आवास गृहों की स्थिति भी दयनीय है। इसको छोड सरकार केवल आरक्षण और \"मुफ्त यात्रा- पास\" ही उपलब्ध कराती है। समाज भी पूर्ण रूप से स्वस्थ लोगों को छोड़ औरों के प्रति संवेदनशील नहीं है। ऐसी परिस्थिति में इन तकनीकों को पूरी तरह ठुकराया भी नहीं जा सकता व दुविधाजनक स्थिति बनी रहती है। अतः सभी प्रगतिशील समूहों को विचार कर इन प्रश्नों के निराकरण का प्रयास करना चाहिए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article126 — image 2",
+              "hi": "लेख 126 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -405,10 +463,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article126 — image 3",
+              "hi": "लेख 126 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "लिंग जांच के पश्चात मादा भ्रूणों का गर्भपात कराने का परिणाम जनसंख्या में स्त्री-पुरुषों के असंतुलित अनुपात में स्पष्ट दिखता है। सन् 1901 में 1000 पुरूषों के मुकाबले में 972 स्त्रियां थीं। जनसंख्या में लिंग अनुपात सामाजिक एवं आर्थिक विकास का एक जाना माना मापदंड है। विकसित देशों में पुरूषों के मुकाबले स्त्रियों की संख्या अधिक है। प्राकृतिक रूप से बालिकाएं व स्त्रियां, बालकों व पुरुषों के मुकाबले प्रतिकूल परिस्थिति में जी पाने की अधिक क्षमता रखती हैं। भारत में पितृसत्तात्मक ढांचों के चलते समाज में स्त्रियों का अनुपात कम है। भारत में बालिकाओं की हत्या, लड़कियों के प्रति दुर्व्यवहार और लापरवाही, कम उम्र में और कई बच्चे जनने का प्रतिकूल असर, पौष्टिक आहार की कमी, स्वास्थ्य सेवाओं का अभाव, दहेज के लिए हत्या एवं स्त्रियों के खिलाफ हिंसा के कारण सभी उम्र की स्त्रियों की मृत्यु-दर पुरुषों की अपेक्षा अधिक है। अब नई डाक्टरी तकनीकों ने स्त्रियों का खात्मा करने का एक और नया तरीका विकसित कर लिया है। भारत के रजिस्ट्रार जनरल ने स्वीकारा है कि 1993-94 में भारत में 3.6 लाख मादा भ्रूणों का गर्भपात कराया गया। ये आंकड़ें भी परिस्थिति का पूरा चित्रण नहीं करते क्योंकि ये सिर्फ अस्पताल में हुए जन्मों पर आधारित हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article126 — image 4",
+              "hi": "लेख 126 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -431,6 +523,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article126 — image 5",
+              "hi": "लेख 126 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -463,10 +572,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article126 — image 6",
+              "hi": "लेख 126 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हमारी मुहिम की एक अहम मांग रही है लिंग जांच फैलाव पर रोक लगाने हेतु कानून। 'फोरम अगेन्स्ट सेक्स-डिटरमिनेशन एंड प्रीसिलेक्शन’, मुम्बई के दबाव के फलस्वरूप महाराष्ट्र पहला राज्य था जिसने 1986 में विषय पर कानून बनाया। हाल में पंजाब, राजस्थान एवं हरियाणा ने भी मिलते-जुलते कानून पास किए हैं। 1986-87 से ही स्वायत्त महिला समूहों ने देशभर में एक केंद्रीय कानून के लिए मुहिम चलाई। हस्ताक्षर अभियान, पोस्टकार्ड, सांसदों के पास प्रतिवेदन, कानून बनाने हेतु गठित समिति पर दबाव, संचार माध्यमों में चर्चा आदि तरीके अपनाए गए। हमारा यह अनुभव रहा है कि महाराष्ट्र के कानून में ढेरों खामियां हैं और उसे अमल में लाना लगभग असंभव है। इस कानून के तहत एक व्यक्ति के खिलाफ भी आपराधिक कार्यवाही न होना इस बात का जीता-जागता सबूत है। अमल करने हेतु बनाए गए ढांचे में कमियां, निगरानी समितियों की असंतोषजनक कार्य प्रणाली और परीक्षण करा रही महिला को सजा देने का प्रावधान इसके लिए जिम्मेदार हैं। महिला को सजा देने वाले प्रावधान के कारण, महिला समूहों ने भी कार्यवाही करने में कोई पहल नहीं की है। परीक्षण कर पैसा कमाने वाले डाक्टरों पर भी कानून का कोई असर नहीं पड़ा है। अकर्मण्यता के कारण लिंग जांच पर रोक नहीं लगी है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article126 — image 7",
+              "hi": "लेख 126 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -491,6 +634,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article126 — image 8",
+              "hi": "लेख 126 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "हमारे सुझाव"
@@ -501,6 +661,23 @@
         "content": {
           "hi": "लिंग जांच पद्धतियों (नियमन और दुरुपयोग पर रोक) संबंधी विधेयक, 1991 संसद में अगस्त 1994 में पास हुआ और अब राष्ट्रपति की स्वीकृति का इंतजार कर रहा है। महिला समूहों, स्वास्थ्य संगठनों और जनतांत्रिक अधिकार संगठनों ने राष्ट्रपति से अपील की है कि उनके सुझावों को विधेयक में शामिल किया जाय अन्यथा राष्ट्रपति इसे अपनी स्वीकृति न दें। हमारा मानना है कि वर्तमान स्वरूप में विधेयक समस्या का अत्यंत ही सांकेतिक और सतही हल है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article126 — image 9",
+              "hi": "लेख 126 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "list",
@@ -569,135 +746,6 @@
         "content": {
           "hi": "उत्तराधिकार संबंधी कानून, औरतों के लिए शिक्षा और रोजगार के अवसरों की कमी, स्त्रियों के नीचे स्तर को कायम रखने वाले परिवार, जाति, सम्प्रदाय के ढांचे सभी में आमूल बदलाव लाना जरूरी है। समतावादी और शोषण रहित समाज स्थापित होने पर ही लड़कियों के प्रति रवैया बदलेगा।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article126 — image 1",
-              "hi": "लेख 126 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article126 — image 2",
-              "hi": "लेख 126 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article126 — image 3",
-              "hi": "लेख 126 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article126 — image 4",
-              "hi": "लेख 126 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article126 — image 5",
-              "hi": "लेख 126 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article126 — image 6",
-              "hi": "लेख 126 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article126 — image 7",
-              "hi": "लेख 126 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article126 — image 8",
-              "hi": "लेख 126 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article126 — image 9",
-              "hi": "लेख 126 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

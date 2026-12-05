@@ -90,6 +90,20 @@
       }
     },
     {
+      "type": "bannerImage",
+      "layout": "center",
+      "image": {
+        "url": "/1.png",
+        "alt": {
+          "en": "",
+          "hi": ""
+        },
+        "credit": "",
+        "creditUrl": "",
+        "creditType": "text"
+      }
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The BJP manifesto makes loud proclamations against untouchability, calling it a ‘crime against humanity’, and the manifesto of the NDA states that “We will remove the last vestiges of untouchability from our society”. Yet, dalits and the tribals converting to Hindu faith, are being discriminated against and treated as untouchables by no less than the Shankaracharya of Puri who suggests that low cost ‘swastik temples’ be build for Hindu re-converts. If this trend continues unabated, caste prejudices are certain to surge afresh all over the country.",
@@ -214,20 +228,6 @@
         "en": "It is obvious that the concerted efforts of the BJP and its allies is damaging the fabric of plurality in the Indian culture. While some efforts are made by the secular forces in the society to protest against theses forces, -e.g. a large demonstration in Delhi to protest against the clamping of writings of secular historians, it is essential that voices of the secular people get heard and cultural nationalism in the form of Hindu nationalism does not get forced down everyone’s throat. If we all do not act now, it may be impossible to stem this tide before the storm breaks.",
         "hi": ""
       }
-    },
-    {
-      "type": "bannerImage",
-      "layout": "center",
-      "image": {
-        "url": "/1.png",
-        "alt": {
-          "en": "",
-          "hi": ""
-        },
-        "credit": "",
-        "creditUrl": "",
-        "creditType": "text"
-      }
     }
   ],
   "sectionsByLanguage": {
@@ -260,6 +260,20 @@
         "type": "paragraph",
         "content": {
           "hi": "दूसरी ओर भारतीय संस्कृति की विविधता को राष्ट्रीय संस्कृति का जामा पहनाने की व्यवस्थित कोशिश भी चल रही है। कहने को तो भाजपा घोषणा-पत्र में कहा गया है कि \"भारतीय नागरिकों को अपने विचार व्यक्त करने की पूर्ण स्वतंत्रता है, लेकिन अगर कोई राजग या भाजपा या संघ द्वारा परिभाषित हिन्दू परंपरा के खिलाफ, कुछ भी कहता या करता दिखता है तो वह उनके हमले का निशाना बनता है।"
+        }
+      },
+      {
+        "type": "bannerImage",
+        "layout": "center",
+        "image": {
+          "url": "/1.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
         }
       },
       {
@@ -374,20 +388,6 @@
         "type": "paragraph",
         "content": {
           "hi": "यह तो है कुछ नमूने हैं।"
-        }
-      },
-      {
-        "type": "bannerImage",
-        "layout": "center",
-        "image": {
-          "url": "/1.png",
-          "alt": {
-            "en": "",
-            "hi": ""
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
         }
       }
     ]

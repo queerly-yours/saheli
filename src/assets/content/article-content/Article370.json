@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article370 — image 1",
+            "hi": "लेख 370 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -149,6 +166,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article370 — image 2",
+            "hi": "लेख 370 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "STATEMENT BY FEMINISTS AND ACTIVISTS ON THE HANGING OF AFZAL GURU"
@@ -177,34 +211,6 @@
       "content": {
         "en": "We reiterate our demand for the abolition of the death penalty. We are of the view that India must not retain in its statute book something so abhorrent to human rights as the death penalty. More especially, when more than one hundred and fifty countries have banned or put a moratorium on it. We feel that in the land of Buddha and Gandhi, the death penalty has no place. Starting with Kasab, now with Afzal Guru, the country is going to witness a spate of executions. We give a call to the nation to break this spiral of executions."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article370 — image 1",
-            "hi": "लेख 370 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article370 — image 2",
-            "hi": "लेख 370 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -227,6 +233,23 @@
           "hi": "1 फरवरी 2013 अफज़ल गुरु को फाँसी दिए जाने की खबर सुनने के बाद छात्रों और एक्टिविस्टों के समूह, अफज़ल की फाँसी पर रोष जताने और उस पर विरोध प्रकट करने के लिए एक शान्तिपूर्ण मार्च निकालने के लिए जन्तर मन्तर पर इकट्ठे हुए। इन लोगों पर बजरंग दल के सदस्यों ने केवल शब्दों के माध्यम से परन्तु शारीरिक हमले भी किए। पुलिस इसकी मूकदर्शक बनी रही और उसने इन गुड़ों को प्रदर्शनकारियों पर हमला करने से रोका नहीं। उलटे प्रदर्शनकारियों को पुलिस थाने में ले जाया गया। पीपल्स यूनियन फॉर सिविल लिबर्टीज (पी.यू.सी.एल.) के द्वारा जारी एक वक्तव्य में अफजल गुरु को फाँसी दिए जाने और जन्तर मन्तर पर प्रदर्शनकारियों पर पुलिस कार्यवाही की निन्दा की गई।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article370 — image 1",
+              "hi": "लेख 370 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -352,6 +375,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article370 — image 2",
+              "hi": "लेख 370 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "अफजल गुरु को फाँसी दिए जाने पर नारीवादी एक्टिविस्टों का वक्तव्य"
@@ -377,34 +417,6 @@
           "hi": "हम मृत्युदंड समाप्त करने की अपनी माँग दोहराते है। हमारा मानना है कि भारत की न्याय व्यवस्था में मृत्युदंड जैसी घृणास्पद व मानवधिकार विरोधी सजा नहीं बचनी चाहिए। विशेषकर जब 150 से अधिक देशों ने उसे खत्म कर दिया है अथवा रोक दिया है। हमारे अनुसार बुद्ध व गाँधी की इस भूमि पर मृत्युदंड की कोई जगह नहीं है। पहले कसाब और जब अफजल गुरु - आने वाला समय कई लोगों को मृत्युदंड दिए जाने का गवाह होगा। हम राष्ट्र से गुहार करते हैं कि वह इन बढ़ते हुए फाँसी के दौर को रोके।"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article370 — image 1",
-              "hi": "लेख 370 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article370 — image 2",
-              "hi": "लेख 370 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

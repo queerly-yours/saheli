@@ -48,6 +48,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article238 — image 1",
+            "hi": "लेख 238 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -97,10 +114,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article238 — image 2",
+            "hi": "लेख 238 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "But we digress. The government is concerned about family welfare, not welfare of the people. And it wants our participation. But if it is really interested in peoples’ participation, why doesn't it strengthen the Panchayati Raj system? Instead of encouraging people to become part of the process, it prohibits women who have more than 2 children from contesting elections. And given that Indian women have an average of 3.6 children, this rule excludes the majority of women in the country. So how is the government ever going to find out what they really want?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article238 — image 3",
+            "hi": "लेख 238 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -113,6 +164,23 @@
       "content": {
         "en": "Besides political participation, contraception is in fact, the other area in which women's opinions just don’t matter to the government. Its objectives are to somehow find ways of preventing women from having children for a length of time. Hence, its focus on long acting contraceptives like Norplant, Depo Provera, Anti Fertility Vaccine etc. The other advantage is that women have no control over these methods once they have been implanted or administered, making it easier for the government to achieve its family planning targets."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article238 — image 4",
+            "hi": "लेख 238 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -188,62 +256,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article238 — image 1",
-            "hi": "लेख 238 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article238 — image 2",
-            "hi": "लेख 238 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article238 — image 3",
-            "hi": "लेख 238 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article238 — image 4",
-            "hi": "लेख 238 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -253,6 +265,23 @@
         "content": {
           "hi": "टीवी पर आजकल रोज़ कोई न कोई जानी-मानी हस्ती हमें कहती है \"हर साल परिवार कल्याण की योजना सरकार बनाती आ रही है, पर इस साल वह चाहती है कि परिवार कल्याण की योजना लोग खुद बनाएं। अपने विचार वे प्राथमिक स्वास्थ्य केंद्र से लेकर सचिव, परिवार कल्याण विभाग को भेजें। \" आप पूछ सकते हैं कि भला इसमें बुराई क्या है - हाँ, बुराई तो कुछ नहीं, पर यह हो क्या रहा है? क्या यह इस दमनकारी विभाग की धूमिल छवि को पोतने की कोशिश है या यह सरकार का इस कार्यक्रम में जन्म दर कम करने में अपनी असफलता का इज़हार है? नहीं तो जनता की भागीदारी सिर्फ परिवार कल्याण विभाग तक ही सीमित क्यों? सरकार पैसे उधार लेते समय यह क्यों नहीं पूछती कि क्या हम इस उधार से सरदार सरोवर बाँध बनवा लें? वह विदेशी पूँजी को निमंत्रण देने से पहले यह क्यों नहीं पूछती कि क्या हम गुलामी का इतिहास दोहरा लें? वह देश की जनता से लड़ने के लिए सैनिक व अर्धसैनिक बल भेजते समय जनता को क्यों नहीं कहती कि आप अपने सुझाव बगल के थाने में दर्ज करा दें? सरकार बड़ी से बड़ी राष्ट्रीय सम्पत्ति कौड़ियों के दाम विदेशी वित्तीय संस्थाओं को बेचने से पहले क्यों नही पूछती कि क्या हम आपकी जायदाद लुटा दें? हमारे राजनेता हवाले के पैसों के दम पर अपनी पार्टियाँ चलाते वक्त हमसे क्यों नहीं पूछते कि क्या हमारी पार्टी की आपको जरूरत है? अरे, जनता की तो दूर, हमें यह नहीं भूलना चाहिए कि इस सरकार ने तो देश के भविष्य को डंकल प्रस्ताव के जरिए नीलाम करते समय संसद तक की राय लेना जरूरी नहीं समझा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article238 — image 1",
+              "hi": "लेख 238 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -267,6 +296,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article238 — image 2",
+              "hi": "लेख 238 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हाँ, तो हम भूल ही गए थे कि सवाल देश या जनजीवन का नहीं \"परिवार कल्याण\" को आगे बढ़ाने का था। तो चलिए हम फिर एक बार सरकार के इस नए पैतरें की वजह खोजें। सरकार को अगर वाकई हमारी राय चाहिए थी तो वह पंचायती राज का फायदा उठाती। पर यह रास्ता तो सरकार ने खुद ही बंद कर दिया - पंचायती राज के तहत उसने पहले ही दो से ज्यादा बच्चों वाली औरतों को चुनाव लड़ने के लिए नाकाबिल करार दे दिया। अब जिस देश में औरतों के औसतन 3.6 बच्चे हो रहे हैं वहाँ अधिकांश औरतें तो चुनाव लड़ ही नहीं सकतीं - भला सरकारी तंत्र से सरकार को अब यह कैसे पता चले कि हम चाहते क्या हैं। यह तो रही सरकार की लोगों की आवाज को बाहर रखने की कोशिश।"
@@ -279,6 +325,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article238 — image 3",
+              "hi": "लेख 238 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "तो, एक ओर तो ऐसा प्रतिनिधित्व है जिसकी मदद से औरतों को सत्ता की दहलीज के बाहर ही रख दिया गया है और दूसरी और हैं वे गर्भ निरोधक जो औरतों की इच्छा पर निर्भर ही नहीं करते जैसे सूइयाँ, नॉरप्लांट व टीका - जिन पर आजकल ज्यादा जोर है। परिवार कल्याण की शासकीय परिभाषा यह है कि औरतों को बस एक बार किसी तरह बच्चे पैदा करने से रोकने के लिए तैयार कर लो, फिर सालों-साल तक यह फैसला ही. उनके हाथ से छीन लो। तो, चाहे जिस पहलू से हम देख लें, हमारी मर्जी की ﻿सरकारी तंत्र में कोई जगह है ही नहीं।"
@@ -289,6 +352,23 @@
         "content": {
           "hi": "पर सरकार भी आज चैन से रह पाने की स्थिति में है नहीं। उसे तो ढाँचागत समायोजन की मानी हुई शर्त के तहत विश्व बैंक को जनसंख्या वृद्धि रोकने की दिशा में कुछ करके दिखाना है। पहले तो उसने जनसंख्या नीति बनाने की कोशिश की, ताकि और उपाय फेल हो जाएं तो सेना ही जनसंख्या पर काबू पा ले। हवालिए भले ही सजा पाएँ या नहीं, दो से ज्यादा बच्चे पैदा करने वालों की सजा हो, उनको नौकरी, राशन इत्यादि की सुविधाओं से वंचित रखा जाए। पर इस नीति को कार्यान्वित करने में सरकार की दाल कुछ गली नहीं। और वह तो कुछ नया कर दिखाने का वायदा कर चुकी है, ऐसे समय में उसने उठाया है \" सहभागिता\" का नारा। \" सुझावों\" का असली मतलब है कि हम सरकार को बताएँ कि हम कम बच्चे पैदा करने का क्या लेंगे। सवाल की दिशा पहले से ही तय है। आप कहीं गलती से यह न समझ लीजिए कि आपको मनचाहे बच्चे पैदा करने की छूट है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article238 — image 4",
+              "hi": "लेख 238 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -373,62 +453,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article238 — image 1",
-              "hi": "लेख 238 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article238 — image 2",
-              "hi": "लेख 238 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article238 — image 3",
-              "hi": "लेख 238 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article238 — image 4",
-              "hi": "लेख 238 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

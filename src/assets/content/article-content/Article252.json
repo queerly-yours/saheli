@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article252 — image 1",
+            "hi": "लेख 252 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The primary attempt in scientific research is to make a model of mechanisms involved, based on the current state of understanding, and to continue refining the model to increase the predictive value and hence ‘reliability’ of the model. Individual scientific researchers working in the same broad field may work as if they are separately trying to solve the same jigsaw puzzle. However, there is no clear idea what the ultimate puzzle picture looks like, and by the time a fit is achieved between two adjoining pieces, the size of the puzzle might have increased manifold, thus increasing the complexity. In contrast, development of products, or technological research, progresses on a relatively less complex and better defined path with a clearer understanding of tangible ‘success’ and ‘progress’. The impact of the social context is likely ‘to be larger and more direct on the directions taken for product development than for mechanistic model-building."
@@ -113,6 +130,23 @@
       "content": {
         "en": "We sought information about the normal functioning of the male and female body, in order to find an explanation for the skewed figures for research on contraceptives for men and for women. We considered the hormones necessary for the functioning of the male and the female reproductive systems and the various parts of the body where ‘control’ in the form of a drug or a device can be exercised in order to achieve efficient contraception. We were still at a loss as to find any substantial reason for the discrepancy. We listed the potential ways in which contraception can be achieved in men and in women. Table 2 lists these to provide a clearer picture."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article252 — image 2",
+            "hi": "लेख 252 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -251,34 +285,6 @@
       "content": {
         "en": "Time and again we have written about and protested against the gender bias in contraceptive research. Male responsibility in reproduction, while it has become a buzzword of late, finds little reflection in the direction of contraceptive research. Long-acting injectable hormonal contraceptives, hormonal implants, anti-fertility vaccines and quinacrine are illustrative of this bias. We have consistently raised issues of health hazards, both short and long term, the ethics of informed consent, lack of follow up, etc. Thus, despite not having any biological or scientific reasons for offering a larger basket of contraceptive choices to women, gender biases continue to skew research and technology development in this direction. Socio-cultural upbringing moulds the psyche of the policy makers who give directions, researchers implement them to deliver the products, and pharmaceutical companies, especially the large multinationals, reap the benefit. With women as primary targets of contraceptive development, it is not surprising that risk-benefit assessment is weighted in favour of 'benefit’, i.e. effective contraception, with little regard to the ‘risks’ for women's health."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article252 — image 1",
-            "hi": "लेख 252 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article252 — image 2",
-            "hi": "लेख 252 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -310,7 +316,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "फिर हमने खास तौर से गर्भनिरोधक शोध पर नजर डाली। इससे और भी नाटकीय तस्वीर देखने को मिली। गत 35 वर्षों में प्रकाशित 32,000 पत्रों में लगभग 77 प्रतिशत स्त्री गर्भनिरोधकों पर केन्द्रित थे और सिर्फ 23 प्रतिशत पुरुष गर्भनिरोधकों पर। इस खोज से इस बात की पुष्टि हुई कि औरतों को ही प्रजनन के लिए प्रमुख रुप से जिम्मेदार समझा जाता है और इसीलिए इन्हीं को गर्भनिरोधकों का निशाना माना जाता है। तिसपर चूंकि औरतें गर्भनिरोधकों के शोध और विकास का मुख्य विषय रही हैं इसलिये सुरक्षा और दुष्प्रभावों के मुद्दों को वह वरीयता नहीं दी गयी जो दी जानी चाहिए थी । (याद है ना कैसे एमरजेंसी (आपात काल ) के बाद पुरुष नसबंदी अचानक गायब हो गयी इस गलत धारणा के चलते कि इससे पौरुष कम हो जाता है ?)"
+          "hi": "फिर हमने खास तौर से गर्भनिरोधक शोध पर नजर डाली। इससे और भी नाटकीय तस्वीर देखने को मिली। गत 35 वर्षों में प्रकाशित 32,000 पत्रों में लगभग 77 प्रतिशत स्त्री गर्भनिरोधकों पर केन्द्रित थे और सिर्फ 23 प्रतिशत पुरुष गर्भनिरोधकों पर। इस खोज से इस बात की पुष्टि हुई कि औरतों को ही प्रजनन के लिए प्रमुख रुप से जिम्मेदार समझा जाता है और इसीलिए इन्हीं को गर्भनिरोधकों का निशाना माना जाता है। तिसपर चूंकि औरतें गर्भनिरोधकों के शोध और विकास का मुख्य विषय रही हैं इसलिये सुरक्षा और दुष्प्रभावों के मुद्दों को वह वरीयता नहीं दी गयी जो दी जानी चाहिए थी । (याद है ना कैसे एमरजेंसी (आपात काल ) के बाद पुरुष नसबंदी अचानक गायब हो गयी इस गलत धारणा के चलते कि इससे पौरुष कम हो जाता है?)"
         }
       },
       {
@@ -318,6 +324,23 @@
         "content": {
           "hi": "इनमें बहुत से शोधपत्र प्रायोगिक स्तर के गर्भनिरोधकों पर काम के बारे में है। जब प्रयोगशाला में यह ठोस प्रमाण मिल जाते हैं कि संबंधित गर्भनिरोधक साधारण मानवों के लिए खतरनाक नहीं होंगे और वांछित गर्भनिरोधक प्रभाव प्रदान करने की संभावना रखते हैं, तभी क्लिनिकल (चिकित्सीय) परीक्षणों में इनके प्रभावों का अध्ययन किया जाता है। क्लिनिकल परीक्षणों के दिशानिर्देश तय करने के लिए विश्व स्वास्थ्य संगठन (विसस) के दिशानिर्देशों को पैमाना (मानक) समझा जाता है। भारत में क्लिनिकल परीक्षणों के दिशानिर्देशों की अनुशंसा भारतीय आयुर्विज्ञान शोध परिषद ने की है। यह क्लिनिकल परीक्षण विभिन्न चरणों (पहले से चौथे चरण तक) में लिए जाते हैं। हमने पता किया कि स्त्री और पुरुष गर्भनिरोधकों से संबंधित क्लिनिकल परीक्षणों पर जानकारी देने वाले शोधपत्रों की संख्या कितनी है। कुल लगभग 2,200 पत्र निकले। हमें पता लगा कि इनमें 86 प्रतिशत औरतों के लिए गर्भनिरोधकों पर थे। ऐसा क्यों है?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article252 — image 1",
+              "hi": "लेख 252 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -376,6 +399,23 @@
         "content": {
           "hi": "पुरुषों और स्त्रियों के लिए गर्भनिरोधकों पर शोध के आंकड़ों में इस असंतुलन की वजह जानने के लिए हमने पुरुष और स्त्री के शरीर की सामान्य कार्यप्रणालियों पर जानकारी खोजी । हमने उन हार्मोन्स पर विचार किया जो पुरुषों और स्त्रियों के प्रजनन व्यवस्थाओं और शरीर के विभिन्न भागों के कार्य करते रहने के लिए जरुरी हैं और जिनपर दवा या किसी उपकरण के जरिए 'नियंत्रण' लागू किया जा सकता है ताकि प्रभावकारी गर्भनिरोध हासिल हो सके । फिर भी हमें इस कमीबेंशी की वजह न मिली। हमने उन तमाम संभावित तरीकों की सूची बनायी जिनके जरिए पुरुषों और औरतों में गर्भनिरोध हो सकता है। तालिका 2 में यह सूची दी जा रही है ताकि तस्वीर और साफ हो सके।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article252 — image 2",
+              "hi": "लेख 252 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -725,34 +765,6 @@
         "content": {
           "hi": "अतः स्त्रियों को ही गर्भनिरोधकों के बड़े पिटारे में से चयन के अवसर प्रदान करने के कोई जीववैज्ञानिक या वैज्ञानिक आकार न होने के बावजूद इस दिशा में शोध और तकनीक विकास लिंग संबंधी पूर्वाग्रहों से असंतुलित होता रहा है। सामाजिक-संस्कृतिक वातावरण नीति निर्धारकों की मानसिकता गढ़ता है जो निर्देश जारी करते हैं, शोधकर्ता इन्हें लागू करते हैं उत्पाद विकास के लिए और दवा कम्पनियां, खास तौर से बड़ी बहुराष्ट्रीय कम्पनियां, इसका लाभ उठाती है। गर्भनिरोधकों का प्राथमिक निशाना औरतें है । इसलिए आश्चर्य नहीं कि जोखिम-लाभ के आकलन में फैसला 'लाभ' के पक्ष में झुकता है यानि कुशल गर्भनिरोधन के पक्ष में और स्त्रियों के स्वास्थ्य को प्रस्तुत 'जोखिमों' की कम परवाह की जाती है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article252 — image 1",
-              "hi": "लेख 252 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article252 — image 2",
-              "hi": "लेख 252 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

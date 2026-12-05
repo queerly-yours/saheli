@@ -186,6 +186,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article399 — image 1",
+            "hi": "लेख 399 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Closer home, on March 8, 2007, the front page of The Hindustan Times (HT) carried an interesting survey conducted among women in Delhi between 16 and 25 years of age. According to the HT-C fore survey, 83 percent of women surveyed said they preferred working to being stay-at-home housewives, and 69 percent would like to choose their own life partners and not leave the decision to their parents. Personal growth, and not money alone, was cited as the reason to prioritize careers."
@@ -274,23 +291,6 @@
       "content": {
         "en": "Steinem is often asked the 'secret' of her glamorous looks. \"Revolution keeps me young!\" she quips. \"I was not considered good looking until I became a feminist- which is a comment on people's expectations of feminists!\" Conceding that looks can also go against women, Steinem remarks, \"Nothing you do is ever right. So you might as well do what you want!\""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.png",
-          "alt": {
-            "en": "Article399 — image 1",
-            "hi": "लेख 399 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -380,6 +380,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article399 — image 1",
+              "hi": "लेख 399 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अपने देश पर दृष्टि डालें तो मार्च 8, 2007 के हिन्दुस्तान टाइम्स के पहले पृष्ठ पर एक दिलचस्प सर्वेक्षण निकला था जो कि दिल्ली के 16 से 25 वर्ष की आयु की महिलाओं पर किया गया था। इसके अनुसार 83 प्रतिशत महिलाओं ने घर पर एक गृहिणी की तरह रहने की बजाए बाहर जा कर काम करने के लिए अपनी इच्छा जताई और 69 प्रतिशत ने स्वयं अपने जीवन साथी चुनने और फैसला मां-बाप पर न छोड़ने की इच्छा जताई। इन महिलाओं ने नौकरी करने का कारण अपना विकास न कि पैसा बताया ।"
@@ -434,23 +451,6 @@
         "content": {
           "hi": "\"हम क्यों चाहते हैं कि युवा पीढ़ी हमारे प्रति कोई आभार प्रकट करें? आभार से किसी का राजनैतिकरण नहीं होता।\""
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article399 — image 1",
-              "hi": "लेख 399 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

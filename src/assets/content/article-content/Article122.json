@@ -25,10 +25,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article122 — image 1",
+            "hi": "लेख 122 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "What we have seen over the past few weeks have reaffirmed our conviction that there is strength in numbers. The overwhelming response has been encouraging, and needless to say, it has nudged us into action - both to streamline areas of work and tackle organisational issues. The term \"Friends of Saheli\" emerged during the discussions and we continue with it. Currently, it is a loose grouping of women who may want to associate more closely and become full-fledged members of the group. For those of you who want to join in, Saturdays are open - for work, discussions, workshops, song-practice and other creative activities, so do drop in."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article122 — image 2",
+            "hi": "लेख 122 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -299,34 +333,6 @@
       "content": {
         "en": "Friends of Saheli"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.png",
-          "alt": {
-            "en": "Article122 — image 1",
-            "hi": "लेख 122 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.png",
-          "alt": {
-            "en": "Article122 — image 2",
-            "hi": "लेख 122 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -336,6 +342,23 @@
         "content": {
           "hi": "इस साल की वार्षिक बैठक की तैयारी के दौरान, वालंटियरों की घटती संख्या, आए दिन नये एनजीओ के शुरु होने का सिलसिला और सहेली जैसे स्वायत्त संगठनों का लगभग गायब होना जैसी परिस्थितियों को देखते हुए हमने संगठन में कुछ बदलाव लाने के बारे में सोचा, जिसके अच्छे नतीजे देखने का मिले। हर वर्ष की तरह इस साल भी वार्षिक बैठक में बीते वर्ष की उपलब्धियों, कमज़ोरियों व अच्छाईयों की समीक्षा करने की योजना बनाई गई। लेकिन इस वर्ष हमने तय किया कि हमें अपनी चर्चा इसी हद तक सीमित नहीं रखनी चाहिए कि हमने क्या किया और क्या नहीं किया; किन मुद्दों को उठाना चाहिए और किन्हें नहीं, बल्कि हमें इस बात पर भी ध्यान देना चाहिए कि अपने कार्यक्रम को आगे कैसे बढ़ाया जाए और मित्रों एवं सहयोगियों की सक्रिय भागीदारी को सहेली में औपचारिक रूप से कैसे शामिल किया जाए। फलस्वरूप हमने इस वार्षिक बैठक के दौरान एक सभा का आयोजन किया जिसमें कई महिला मित्रों एवं सहयोगियों को आमंत्रित किया, जो सहेली के काम एवं नज़रिए में विश्वास रखती थीं, हमारे संघर्षों में भागीदार थीं और कई अन्य जिन्होंने 'सहेली' से जुड़ने की इच्छा ज़ाहिर की थी।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article122 — image 1",
+              "hi": "लेख 122 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -348,6 +371,23 @@
         "content": {
           "hi": "पिछले कुछ हफ्तों उस सभा के बाद के अनुभवों ने हमारे इस विश्वास को और भी दृढ़ बनाया कि संख्या बल एवं शक्ति प्रदान करती है। सहयोगियों की हृदयस्पर्शी प्रतिक्रिया ने न केवल हमारा उत्साह बढ़ाया बल्कि अपने कार्यक्रम को व्यवस्थित करने और सांगठनिक मुद्दों से जूझने के लिए हमें प्रोत्साहित भी किया। चर्चा के दौरान इस लचीले ढाँचे के लिए 'सहेली के मित्र’ नाम की संज्ञा उभर कर आई जो अभी भी कायम है। अभी यह एक लचीला ढाँचा है जिसमें ऐसी महिलाएं भी हैं जो सहेली के साथ जुड़कर उसकी पूर्ण सदस्या बन सकती हैं। आप में से कोई जुड़ना चाहें तो आप को बता दें कि शनिवार का दिन सभी के लिए खुला है। किसी भी शनिवार के दिन आप सहेली आ सकती हैं और मौजूदा गतिविधियों रोजमर्रा के काम, चर्चा, वर्कशाप, गाने के अभ्यास व अन्य सृजनात्मक कला में शामिल हो अपना सहयोग दे सकती हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article122 — image 2",
+              "hi": "लेख 122 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -540,34 +580,6 @@
         "content": {
           "hi": "सहेली की सहेलियों ने ।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article122 — image 1",
-              "hi": "लेख 122 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article122 — image 2",
-              "hi": "लेख 122 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

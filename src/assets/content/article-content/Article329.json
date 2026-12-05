@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article329 — image 1",
+            "hi": "लेख 329 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In a historic judgement on 8 July 2016 regarding 1,528 encounter deaths in Manipur that has been under AFSPA for about 60 years, the Supreme Court of India declared 'indefinite AFSPA' to be a mockery of democratic processes. Over the years, the Justice Jeevan Reddy Committee; Christof Heynes, UN Special Rapporteur on Extrajudicial, Summary or Arbitrary Executions; Rashida Manjoo, UN Special Rapporteur on the Causes and Consequences of Violence Against Women, Margaret Sekaggya, UN Special Rapporteur on Situation of Human Rights Defenders; the UN CEDAW Committee; former NHRC member, Satyabrata Pal; the Working Group on Human Rights in India and the UN (WGHR); global human rights bodies and civil society organisations have consistently called for a repeal of AFSPA and an end to immunity for crimes committed under its shadow."
@@ -76,6 +93,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article329 — image 2",
+            "hi": "लेख 329 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "India is respected for the principles of truth and non-violence that inspired the freedom struggle. Irom Sharmila's satyagraha is based on these principles - she is following the path of Mahatma Gandhi. The question that she is asking through her protest is a simple one: How can India pride itself on being the largest democracy in the world if it continues to uphold a law that violates every tenet of democracy? There can be only one answer to this question: this undemocratic and repressive law must be struck down."
@@ -106,6 +140,23 @@
       "content": {
         "en": "Speaking at a press conference in Delhi, soon after she came out of her forced isolation a few months ago, Sharmila reflected on her struggle and shared her despair at the refusal of successive governments to recognise her fast as a political act of satyagraha. She said that her decision to end her fast has freed her from the forced isolation she has been subjected to all these years, and allowed her to take her protest into the larger public arena and link her struggle with that of others. She reiterated her simple question - How can a country that prides itself on being the world's largest democracy continue to implement a law that violates every tenet of democracy? At the same event, feminist historian and activist Uma Chakravarti said, 'No one should be above the law, no acts of the State should be above judicial scrutiny and no woman in any part of the country should be denied the right to justice which the Constitution of India grants to her. That's why we stand for the repeal of AFSPA and are taking the global women's campaign to the President.' And Vrinda Grover, a human rights lawyer and feminist asserted that, 'The prolonged application of AFSPA has not only institutionalised militarism and a climate of impunity but has also alienated the public and fuelled a cycle of violence, increasing insurgency rather than dampening it.'"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article329 — image 3",
+            "hi": "लेख 329 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -142,51 +193,6 @@
       "content": {
         "en": "PAGE 11, IMAGE 1 AND 2: Angela Davis with Feminists in Mumbai"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article329 — image 1",
-            "hi": "लेख 329 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article329 — image 2",
-            "hi": "लेख 329 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article329 — image 3",
-            "hi": "लेख 329 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -202,6 +208,23 @@
         "content": {
           "hi": "इरोम शर्मिला मणिपुर में लागू आफ्स्पा के तले ही बड़ी हुईं। ज़्यादातर युवा औरतों की तरह वो भी अपनी जिंदगी अपने सपनों को साकार करते हुए बिताना चाहती थीं। अर्थपूर्ण काम करते हुए, शायद अपनी मां और नानी का ख़याल रखते हुए, जीवनसाथी ढूंढते हुए और अपने समाज में अलग-अलग तरीकों से योगदान देते हुए। पर ये हो ना सका। साल 2000 आते आते, वो एक मानवाधिकार संगठन से जुड़ गईं। मानवाधिकार उल्लंघनों पर हुए एक सार्वजनिक 'ट्राइब्यूनल' में अनुवादक के तौर पर काम करते हुए उन्होंने गायब किए जाने, फर्जी एनकाउंटर और यौन हिंसा के कई बयान सुने। ये सब जानकर वो बहुत परेशान हुईं। फिर 2 नवंबर 2000 के दिन अर्धसैनिक बल के एक कैम्प के पास बम धमाका होने के बाद जगह-जगह छापे मार रहे उस बल ने, मणिपुर के एक छोटे शहर मालोम में बस का इंतजार कर रहे दस निहत्थे लोगों पर गोलियां बरसाईं। मारे गए लोग, जिनमें एक 60 साल की औरत और 3 किशोर थे, का बम धमाके से कोई लेना-देना नहीं था। वो आम नागरिक थे जो अपने रोज़ के काम से घर से निकले थे। मणिपुर में गुस्से की लहर दौड़ गई। युवा कवयित्री और आंदोलनकारी शर्मिला, जो खुद को 'एक साधारण औरत' बताती हैं, ने निजी और राजनीतिक स्तर पर असाधारण हौसला दिखाते हुए वचन लिया कि वो तब तक ना कुछ खाएंगी, ना पीएंगी, जब तक आफ़्स्पा को हटा नहीं दिया जाता। मालोम की वारदात और उनकी भूख हड़ताल की घोषणा के बाद के 16 सालों में सरकार ने उन्हें जिंदा रखने के लिए ज़बरदस्ती नाक से आहार दिया और साथ ही एक अस्पताल में बंद कर दिया, जहां किसी को उनसे मिलने की इजाज़त नहीं थी। सरकारी अधिकारियों तक अपनी आवाज़ पहुंचाने और उनपर दबाव बनाने की कई असफल कोशिशों के बाद 9 अगस्त 2016 को शर्मिला ने अपनी रणनीति बदलकर आफ़्स्पा के खिलाफ मुहिम को जारी रखने के दूसरे तरीके खोजने का फैसला किया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article329 — image 1",
+              "hi": "लेख 329 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -252,6 +275,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article329 — image 2",
+              "hi": "लेख 329 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "सशस्त्र बल विशेषाधिकार कानून भारत के संविधान की धारा 21 के तहत जीवन और निजी आजादी के अधिकार, धारा 14 के तहत कानून के सामने समानता का अधिकार और धारा 22 के तहत मनमाने तौर पर हिरासत और गिरफ्तारी से बचाव के अधिकार के वायदों की अवहेलना करता है। साल 2004 में कानून की समीक्षा करने के लिए सरकार द्वारा बनाई गई जस्टिस जीवन रेड्डी समिति ने इसे असंवैधानिक बताते हुए शांति कायम करने में असफल पाया और रद्द करने की सिफारिश की। मानवाधिकार संगठनों और आंदोलनकारियों ने बर्बरता, हिंसा और सत्ता का गलत इस्तेमाल करने का माहौल बनाने और राजनीतिक बातचीत और शांति बहाली की कोशिशों को कमजोर करने के लिए इस कानून की आलोचना की है। कश्मीर विधानसभा ने इसके खिलाफ मतदान भी किया है। त्रिपुरा के मंत्रीमंडल ने तय किया है कि ये गैर-जरूरी है।"
@@ -280,6 +320,23 @@
         "content": {
           "hi": "आप भारत के संविधान के संरक्षक हैं। हम आपसे अपील करते हैं कि आप सरकार से सशस्त्र बल विशेषाधिकार कानून को रद्द करने को कहें और देश के हर नागरिक को लोकतंत्र का वचन और संवैधानिक अधिकार लौटा दें।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article329 — image 3",
+              "hi": "लेख 329 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -344,51 +401,6 @@
         "content": {
           "hi": "PG 11 IMAGE 1 AND 2 : अन्य नारीवादी कार्यकर्ता के साथ एंजेला डेविस"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article329 — image 1",
-              "hi": "लेख 329 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article329 — image 2",
-              "hi": "लेख 329 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article329 — image 3",
-              "hi": "लेख 329 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

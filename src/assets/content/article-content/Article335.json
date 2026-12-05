@@ -13,6 +13,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article335 — image 1",
+            "hi": "लेख 335 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "CRITIQUES OF THE DRAFT BILL"
@@ -225,6 +242,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article335 — image 2",
+            "hi": "लेख 335 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We find, however, that organisations like the Coalition for the Abolition of Prostitution International (CAP Intl) persist in erroneously viewing all women in sex work as victims of trafficking and violence, denying them the very right to call themselves workers. However, as evidence from research studies and documented experiences of organised collectives of sex workers shows, sex workers can live a life of dignity, earn reasonable incomes and participate fully as citizens if stigma, discrimination and violence by the society and State are eliminated. CAP Intl, by conflating violence, trafficking and prostitution, muddies the waters and calls for a crackdown on prostitution itself. Through its misleading video (on http://www.cap- international.org/), showcasing its campaign 'End Demand' to expose prospective clients through graphic images of violence against women, it equates sex work with trafficking and violence. Instead of focussing on the real perpetrators of kidnap, fraud and assault, they seek to 'end prostitution' by 'frightening' clients with gory images of dead women."
@@ -235,6 +269,23 @@
       "content": {
         "en": "This conflation of sex work and trafficking not only impinges on the rights of adult sex workers, but also does a disservice to women who have actually been trafficked or want to leave sex work. Additionally, it diverts attention and resources away from genuine anti-trafficking initiatives."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article335 — image 3",
+            "hi": "लेख 335 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -253,51 +304,6 @@
       "content": {
         "en": "* Other signatories were individuals such as Laxmi Murthy, Prabha Nagaraja, Vrinda Grover, Farah Naqvi, Shohini Ghosh, Geeta Seshu, Anjali Gopalan, Vani Subramanian, Sarojini N. B., Pramada Menon, Deepa Venkatchalam, Amita Pitre, Meena Saraswathi Seshu, Japleen Pasricha, Madhu Bhushan, Ritambhara Mehta, Rituparna Borah, Suneeta Dhar, Prabhleen Tuteja, Dr. Mira Savara, Veena Poonacha, Sarojini, Vinita Sahasranaman, Manak Matiyani, S. Jana, Kalyani Menon Sen, Feroz Ahmad, Neelanjana Mukhia, Shampa Sengupta, Javid Syed, Johanna Lokhande. And organisations such as SANGRAM, Sangli, Saheli Women's Resource Centre, Feminism in India, Nazariya: A Queer Feminist Resource Group, CREA, TARSHI, YP Foundation, LABIA - A Queer Feminist LBT Collective, Mumbai, Forum Against Oppression of Women, Bombay, HWVO Kashmir"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article335 — image 1",
-            "hi": "लेख 335 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article335 — image 2",
-            "hi": "लेख 335 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article335 — image 3",
-            "hi": "लेख 335 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -313,6 +319,23 @@
         "content": {
           "hi": "यहाँ हम विधेयक के प्रारूप पर हुई उन दो परिचर्चाओं में उभरी कुछ मुख्य चिंताओं का उल्लेख कर रहे हैं जिनमें सहेली भी भागीदार रही। 100 व्यक्तियों, और समूहों समेत आन्ध्र प्रदेश, महाराष्ट्र, कर्नाटक, केरल, तमिल नाडू और तेलंगाना के यौन मजदूरों के समूहों के बीच तीन दिवसीय चर्चा (पूरा वक्तव्य आप https://tinyurl.com/kwkvf54 पर देख सकते हैं) से निकली समालोचना और सिफारिशों का हमने अनुमोदन किया। हम एक प्रतिनिधिमंडल का भी हिस्सा थे जो ड्राफ्ट विधेयक के दृष्टिकोण और अनेक प्रावधानों पर अपनी चिंताओं से मंत्रालय को अवगत कराने के लिए महिला एवं बाल विकास मंत्रालय के अधिकारियों से मिला।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article335 — image 1",
+              "hi": "लेख 335 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -532,8 +555,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "चयन पर केवल जेंडर ही नहीं, वर्ग, जाति, आंचलिकता, क्षेत्रीयता, धर्म और अनेक कारकों का बहुत गहरा प्रभाव होता है सहमति को, नारीवादी, अनेक गतिशील कारकों पर आधारित सोचा-समझा निर्णय मानती हैं। महत्त्व की बात है कि औरतों के अपने फैसले खुद लेने की आम तौर से प्रशंसा की जाती है , उन के द्वारा जो यह मानते हैं कि औरतों में फैसले करने की क्षमता है, और उनको अधिकार है कि वे अपने फैसले करें। लेकिन इसके लिए परिस्थितियां रचनी होंगी ताकि औरत जो करना चाहे वह कर सके। महिलाओं के लिए ऐसा आदर तभी जन्म ले सकता है जब सभी महिलाओं, भले उनकी जाति, वर्ग, क्षेत्रीयता, धर्म कुछ भी हो और वे कहीं भी रहती हों, को नागरिक की हैसियत से पूरे अधिकार प्राप्त हों और उनको राज्य, समाज, समुदाय या परिवार द्वारा दिए जाने वाले विशेषाधिकारों से बाहर न रखा जाए।"
+          "hi": "चयन पर केवल जेंडर ही नहीं, वर्ग, जाति, आंचलिकता, क्षेत्रीयता, धर्म और अनेक कारकों का बहुत गहरा प्रभाव होता है सहमति को, नारीवादी, अनेक गतिशील कारकों पर आधारित सोचा-समझा निर्णय मानती हैं। महत्त्व की बात है कि औरतों के अपने फैसले खुद लेने की आम तौर से प्रशंसा की जाती है, उन के द्वारा जो यह मानते हैं कि औरतों में फैसले करने की क्षमता है, और उनको अधिकार है कि वे अपने फैसले करें। लेकिन इसके लिए परिस्थितियां रचनी होंगी ताकि औरत जो करना चाहे वह कर सके। महिलाओं के लिए ऐसा आदर तभी जन्म ले सकता है जब सभी महिलाओं, भले उनकी जाति, वर्ग, क्षेत्रीयता, धर्म कुछ भी हो और वे कहीं भी रहती हों, को नागरिक की हैसियत से पूरे अधिकार प्राप्त हों और उनको राज्य, समाज, समुदाय या परिवार द्वारा दिए जाने वाले विशेषाधिकारों से बाहर न रखा जाए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article335 — image 2",
+              "hi": "लेख 335 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -546,6 +586,23 @@
         "content": {
           "hi": "यौन कार्य और मानव तस्करी का यह सम्मिश्रण न सिर्फ यौन काम करने वालों के अधिकारों पर प्रहार है, बल्कि यह उन औरतों को भी हानि पहुंचाता है जिनकी वास्तव में तस्करी की गयी है और जो इस काम को छोड़ना चाहती हैं। इसके अलावा, मानव तस्करी विरोधी पहलकदमियों की तरफ से संसाधन और ध्यान दोनों ही बंटाए जाते हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article335 — image 3",
+              "hi": "लेख 335 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -574,51 +631,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article335 — image 1",
-              "hi": "लेख 335 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article335 — image 2",
-              "hi": "लेख 335 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article335 — image 3",
-              "hi": "लेख 335 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

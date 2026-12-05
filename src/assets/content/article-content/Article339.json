@@ -7,12 +7,6 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "For more on the film and the Ektara Collective, see www.facebook.com/ektaracollective/"
-      }
-    },
-    {
       "type": "imageCombo",
       "class": "newsletter-images newsletter-single",
       "content": [
@@ -28,6 +22,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "For more on the film and the Ektara Collective, see www.facebook.com/ektaracollective/"
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -36,12 +36,6 @@
         "type": "paragraph",
         "content": {
           "hi": "'तुरुप' को अंग्रेजी में 'ट्रम्प' बोलते हैं। इस ज़माने में ट्रम्प शब्द हमें अमरीकी राष्ट्रपति डोनाल्ड ट्रम्प और उनके औरत-विरोधी, अप्रवासी-विरोधी, इस्लाम-विरोधी, समाजिक सेवाएं विरोधी और रंग-भेद से भरी राजनीति की याद दिलाता हैं। पर इसी समय में, इसी नाम से एक अति-सुंदर फीचर फिल्म का निर्माण हुआ है जिसकी स्क्रीनिंग सहेली और एकतारा के दोस्तों ने की। एक फिल्म जो जातिवाद, कौमवाद, हिंदुत्व और उनके 'लवजिहाद' के कारनामों को सामने लाते हुए, संवेदनशीलता से वर्ग, धर्म, जाति, जेंडर और यौनिकता के सवाल उठाती है। एकतारा और 'तुरुप' को इसके लिए सलाम!"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "फिल्म और एकतारा कलेक्टिव के बारे में अधिक जानने के लिए देखें, www.facebook.com/ektaracollective/"
         }
       },
       {
@@ -60,6 +54,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "फिल्म और एकतारा कलेक्टिव के बारे में अधिक जानने के लिए देखें, www.facebook.com/ektaracollective/"
+        }
       }
     ]
   }

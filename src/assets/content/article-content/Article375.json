@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article375 — image 1",
+            "hi": "लेख 375 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Lotikadi's legal acumen is something we continued to count on over the years. Many years after her historic role in the Mathura case, we consulted her when we were dealing with the case of sexual harassment at the Public interest Legal support and Research Centre (PiLsARC). Unlike many activists who found themselves torn between their loyalty, alliance and friendship with the accused in case, Adv. Rajeev Dhawan, Lotikadi was clear: “This is classic sexual harassment at the workplace, classic misuse of official power, and it doesn't matter who does it -- it's wrong, illegal and un-Constitutional\","
@@ -59,23 +76,6 @@
       "content": {
         "en": "The struggle that Lotikadi started against sexual assault has had so many close followers that her memory lives on in our hearts and our politics. We hope that we are able to live up to her legacy."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article375 — image 1",
-            "hi": "लेख 375 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -105,26 +105,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "कई सालों तक हमने लोतिकादी की कानून की समझ की मदद से काम किया। मथुरा बलात्कार मामले में उनके अहम् भूमिका निभाने के कई वर्षों बाद, 'पब्लिक इंटरेस्ट लीगल सपोर्ट एंड रिसर्च सेंटर' में हुए यौन उत्पीड़न के मामले पर काम करते हुए हमने उनसे सलाह ली। कई महिला आंदोलनकारी इस मामले में आरोपी वकील राजीव धवन से अपनी दोस्ती, सहयोग और निष्ठा के बीच कोई कठोर पक्ष नहीं ले पाए। लेकिन लोतिकादी के लिए सब साफ था, एक खूबसूरत ट्रे पर चाय और बिस्किट पोसते हुए उन्होंने अपने शांत पर दृढ़ अंदाज में हमें कहा, “ये काम की जगह पर यौन उत्पीड़न का सटीक उदाहरण है। आधिकारिक ताकत का गलत इस्तेमाल है, और इससे कोई फर्क नहीं पड़ता कि ये कौन कर रहा है - ये गलत, गैर-कानूनी और असंवैधानिक है।\""
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "ये बहुत दुख की बात है कि उनकी ढलती उम्र में उन्हीं लोगो ने उनको धोखा दिया जिन पर लोतिकादी ने भरोसा किया था। उन्हें उन्हीं के घर से निकाल दिया गया। जिस महिला ने दूसरों के लिए हक की लड़ाई लड़ी, उसे अपनी वृद्धावस्था में अपने अधिकारों के लिए ही कमर कसनी पड़ी। लेकिन हमें इस बात से बहुत हिम्मत मिलती है । ऐसे समय में उनके सहकर्मी, दोस्त और छात्र साथ आए और आखिरी वक्त तक उनका ख्याल रखा। बहुत सी महिलावादी आंदोलनकारियों के लिए लोतिकादी, प्रेरणा, स्नेह, स्पष्टता और सादगी का स्त्रोत रही हैं ,और रहेगी। हमने सहेली के वर्ष 2004 के अंक में एक लेख भी लिखा था। (देखें www.saheliwomen.org)"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "लतिकादी द्वारा यौन हिंसा के खिलाफ शुरु किए गए आन्दोलन के इतने समर्थक है कि उनकी याद हमारे दिल और हमारे काम में जीवंत है। हम उम्मीद करते हैं कि हम उनके काम को आगे बढ़ा सकें।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -138,6 +120,24 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कई सालों तक हमने लोतिकादी की कानून की समझ की मदद से काम किया। मथुरा बलात्कार मामले में उनके अहम् भूमिका निभाने के कई वर्षों बाद, 'पब्लिक इंटरेस्ट लीगल सपोर्ट एंड रिसर्च सेंटर' में हुए यौन उत्पीड़न के मामले पर काम करते हुए हमने उनसे सलाह ली। कई महिला आंदोलनकारी इस मामले में आरोपी वकील राजीव धवन से अपनी दोस्ती, सहयोग और निष्ठा के बीच कोई कठोर पक्ष नहीं ले पाए। लेकिन लोतिकादी के लिए सब साफ था, एक खूबसूरत ट्रे पर चाय और बिस्किट पोसते हुए उन्होंने अपने शांत पर दृढ़ अंदाज में हमें कहा, “ये काम की जगह पर यौन उत्पीड़न का सटीक उदाहरण है। आधिकारिक ताकत का गलत इस्तेमाल है, और इससे कोई फर्क नहीं पड़ता कि ये कौन कर रहा है - ये गलत, गैर-कानूनी और असंवैधानिक है।\""
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ये बहुत दुख की बात है कि उनकी ढलती उम्र में उन्हीं लोगो ने उनको धोखा दिया जिन पर लोतिकादी ने भरोसा किया था। उन्हें उन्हीं के घर से निकाल दिया गया। जिस महिला ने दूसरों के लिए हक की लड़ाई लड़ी, उसे अपनी वृद्धावस्था में अपने अधिकारों के लिए ही कमर कसनी पड़ी। लेकिन हमें इस बात से बहुत हिम्मत मिलती है । ऐसे समय में उनके सहकर्मी, दोस्त और छात्र साथ आए और आखिरी वक्त तक उनका ख्याल रखा। बहुत सी महिलावादी आंदोलनकारियों के लिए लोतिकादी, प्रेरणा, स्नेह, स्पष्टता और सादगी का स्त्रोत रही हैं,और रहेगी। हमने सहेली के वर्ष 2004 के अंक में एक लेख भी लिखा था। (देखें www.saheliwomen.org)"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लतिकादी द्वारा यौन हिंसा के खिलाफ शुरु किए गए आन्दोलन के इतने समर्थक है कि उनकी याद हमारे दिल और हमारे काम में जीवंत है। हम उम्मीद करते हैं कि हम उनके काम को आगे बढ़ा सकें।"
+        }
       }
     ]
   }

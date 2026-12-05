@@ -25,20 +25,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Wenlido was developed in Canada in 1973, and introduced in India in 2001. Since then, an autonomous non-funded, Wenlido Trainers Network has been set-up. The network has many members spread across the country, conducting workshops in multiple languages, with a focus on creating safety for women and girls. The trainers themselves come from a variety of backgrounds such as women's movements, child right's groups, feminist, queer, and left politics, but the network itself is not affiliated to any political party, NGO or organisation. Despite these different locations, the focus remains on creating collective safe strategies for women and for ourselves, based on a feminist analysis of systemic violence and follows a feminist training methodology."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "If you want to organize a Wenlido workshop or are interested in attending one, do drop a mail to us at saheliwomen@gmail.com"
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -52,6 +40,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Wenlido was developed in Canada in 1973, and introduced in India in 2001. Since then, an autonomous non-funded, Wenlido Trainers Network has been set-up. The network has many members spread across the country, conducting workshops in multiple languages, with a focus on creating safety for women and girls. The trainers themselves come from a variety of backgrounds such as women's movements, child right's groups, feminist, queer, and left politics, but the network itself is not affiliated to any political party, NGO or organisation. Despite these different locations, the focus remains on creating collective safe strategies for women and for ourselves, based on a feminist analysis of systemic violence and follows a feminist training methodology."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "If you want to organize a Wenlido workshop or are interested in attending one, do drop a mail to us at saheliwomen@gmail.com"
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -75,18 +75,6 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "संक्षेप में : वेनलीडो महिलाओं के लिए व्यक्तिगत सुरक्षा का एक माध्यम है जो कि महिलाओं के द्वारा सिखाया जाता है। वेनलीडो से महिलाओं और लड़कियों को भाषा मिलती है जिससे वो अपने आप पर हुई हिंसा से जुड़े अनुभवों को व्यक्त कर सकें। इन नारीवादी  कार्यशालाओं में भाग लेने से वो सार्वजानिक और निजी स्थानों में व्याप्त असुरक्षा और हिंसा से जूझ सकती हैं।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "वेनलीडो को 1973 में कनाडा में विकसित किया गया था और 2001 में भारत में स्थापित किया गया। तब से वेनेलिडो प्रशिक्षकों का एक स्वायत्त नेटवर्क स्थापित हुआ है। नेटवर्क में कई सदस्य हैं जो देश भर में महिलाओं और लड़कियों की सुरक्षा पर कई भाषाओं में कार्यशालाएं आयोजित करते हैं। वेनलीडो के प्रशिक्षक विभिन्न नारीवादी आंदोलनों से, बाल अधिकार समूहों से, क्वीर और साम्यवादी विचारधाराओं आदि से आते हैं। पर नेटवर्क किसी राजनीतिक दल, गैर सरकारी संगठन या किसी अन्य प्रकार के संगठन से संबंधित नहीं हैं। इसके बावजूद, वेनलीडो के माध्यम से हम संरचनागत हिंसा को समझते हैं, और महिलाओं और लड़कियों के लिए नारीवादी पद्धति का इस्तेमाल करके सुरक्षा के लिए सामूहिक रणनीतियां बनाने की कोशिश करते हैं।"
-        }
-      },
-      {
         "type": "imageCombo",
         "class": "newsletter-images newsletter-single",
         "content": [
@@ -102,6 +90,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "संक्षेप में : वेनलीडो महिलाओं के लिए व्यक्तिगत सुरक्षा का एक माध्यम है जो कि महिलाओं के द्वारा सिखाया जाता है। वेनलीडो से महिलाओं और लड़कियों को भाषा मिलती है जिससे वो अपने आप पर हुई हिंसा से जुड़े अनुभवों को व्यक्त कर सकें। इन नारीवादी  कार्यशालाओं में भाग लेने से वो सार्वजानिक और निजी स्थानों में व्याप्त असुरक्षा और हिंसा से जूझ सकती हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "वेनलीडो को 1973 में कनाडा में विकसित किया गया था और 2001 में भारत में स्थापित किया गया। तब से वेनेलिडो प्रशिक्षकों का एक स्वायत्त नेटवर्क स्थापित हुआ है। नेटवर्क में कई सदस्य हैं जो देश भर में महिलाओं और लड़कियों की सुरक्षा पर कई भाषाओं में कार्यशालाएं आयोजित करते हैं। वेनलीडो के प्रशिक्षक विभिन्न नारीवादी आंदोलनों से, बाल अधिकार समूहों से, क्वीर और साम्यवादी विचारधाराओं आदि से आते हैं। पर नेटवर्क किसी राजनीतिक दल, गैर सरकारी संगठन या किसी अन्य प्रकार के संगठन से संबंधित नहीं हैं। इसके बावजूद, वेनलीडो के माध्यम से हम संरचनागत हिंसा को समझते हैं, और महिलाओं और लड़कियों के लिए नारीवादी पद्धति का इस्तेमाल करके सुरक्षा के लिए सामूहिक रणनीतियां बनाने की कोशिश करते हैं।"
+        }
       }
     ]
   }

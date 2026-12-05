@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article413 — image 1",
+            "hi": "लेख 413 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Twice as many women reported the presence of a bystander whose reaction predictably enough was to ignore what was happening. In some cases, women said that the bystander joined the attacker."
@@ -74,23 +91,6 @@
           "content": {
             "en": "Lack of trust, fear of further complications, negative publicity were some of the reasons that women cited for not reporting the crime to the police."
           }
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article413 — image 1",
-            "hi": "लेख 413 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
         }
       ]
     }
@@ -180,6 +180,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article413 — image 1",
+              "hi": "लेख 413 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "सर्वे के कुछ महत्वपूर्ण निष्कर्ष"
@@ -253,23 +270,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article413 — image 1",
-              "hi": "लेख 413 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -66,6 +66,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article313 — image 1",
+            "hi": "लेख 313 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "At the same time several crucial aspects of this moment were hotly debated, often in smaller groups and safer spaces, both offline and online, and even within Saheli."
@@ -94,6 +111,23 @@
       "content": {
         "en": "We also discussed at length the social, economic, political, and cultural capital of most of the accused that had empowered them to act as they did in the first place. While affirming their right to be heard and present their own case, the real question for women remains how to participate in processes of adjudicating conflict, when they are unable to come to it on a level playing field? As V Geetha puts it in the same article, something which we are all too aware of, \"Committees that enquire into sexual harassment cases might also not always be enabling spaces, and their very existence does not guarantee due process. For, often, hard-won feminist victories have to be translated into institutional mechanisms, which, to be sure, we help define, but which therefore are not amenable to only feminist reasoning. Caste and class considerations, intellectual subservience and political interference are as rampant in these spaces as anywhere else.\" But the concerns remain that even after such lists are out, how many academics in positions of power, would be punished? What about those who have been harassed? How will they manage their everyday existence within the very space that has been so harrowing? How will they navigate the future, knowing that in speaking out or refusing to comply with a sexual demand, they could well have jeopardised their careers? In these discussions which got polarised too soon, what maybe went unaddressed was the lived realities of survivors of sexual violence, the trauma of it and how does one live with such a pain."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article313 — image 2",
+            "hi": "लेख 313 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -165,6 +199,23 @@
       "content": {
         "en": "But the dams of silence had been broken (as many of us exhaustedly said, 'How many times and for how many generations must women keep breaking the silence?). In 2018, a second wave of #metoo arose, this time from the Hindi, Telugu and Malayalam film industries, and soon spread to other areas of the media and politics. In an unprecedented and extraordinary reaction to such public naming and shaming, the Minister of State for External Affairs MJ Abkar was forced to resign from his post, albeit citing his innocence! The time for change was here. Several women's collectives, particularly in the film industries of Kerala, Andhra and Telangana, emerged, supported by feminist groups. Take for instance the Women in Cinema Collective (Kerala) that began by challenging the Association of Malayalam Movie Artists for protecting and reinstating the actor, Dileep, accused of organising the rape and abduction of his co-actor, while victim shaming, displaying utter disregard to the law of the land, taking actions that will influence the criminal case in question and constantly showing bias against the survivor! In Bengaluru, the Garment and Textile Workers Union (GATWU), Stree Jagruti Samiti, BBMP Guttige Pourakarmikara Sangha and KBNN Workers Federation got together with AIPWA (All India Progressive Women's Association) to organise a public presentation of women workers' testimonies. The Indian Women's Press Corps and the Network of Women in Media, two of the most prominent collectives of women media in the country, also held a series of events and public hearings on the issue."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article313 — image 3",
+            "hi": "लेख 313 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -330,51 +381,6 @@
       "content": {
         "en": "PAGE 5 image1 : The NCW NAtional Consultation"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article313 — image 1",
-            "hi": "लेख 313 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article313 — image 2",
-            "hi": "लेख 313 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article313 — image 3",
-            "hi": "लेख 313 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -416,10 +422,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article313 — image 1",
+              "hi": "लेख 313 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "उसी दौरान इस अवसर के कई महत्वपूर्ण पहलुओं पर - ऑफलाइन तथा आनलाइन -  तीखी बहसें चलीं, अक्सर छोटे समूहों में और सुरक्षित दायरों में। सहेली में भी हमने इस मुददे पर काफी चर्चा की। हमने लोगों का नाम लेने और उनको लज्जित करने की सियासत पर मंथन किया जो नारी आन्दोलन की बहुत पुरानी रणनीति है। मौजूदा समय में पर्याप्त निवारण और प्रतिबंधक प्रणालियों की कमी या उनकी अक्षमता पर जो प्रभावी तरीके से महिलाओं को न्याय दिला सकें - हम लोगों ने अपनी निराशाओं को साझा किया, जिसका परिणाम यह होता है कि महिलाओं को अपनी पीड़ा पर चले आ रहे मौन को तोड़ने के लिए ऐसे कदमों का सहारा लेना पड़ता है। हम लोगों ने इस बात को पहचाना कि हममें से कइयों के लिए, यह सूची सामूहिक गुस्से, थकान और निराशा से उपजी थी, जबकि हमें इस बकवास को रोजमर्रा के स्तर पर झेलना पड़ता है, ‘सबकुछ जला दो' जैसे पलों से गुजरना पड़ता है, जब हमें लगता है कि जो हम अभी तक जो करते आए हैं वह हमारे लिए काम नहीं कर रहा है। हम सबकुछ जला दें और अन्य तरीकों को आज़मायें। मगर आगे का रास्ता क्या एक रणनीति बनाम अन्य से बना है या इसके लिए बहुविध रास्तों की जरूरत है, ताकि यह समझा जा सके कि अलग-अलग लोगों के लिए क्या काम करता है या न्याय किसे कहा जाए और क्या वह एकरेखीय होता है? उसी के साथ, हम लोगों ने इस पर भी बात की, कि जबकि हमारा शुरूआती बिन्दु हमेशा ही महिलाओं के बयान पर यकीन करना रहा है, तब भी ऐसी कोशिशों में अधिक पद्धति की ज़रूरत है। दरअसल, सहेली के स्तर पर हम उस बलात्कार विरोधी गठबंधन का हिस्सा हैं, जिसके तहत हम एक ऐसे मामले को चुनौती दे रहे हैं, जहां किश्वर यह दावा कर रही हैं कि महिलाओं को सुरक्षा प्रदान करने वाले कानूनों को थोड़ा कमज़ोर बनाया जाए क्योंकि अधिकतर महिलाएं झूठी होती हैं, जो निरपराध पुरूषों को निशाना बनाती हैं। हम लोगों ने विस्तार से अधिकतर अभियुक्तों की सामाजिक, आर्थिक और सांस्कृतिक पूंजी पर चर्चा की, जिसने उन्हें इस बात के लिए इतना ताकतवर बनाया है कि वे मनमानी कर सकते हैं। लेकिन उनके पक्ष को भी सुना जाना चाहिए और उन्हें अपनी बात रखने का मौका दिया जाना चाहिए। महिलाओं के लिए असली प्रश्न यही है कि विवाद के निपटारे की प्रक्रियाओं में वे किस तरह सहभागी बनें, जबकि उनके लिए स्थितियां बेहद असमानतापूर्ण हैं? जैसा कि उसी आलेख में वी. गीता लिखती हैं, जिसके बारे में हम सभी भी जानते हैं, कि 'वे कमेटियां जो यौन अत्याचार के मामलों की पड़ताल करती हैं, जरूरी नहीं कि वह अपने आप में समर्थकारी दायरे हों, और उनकी महज मौजूदगी इस बात की गारंटी नहीं है कि उचित प्रक्रिया का पालन होगा। अक्सर, लम्बे संघर्षों के बाद हासिल नारीवादी जीतों को संस्थागत प्रणालियों में ढालना पड़ता है, जिसे निश्चित ही हम ही परिभाषित करते हैं, मगर इसका मतलब यह नहीं होता कि वे महज नारीवादी तर्कशीलता के प्रति जिम्मेदार हों। इन दायरों में भी जाति और वर्गीय पहलू, बौद्धिक अधीनता और राजनीतिक दखलंदाजी उतनी ही मौजूद होती है, जैसी कि अन्य दायरों में।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article313 — image 2",
+              "hi": "लेख 313 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -454,8 +494,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "लेकिन अब मौन के बांध टूट गए थे (जैसा कि हममें से कइयों ने थकेमांदे अन्दाज़ में कहा, 'आखिर कितनी बार और कितनी पीढ़ियों तक महिलाओं को अपने मौन को तोड़ते रहना पड़ेगा?') वर्ष 2018 में, मीटू की दूसरी लहर हिन्दी, तेलुगू और मल्याली फिल्म उद्योग से शुरू हुई और जल्द ही मीडिया और राजनीति के अन्य इलाकों तक पहुंची। सार्वजनिक तौर पर लोगों के नामों को उजागर करने और उन्हें लज्जित करने के इस सिलसिले के दौरान एक अभूतपूर्व और असामान्य किस्म की प्रतिक्रिया में, विदेश मामलों के राज्यमंत्री एम जे अकबर को अपने पद से इस्तीफा देना पड़ा, भले ही उन्होंने अपने आप को निर्दोष बताया ! बदलाव का वक्त अब हमारे सामने था। कई महिला समूह उभरे, विशेषकर केरल, आंध्र प्रदेश और तेलंगाना के फिल्म उद्योग में, जिन्हें नारीवादी समूहों ने समर्थन दिया। मिसाल के तौर पर, हम केरल के 'वूमेन इन सिनेमा कलेक्टिव' को देखें जिसकी शुरूआत 'एसोसिएशन आफ मल्यालम मूवी आर्टिस्टस' के उस निर्णय को चुनौती देने के रूप में हुई, जिसने दिलीप नामक एक अभिनेता को बचाने में और उसे उद्योग में बहाल करने में भूमिका अदा की थी। मालूम हो कि दिलीप पर यह आरोप था कि उसने न केवल अपने सहकलाकार के अपहरण को अंजाम दिया बल्कि उसका बलात्कार भी किया। इतना ही नहीं, उसके बाद उसे बदनाम करने, कानून को ठेंगा दिखाने और ऐसे कदम उठाने में आगे रहा जिससे उसके खिलाफ बने आपराधिक मामले को प्रभावित किया जा सके और महिला के खिलाफ पूर्वाग्रह प्रदर्शित किए जा सके ! बंगलुरू में, गार्मेन्ट एण्ड टेक्स्टाइल वर्कर्स यूनियन, स्त्री जागृति समिति, बीबीएमपी गुटिगे पौराकार्मिका संघ और केबीएनएन वर्कर्स फेडरेशन ने आल इंडिया प्रोग्रेसिव वूमेन्स एसोसिएशन के साथ मिल कर महिला कामगारों की आपबीती प्रस्तुत करने के लिए आम सभा का आयोजन किया। इंडियन वूमेन्स प्रेस कार्ल्स और नेटवर्क आफ वूमेन इन मीडिया - जो देश की मीडिया में सक्रिय महिलाओं के महत्वपूर्ण समूह हैं - उन्होंने भी इस मुददे पर कई कार्यक्रम किए और जन सुनवाइयों का आयोजन किया।"
+          "hi": "लेकिन अब मौन के बांध टूट गए थे (जैसा कि हममें से कइयों ने थकेमांदे अन्दाज़ में कहा, 'आखिर कितनी बार और कितनी पीढ़ियों तक महिलाओं को अपने मौन को तोड़ते रहना पड़ेगा?') वर्ष 2018 में, मीटू की दूसरी लहर हिन्दी, तेलुगू और मल्याली फिल्म उद्योग से शुरू हुई और जल्द ही मीडिया और राजनीति के अन्य इलाकों तक पहुंची। सार्वजनिक तौर पर लोगों के नामों को उजागर करने और उन्हें लज्जित करने के इस सिलसिले के दौरान एक अभूतपूर्व और असामान्य किस्म की प्रतिक्रिया में, विदेश मामलों के राज्यमंत्री एम जे अकबर को अपने पद से इस्तीफा देना पड़ा, भले ही उन्होंने अपने आप को निर्दोष बताया! बदलाव का वक्त अब हमारे सामने था। कई महिला समूह उभरे, विशेषकर केरल, आंध्र प्रदेश और तेलंगाना के फिल्म उद्योग में, जिन्हें नारीवादी समूहों ने समर्थन दिया। मिसाल के तौर पर, हम केरल के 'वूमेन इन सिनेमा कलेक्टिव' को देखें जिसकी शुरूआत 'एसोसिएशन आफ मल्यालम मूवी आर्टिस्टस' के उस निर्णय को चुनौती देने के रूप में हुई, जिसने दिलीप नामक एक अभिनेता को बचाने में और उसे उद्योग में बहाल करने में भूमिका अदा की थी। मालूम हो कि दिलीप पर यह आरोप था कि उसने न केवल अपने सहकलाकार के अपहरण को अंजाम दिया बल्कि उसका बलात्कार भी किया। इतना ही नहीं, उसके बाद उसे बदनाम करने, कानून को ठेंगा दिखाने और ऐसे कदम उठाने में आगे रहा जिससे उसके खिलाफ बने आपराधिक मामले को प्रभावित किया जा सके और महिला के खिलाफ पूर्वाग्रह प्रदर्शित किए जा सके! बंगलुरू में, गार्मेन्ट एण्ड टेक्स्टाइल वर्कर्स यूनियन, स्त्री जागृति समिति, बीबीएमपी गुटिगे पौराकार्मिका संघ और केबीएनएन वर्कर्स फेडरेशन ने आल इंडिया प्रोग्रेसिव वूमेन्स एसोसिएशन के साथ मिल कर महिला कामगारों की आपबीती प्रस्तुत करने के लिए आम सभा का आयोजन किया। इंडियन वूमेन्स प्रेस कार्ल्स और नेटवर्क आफ वूमेन इन मीडिया - जो देश की मीडिया में सक्रिय महिलाओं के महत्वपूर्ण समूह हैं - उन्होंने भी इस मुददे पर कई कार्यक्रम किए और जन सुनवाइयों का आयोजन किया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article313 — image 3",
+              "hi": "लेख 313 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -604,51 +661,6 @@
         "content": {
           "hi": "इसके बाद 12 दिसम्बर 2018 को हमने एक सार्वजनिक वक्तव्य के जारी करने के लिए पहल ली, जिसका 134 महिलाओं और महिला समूहों ने अनुमोदन किया।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article313 — image 1",
-              "hi": "लेख 313 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article313 — image 2",
-              "hi": "लेख 313 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article313 — image 3",
-              "hi": "लेख 313 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

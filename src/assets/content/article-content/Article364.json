@@ -47,6 +47,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article364 — image 1",
+            "hi": "लेख 364 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Life in prison took a dramatic turn In 1977 when Indira Gandhi declared elections. Mrs Gandhi was the most hated and despised person, to us she epitomised autocracy and the death of democracy. There was laughter once again in my father’s eyes when he whispered to me in court that the movement for the release of political prisoners was gathering momentum. “Believe me, it won’t be long.”"
@@ -91,23 +108,6 @@
       "content": {
         "en": "PG 32 : AS THE LIGHT SHINES THROUGH: LOOKING OUT FROM WITHIN THE PRESIDENCY JAIL"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article364 — image 1",
-            "hi": "लेख 364 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -137,6 +137,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article364 — image 1",
+              "hi": "लेख 364 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हुमारे कैदी जीवन ने 1977 में आकस्मिक पलट खाई, जब इंदिरा गाँधी ने चुनाव घोषित किया। इंदिरा गाँधी सबसे घृणित और तिरस्करित इंसान थी, हमारे लिए वह तानाशाही और जनतांत्रिक जीवन की मौत का प्रतीक थी। मेरे पिता की आँखों में फिर से आश्वासन और हँसी थी जब वह कोर्ट में मेरे कानो में धीरे से बोलें कि राजनैतिक कैदियों को रिहा करने का आंदोलन फिर से बल पकड़ रहा है। 'विश्वास करो, अब ज्यादा देर नहीं'।"
@@ -159,23 +176,6 @@
         "content": {
           "hi": "Caption: प्रेसिडेंसी जेल से बाहर का नज़ारा। टेलीग्राफ से लिया गया।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article364 — image 1",
-              "hi": "लेख 364 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article235 — newsletter illustration 5",
+            "hi": "लेख 235 — पत्रिका का चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "What followed was a lengthy period f discussion and research. Several more people and organisations became interested, and being in Delhi, Saheli took on the responsibility of co-ordinating the work."
@@ -29,6 +46,34 @@
       "content": {
         "en": "When we initially started work on the petition, we were not prepared for the gigantic conspiracy that seemed to surround contraceptive research in general and NET-EN in particular. For instance, after being withdrawn from the market in 1971 because pituitary and breast nodules were found in rats treated with NET-EN, why was it reintroduced into the market ten years later? Even though it has been established that NET-En passed through breast milk, and animal studies show an adverse effect on breast fed infants, on what basis is the World Health Organisation and the Indian Council of Medical Research confidently asserting that breast-fed infants are not at risk? Why was NET-EN (a progesterone) being promoted as a safer alternative to estrogen contained contraceptives (estrogen increased the chances of blood clots and heart attacks) when by the early ‘80s it was clear that progestins caused their own set of heart problems which could be as serious? As we delved deeper and deeper into the medical literature, it became clear that the contraceptive NET-EN had not been tested adequately either in the animal or human populations. (If any of the animal species tested with NET-EN showed adverse effects, the findings were ignored and the animal species set aside as being an unsuitable model). The little information that was actually available, raised more questions than it set out to answer. By now, we realized that if NET-EN had been a general drug and not a contraceptive, it would not have been approved by any Drug Control Authority, however lax."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article235 — newsletter illustration 6",
+            "hi": "लेख 235 — पत्रिका का चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article235 — newsletter illustration 7",
+            "hi": "लेख 235 — पत्रिका का चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -47,6 +92,23 @@
       "content": {
         "en": "The court case itself generated debate, and the issues involved received considerable attention in national and international journals, magazines and newspapers."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article235 — newsletter illustration 8",
+            "hi": "लेख 235 — पत्रिका का चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -139,62 +201,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article235 — newsletter illustration 5",
-            "hi": "लेख 235 — पत्रिका का चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article235 — newsletter illustration 6",
-            "hi": "लेख 235 — पत्रिका का चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article235 — newsletter illustration 7",
-            "hi": "लेख 235 — पत्रिका का चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article235 — newsletter illustration 8",
-            "hi": "लेख 235 — पत्रिका का चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -204,6 +210,23 @@
         "content": {
           "hi": "जनसंख्या नियंत्रण की नीति, जिसे भारत सरकार बहुत ही जोर-शोर से लागू करने में लगी हुई है, एक विशेष प्रकार की आर्थिक व स्वास्थ्य सम्बंधी समझ की उपज है। आर्थिक समझ यह है कि गरीबी का कारण ज्यादा आबादी है और स्वास्थ्य सम्बंधी समझ यह है कि ज्यादा व जल्दी-जल्दी बच्चे पैदा करने के कारण ही औरतों की मृत्युदर ज्यादा है। परिवार नियोजन के बहुत से तरीके प्रचलित करने की कोशिश अब तक की जा चुकी है। नसबंदी मात्र में सीमित सफलता मिली है पर अधिकांश लोग सरकारी इच्छानुसार नहीं वरन् अपनी इच्छानुसार बच्चे पैदा करने के बाद ही नसबंदी कराते हैं, इसलिए यह तरीका 'हम दो हमारे दो' के लक्ष्य को इक्कीसवीं सदी में पहुँचने तक हासिल करने में अक्षम है। बच्चों के बीच अंतराल बढ़ाने के लिए भी काफी तरीके आजमाए जा चुके हैं- जैसे कापर टी, खाने की गोली व निरोध - पर ये तरीके उपभोक्ता की प्रेरणा पर अवलंबित हैं। अब तक उपभोक्ताओं की परिस्थिति, स्वास्थ्य व स्वभाव से मेल खाने वाले नियंत्रक न बन पाने के कारण प्रेरणा बनाए रखना मुश्किल रहा है। इसलिए अपने लक्ष्य को हासिल करने के लिए आतुर सरकार अब ऐसे गर्भ निरोधकों की ओर झुक रही है जिनमें उपभोक्ताओं की प्रेरणा को बनाए रखने की जरुरत ही न पड़े। ये नए तरीके लम्बी अवधि तक असर रखने वाले व अनिवर्त्य हैं। इन दोनों गुणों के लिए आवश्यक है कि गर्भ निरोधक रक्त तक पहुँच कर पूरे शरीर पर असर डाले। शरीर पर असर डालने वाले गर्भ निरोधक से शरीर पर कई अन्य विपरीत असर पड़ने की सम्भावना बहुत बढ़ जाती है। ये सब नए तरीके औरतों के लिए विकसित हो रहे हैं क्योंकि इमरजैंसी के दौर के अलावा सरकारी नीति की शिकार हमेशा औरतें ही रही हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article235 — image 1",
+              "hi": "लेख 235 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -224,6 +247,34 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article235 — image 2",
+              "hi": "लेख 235 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article235 — image 3",
+              "hi": "लेख 235 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अप्रैल 1986 में हमने इंडियन कांउसिल ऑफ मेडिकल रिसर्च, भारत सरकार के स्वास्थ्य व परिवार कल्याण मंत्रालय, औषध नियंत्रक व आंध्र प्रदेश की राज्य सरकार के विरुद्ध सर्वोच्च न्यायालय में याचिका पेश की। आवेदकों में सहेली समेत तीन नारी संगठन, पाँच डाक्टर व एक पत्रकार शामिल थे। तब से अब तक औषधि नियंत्रक व भारत सरकार ने कोई जवाब नहीं दिया है, बाकी दो जवाबों में हमारे आरोपों का अनाप-शनाप खंडन किया गया है। हम इस खंडन का जवाब लिखित रूप में दे चुके हैं व अब कोर्ट में पेशी तय होने का इंतजार कर रहे हैं।"
@@ -234,6 +285,23 @@
         "content": {
           "hi": "विरोध को कोर्ट केस तक ही सीमित नहीं रखा जा सकता क्योंकि जल्दी निर्णय होने की सम्भावना ही नहीं है, न ही कोर्ट में याचिका जल्दी दाखिल ही होती है। ऊपर से नेट-एन तो जन विरोधी नीतियों का एक फल मात्र है, अतः इन मुद्दों पर व्यापक समझ बनना जरूरी है। इसलिए हमने अपनी जानकारी व विश्लेषण को दूर-दूर तक पहुँचाने की कोशिश की। नारी संगठनों, स्वास्थ्य संगठनों, विज्ञान संगठनों उपभोक्ता संगठनों व चिकित्सकों के बीच ही नहीं बल्कि हमने गाँवों व बस्तियों में जाकर भी जानकारी पहुँचाई। कोर्ट में केस चलने का एक फायदा तो हुआ- अखबारों, राष्ट्रीय व अंतर्राष्ट्रीय पत्रिकाओं में इस विषय पर काफी लेख छपे। इस दौरान हमने 'जनसंख्या नीति व उसका औरतों पर प्रभाव' पर एक गोष्ठी आयोजित की। जिसमें तरह-तरह के लोग - जैसे डाक्टर, वकील, पत्रकार, छात्र व नारी संगठनों के प्रतिनिधि शामिल हुए। इस गोष्ठी में कई महत्वपूर्ण सवाल उठेः"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article235 — newsletter illustration 4",
+              "hi": "लेख 235 — पत्रिका का चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "list",
@@ -373,68 +441,6 @@
             "content": {
               "hi": "लेखक - विश्व स्वाथ्य संगठन"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article235 — image 1",
-              "hi": "लेख 235 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article235 — image 2",
-              "hi": "लेख 235 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article235 — image 3",
-              "hi": "लेख 235 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article235 — newsletter illustration 4",
-              "hi": "लेख 235 — पत्रिका का चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

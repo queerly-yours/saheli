@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article229 — image 1",
+            "hi": "लेख 229 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "But in today's context, beauty pageants and their patrons play a critical role in determining mainstream notions of beauty. In this age of international markets, multinational corporations and transcontinental enterprise, it is no accident that today's notion of the beautiful Indian woman is one who meets ‘international standards’ of height, weight, style and even wit! The pressure on looks and appearance is once again reinforcing the notion of external appearances. It undermines the potential and calibre of women as proved in all other fields. All along, the women's movement has asserted that the image of women is not one of a sex object. The movement continues to work against the commodification of women. But the forces of capitalism and patriarchy that we are pitted against are carrying on a relentless onslaught to woo women as consumers, by reinforcing the image of women as determined by her looks and costly maintenance of her appearance."
@@ -55,9 +72,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article229 — image 2",
+            "hi": "लेख 229 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "Even as the Miss World contest stands in the thick of a controversy, the newspapers are splashed with advertisements for applicants for Miss India 1997. And the ‘requirements’ for the so-called personality of the year are “...under 23 years of age, stand not less than 5'6 tall and have the poise and confidence to compete...”. Not one word about talents, or IQ or anything else. And even in the actual contests, all that is expected from the contestants are witty repartees to two or three questions that one would have to answer at any social gathering. And of course it helps if the contestant expresses pseudo-concern for a humanitarian cause, be it destitute children [Sushmita Sen] or elders [Aishwarya Rai], but not a sports stadium [Madhu Sapre] ! Yet, they insist that this is a personality contest designed to do justice to the woman of today, the woman of substance!"
+        "en": "Even as the Miss World contest stands in the thick of a controversy, the newspapers are splashed with advertisements for applicants for Miss India 1997. And the ‘requirements’ for the so-called personality of the year are “...under 23 years of age, stand not less than 5'6 tall and have the poise and confidence to compete...”. Not one word about talents, or IQ or anything else. And even in the actual contests, all that is expected from the contestants are witty repartees to two or three questions that one would have to answer at any social gathering. And of course it helps if the contestant expresses pseudo-concern for a humanitarian cause, be it destitute children [Sushmita Sen] or elders [Aishwarya Rai], but not a sports stadium [Madhu Sapre]! Yet, they insist that this is a personality contest designed to do justice to the woman of today, the woman of substance!"
       }
     },
     {
@@ -71,6 +105,23 @@
       "content": {
         "en": "What is it about the Indian woman in the last few years that she has been able to make such a mark on the international scene? Is it just a coincidence that over the last three years, we have had two Miss Universe Runner—Ups, one Look of the Year, one Miss World and one Miss Universe? It is interesting to note that unofficial reports from a meeting of Miss Universe Incorporated [the company that holds this event] and the co—sponsors of the event in 1993, indicated that a decision had been arrived at that the winners of the 1995 pageant would be participants from either China or India- Both large developing markets for multinational companies from the first world. Subsequently, Sushmita Sen was the winner of the Miss Universe contest and Aishwarya Rai turned out to be Miss World."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article229 — image 3",
+            "hi": "लेख 229 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -125,7 +176,7 @@
         {
           "type": "paragraph",
           "content": {
-            "en": "Right wing opponents to the beauty contest object to ‘indecency’ and ‘exposure’ and the thought of women wearing swimsuits. The feminist position however, is against the commodification and objectiﬁcation of women. It is the commercialisation of women's bodies that is de-humanising, and not ‘expo-sure’ per se. After all, a swimsuit is the most convenient garment to go for a swim!"
+            "en": "Right wing opponents to the beauty contest object to ‘indecency’ and ‘exposure’ and the thought of women wearing swimsuits. The feminist position however, is against the commodification and objectification of women. It is the commercialisation of women's bodies that is de-humanising, and not ‘expo-sure’ per se. After all, a swimsuit is the most convenient garment to go for a swim!"
           }
         },
         {
@@ -167,6 +218,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article229 — image 4",
+            "hi": "लेख 229 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Corporations also do not fail to use the opportunity to capitalise on the success of these women. Sushmita Sen did a massive campaign for Apple Computers in the US, and helped pave the way for Coke in India. While residential areas in Delhi had Aishwarya Rai arrive at many a doorstep with a Pepsi. It is obvious that the corporate sector, with the aid of a bourgeois media orchestrate such events with full state support."
@@ -183,6 +251,23 @@
       "content": {
         "en": "Not only do beauty contests themselves, their attendant publicity and the controversy they generate make great headlines for newspapers and magazines, the entire business of beauty makes good business sense. Today, every leading newspaper and magazine features regular gossip columns on personalities from the field; most of them run ‘how to become beautiful/ how to stay young/ how to stay in good shape’ columns or features. Essentially, the need to be beautiful is constantly being pushed by the media. Of course, over and above editorial content, most publications or even TV channels thrive on advertisements for the entire gamut of products that cater to this so-called need of the people, primarily the women. So much so, that an ordinary buyer is given a choice between ten shampoos — sometimes a herbal shampoo, or sometimes a protein enriched one. The story is the same for all other cosmetic products and beauty services. The creation of consumerist desires in this field has never been as widespread by advertising and the media."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article229 — image 5",
+            "hi": "लेख 229 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "customYellowBox",
@@ -265,79 +350,6 @@
       "content": {
         "en": "The forthcoming beauty contest can become a rallying point for progressive forces to jointly challenge the stereotypical and derogatory treatment of women by patriarchal, capitalist trends. It is crucial to come out strongly and make our voices heard over the cacophony being created by apologists for Indian culture as well as \"modernists\" claiming to take women into the twenty first century, and collectively create a culture where women can hold their own in society."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article229 — image 1",
-            "hi": "लेख 229 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article229 — image 2",
-            "hi": "लेख 229 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article229 — image 3",
-            "hi": "लेख 229 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article229 — image 4",
-            "hi": "लेख 229 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article229 — image 5",
-            "hi": "लेख 229 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -373,6 +385,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article229 — image 1",
+              "hi": "लेख 229 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "कुल मिलाकर सौंदर्य ने व्यापार की नई सम्भावनाएँ पैदा कर दी हैं जिनमें शामिल हैं, मोटापा घटाने के क्लीनिक, कम उर्जा वाली खाद्य सामग्री, सौन्दर्य वर्धक शल्य चिकित्सा, मेक-अप सामग्री, साबुन शैम्पू व लोशन, स्वास्थ्य वर्धक क्लब व ब्यूटी पार्लर, जो सिर्फ समृद्ध वर्गों तक ही सीमित नहीं हैं बल्कि साधारण लोगों के बीच भी पैठ बना रही हैं। औरतें तनावग्रस्त है क्योंकि वे बाज़ार में तय सौंदर्य मानकों तक पहुँचने की होड़ में लगी हुई हैं। ऐसे माहौल में सौंदर्य प्रतियोगिताएँ व फैशन शो बाजार के मानकों को प्रचलित करने के हथियार बन गए हैं। और अगर आज की विवादित प्रतियोगिता पर हम एक सतही नज़र भी डालें तो यह स्पष्ट हो जाता है कि दाँव बहुत भारी है।"
@@ -397,6 +426,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article229 — image 2",
+              "hi": "लेख 229 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "उदारीकरण व प्रतियोगिताएँ, पिशाच पर सुंदर नकाब"
@@ -411,8 +457,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "यही नहीं, प्रतियोगिताएँ कराई भी उन्हीं देशों में जाती हैं जहाँ व्यापार बढ़ाने की भरपूर सम्भावना दिखती है। अर्थात, उन्हीं देशों में, जहाँ की सरकार बहुराष्ट्रीय पूँजी द्वारा निर्धारित नीतियों के अनुसरण के लिए तैयार हो। भारत के पहले प्रतियोगिता आयोजन का \"सम्मान\" लेटिन अमेरिका में ब्राज़ील, बेनिझुएला व कोस्टा रिका को दिया जा चुका है। अतः इस बात में कोई आश्चर्य नहीं कि भारतीय औरतों द्वारा खिताब जीतने के बाद अब प्रतियोगिता खुद चलकर भारत आ गई है और इसे कराने के लिए राज्य व केंद्रीय सरकार दोनों अपना योगदान दे रही हैं। सरकार व आयोजक दोनों ही चाहते हैं कि प्रतियोगिता सफल हो क्योंकि सरकार भी इसके जरिए बहुराष्ट्रीय पूँजी को दिया न्यौता दोहराना चाहती है ! अर्थव्यवस्था के उदारीकरण से सौंदर्य प्रसाधन व फैशन कम्पनियों को बाजार में अपने उत्पादों की मांग बढ़ाने के काम में बहुत मदद मिली है। देशी, विदेशी, बड़ी, छोटी सभी कम्पनियाँ औरतों तक पहुँचने के जोरदार कोशिश कर रही है। आज इनके विज्ञापन हर सीमा को पार कर गए हैं। सरकार ने नीतिगत ही नहीं, बल्कि उत्पाद शुल्क को 120 प्रतिशत से घटाकर 40 प्रतिशत करके, सौंदर्य प्रसाधन कम्पनियों को प्रत्यक्ष मदद दी है। अब बढ़ती हुई संख्या में इस क्षेत्र में बड़ी-बड़ी बहुराष्ट्रीय कम्पनियाँ आ गई हैं जैसे रेवलॉन, ऑरिफ्लेम व बर्गराक ।"
+          "hi": "यही नहीं, प्रतियोगिताएँ कराई भी उन्हीं देशों में जाती हैं जहाँ व्यापार बढ़ाने की भरपूर सम्भावना दिखती है। अर्थात, उन्हीं देशों में, जहाँ की सरकार बहुराष्ट्रीय पूँजी द्वारा निर्धारित नीतियों के अनुसरण के लिए तैयार हो। भारत के पहले प्रतियोगिता आयोजन का \"सम्मान\" लेटिन अमेरिका में ब्राज़ील, बेनिझुएला व कोस्टा रिका को दिया जा चुका है। अतः इस बात में कोई आश्चर्य नहीं कि भारतीय औरतों द्वारा खिताब जीतने के बाद अब प्रतियोगिता खुद चलकर भारत आ गई है और इसे कराने के लिए राज्य व केंद्रीय सरकार दोनों अपना योगदान दे रही हैं। सरकार व आयोजक दोनों ही चाहते हैं कि प्रतियोगिता सफल हो क्योंकि सरकार भी इसके जरिए बहुराष्ट्रीय पूँजी को दिया न्यौता दोहराना चाहती है! अर्थव्यवस्था के उदारीकरण से सौंदर्य प्रसाधन व फैशन कम्पनियों को बाजार में अपने उत्पादों की मांग बढ़ाने के काम में बहुत मदद मिली है। देशी, विदेशी, बड़ी, छोटी सभी कम्पनियाँ औरतों तक पहुँचने के जोरदार कोशिश कर रही है। आज इनके विज्ञापन हर सीमा को पार कर गए हैं। सरकार ने नीतिगत ही नहीं, बल्कि उत्पाद शुल्क को 120 प्रतिशत से घटाकर 40 प्रतिशत करके, सौंदर्य प्रसाधन कम्पनियों को प्रत्यक्ष मदद दी है। अब बढ़ती हुई संख्या में इस क्षेत्र में बड़ी-बड़ी बहुराष्ट्रीय कम्पनियाँ आ गई हैं जैसे रेवलॉन, ऑरिफ्लेम व बर्गराक ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article229 — image 3",
+              "hi": "लेख 229 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -476,8 +539,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "सुंदरियों को अलंकृत कर उन्हें मशहूर बनाने के बाद आयोजक आने वाले वर्ष में उनके साथ जो बर्ताव करते हैं वह दिल दहला देता है। उनका इस्तेमाल कम्पनियों व राजसत्ता के निहित स्वार्थ को आगे बढाने के लिये किया जाता है। इसमें सबसे याद रखने योग्य किस्सा भारत की मिस रीटा फारिया का है जिन्हें 1666 में विश्वसुंदरी चुनने के बाद विएतनाम में साम्राज्यवादी जंग लड़ रहे अमरीकी सिपाहियों के मनोरंजन के लिए ले जाया गया था । 1673 की मिस अमरीका व विश्व स्तर पर दूसरा नम्बर पाने वाली एमा नाइट के शब्दों में \"जिस क्षण तुम्हें ताज पहनाया जाता है तुम आयोजकों की सम्पत्ति बन जाती हो और तुम्हें उनकी हर बात माननी पड़ती है.... मैंने जिस दिन से खिताब जीता उस दिन से लेकर 2 महीने तक मुझे केवल डेढ दिन की छुट्टी मिली। मुझे साल भर में करीब 250 जलसों में शामिल होना पड़ा। परेड, शॉपिंग सेंटर इत्यादि में रिबन काटने के लिए। इसके अलावा तुम शॉपिंग सेंटर में कर भी क्या सकते हो ।\" मिस ब्रह्मांड सुंदरी अमरीका लिमिटेड सुष्मिता सेन की साल भर के लिए मालिक सी बन गयी। उन्होंने उसे 50,000 अमरीकी डॉलर देकर अपनी कम्पनी का प्रतिनिधि बना लिया । वह और तो और जनसंख्या व विकास के अंतरराष्ट्रीय सम्मेलन तक में शामिल हुई। जब वह भारत आई तो उसे महारानी की तरह रथ पर बिठाकर घुमाया गया। साथ ही उसे नेल्सन मंडेला से मिलने एक दूत की तरह भी भेजा गया। क्या यह आश्चर्य की बात नहीं कि नस्ली भेद-भाव के विरुद्ध सालों से चल रहे संघर्ष को जब सफलता मिली तो भारत को वहाँ भेजने के लिए विश्व सुंदरी की याद आयी ? कम्पनियाँ भी खिताब जीती सुदरियों का खूब फायदा उठाती हैं। सुष्मिता सेन का इस्तेमाल, एपल कम्प्यूटर के अमरीका में चल रहे प्रचार अभियान के लिए किया गया और साथ ही उसने कोकाकोला को भारत में प्रचलित कराने में भी मदद की। इसके विरुद्ध ऐश्वर्य राय दक्षिण दिल्ली की कई कॉलोनियों में पेप्सी लेकर दरवाजे तक आ पहुँची। इसमें आश्चर्य नहीं कि कम्पनियाँ पूँजीवादी संचार माध्यमों के जरिए इन आयोजनों का महत्व बढ़ाती रहती हैं।"
+          "hi": "सुंदरियों को अलंकृत कर उन्हें मशहूर बनाने के बाद आयोजक आने वाले वर्ष में उनके साथ जो बर्ताव करते हैं वह दिल दहला देता है। उनका इस्तेमाल कम्पनियों व राजसत्ता के निहित स्वार्थ को आगे बढाने के लिये किया जाता है। इसमें सबसे याद रखने योग्य किस्सा भारत की मिस रीटा फारिया का है जिन्हें 1666 में विश्वसुंदरी चुनने के बाद विएतनाम में साम्राज्यवादी जंग लड़ रहे अमरीकी सिपाहियों के मनोरंजन के लिए ले जाया गया था । 1673 की मिस अमरीका व विश्व स्तर पर दूसरा नम्बर पाने वाली एमा नाइट के शब्दों में \"जिस क्षण तुम्हें ताज पहनाया जाता है तुम आयोजकों की सम्पत्ति बन जाती हो और तुम्हें उनकी हर बात माननी पड़ती है.... मैंने जिस दिन से खिताब जीता उस दिन से लेकर 2 महीने तक मुझे केवल डेढ दिन की छुट्टी मिली। मुझे साल भर में करीब 250 जलसों में शामिल होना पड़ा। परेड, शॉपिंग सेंटर इत्यादि में रिबन काटने के लिए। इसके अलावा तुम शॉपिंग सेंटर में कर भी क्या सकते हो ।\" मिस ब्रह्मांड सुंदरी अमरीका लिमिटेड सुष्मिता सेन की साल भर के लिए मालिक सी बन गयी। उन्होंने उसे 50,000 अमरीकी डॉलर देकर अपनी कम्पनी का प्रतिनिधि बना लिया । वह और तो और जनसंख्या व विकास के अंतरराष्ट्रीय सम्मेलन तक में शामिल हुई। जब वह भारत आई तो उसे महारानी की तरह रथ पर बिठाकर घुमाया गया। साथ ही उसे नेल्सन मंडेला से मिलने एक दूत की तरह भी भेजा गया। क्या यह आश्चर्य की बात नहीं कि नस्ली भेद-भाव के विरुद्ध सालों से चल रहे संघर्ष को जब सफलता मिली तो भारत को वहाँ भेजने के लिए विश्व सुंदरी की याद आयी? कम्पनियाँ भी खिताब जीती सुदरियों का खूब फायदा उठाती हैं। सुष्मिता सेन का इस्तेमाल, एपल कम्प्यूटर के अमरीका में चल रहे प्रचार अभियान के लिए किया गया और साथ ही उसने कोकाकोला को भारत में प्रचलित कराने में भी मदद की। इसके विरुद्ध ऐश्वर्य राय दक्षिण दिल्ली की कई कॉलोनियों में पेप्सी लेकर दरवाजे तक आ पहुँची। इसमें आश्चर्य नहीं कि कम्पनियाँ पूँजीवादी संचार माध्यमों के जरिए इन आयोजनों का महत्व बढ़ाती रहती हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article229 — image 4",
+              "hi": "लेख 229 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -490,6 +570,23 @@
         "content": {
           "hi": "सौंदर्य प्रतियोगिताओं की चमक-दमक व उनके विरोधी सुर, दोनों ही तरफ से संचार माध्यमों को रंगीन खबरें मिलती हैं। ऊपर से विज्ञापन भी । कुल मिलाकर सौंदर्य का व्यापार संचार माध्यमों को फायदेमंद ही बैठता है। आज हर अखबार में विजेताओं के बारे में गप-शप का एक नियमित स्तम्भ रहता है, साथ ही साथ उनमें छपे लेख \"जवान कैसे बने रहें । सुन्दर कैसे बने। सुडौल कैसे बने\" के राज़ बताते रहते हैं। हर तरह से संचार माध्यम सुंदर बने रहने की जरूरत की ओर ध्यान खींचते रहते हैं । लेखों के अलावा भी अखबार व टी०वी० विज्ञापन भी पाते हैं—उन वस्तुओं के, जो आज की सुंदरता के मापदण्ड पर खरे उतरने के लिए आवश्यक बना दी गई हैं। कहने की जरूरत नहीं कि अधिकांश विज्ञापन औरतों के लिए होते हैं। बात इस हद तक बढ़ जाती है कि एक आम उपभोक्ता को दस शेम्पुओं के बीच चुनाव करना पड़ता है-किसी में जड़ी-बूटी होती है तो किसी में प्रोटीन हर सौंदर्य प्रसाधन का यही किस्सा है। इस स्तर पर विज्ञापनों व संचार माध्यमों को \"सौंदर्य\" में मशगूल आज के पहले कभी नहीं देखा गया। अब तक कभी \"सौंदर्य\" के क्षेत्र में उपभोक्तावाद इस सीमा तक नहीं पहुँचा था।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article229 — image 5",
+              "hi": "लेख 229 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -541,79 +638,6 @@
             "content": {
               "hi": "ये तो सिर्फ दो ही उदाहरण हैं वैसे तो इस प्रकार के स्टूडियो, अश्लील पत्रिकाओं व कुत्सित प्रतियोगिताओं की भरमार है।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article229 — image 1",
-              "hi": "लेख 229 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article229 — image 2",
-              "hi": "लेख 229 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article229 — image 3",
-              "hi": "लेख 229 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article229 — image 4",
-              "hi": "लेख 229 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article229 — image 5",
-              "hi": "लेख 229 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

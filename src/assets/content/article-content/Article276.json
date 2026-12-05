@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article276 — image 1",
+            "hi": "लेख 276 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The second judgment was in the matter of the Pitampura Sudhar Samiti vs. the GNCTD again. This was a common judgment on 63 different petitions that seems to have decided the fate of slums and slum dwellers in Delhi. One set of petitions was filed by the middle class community through their resident associations complaining against 'JJ (Jhuggi Jhopdi) Clusters’ in and around their homes. The residents of the JJ Clusters filed another set of petitions challenging the notices of eviction."
@@ -78,23 +95,6 @@
       "content": {
         "en": "Delhi Janwadi Adhikaar Manch (of which Saheli is a constituent organization) has been distributing leaflets in various slum settlements and holding discussions with people to pressurise local elected representatives, seeking to woo votes with old rhetoric and countless false promises. This effort of the Manch is limited and needs more energy and input from various democratic sections. The issue of housing for all with an enhanced quality of living, should be made a major concern for the city and its people. Because, the right to shelter is inextricably linked to a life of dignity."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.png",
-          "alt": {
-            "en": "Article276 — image 1",
-            "hi": "लेख 276 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -148,9 +148,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article276 — image 1",
+              "hi": "लेख 276 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "दूसरा फैसला पीतमपुरा सुधार समिति बनाम राष्ट्रीय राजधानी क्षेत्र की सरकार वाले मामले का है। यह 63 याचिकाओं पर किया गया एक समान फैसला था। ऐसा लगता है इससे दिल्ली की झोंपड़ पट्टी बस्तियों और उनके निवासियों के भाग्य का फैसला हो गया। कुछ याचिकाएं मध्यम वर्गीय समुदायों ने अपनी रेसीडेन्ट एसोसिएशनों द्वारा दायर की थीं । जिनमें अपने घरों के आसपास बनी 'झुग्गी झोंपड़ी बस्तियों के खिलाफ शिकायत की थी । स्पष्ट है कि मध्यम वर्गीय बस्तियां झुग्गियों से घिरे होने पर बहुत आशंकित रहती हैं। इनके निवासियों को न तो सुबह टहलने का आनन्द मिल पाता है न ही अपनी बालकोनियों में खड़े होने का, क्योंकि बस्तियों के निवासी संडास के लिए खुली जगह का उपयोग करते हैं। इससे न केवल हवा प्रदूषित होती है वरन जनता की नैतिकता को भी चोट पहुंचती है। इसलिए कोर्ट को रेसीडेन्ट एसोसिएशनों के जीने के अधिकार (धारा 21 के तहत ) का यह फैसला न्याय देने के बराबर लगा। इस फैसले के अनुसार, \"... इन निवासियों के कल्याण, स्वास्थ्य, कानून और व्यवस्था, सुरक्षा और सफाई की बलि नहीं दी जा सकती और धारा 21 के तहत मिले इनके अधिकार का स्लम निवासियों को सामाजिक न्याय दिलवाने के नाम पर हनन होता है।\" 27 फरवरी 1667 के बाद बनी झुग्गियों को तोड़ने और हटाने के एक पुराने आदेश को दोहराता है, को दोहराता है।"
+          "hi": "दूसरा फैसला पीतमपुरा सुधार समिति बनाम राष्ट्रीय राजधानी क्षेत्र की सरकार वाले मामले का है। यह 63 याचिकाओं पर किया गया एक समान फैसला था। ऐसा लगता है इससे दिल्ली की झोंपड़ पट्टी बस्तियों और उनके निवासियों के भाग्य का फैसला हो गया। कुछ याचिकाएं मध्यम वर्गीय समुदायों ने अपनी रेसीडेन्ट एसोसिएशनों द्वारा दायर की थीं । जिनमें अपने घरों के आसपास बनी झुग्गी झोंपड़ी बस्तियों के खिलाफ शिकायत की थी । स्पष्ट है कि मध्यम वर्गीय बस्तियां झुग्गियों से घिरे होने पर बहुत आशंकित रहती हैं। इनके निवासियों को न तो सुबह टहलने का आनन्द मिल पाता है न ही अपनी बालकोनियों में खड़े होने का, क्योंकि बस्तियों के निवासी संडास के लिए खुली जगह का उपयोग करते हैं। इससे न केवल हवा प्रदूषित होती है वरन जनता की नैतिकता को भी चोट पहुंचती है। इसलिए कोर्ट को रेसीडेन्ट एसोसिएशनों के जीने के अधिकार (धारा 21 के तहत ) का यह फैसला न्याय देने के बराबर लगा। इस फैसले के अनुसार, \"... इन निवासियों के कल्याण, स्वास्थ्य, कानून और व्यवस्था, सुरक्षा और सफाई की बलि नहीं दी जा सकती और धारा 21 के तहत मिले इनके अधिकार का स्लम निवासियों को सामाजिक न्याय दिलवाने के नाम पर हनन होता है।\" 27 फरवरी 1967 के बाद बनी झुग्गियों को तोड़ने और हटाने के एक पुराने आदेश को दोहराता है।"
         }
       },
       {
@@ -177,23 +194,6 @@
         "content": {
           "hi": "\nक्योंकि आवास का अधिकार गौरव से जीने से अभिन्न रूप से जुड़ा हुआ है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article276 — image 1",
-              "hi": "लेख 276 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

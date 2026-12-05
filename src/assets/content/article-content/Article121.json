@@ -28,6 +28,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article121 — image 1",
+            "hi": "लेख 121 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Irom Sharmila completes 10 years of hunger fast against the Armed Forces Special Powers Act."
@@ -53,6 +70,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article121 — image 2",
+            "hi": "लेख 121 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "On November 12, 2010 Chairperson, UPA and AICC President, Ms Sonia Gandhi, is scheduled to visit the Manipur valley to inaugurate some developmental projects and a Congress Bhawan Annexe Building. But it seems that like the government she heads, Ms Gandhi has no time or inclination to listen to the voices of the people of Manipur, or indeed to live up to the promises made by her own government – after all, on 2 December 2006, PM Manmohan Singh promised the speedy removal of the AFSPA at the historic Kangla Fort from where she will now address a public meeting."
@@ -69,34 +103,6 @@
       "content": {
         "en": "As democratic voices, peoples’ organisations, women’s and students groups and concerned individuals we demand that if Ms Gandhi truly wishes to do something for the people of the region, she must not remain silent on the spate of aggressions by the state government in the valley and hill areas, especially over the last year. She cannot visit the region and fail to initiate a political dialogue with the people. She cannot ignore the impact of militarisation by the State that dominates peoples’ lives. She cannot remain silent on AFSPA anymore."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article121 — image 1",
-            "hi": "लेख 121 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article121 — image 2",
-            "hi": "लेख 121 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -120,6 +126,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article121 — image 1",
+              "hi": "लेख 121 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "इरोम शर्मीला ने सशस्त्र बल विशेषाधिकार कानून के खिलाफ अपने उपवास का दसवाँ साल समाप्त किया"
@@ -134,7 +157,7 @@
       {
         "type": "subHeading",
         "content": {
-          "hi": "और उसके एकान्त कारावास का अंत करेंगी ?"
+          "hi": "और उसके एकान्त कारावास का अंत करेंगी?"
         }
       },
       {
@@ -148,6 +171,23 @@
         "content": {
           "hi": "बहुत लंबे समय के लिए, सरकार प्रतिबद्ध बलों द्वारा ए.एफ.एस.पी.ए. के तहत करी गयी गंभीर ज्यादतियों से आंखें मूंदी हुई हैं। इस लंबे समय के लिए, वह अपनी ही समितियों जैसे कि जस्टिस जीवन रेड्डी समिति तथा दूसरी प्रशासनिक सुधार समिति के द्वारा की गयी ए.एफ.एस.पी.ए. को भंग करने की सिफारिशों को लागू करने से इनकार करती आई है। बहुत लंबे अरसे के लिए वह इरोम शर्मीला जैसी शांतिपूर्ण आवाजों को दबाती आई है, और उसे एकान्त कारावास में रख उन मुलाकातों के अधिकारों से भी वंचित रखा है, जो कि देश में दोषी अपराधियों को भी दिए जाते हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article121 — image 2",
+              "hi": "लेख 121 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -166,34 +206,6 @@
         "content": {
           "hi": "लोकतांत्रिक आवाज़ के तौर पर, हम लोक-संगठन, महिला और छात्र समूह और संबंधित व्यक्ति यह मांग करते हैं कि अगर सुश्री गांधी सच में इस क्षेत्र के लोगों के लिए कुछ करना चाहती हैं, तो इस राज्य सरकार की आक्रामकता पर चुप्पी न साधें, जो कि घाटी में और विशेष रूप से पहाड़ी क्षेत्रों में गए पिछले साल बहुत तीव्र रूप में देखी गयी। उनको इस क्षेत्र की यात्रा में वहीं के लोगों से एक राजनीतिक बातचीत लागू करने में विफल नहीं होना चाहिए। वह यहां के लोगों के जीवन पर हावी इस राज्य सरकार द्वारा नियमित सैन्यीकरण के प्रभाव को नजरअंदाज नहीं कर सकतीं। वह ए.एफ.एस.पी.ए. पर अब चुप नहीं रह सकतीं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article121 — image 1",
-              "hi": "लेख 121 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article121 — image 2",
-              "hi": "लेख 121 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

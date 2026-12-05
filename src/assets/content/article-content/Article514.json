@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article514 — image 1",
+            "hi": "लेख 514 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "With her death on 21 July in Hubli at the age of 96, Hindustani music has lost one of the maestros of the Kirana Gharana; but Gangubai's forceful, husky voice shall live on."
@@ -41,6 +58,23 @@
       "content": {
         "en": "Many feminists all over India have at some point drawn inspiration from Prof Neera Desai, founder of the Research Centre for Women's Studies at the SNDT University, Bombay. Neeraben, as she was universally known, identified as a feminist back in the 1950s, and was one of the first to realise and articulate the need for research and documentation from a women's perspective - a stream that has become an established academic discipline today. Neeraben was one of the founders of the Indian Association for Women's Studies, and was the moving spirit behind the first-ever National Conference of Women's Studies held in 1981."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article514 — image 2",
+            "hi": "लेख 514 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -73,48 +107,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Kalindi actively worked to organise and advance the struggle for 33% reservation for women, as well as to make the World March against Poverty and Violence in 2000 a success. Kalindi was also actively associated with joint campaigns like Total Literacy Campaign in the year 1992 in south Delhi, drawing slum women into the campaign with a view to advancing the struggle for emancipation; and in the Jan Swasthya Abhiyaan. She worked with Himmat to organise women into self-help groups around livelihood related issues and was later elected its President."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "She was active on the cultural front as well and wrote several plays for public campaign focussing on dowry, employment, sati, Muslim women's right to maintenance, communalism and so on. Since the early '90s, she took primary responsibility for the publication of Stree Samya, AIDWA's bulletin in Hindi. Many of us in Saheli have worked with Kalindi on joint campaigns over the years, and to her spirit and courage, our Lal Salaam!"
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article514 — image 1",
-            "hi": "लेख 514 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article514 — image 2",
-            "hi": "लेख 514 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -128,6 +122,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Kalindi actively worked to organise and advance the struggle for 33% reservation for women, as well as to make the World March against Poverty and Violence in 2000 a success. Kalindi was also actively associated with joint campaigns like Total Literacy Campaign in the year 1992 in south Delhi, drawing slum women into the campaign with a view to advancing the struggle for emancipation; and in the Jan Swasthya Abhiyaan. She worked with Himmat to organise women into self-help groups around livelihood related issues and was later elected its President."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "She was active on the cultural front as well and wrote several plays for public campaign focussing on dowry, employment, sati, Muslim women's right to maintenance, communalism and so on. Since the early '90s, she took primary responsibility for the publication of Stree Samya, AIDWA's bulletin in Hindi. Many of us in Saheli have worked with Kalindi on joint campaigns over the years, and to her spirit and courage, our Lal Salaam!"
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -149,6 +155,23 @@
         "content": {
           "hi": "1913 में जन्मी गंगूबाई हंगल की माँ कर्नाटक संगीत की गायिका थीं। गंगूबाई ने गायन पहले सवाई गंधर्व व फिर किराना घराना के उस्ताद अब्दुल करीम खान से सीखा। हालांकि वे कम उम्र से ही गाती चली आई थीं, उन्हें 1936 में प्रसिद्धि मिली, जब उन्होंने ऑल इंडिया रेडियो पर गाया क्योंकि निर्धारित गायिका हीराबाई बरोदकर अनुपस्थित थीं। पर प्रसिद्धि का यह सफर आसान नहीं था क्योंकि उनका जन्म गंगामत (नाविक) जाति में हुआ था जिसका दर्जा नीचा था। हालाँकि उनके पिता व पति ब्राह्मण थे, परिवार की औरतें अपने मायके की ही जाति का नाम अपने नाम के साथ लगाती थीं। तिरस्कार करते हुए उन्हें \"गाने वाली\" बुलाया जाता था पर कर्नाटक के चार मशहूर गायकों में गिनी जाने वाली, भीमसेन जोशी, मल्लिकार्जुन मंसूर व कुमार गंधर्व के समकक्ष वे अकेली महिला थीं |"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article514 — image 1",
+              "hi": "लेख 514 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -175,6 +198,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article514 — image 2",
+              "hi": "लेख 514 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जब वे शिक्षण में शामिल हुईं, तब वातावरण पुरुष प्रधान था औरतें गिनी-चुनी थीं। लेकिन उनकी भूमिका गरिमापूर्ण और प्रभावी रही। नीरा बहन ने 1974 में टुवर्ड्स इक्वालिटी रिपोर्ट, 1988 में श्रम शक्ति रिपोर्ट व नेशनल पर्सपेक्टिव प्लान फॉर विमेन बनाने में महत्वपूर्ण योगदान दिया। उनकी किताबों में शामिल हैं - 1957 में लिखी \"विमेन ऑफ मार्डन इंडिया, \" 1988 में मैत्रीय कृष्णराज के साथ लिखी “टू डीकेड्स ऑफ विमेन्स मूवमेंट और \"विमेन एंड सोसाइटी,\" व 2001 में ऊषा ठक्कर के साथ लिखी \"विमेन इन इंडियन सोसाइटी,” एवं फेमीनिज़्म एज एक्सपीरियंस\"। ये कुछ ऐसी किताबें हैं जो भारत में जेंडर के दृष्टिकोण से थ्यौरी बनने में मददगार रही हैं।"
@@ -199,6 +239,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article514 — image 3",
+              "hi": "लेख 514 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "कालिंदी का काम दो स्तरों पर चलता था - एक ओर वे पीड़ित औरतों को राहत दिलाने का कार्य करती थीं तो दूसरी ओर सामूहिक आंदोलन के ज़रिए सामाजिक बदलाव लाने का। 1994 में वे नागरिक असहयोग कार्यक्रम के जरिए गिरफ्तारी देने में भी आगे रही और चार दिन जेल रह के आईं।"
@@ -215,51 +272,6 @@
         "content": {
           "hi": "सांस्कृतिक स्तर पर भी उनका बड़ा योगदान था और उन्होंने दहेज, रोजगार, सती, मुस्लिम औरतों के गुजारे भत्ते के अधिकार, साम्प्रदायिकता इत्यादि मुद्दों पर कई नाटक लिखे। नब्बे के दशक की शुरुआत से उन्होंने 'स्त्री साम्या' (एडवा की हिन्दी की पत्रिका) की ज़िम्मेदारी ली। सहेली में से कई सदस्याओं ने साँझा अभियानों में कालिंदी के साथ काम किया है। उनके जुझारूपन व निडरता को हमारा लाल सलाम।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article514 — image 1",
-              "hi": "लेख 514 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article514 — image 2",
-              "hi": "लेख 514 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article514 — image 3",
-              "hi": "लेख 514 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

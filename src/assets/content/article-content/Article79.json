@@ -25,6 +25,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article79 — image 1",
+            "hi": "लेख 79 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Though ideally, we would like to continue to raise all our resources from individuals, practical experience has shown that this is not always possible. For the time being we have come to the conclusion that funding from a number of sources can be used judiciously, to make our work effective and at the same time to maintain our autonomy."
@@ -53,23 +70,6 @@
       "content": {
         "en": "Our thinking has evolved over time and decisions have been made based on urgent needs. We would like to maintain and extend our links with individual donors because they have been the most valuable source of funds in providing us with autonomy and at the same time informing us of the relevance of our work."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article79 — image 1",
-            "hi": "लेख 79 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -105,6 +105,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article79 — image 1",
+              "hi": "लेख 79 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हालांकि, आदर्श रूप से हम अपने सभी संसाधन लोगों के दान से ही जुटाना चाहेंगे, लेकिन व्यावहारिक अनुभव दर्शाता है कि ऐसा हमेशा संभव नहीं होता। फिलहाल, हम इस निष्कर्ष पर पहुंचे हैं कि कई स्रोतों से मिलने वाली फंडिंग का समझदारी से इस्तेमाल किया जा सकता है, ताकि हमारे काम को प्रभावी बनाया जा सके और साथ ही हमारी स्वायत्तता भी बनी रहे।"
@@ -133,23 +150,6 @@
         "content": {
           "hi": "समय के साथ हमारी सोच में बदलाव आया है और हमने तात्कालिक ज़रूरतों के आधार पर फैसले लिए हैं। हम व्यक्तिगत दानदाताओं के साथ अपने संबंधों को बनाए रखना और उन्हें और मज़बूत करना चाहेंगे, क्योंकि वे हमारी फंडिंग का सबसे मूल्यवान स्रोत रहे हैं जिससे हमारी स्वायत्तता कायम रही है और साथ ही वे हमारे काम की प्रासंगिकता से भी हमें अवगत कराते रहते हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article79 — image 1",
-              "hi": "लेख 79 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

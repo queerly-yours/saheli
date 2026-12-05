@@ -114,6 +114,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article418 — image 1",
+            "hi": "लेख 418 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "list",
       "style": "bullet",
       "class": "",
@@ -159,23 +176,6 @@
       "content": {
         "en": "JOIN THE STRUGGLE TO ENSURE TRUE INDEPENDENCE FOR ALL!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article418 — image 1",
-            "hi": "लेख 418 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -183,7 +183,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "देशभर में आजादी की स्वर्णजयन्ती बडी धूम-धाम के साथ मनाई जा रही है। इस अवसर पर तरह-तरह के सांस्कृतिक कार्यक्रमों, सेमिनारों का आयोजन किया जा रहा है। व्यापारी गण भी स्वर्ण जयन्ती के नाम व निशान का इस्तमाल कर पैसा जुटाने में लगे हुए हैं। परन्तु चारों तरफ का माहौल देखकर कई सवाल उठते है । यह सच है कि आज से पचास वर्ष पहले हमारे देश को अंग्रेजी राज्य से आजादी मिली। परन्तु प्रासंगिक सवाल है किस तरह की आजादी ?'"
+          "hi": "देशभर में आजादी की स्वर्णजयन्ती बडी धूम-धाम के साथ मनाई जा रही है। इस अवसर पर तरह-तरह के सांस्कृतिक कार्यक्रमों, सेमिनारों का आयोजन किया जा रहा है। व्यापारी गण भी स्वर्ण जयन्ती के नाम व निशान का इस्तमाल कर पैसा जुटाने में लगे हुए हैं। परन्तु चारों तरफ का माहौल देखकर कई सवाल उठते है । यह सच है कि आज से पचास वर्ष पहले हमारे देश को अंग्रेजी राज्य से आजादी मिली। परन्तु प्रासंगिक सवाल है किस तरह की आजादी?'"
         }
       },
       {
@@ -197,6 +197,23 @@
         "content": {
           "hi": "यह कहना अनुचित नही होगा कि राज्य की ऐसी नीतियों का प्रभाव औरतों को सामाजिक और व्यक्तिगत दोनो स्तरों पर झेलना पड़ता है। ऐसी स्थिति में मन में सवाल उठता है कि हमने ऐसा क्या हासिल कर लिया है जिसकी हम खुशियाँ मनाये? खासकर तब जब हम देखते है कि"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article418 — image 1",
+              "hi": "लेख 418 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "list",
@@ -310,23 +327,6 @@
         "content": {
           "hi": "सभी के लिए अर्थपूर्ण आज़ादी सुनिश्चित करने के संघर्ष में जुड़ें! "
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article418 — image 1",
-              "hi": "लेख 418 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

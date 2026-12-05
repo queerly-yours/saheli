@@ -90,6 +90,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article300 — image 1",
+            "hi": "लेख 300 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -212,7 +229,7 @@
             "type": "paragraph",
             "class": "",
             "content": {
-              "en": "!’ said a student, who herself released her frustrations through slogans, questions she raised, and the speeches she gave. When she raised issues of marital rape, and non-consensual sex, the men objected, but she said the women in the audience were in agreement with me, and they went silent. We cannot be reduced to our religious identities. secularism is about introspection. See the slogan in the US, ‘I can’t breathe’ 1  , similarly, ‘"
+              "en": "!’ said a student, who herself released her frustrations through slogans, questions she raised, and the speeches she gave. When she raised issues of marital rape, and non-consensual sex, the men objected, but she said the women in the audience were in agreement with me, and they went silent. We cannot be reduced to our religious identities. secularism is about introspection. See the slogan in the US, ‘I can’t breathe’ 1, similarly, ‘"
             }
           },
           {
@@ -272,6 +289,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article300 — image 2",
+            "hi": "लेख 300 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -408,34 +442,6 @@
       "content": {
         "en": "PAGE 17 IMAGE 1 More Political Graffiti."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article300 — image 1",
-            "hi": "लेख 300 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article300 — image 2",
-            "hi": "लेख 300 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -509,6 +515,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article300 — image 1",
+              "hi": "लेख 300 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इन प्रदर्शनों ने इस बात को उजागर किया है कि एक नई प्रकार की राजनीति शुरू हो रही है और लोग मुददों पर एक अलग तरह से प्रतिक्रियाएँ दे रहे हैं। एक महिला ने बताया कि उनके शहर हैदराबाद में वे कई महिला और ट्रांसजेंडर समूहों के साथ जुड़े और उन्होंने मिलकर कई प्रदर्शन किए। एक अन्य महिला ने कहा कि इन प्रदर्शनों के बाद से हमने अपने हक़ों के बारे में सकारात्मक रूप से सोचना शुरू कर दिया है। 'आज़ादी' के नारे ने हमारी ज़िंदगी में नए अर्थ भरना शुरू कर दिया है। हमारे अंदर एक नए जीवन का संचार हआ है। जैसे एक ने कहा 'शाहीन बाग़ से एक्टिविस्ट बन गई हूं। इस राजनीति को अब खोना नहीं है।’"
@@ -565,6 +588,23 @@
         "content": {
           "hi": "जेंडर की रूढ़िगत भूमिकाओं को समझना शुरू किया और उसे भारत में मुसलमानों के मुद्दों को लेकर जागरूकता आई। उसने यह भी समझा कि शिक्षा, धर्म और जाति के मुद्दों पर भी काम करने की ज़रूरत है। कई औरतों ने कहा कि इन प्रदर्शनों ने उन्हें राजनैतिक प्रशिक्षण दिया और उन्होंने महसूस किया कि उनकी ज़िंदगी परिवार और घर तक सीमित नहीं रह सकती।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article300 — image 2",
+              "hi": "लेख 300 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -675,34 +715,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article300 — image 1",
-              "hi": "लेख 300 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article300 — image 2",
-              "hi": "लेख 300 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

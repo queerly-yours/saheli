@@ -32,6 +32,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article77 — image 1",
+            "hi": "लेख 77 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The government’s desperate attempts to implement major mining projects in the area have led to increasing conflicts between the local people and the State machinery. One major role is played by the Maoist movement which has been active in this region for several years. To target Maoists and to pre-empt possible opposition from the people, the state government initiated Salwa Judum. Salwa Judum is an extra judicial force organised by the State consisting of the local mafia. Tension increased in the villages and Salwa Judum acting with the State police began a war of terror on the local people. As a result thousands of families from 644 villages were displaced and are forced to live till today in police camps. In these violent wars huge number of villagers are being kidnapped, murdered and raped by both the Salwa Judum and the paramilitary forces. In this context, while hearing a petition challenging the setting up of Salwa Judum, the Supreme Court recently said that arming local people in such a fashion is unacceptable, that the State will be abetting in a crime if these persons kill others."
@@ -78,23 +95,6 @@
       "content": {
         "en": "www.freebinayaksen.org, www.mfcindia.org, www.pucl.org, www.pudr.org"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article77 — image 1",
-            "hi": "लेख 77 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -137,6 +137,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article77 — image 1",
+              "hi": "लेख 77 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "गिरफ्तार होने वाले एक अकेले डॉ सेन नहीं हैं बल्कि देश के कई हिस्सों में जनतांत्रिक अधिकारों के सक्रिय कार्यकर्ताओं को जनता के बड़ी कम्पनियों द्वारा अपनी भूमि के अधिग्रहण के खिलाफ चल रहे संघर्षों में जनता का साथ देने की बिना पर जेलों में ठूसा गया है। ये गिरफ्तारियाँ देश के नागरिकों के जनतांत्रिक व मौलिक अधिकारों का उल्लंघन करती हैं। ये मौजूदा राज सत्ता के रवैये का खुलासा भी करती हैं जो कम्पनियों को छत्रछाया दे रही हैं पर आम जनता से इस बात का भी हक छीन रही हैं कि वह खुद तय करे कि वह कैसा विकास चाहती हैं। लोगों का संघर्ष तो अभी और पैना होगा और अपनी बात कहने की कीमत छत्तीसगढ़, झारखंड व उड़ीसा की जनता और डॉ सेन जैसे कार्यकर्ता चुकाएंगे।"
@@ -159,23 +176,6 @@
         "content": {
           "hi": "था। एक महीने पहले डॉ. सेन को स्वास्थ्य व मानवाधिकार में विशिष्ट योगदान देने के लिए जोनॅथन मान पुरस्कार से नवाज़ा गया था। 22 नोबल पुरस्कार विजेताओं ने संयुक्त बयान जारी करके कहा कि 'डॉ सेन हमारे सहकर्मी हैं और मांग की थी कि भारत सरकार उन्हें रिहा करे ताकि वे 29 मई को अमेरिका जाकर पुरस्कार ग्रहण कर सकें। उन्होंने इस बात पर भी चिंता प्रकट की कि डॉ सेन की गिरफ्तारी भारत सरकार के नागरिक एवं राजनैतिक अधिकारों के प्रतिज्ञापत्र द्वारा दी गई अभिव्यक्ति की स्वतंत्रता (धारा 19 ) व संगठन से जुड़ने की स्वतंत्रता ( धारा 22 ) के अधिकारों के शांतिपूर्ण उपयोग का हनन करती है । उनके खिलाफ इस्तेमाल किए गए दमनकारी कानून भी अन्तरराष्ट्रीय मानवाधिकार मानकों की अवहेलना करते हैं। दिल्ली में 14 मई को दिन में आम सभा हुई और छत्तीसगढ़ के मुख्यमंत्री को ज्ञापन दिया गया। यह कार्यक्रम कमेटी फॉर दि रिलीज़ ऑफ डॉ. विनायक सेन द्वारा आयोजित किया गया था। ज्ञापन में कहा गया कि डॉ. सेन पर लगाए गए मनगढंत आरोपों के समर्थन में अब तक कोई सबूत पेश नहीं किया गया है। उनके खिलाफ मुकदमा चलाकर महज उन्हें प्रताड़ित किया जा रहा है व उनपर अत्याचार करके छत्तीसगढ़ के अन्य मानवाधिकार कार्यकर्ताओं को चुप कराने की कोशिश हो रही है । इस मौके पर अलग- अलग संगठनों ने दिल्ली में व्यापक पर्ची वितरण करके डॉ. सेन की सच्चाई व जनतांत्रिक अधिकारों के हनन की सच्चाई लोगों तक पहुंचाई। शाम को सांस्कृतिक संध्या के जरिए रिहाई की मांग की गई। रायपुर में दिनभर धरना हुआ एवं जून में सांकेतिक भूख-हड़ताल का कार्यक्रम रखा गया है। अन्य कई शहरों में भी धरने व उपचार शिविरों का आयोजन हुआ। डॉ. सेन के बाद हाल ही में छत्तीसगढ़ सरकार ने पीयूसीएल के अजय त्यागी को स्विस चाकू रखने के आरोप में गिरफ्तार कर लिया है। यह निश्चित हुआ है कि अजय त्यागी समेत देश भर में गिरफ्तार किए जा रहे कार्यकर्ताओं के सवाल को पुरजोर तरीके से उठाया जाएगा ।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article77 — image 1",
-              "hi": "लेख 77 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

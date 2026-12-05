@@ -50,6 +50,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article14 — newsletter illustration 2",
+            "hi": "लेख 14 — पत्रिका का चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In the process of working and building a collective, we have started by dispensing with hierarchical structures and designations. A restructuring of the form of organisation and some rotation of tasks and responsibilities we feel are essential for building a genuine collective.",
@@ -136,23 +153,6 @@
       },
       "start": 1,
       "markerType": "decimal"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article14 — newsletter illustration 2",
-            "hi": "लेख 14 — पत्रिका का चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -248,6 +248,23 @@
           "hi": "सहेली से खुद को अलग करके यह सोचना मुश्किल है कि मैं यहाँ क्यों आती हूँ... यह एक व्यक्तिगत ज़रूरत है - अगर मैं खुद को एक नारीवादी मानती हूँ, तो जब तक मैं उन औरतों से खुद को जोड़ नहीं पाती जो ज़रूरी नहीं कि खुद को ऐसा मानती हों, तब तक मुझे इस बात पर सवाल उठाना पड़ेगा कि नारीवाद से मेरा क्या मतलब है। सहेली में, यह जुड़ाव - चाहे कितना भी सीमित क्यों न हो - एक वास्तविक संभावना बन जाता है..."
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article14 — newsletter illustration 2",
+              "hi": "लेख 14 — पत्रिका का चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -388,23 +405,6 @@
           "hi": "शारदा"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article14 — newsletter illustration 2",
-              "hi": "लेख 14 — पत्रिका का चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

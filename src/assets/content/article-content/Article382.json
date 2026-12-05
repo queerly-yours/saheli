@@ -32,6 +32,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article382 — image 1",
+            "hi": "लेख 382 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In July 2010, the National Advisory Council (NAC) constituted a Working Group on the Communal Violence Bill. The Draft 'Prevention of Communal and Targeted Violence (Access to Justice and Reparations) Bill, 2011, prepared  by the NAC, came under serious attack from almost all political parties as well as a large section of the civil society, including allies of the UPA; nor has it found favour with the Congress party . The idea of 'disturbed areas', which paves the way for the accumulation of extraordinary powers in the hands of state authorities, was encased in the proposed Bill and was withdrawn following trenchant criticism of this provision from civil society activists and legal experts."
@@ -141,25 +158,8 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Reparations include: Victim protection and rescue, Relief camps , protection of property, compensation, restitution, IDP recognition, Right of return, Guarantee of non repetition of communal and targeted violence."
+        "en": "Reparations include: Victim protection and rescue, Relief camps, protection of property, compensation, restitution, IDP recognition, Right of return, Guarantee of non repetition of communal and targeted violence."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article382 — image 1",
-            "hi": "लेख 382 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -193,6 +193,23 @@
         "content": {
           "hi": "यूपीए सरकार ने 2004 में अपनी पहली पारी के दौरान नागरिकों को न्याय दिलाने की गरज से एक 'व्यापक कानून' (जिसे सांप्रदायिक हिंसा विधेयक कहा गया था), लाने का वादा किया था लेकिन दिसंबर 5, 2005 में राज्य सभा में जिस सांप्रदायिक विधेयक (निषेध, नियंत्रण तथा पीडितों का पुनर्वास) को पेश किया गया वह वास्तव में वादा खिलाफी से ज्यादा कुछ नहीं था। इसके बाद विधेयक को गृह मामलों से जुड़ी संसदीय समिति को भेज दिया गया जिसने दिसंबर 2006 में रिर्पोट तो जारी कर दी लेकिन लेकिन उसमें विधेयक को आगे बढाने के लिए कुछ नहीं किया गया था। 2009 की शुरूआत में यूपीए सरकार ने इसके विधेयक में 59 संशोधन तो जोड़ दिए लेकिन विधेयक के ढांचे को उसकी तमाम खामियों के साथ पूर्ववत ही रखा गया । मई, 2010 में व्यापक चर्चाओं और राष्ट्रीय स्तर की दो परामर्श बैठकों के बाद नागरिक समाज के कार्यकर्ताओं द्वारा इस विधेयक की एक रूपरेखा तैयार की जिसे कानून मंत्री को सौंप दिया गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article382 — image 1",
+              "hi": "लेख 382 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -294,23 +311,6 @@
         },
         "start": 1,
         "markerType": "decimal"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article382 — image 1",
-              "hi": "लेख 382 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

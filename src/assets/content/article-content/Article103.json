@@ -29,6 +29,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article103 — image 2",
+            "hi": "लेख 103 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Our experience",
@@ -65,6 +82,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article103 — newsletter illustration 3",
+            "hi": "लेख 103 — पत्रिका का चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Present support and needs",
@@ -85,40 +119,6 @@
         "en": "Ideally, we need a network of at least 400 people contributing Rs 25 a month, on a regular basis. This is an objective towards which we are working. In the future, we hope to adopt strategies which enable us to raise funds on a more sustained basis and leave us free to devote energy to struggling for rights.",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article103 — image 2",
-            "hi": "लेख 103 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article103 — newsletter illustration 3",
-            "hi": "लेख 103 — पत्रिका का चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -164,6 +164,23 @@
         "content": {
           "hi": "शुरु से हम चाहते रहे हैं कि हमारे काम की दिशा हमारे सदस्य तय करें न कि पैसा देने वालों की नीतियाँ। हमें मालूम है कि अधिकांश पैसा देने वालों का उद्देश्य हमारे काम से मेल नहीं खाता। साथ ही हम कुछ ऐसे स्रोतों पर अवलम्बित भी नहीं होना चाहते थे जिनका पैसा देना एक चतुर प्रस्ताव व उससे भी चतुर रिपोर्ट पर आधारित होता- क्योंकि इस तरीके को अपना कर हम खुद अपना लक्ष्य भूल बैठते।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article103 — image 1",
+              "hi": "लेख 103 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -302,23 +319,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article103 — image 1",
-              "hi": "लेख 103 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

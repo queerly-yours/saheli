@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article52 — image 1",
+            "hi": "लेख 52 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The threats and intimidation began several days before polling day. The Dalit women candidates were warned to let go of their aspirations of becoming panchayat members. Candidates told the team that casteist abuses, denigrating statements and sexist abuses were routinely used to scare them away from continuing to contest for elections and pressurising them to withdraw their nominations. Due to intimidation from the Jat community, only about 6-8 of the 14 candidates actively contested. Of these one was Kavita Dabra, wife of a Subhash Dabra, who was the Pradhan for two earlier terms."
@@ -59,6 +76,23 @@
       "content": {
         "en": "On 17th August, the polling day, there was a lot of tension, with the Jats threatening the Dalits about voting for the Pradhan’s wife Kavita Dabra. Right from the morning, there were threats at the polling booths, and many Dalits were prevented from voting. The polling booths (in schools) are all located in the Jat areas, where Dalits felt intimidated about going. Many of the candidates informed the team that they were prevented from voting. They were told that their vote had already been cast. The agents of the independent Dalit candidates witnessed false votes being cast, with some Jats casting even up to 10 votes."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article52 — image 2",
+            "hi": "लेख 52 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -116,6 +150,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article52 — image 3",
+            "hi": "लेख 52 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "THE AFTERMATH"
@@ -139,6 +190,23 @@
       "content": {
         "en": "Since as many as 250 ‘unknown’ persons are included in the FIR, it has become a weapon to further harass the Dalits. During the visit of the team on 25th August, most of the young men had fled, fearing that they would be arrested if they appeared. The women were not aware of where they were. The families were facing immense difficulties because the daily wage earners had no security to see them through this crisis. This situation continues till date. Two of the leaders have been imprisoned under the Arms Act and are repeatedly being denied bail. The high level of intimidation in the village has prevented the Dalits from even returning to their homes, leave aside struggle against this injustice and denial of democratic rights. Livelihoods are severely affected, and the end to the oppression seems nowhere in sight. The almost complete blackout in the media is further evidence of the complete indifference of mainstream society to Dalit issues."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article52 — image 4",
+            "hi": "लेख 52 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -175,6 +243,23 @@
       "content": {
         "en": "When Dalits seek empowerment through participation in the political process even at the panchayat level, they face the powerful onslaught of dominant castes, often in collusion with the police and civil administration. The resistance to the emergent power of the Dalits at the panchayat level has been demonstrated in various ways all over the country. From deposing Dalit Sarpanchs on fabricated charges of corruption or non-performance, to cold-blooded murder, like the case of Murugesan, the elected Dalit panchayat leader of Melavalavu in Tamil Nadu in 1997, we have seen innumerable incidents of a refusal on the part of dominant castes to share political power. The resistance is all the more when it comes to Dalit women."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article52 — image 5",
+            "hi": "लेख 52 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -253,79 +338,6 @@
       "content": {
         "en": "The affected Dalits of Shamli have submitted petitions to the SC Commission and the National Commission for Women and the National Human Rights Commission. However, no action has been taken till date. The apathy from the authorities has meant that the situation has not yet improved. Unless there is justice, there is no hope of normalcy."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article52 — image 1",
-            "hi": "लेख 52 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article52 — image 2",
-            "hi": "लेख 52 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article52 — image 3",
-            "hi": "लेख 52 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article52 — image 4",
-            "hi": "लेख 52 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article52 — image 5",
-            "hi": "लेख 52 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -355,6 +367,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article52 — image 1",
+              "hi": "लेख 52 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "दलित महिला उम्मीदवारों का उत्पीड़न"
@@ -379,6 +408,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article52 — image 2",
+              "hi": "लेख 52 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दोपहर करीब दो बजे तक जाट वर्ग के लोगों ने दलित उम्मीदवारों के एजेन्टों को गाली-गलौज दे कर, धक्का-मुक्की और धमका कर मतदान केंद्रों से खदेड़ दिया। जब ये एजेन्ट मोहल्ले में वापिस पहुँचे तो वहाँ लोगों में काफी रोष था। ऐसे में प्रधान ने इस खुले-आम गुंडागर्दी और अन्याय के विरुद्ध लोगो को रास्ता रोको अभियान करने के लिये कहा और बड़ी संख्या में दलितों ने दिल्ली-मुज्जफरनगर राजमार्ग पर रास्ता रोका। इसके कुछ देर बाद ही पुलिस और कमांडो भी वहाँ पहुँच गए। पुलिस दल और जाट वर्ग के लोगों ने घरों की छतों से नीचे जमा हुये दलितों पर ईंटें बरसानी कर दीं। पुलिस ने दलितों की भीड़ पर लाठी चार्ज भी किया जिसमें औरतें और बच्चे भी शामिल थे। हालात को बिगड़ते देख कई लोगों ने पुलिस को मार-पीट करने से रोकने की कोशिश की। मगर एस. ओ. राहुल मिथास ने उल्टा खुद पर हमला किये जाने की शिकायत की। करीब साढ़े तीन बजे जिलाधीश मौके पर पहुँचे। वहाँ आते ही सबसे पहले उन्होंने जाट घरों में करीब एक घंटा बिताया। इस बीच जी टी.वी की टीम ने वहाँ पहुँच कर सारे प्रकरण का सीधा प्रसारण शुरू कर दिया।"
@@ -387,8 +433,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "यह मारपीट और दंगा सारी शाम चलता रहा। रास्ता रोको अभियान और लाठी चार्ज के चलते पुलिस ने दलितों के घरों के दरवाज़े तोड़ कर, महिलाओं और बच्चों समेत लोगों की घरों के अंदर घुस कर पिटाई की। पुलिस ने सामान की तोड़-फोड़ भी की। टीम ने मुआयने के दौरान टूटे हुये दरवाजे, चूल्हे और दीवारें भी देखीं। इस मामले के एक सप्ताह के बाद भी कई लोगों के शरीर पर पट्टियाँ बंधी थी और चोटों के निशान थे। इन लोगों ने टीम को बताया कि मार-पीट के दौरान कोई भी महिला - पुलिस मौजूद नहीं थी। दलित महिलाओं के अनुसार पुलिस कर्मचारियों ने उन्हें मारते हुये जाति और उनके महिला होने को ले कर गालियाँ और धमकियाँ भी दीं, जैसे, \"चुप कर चमारिन ! नहीं तो लाठी घुसा देंगे।"
+          "hi": "यह मारपीट और दंगा सारी शाम चलता रहा। रास्ता रोको अभियान और लाठी चार्ज के चलते पुलिस ने दलितों के घरों के दरवाज़े तोड़ कर, महिलाओं और बच्चों समेत लोगों की घरों के अंदर घुस कर पिटाई की। पुलिस ने सामान की तोड़-फोड़ भी की। टीम ने मुआयने के दौरान टूटे हुये दरवाजे, चूल्हे और दीवारें भी देखीं। इस मामले के एक सप्ताह के बाद भी कई लोगों के शरीर पर पट्टियाँ बंधी थी और चोटों के निशान थे। इन लोगों ने टीम को बताया कि मार-पीट के दौरान कोई भी महिला - पुलिस मौजूद नहीं थी। दलित महिलाओं के अनुसार पुलिस कर्मचारियों ने उन्हें मारते हुये जाति और उनके महिला होने को ले कर गालियाँ और धमकियाँ भी दीं, जैसे, \"चुप कर चमारिन! नहीं तो लाठी घुसा देंगे।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article52 — image 3",
+              "hi": "लेख 52 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -401,6 +464,23 @@
         "content": {
           "hi": "रास्ता रोको अभियान में शामिल भीड़ को भगाने के बाद पुलिस ने कई दलितों को गिरफ्तार किया जबकि उन्हीं के खिलाफ चुनावी हिंसा शुरु हुई थी। गिरफ्तार किये गये लागों में 25 दलितों और 250 अन्य लोगों के खिलाफ कई केस दर्ज किये गये हैं। इनमें से 23 दलितों को पाँच सप्ताह तक हवालात में रखने के बाद अंततः 24 सितम्बर, 2005 को ज़मानत पर छोड़ा गया। दो अभियुक्त दलित नेताओं ने अग्रिम जमानत के लिये अर्जी दायर की पर उसे नामंजूर कर दिया गया। उन पर भारतीय दण्ड संहिता के आधीन कई धारायें लगाई गई हैं: 147 और 148 : खतरनाक हथियारों के साथ दंगा करना; 149: गैरकानूनी तरीके से इकट्ठे होना 307: कत्ल करने की कोशिश; 332 और 353: मारपीट कर सरकारी नौकर को अपनी ड्यूटी न करने देना; 341: गलत तरीकों से रोकना 427: नुकसान पहुँचाने के इरादे से गड़बड़ी करना। 25 अगस्त, 2005 को टीम के पहुँचने से पहले जो दलित युवक गिरफ्तारी के डर से भाग गये थे, उनके बारे में अभी तक कोई जानकारी नहीं हैं। दिहाड़ी मज़दूर होने के कारण अधिकतर परिवारों के पास न तो कोई जमापूँजी है और न आमदनी का कोई और रास्ता। यही स्थिति आज भी बरकरार है। दो दलित नेताओं को हथियार रखने के जुर्म में गिरफतार किया गया है और उनकी जमानत नामंजूर कर दी गई है। अन्याय के खिलाफ संघर्ष और लोकतांत्रिक अधि कारों की बात तो दूर, इस सारे प्रकरण के बाद घरों से भागे हुये दलित फिलहाल वापिस लौटने से भी डरे हुये हैं। उनके पास न तो कोई आमदनी है और न ही इस अत्याचार का कोई अंत नज़र आता है। इस वारदात का समाचार से पूरी तरह गायब हो जाना दलितों से जुड़ी समस्याओं को ले कर सामाजिक उदासीनता का सबसे बड़ा उदाहरण है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article52 — image 4",
+              "hi": "लेख 52 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "pullQuote",
@@ -457,6 +537,23 @@
         "content": {
           "hi": "जब भी दलित वर्ग चुनावी प्रक्रिया में शामिल हो कर लोकतांत्रिक ढंग से समाज में ऊपर उठना चाहता है तो उसे ऊपरी जातियों, पुलिस और लोक प्रशासन के अत्याचार का सामना करना पड़ता है। पंचायत के स्तर पर दलितों के संघर्ष को कुचलने के उदाहरण देश भर में देखे जा सकते हैं। दलित सरपंचों पर भ्रष्टाचारी और कुछ काम न करने के झूठे आरोप लगा कर उन्हें पंचायत से हटाने से ले कर खुलेआम हत्या के मामले सामने आये हैं। 1997 में तमिलनाडू राज्य में मेलावलाय पंचायत के दलित नेता मुरूगेशन की हत्या ऊपरी जातियों द्वारा सत्ता पर एकाधिकार जमाये रखने का उदाहरण है। दलित महिलाओं को ले कर ये शोषण और भी जोर पकड़ लेता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article52 — image 5",
+              "hi": "लेख 52 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -528,79 +625,6 @@
         "content": {
           "hi": "शामली के पीड़ित दलितों ने दलित आयोग, महिला आयोग और राष्ट्रीय मानवाधिकार आयोग को याचिका दायर की है। मगर अभी तक सारे मामले में कोई भी कारवाई नहीं हुई है। हर स्तर पर सम्बंधित अधिकारियों की उदासीनता के कारण स्थिति में अभी तक कोई सुधार नहीं हुआ है। जब तक करमू खेड़ी के लोगों को न्याय नहीं मिलेगा तब तक यहाँ की स्थिति सामान्य नहीं हो सकती।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article52 — image 1",
-              "hi": "लेख 52 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article52 — image 2",
-              "hi": "लेख 52 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article52 — image 3",
-              "hi": "लेख 52 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article52 — image 4",
-              "hi": "लेख 52 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article52 — image 5",
-              "hi": "लेख 52 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

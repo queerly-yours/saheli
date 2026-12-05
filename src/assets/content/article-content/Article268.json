@@ -51,6 +51,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article268 — image 1",
+            "hi": "लेख 268 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In Saheli, our understanding of the issue evolved from our support to individual women, which remained our primary work for more than a decade. When Saheli started out to create a space for women to come and share their experiences of being women in a male world, of dealing with violent, indifferent, oppressive or incompatible marriages and families, there were no prescriptions, no manifestos or blueprints. Only a conviction that together, women could support each other, find alternatives and create a better world. And we continue to hold this conviction in the face of popular culture propagating the myth that ‘women are women’s worst enemies’.",
@@ -77,6 +94,23 @@
         "en": "To quote the Saheli newsletter of April 1987, ‘At our level, what we really try to get across is empathy with the woman’s pain, bewilderment, insecurity and show her that there is an alternative, which also is not easy to cope with, but that it would be her choices which count with us and not the demands and expectations thrust on her. We try giving her a sense of security, the knowledge that she is not alone in her struggle, we are all with her, and show her linkages between her personal oppression and oppression of women within our society. In short, it is a process of empowerment in terms of support and developing consciousness. Some women learn to talk more openly and seek help and some may even retaliate. We can provide, by and large, only intangible support. While it is necessary, it is by no means enough. Safe housing and employment do need to be offered so that women do not go back and suffer a worse fate. Our resources to provide material and tangible support are quite limited.’",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article268 — image 2",
+            "hi": "लेख 268 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -112,6 +146,23 @@
         "en": "We also came up against the stranglehold of religious and community laws that denied women equal rights in marriage, divorce and child custody. Ironically, the very community that provided support and a sense of belonging was also a source of control. We continuously learnt to develop strategies while supporting women to negotiate these complex structures. The lacunae in laws became apparent, as did the limited possibilities of jaat and religious panchayats. The inequities in religion-based personal laws governing marriage, divorce and family were glaring. Even as we campaign for an Egalitarian Civil Code (ECC), direct actions, such as pressurising the husband and in-laws to part with the woman’s rightful property, or enabling a woman to take custody of her own child, were the hallmark of Saheli’s early years.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article268 — image 3",
+            "hi": "लेख 268 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -157,6 +208,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article268 — image 4",
+            "hi": "लेख 268 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The decision of closing case work was certainly not easy, and we are still approached by women for help. However, the debate is an open one, coming up time and again, and we hope to keep alive the discussions on it since domestic violence continues to be a looming threat over many women’s lives. It is imperative for all of us in the movement to weave together the various approaches: individual support work, campaigning and agitating, legislative reform, gender sensitisation of police and judiciary and women centred research in order to carry forward the struggle.",
@@ -198,6 +266,23 @@
         "en": "Yet, as the volume of women pouring into Saheli increased, sustaining ‘direct action’ was difficult. Moreover, there were some situations where the legal machinery had to be used. While dealing with the issue at all these levels, we found that law was not only biased against women, but also that there was neither recognition of the violence meted on women in marital and natal homes, nor a law to deal with domestic violence. So where do women turn? At a time when there was hardly any other data available, our own data showed that seven out of ten women coming to Saheli had been subjected to domestic violence. Because of the campaigns against torture and killing of women due to dowry demands, the public perception of violence within the confines of the home remained limited to dowry related violence. One of the outcomes of the anti-dowry campaign was to have a more stringent law against it. The 1980s witnessed reform in laws relating to dowry, and the introduction of two new provisions in the IPC, Section 498-A and Section 304-B, which ensured that violence by the husband and in-laws came under the purview of criminal law. Although these provisions were broad and included a wide range of violence, the police and courts continued to equate domestic violence with violence related to dowry demands.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article268 — image 5",
+            "hi": "लेख 268 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -251,6 +336,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article268 — image 6",
+            "hi": "लेख 268 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The Protection of Women from Domestic Violence Act was finally passed in 2005 and included most of the demands of women’s groups. It is the first time that domestic violence has been legally recognised, and remedies to tackle it legally accepted. But it is equally clear that there is a long battle ahead. For many of us in the women’s movement, legislative reform has only been one part of the struggle against patriarchal institutions and norms. We recognise that it is not sufficient, and know that there are several questions about the effectiveness of such legal reform. Still, passing of the Act has been an unprecedented step, and ensuring its effectiveness is a challenge before us all.",
@@ -285,6 +387,23 @@
         "en": "Clearly a sustained campaign was needed to raise the issues emerging from all such cases. Our experience led us to pursue a campaign to demand the widening of the definition of rape and using the term ‘sexual assault’. Along with other women’s groups, Saheli has been active in the campaign to amend laws relating to rape. In the early 1990s, the National Commission for Women soon after its inception, held a series of consultations on amending the rape law, by broadening the definition to sexual assault. Saheli was part of the Committee that suggested widening of the definition to include forms of sexual assault other than the penis in the vagina, a focus on rapes of minors, and an amendment to procedures to make them more suitable for traumatised women and children. On the issue of character of the woman to be used in deciding rape cases, it was only in November 2002, after over two decades of campaigning, that the Union Cabinet approved an amendment to the archaic Indian Evidence Act of 1872. The amendment debars questions related to ‘moral character’ in the cross-examination of a woman who has initiated proceedings against rape.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article268 — image 7",
+            "hi": "लेख 268 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -323,6 +442,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article268 — image 8",
+            "hi": "लेख 268 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "For instance in 1987, Saheli members at a weekly meeting ask: “What should Saheli’s responsibility be in the case of the employer of a domestic worker?” So we spelt our role out as: making sure that the minimum wage is paid; hours of work are not unlimited and some days are off. As regards sexual harassment at work it was felt that there was no way of finding out in advance how a man may behave, so we should ensure at the minimum that: women who approach Saheli are not sent off as domestic maids to ‘bachelors’ and they are not sent to establishments where no other women are hired.",
@@ -349,6 +485,23 @@
         "en": "With the initiation of an institutionalised mechanism to deal with sexual harassment at the workplace, we wanted to analyse how far the situation was likely to change. So, Saheli embarked on a survey, and also a campaign to spread awareness about the issue, since almost a year after the judgement, most workplaces still did not have information about the guidelines. The report, called ‘Another Occupational Hazard’, reveals many interesting complexities. While some women were very open, a few denied the existence of the problem, and others were reluctant to dwell on the subject. Women narrated a wide range of experiences of the nature of sexual harassment they have faced at work. They spoke of ‘explicit’ or direct sexual harassment as well as ‘subtle’ and indirect forms of sexual harassment. Most women have experienced the potential threat of sexual harassment and many spoke of its very frequent occurrence. Another correlation was between job insecurity and the heightened perception of the risk of sexual harassment.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article268 — image 9",
+            "hi": "लेख 268 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -413,6 +566,23 @@
         "en": "Dealing with these cases we faced a lot of incredulity that these organisations working towards the betterment of society could not possibly have such an anti women atmosphere. Often, this has also resulted in the vitiation of relationships among NGOS and activists in Delhi who become divided over the veracity of case or the handling of it. We have analysed several instances in our reports and newsletters, and highlighted the pattern that they follow. There is a dire need to press for accountability in NGOs, and ensure that minimum labour standards are met, and women have a conducive atmosphere to work, free from sexual harassment.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article268 — image 10",
+            "hi": "लेख 268 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -584,6 +754,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/11.jpg",
+          "alt": {
+            "en": "Article268 — image 11",
+            "hi": "लेख 268 — चित्र 11"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We took up self defence in a big way in the 2000s. In February 2001, some of us from Saheli attended a Wenlido – self defence - workshop conducted by Gitta Ridder from Women Educating in Self Defence Training (WEST), Canada. That summer we invited Gitta back to India and organised a series of workshops. During the next few months we organised workshops in various colleges of Delhi University, Lucknow University and also some for our fellow activists and friends. In 2003, after one of us also became a Wenlido instructor, there has been no looking back. We have conducted workshops for students, activist groups, NGO employees, corporates, queer women, blind women, and transgender people.",
@@ -647,163 +834,6 @@
         "en": "The key issue still is the secondary status of women in society and their becoming a pawn in the hands of men – to harass, to burn, to rape, to immolate, to eliminate. How do we envisage moving ahead? One can begin by asking questions. Has our agitational politics weakened, or has its utility as a strategy gotten over? Is asking for more legal reforms or revision of existing laws likely to yield any benefits? Should the State be held solely responsible to tackle violence on women? How can we increase participation of civil society in the debates on the issue? Do we need to think of changing school curricula to bring in changes in the attitudes of school-going children towards violence? Has the presence of media 24x7 contributed to the stereotyped or objectionable portrayal of women in all walks of life, and how does the sensationalised representation of crimes against women impact its perception in society? How can we involve men in strategies to curb violence against women so that, from perpetrators of crime, their role is transformed to one of preventing crimes against women? Our struggle for a violence-free society must thus go on.",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article268 — image 1",
-            "hi": "लेख 268 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article268 — image 2",
-            "hi": "लेख 268 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article268 — image 3",
-            "hi": "लेख 268 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article268 — image 4",
-            "hi": "लेख 268 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article268 — image 5",
-            "hi": "लेख 268 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article268 — image 6",
-            "hi": "लेख 268 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article268 — image 7",
-            "hi": "लेख 268 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article268 — image 8",
-            "hi": "लेख 268 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article268 — image 9",
-            "hi": "लेख 268 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/10.jpg",
-          "alt": {
-            "en": "Article268 — image 10",
-            "hi": "लेख 268 — चित्र 10"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/11.jpg",
-          "alt": {
-            "en": "Article268 — image 11",
-            "hi": "लेख 268 — चित्र 11"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -885,7 +915,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "काम की जगह पर यौन उत्पीड़न से लेकर भ्रूण का लिंग चुनकर लड़कियों को पैदा ना होने देने तक ; तथाकथित ‘सामान्य परिस्थितियों' में यौनिक हिंसा से लेकर सांप्रदायिक और जातिगत दंगों के दौरान महिलाओं को 'इज्ज़त' के नाम पर निशाना बनाने या 'सती' के नाम पर विधवाओं को जलाने तक, महिलाएं असल में बढ़ती हिंसा और समुदायों के उनके जीवन पर बढ़ते नियंत्रण का सामना कर रही हैं। और, ज़ाहिर है, दहेज़ उत्पीड़न, पत्नी को पीटना और बलात्कार जैसी पुरानी समस्याएं अभी भी फैली हुई हैं।"
+          "hi": "काम की जगह पर यौन उत्पीड़न से लेकर भ्रूण का लिंग चुनकर लड़कियों को पैदा ना होने देने तक; तथाकथित ‘सामान्य परिस्थितियों' में यौनिक हिंसा से लेकर सांप्रदायिक और जातिगत दंगों के दौरान महिलाओं को 'इज्ज़त' के नाम पर निशाना बनाने या 'सती' के नाम पर विधवाओं को जलाने तक, महिलाएं असल में बढ़ती हिंसा और समुदायों के उनके जीवन पर बढ़ते नियंत्रण का सामना कर रही हैं। और, ज़ाहिर है, दहेज़ उत्पीड़न, पत्नी को पीटना और बलात्कार जैसी पुरानी समस्याएं अभी भी फैली हुई हैं।"
         }
       },
       {
@@ -921,6 +951,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article268 — image 1",
+              "hi": "लेख 268 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -973,6 +1020,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article268 — image 2",
+              "hi": "लेख 268 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -1067,6 +1131,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article268 — image 3",
+              "hi": "लेख 268 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हमारे काम के दौरान हमारा लगातार पुरुष-प्रधान ताकतों के विभिन्न रूपों से सामना होता रहा: साथ न देने वाले परिवार और पड़ोसी, स्थानीय पुलिस थाने में भरोसा न करने वाले पुलिस कांस्टेबल, मजबूरी की हालत में एक महिला का फ़ायदा उठाने वाले बेईमान वकील, हमदर्दी न रखने वाले मजिस्ट्रेट, और मीडिया जो लगातार पीड़िता को ही दोषी ठहराता रहा।"
@@ -1138,6 +1219,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article268 — image 4",
+              "hi": "लेख 268 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हालांकि हमने संकट का सामना कर रही महिलाओं की मदद के लिए एक केंद्र (क्राइसिस सेंटर)  के तौर पर काम जारी नहीं रखा, और इस मुद्दे पर हमारा सक्रिय काम कम हो गया, लेकिन इससे हमारा जुड़ाव कई स्तरों पर हमारे काम के ज़रिए बना रहा: समानता पर आधारित कानून, सांप्रदायिक और जातिगत हिंसा, और घरेलू हिंसा पर दीवानी कानून लाने की कोशिश जैसे अन्य प्रयास। हमने अपनी समझ के साथ-साथ ज़मीनी स्तर पर काम करने वाले दूसरे समूहों के अनुभव से भी इन चर्चाओं और बहसों का हिस्सा बने रहने की कोशिश की। ये समूह लगातार क़ानून लागू करने की व्यवस्था, न्यायपालिका और मीडिया में पितृसत्तात्मक रुझानों को सामने लाते रहे... चाहे वह अदालत का फैसला हो जिसमें एक बलात्कारी को उस महिला से शादी करने का आदेश दिया गया हो जिसका उसने बलात्कार किया था, या गुड़िया का मीडिया द्वारा ट्रायल, जिसे जात पंचायत ने उसके पहले पति, जिसे मरा हुआ मान लिया गया था, के पास वापस जाने का आदेश दिया था।"
@@ -1178,6 +1276,23 @@
         "content": {
           "hi": "फिर भी, जैसे-जैसे सहेली में आने वाली महिलाओं की संख्या बढ़ी, 'सीधी कार्यवाही' को बनाए रखना मुश्किल हो गया। इसके अलावा, कुछ ऐसे हालात भी थे जहाँ कानूनी तंत्र का इस्तेमाल करना पड़ा। इन सभी स्तरों पर इस मुद्दे से निपटने के दौरान, हमने पाया कि कानून न सिर्फ़ महिलाओं के खिलाफ़ एकतरफ़ा था, बल्कि यह भी कि न तो ससुराल और मायके में महिलाओं पर होने वाली हिंसा को हिंसा के तौर पर माना जाता था, और न ही घरेलू हिंसा से निपटने के लिए कोई कानून था। तो महिलाएं कहाँ जाएँ? ऐसे समय में जब शायद ही कोई अन्य आँकड़े उपलब्ध थे, हमारे अपने आँकड़ो से पता चला कि सहेली में आने वाली दस में से सात महिलाओं के साथ घरेलू हिंसा हुई थी। दहेज की मांग के कारण महिलाओं के उत्पीड़न और उन्हें मारने के खिलाफ़ अभियान के कारण, घर के अंदर हिंसा के बारे में लोगों की सोच दहेज से जुड़ी हिंसा तक ही सीमित रही। दहेज विरोधी अभियान का एक नतीजा यह हुआ कि इसके खिलाफ़ और ज़्यादा सख्त कानून बना। 1980 के दशक में दहेज से जुड़े कानूनों में सुधार हुए और भारतीय दंड संहिता में दो नए नियम, सेक्शन 498-ए और सेक्शन 304-बी लाए गए, जिससे यह सुनिश्चित किया गया कि पति और ससुराल वालों के द्वारा की गई हिंसा आपराधिक क़ानून के दायरे में आएगी। हालांकि ये नियम व्यापक थे और इनमें कई तरह की हिंसा को शामिल किया गया था, फिर भी पुलिस और अदालतें घरेलू हिंसा को दहेज की मांग से जुड़ी हिंसा के बराबर ही मानते रहे।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article268 — image 5",
+              "hi": "लेख 268 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1300,6 +1415,23 @@
         "class": "fs-italic"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article268 — image 6",
+              "hi": "लेख 268 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "किसी समुदाय को डराकर झुकाने के लिए बलात्कार का एक रणनीति के रूप में इस्तेमाल, पूर्वोत्तर और कश्मीर जैसे हथियारबंद आतंकवाद वाले इलाकों से ज़्यादा साफ़ और कहीं नहीं दिखता है। असल में, जैसा कि हम सब जानते हैं, नागालैंड में युद्धविराम के बाद भी सैन्य बलों द्वारा बलात्कार के मामले दर्ज हैं। जम्मू और कश्मीर में सैन्य बलों द्वारा कश्मीरी महिलाओं के साथ सामूहिक बलात्कार का मामला सबसे पहले 7 मार्च, 1990 को चपोरा (श्रीनगर) सामूहिक बलात्कार की घटना में दर्ज हुआ था। सामूहिक बलात्कार का इस्तेमाल तलाशी और घेराव ऑपरेशन में नियमित रूप से होने लगा। पाज़ीपोरा, अगस्त 1990, कुनान पोशपोरा, फरवरी 1991 और चक सैदपोरा, अक्तूबर 1992 सेना द्वारा बलात्कार को दबाव बनाने के हथियार के तौर पर इस्तेमाल करने के पर्यायवाची बन गये।"
@@ -1344,6 +1476,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article268 — image 7",
+              "hi": "लेख 268 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "बलात्कार के खिलाफ अभियान, यौन उत्पीड़न की परिभाषा तय करना"
@@ -1384,6 +1533,23 @@
         "content": {
           "hi": "जहां इस विधेयक में वैवाहिक बलात्कार को भी शामिल किया गया है, महिला समूहों ने जेंडर न्यूट्रैलिटी (दोनों लिंगों की तरफ़ निष्पक्षता) को लेकर चिंता जताई है। एक और चिंता यह है कि कुछ धाराओं का इस्तेमाल समलैंगिक लोगों के खिलाफ किया जा सकता है। भारतीय कानून संहिता की धारा 377, जो समलैंगिक यौन संबंध को अपराध बताता है, को रद्द करने के अभियान के संदर्भ में, यौन उत्पीड़न विधेयक को अंतिम रूप देने के दौरान क्वीर और महिला समूहों के साथ परामर्श की कमी चिंताजनक है। जहाँ समलैंगिक संबंधों को अपराध की श्रेणी से बाहर करने का अभियान जारी है, वहीं कानूनी सुधारों के लिए बातचीत और प्रयास करना हमारे सामने एक और चुनौती है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article268 — image 8",
+              "hi": "लेख 268 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1432,6 +1598,23 @@
         "content": {
           "hi": "विशाखा केस में सर्वोच्च न्यायालय के दिशा निर्देशों के बाद, हमने 1997 में काम की जगह पर यौन उत्पीड़न को एक बड़े अभियान के तौर पर उठाया था। जब सर्वोच्च न्यायालय के दिशा निर्देश आये, तो उन्होंने बहुतों का ध्यान खींचा - जैसे महिला समूह, मीडिया और यहां तक कि जनता का भी। एक ओर यह फैसला कार्यस्थल पर यौन उत्पीड़न के मुद्दे को उसका उचित महत्व दिलाने के संघर्ष की सफलता का प्रमाण था। लेकिन विभिन्न अभियानों, खासकर महिलाओं के खिलाफ हिंसा से जुड़े मामलों में कानूनी उपायों के साथ हमारे अनुभव ने हमें सावधानी बरतना भी सिखाया था। क़ानूनी सुधारों के लिये संघर्ष हमेशा विरोधाभासों से भरा रहा है: अच्छे से अच्छे क़ानून भी लागू करने के वक्त अपनी ताकत खो देते हैं, और राजनीतिक इच्छाशक्ति या सामाजिक नज़रिए में बदलाव की कमी के कारण अक्सर इन्हें आसानी से पलट दिया जाता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article268 — image 9",
+              "hi": "लेख 268 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1486,6 +1669,23 @@
         "content": {
           "hi": "अन्य समूहों के साथ, मिर्ज़ापुर की एक संस्था, क्रेडा की एक महिला कर्मचारी का मामला उठाने का हमारा अनुभव हताशा भरा रहा है। जबकि शिकायतकर्ता की नौकरी चली गई और और झूठे आपराधिक केस की वजह से उसे भागने पर मजबूर होना पड़ा है, शमशाद खान, उसे परेशान करने वाला उसका बॉस बिना किसी रोक-टोक के घूम रहा है। और जले पर नमक छिड़कने वाली बात यह है कि महिला समूहों के विरोध के बावजूद, उसे 'समाज में उसके योगदान' के लिए 'आउटलुक स्पीकआउट' पुरस्कार भी दिया गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/10.jpg",
+            "alt": {
+              "en": "Article268 — image 10",
+              "hi": "लेख 268 — चित्र 10"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1665,6 +1865,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/11.jpg",
+            "alt": {
+              "en": "Article268 — image 11",
+              "hi": "लेख 268 — चित्र 11"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "2000 के दशक में हमने आत्मरक्षा के सवाल को बड़े पैमाने पर अपनाया। फ़रवरी 2001 में,  सहेलियों में से कुछ लोग कनाडा की संस्था वेस्ट (वीमेन एजुकेटिंग इन सेल्फ-डिफेन्स ट्रेनिंग) की गिट्टा रिडर द्वारा आयोजित वेनलिडो आत्मरक्षा कार्यशाला में शामिल हुए। उस वर्ष गर्मियों में हमने गिट्टा को भारत वापस बुलाया और कई कार्यशालाएं आयोजित कीं। उसके बाद के कुछ महीनों में हमने दिल्ली यूनिवर्सिटी, लखनऊ यूनिवर्सिटी के अलग-अलग कॉलेजों में और हमारे कुछ साथी एक्टिविस्ट और दोस्तों के लिए भी कार्यशालाएं आयोजित कीं। 2003 में, हममें से एक के वेनलिडो प्रशिक्षक बनने के बाद, हमने पीछे मुड़कर नहीं देखा। हमने विधार्थियों, कार्यकर्ता समूहों, गैर सरकारी संस्था कर्मचारियों, कॉरपोरेट्स, क्वीयर महिलाओं, नेत्रहीन महिलाओं और ट्रांसजेंडर लोगों के लिए कार्यशालाएं आयोजित की हैं।"
@@ -1695,7 +1912,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "कूल्हे बहुत अच्छे होते हैं ! मुझे हमेशा से कूल्हे पसंद रहे हैं। यह सीखना अच्छा लगा कि अपने बचाव की ताकत कूल्हों से आती है। कूल्हे हिलते हैं, नाचते हैं और आने वाली संतानों को आश्रय देते हैं और मुझे ज़मीन पर संतुलन बनाए रखने में मदद करते हैं और मुझे कूदने, चढ़ने और लात मारने में। यी-हाह."
+          "hi": "कूल्हे बहुत अच्छे होते हैं! मुझे हमेशा से कूल्हे पसंद रहे हैं। यह सीखना अच्छा लगा कि अपने बचाव की ताकत कूल्हों से आती है। कूल्हे हिलते हैं, नाचते हैं और आने वाली संतानों को आश्रय देते हैं और मुझे ज़मीन पर संतुलन बनाए रखने में मदद करते हैं और मुझे कूदने, चढ़ने और लात मारने में। यी-हाह."
         }
       },
       {
@@ -1774,163 +1991,6 @@
         "content": {
           "hi": "मुख्य मुद्दा अभी भी समाज में महिलाओं की दोयम दर्जे की स्थिति और उनका पुरुषों के हाथ में मोहरा बनना है - ताकि वे परेशान की जा सकें, जलाई जा सकें, उनके साथ बलात्कार किया जाए, उनसे आत्मदाह कराया जाए, उन्हें खत्म किया जाए। यह सवाल पूछकर शुरुआत की जा सकती है कि हम खुद को आगे कैसे बढ़ता हुआ देखना चाहते हैं? - क्या हमारी आंदोलनकारी राजनीति कमजोर हो गई है, या एक रणनीति के तौर पर इसकी उपयोगिता खत्म हो गई है? क्या और क़ानूनी सुधारों या मौजूदा कानूनों में बदलाव की माँग करने से कोई फ़ायदा होगा? क्या महिलाओं पर हिंसा से निपटने के लिए सिर्फ़ सरकार को ज़िम्मेदार ठहराया जाना चाहिए? कैसे हम इस मुद्दे पर बहस में सिविल सोसाइटी की भागीदारी कैसे बढ़ा सकते हैं? क्या हमें स्कूल के पाठ्यक्रम में बदलाव करने के बारे में सोचना चाहिए, ताकि स्कूली बच्चों के हिंसा के प्रति नज़रिए में बदलाव लाया जा सके?? क्या चौबीसों घंटे सक्रिय मीडिया ने जीवन के हर क्षेत्र में महिलाओं की रूढ़िवादी या आपत्तिजनक छवि को बढ़ावा दिया है? और महिलाओं के खिलाफ होने वाले अपराधों को सनसनीखेज़ ढंग से दिखाने से समाज में इन अपराधों को लेकर लोगों की सोच पर क्या असर पड़ता है? हम महिलाओं के खिलाफ हिंसा रोकने की कोशिशों में पुरुषों को कैसे शामिल करें, ताकि वे अपराध करने वाले नहीं, बल्कि महिलाओं के खिलाफ होने वाले अपराधों को रोकने वाले बनें? इसलिए हिंसा-मुक्त समाज बनाने का हमारा संघर्ष लगातार जारी रहना चाहिए।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article268 — image 1",
-              "hi": "लेख 268 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article268 — image 2",
-              "hi": "लेख 268 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article268 — image 3",
-              "hi": "लेख 268 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article268 — image 4",
-              "hi": "लेख 268 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article268 — image 5",
-              "hi": "लेख 268 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article268 — image 6",
-              "hi": "लेख 268 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article268 — image 7",
-              "hi": "लेख 268 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article268 — image 8",
-              "hi": "लेख 268 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article268 — image 9",
-              "hi": "लेख 268 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/10.jpg",
-            "alt": {
-              "en": "Article268 — image 10",
-              "hi": "लेख 268 — चित्र 10"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/11.jpg",
-            "alt": {
-              "en": "Article268 — image 11",
-              "hi": "लेख 268 — चित्र 11"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

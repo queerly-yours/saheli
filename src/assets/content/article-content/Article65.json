@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article65 — image 1",
+            "hi": "लेख 65 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "The beginning of autonomous women's groups"
@@ -103,6 +120,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article65 — image 2",
+            "hi": "लेख 65 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "New challenges: the third national conference"
@@ -163,6 +197,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article65 — image 3",
+            "hi": "लेख 65 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The planning for the Fifth Conference, which had begun in 1991, required addressing the constraints and shortcomings of the organisation and structure of the Conference because of the large-scale participation of women. This was done in the various planning meetings. An important suggestion was to have regional conferences to address the limitations of large conferences, and also to identify issues and strengthen zone wise links at conferences: North, South, Central, East and West Zone. But the demolition of the Babri Masjid in 1992 and the communal frenzy that gripped the country after that affected the process of Regional Conferences. Only the Northern Region Conference (called the Nari Mukti Sangharsh Sammelan, North India), was held at Kanpur in 1993 which focussed on the issue of communalism."
@@ -215,51 +266,6 @@
       "content": {
         "en": "The time for the Seventh Conference is upon us now. Suggestions to improve the Conferences came up in the meeting held in Baroda in April 1998 to review the Sixth Conference. These included streamlining the NCC, networking with movements prior to the Conference, and holding smaller Conferences to ensure manageability and more intense participation. The basic objectives of holding Conferences need to be clarified in order to make the process more meaningful. The developments affecting these conferences have reiterated the need for a serious and open debate within the women's movement on a number of issues like the nature, participation, overall organisation and structure of the conferences etc. All these observations lead us to think seriously about how we look at these conferences? What is the purpose of organising such conferences. What kinds of women‘s groups are now participating? Are they struggle-oriented or NGO based? How is the decision-making regarding these conferences affected? There is a need to critically analyse the present trends within the women's movement as they are impinging upon and shaping these conferences."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article65 — image 1",
-            "hi": "लेख 65 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article65 — image 2",
-            "hi": "लेख 65 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article65 — image 3",
-            "hi": "लेख 65 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -305,6 +311,23 @@
         "content": {
           "hi": "1970 के दशक में महिलाएं दूसरे महत्वपूर्ण जनांदोलनों में शामिल होने लगी। मिसाल के तौर पर चिपको आंदोलन में पर्यावरणीय क्षति का सवाल महिलाओं पर जलावन और चारा इकट्ठा करने के बढ़ते बोझ के सवाल से जुड़ गया। इधर गुजरात में, स्वरोजगार युक्त महिलाओं की एसोसियेशन (Self Employment's Women's Association) 'सेवा' ने अपना ध्यान महिलाओं के कॉपरेटिव और बैंक बनाने पर केन्द्रित कर दिया। 1977 में छत्तीसगढ़ खदान श्रमिक संघ ने अपनी मांगों में महिला मजदूरों की छंटनी और उनके लिये एक समान वेतन की मांग को भी प्रमुख स्थान दिया। आंध्र प्रदेश में मार्क्सवादी आंदोलन से जुड़ी महिलाओं द्वारा संगठित किये गये प्रगतिशील महिला संगठन (Progressive Organisation of Woman - POW) ने लैंगिक उत्पीड़न और महिलाओं को इसके खिलाफ एकजुट करने का बीड़ा उठाया। पुणे में संगठित किया गया 'पुरोगामी स्त्री संगठन' और मुंबई का 'स्त्री मुक्ति संगठन' भी उस दौर में उभरे महत्वपूर्ण महिला संगठन थे । 'महिला समता सैनिक दल' (MSSD) के गठन ने जाति विरोधी दलित आंदोलन और नारी आंदोलन के बीच संबंधों की नींव डाली। ये सारे संगठन इस बात पर जोर देते थे कि महिला उत्पीड़न की जड़ में लिंग आधारित श्रम विभाजन है और इसे संस्कृति के जरिये वैधता मिलती हैं। उन्होंने जातिगत उत्पीड़न और महिला उत्पीड़न को भी एक दूसरे के साथ जोड़कर उठाया। मध्यवर्ग और श्रमिक वर्ग की अनेक महिलाओं ने इन और दूसरे कई संघर्षों में शिरकत करके स्वयं को उत्पीडित तबके के तौर पर पहचानना शुरू कर दिया। 1970 के आखिरी सालों में, व्यापक मीडिया कवरेज, पश्चिमी नारीवादी आंदोलन, महिला दशक की घोषणा, भारत में महिलाओं की स्थिति पर गठित कमेटी की रिपोर्ट (1974) और मथुरा बलात्कार कोड आदि ने कुल मिलाकर महिलाओं के मुद्दों के इर्द गिर्द केन्द्रित गतिविधियों को एक दिशा देने में काफी योगदान दिया ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article65 — image 1",
+              "hi": "लेख 65 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -365,6 +388,23 @@
         "content": {
           "hi": "दूसरा राष्ट्रीय सम्मेलन बम्बई, महाराष्ट्र में दिसंबर 1985 में आयोजित किया गया। इस आंदोलन को 'महिला आंदोलन का परिपेक्ष्य’ विषय पर चर्चा के लिये आयोजित किया गया था और इस में उन्हीं मुद्दों का ज्यादा बोलबाला रहा जिनपर महिला संगठन सम्मेलन से ठीक पहले काम कर रहे थे। अब तक कुछ अनुभव हासिल हो चुके थे। नारीवाद ने न केवल समाज और पितृसत्ता वर्ग जाति आदि की आलोचना पेश की, बल्कि चीजों को देखने का एक नया नजरिया भी मुहैय्या कराया। आंदोलन के भीतर 'व्यक्तिगत राजनीतिक है और राजनीतिक व्यक्तिगत है' का नारा जबान पर चढ़ गया| इस नारे को अर्थ था सामाजिक संस्थाओं, परिवार, धर्म और राज्य के क्षेत्र में पितृसत्ता पर चोट करने के साथ साथ निरंकुशता, श्रेणीबद्धता और आक्रामकता जैसे मूल्यों पर भी हमला बोलना।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article65 — image 2",
+              "hi": "लेख 65 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -433,6 +473,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article65 — image 3",
+              "hi": "लेख 65 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पांचवे सम्मेलन की योजना तैयार करने का काम 1991 में शुरू हो गया। इस सम्मेलन के नियोजन के दौरान जरूरी था कि महिलाओं की लगातार बढ़ती हिस्सेदारी के चलते सम्मेलन की क्षमता को बढ़ाया जाये और उसकी कमियों को दूर किया जाये। यह काम विभिन्न बैठकों के जरिये किया गया। एक महत्त्वपूर्ण सुझाव यह था कि बड़े स्तरीय सम्मेलन की सीमाओं से निपटने के लिये क्षेत्रीय सम्मेलन किये जायें और सम्मेलनों में मुद्दों को पहचाना जाये और सम्मेलनों में क्षेत्रीय आधार पर संबंध मजबूत किये जायें। इसके लिये पांच क्षेत्र बनाये गये: उत्तर, दक्षिण, मध्य, पूर्व और पश्चिमी जोन। लेकिन 1992 मे बाबरी मस्जिद में ध्वंस और उसके बाद फैले साम्प्रदायिक उन्माद ने क्षेत्रीय सम्मेलनों को काफी प्रभावित किया। केवल कानपुर में आयोजित किया गया उत्तरी क्षेत्र सम्मेलन (जिसे नारी मुक्ति संघर्ष सम्मेलन 1993, उत्तरी भारत का नाम दिया गया) ही हो पाया, जो कि साम्प्रदायिकता के मुद्दे पर केंद्रित था।"
@@ -497,51 +554,6 @@
         "content": {
           "hi": "सातवें सम्मेलन का वक्त नजदीक आ रहा है। अप्रैल 1998 में बड़ौदा में छठे सम्मेलन की समीक्षा के लिये बुलायी गयी बैठक में सम्मेलनों में सुधार के लिये कई सुझाव दिये गये थे। इनमें एन सी सी में पारदर्शिता सम्मेलन से पहले के काल में आंदोलनों के साथ नेटवर्किंग और छोटे छोटे सम्मेलनों का आयोजन, ताकि राष्ट्रीय सम्मेलन में सहज संचालन और सघन हिस्सेदारी सुनिश्चित की जा सके, शामिल थे। प्रक्रिया को और अर्थ पूर्ण बनाने के लिये सम्मेलनों के उद्देश्य को और स्पष्ट किये जाने की जरूरत है। इन सम्मेलनों को प्रभावित करने वाले घटनाक्रमों ने इस जरूरत को पुनः सामने ला दिया है कि महिला आंदोलन के भीतर कई सवालों पर गंभीर और खुली बहस चलायी जायें, मसलन सम्मेलनों का स्वरूप, हिस्सेदारी, कुल संगठन और सम्मेलन का ढांचा वगैरह| ये सारे ब्यौरे हमें गंभीरता से यह देखने के लिये विवश करते हैं कि इन सम्मेलनों को हम किस नजरिये से देखें। इन सम्मेलनों का मकसद क्या हैं? आज इसमें किस किस्म के महिला संगठन हिस्सेदारी कर रहे हैं? क्या वे संघर्ष केंद्रित हैं या एन जी ओ संगठन हैं? इन सम्मेलनों के विषय में निर्णय प्रक्रिया किस प्रकार प्रभावित हुई हैं? जरूरत है कि आज महिला आंदोलन के भीतर मौजूद विभिन्न धाराओं का निर्मम विश्लेषण किया जाये क्योंकि ये ना केवल टकराव पैदा कर सकती हैं बल्कि इन सम्मेलनों का स्वरूप निर्धारित करने लगी हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article65 — image 1",
-              "hi": "लेख 65 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article65 — image 2",
-              "hi": "लेख 65 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article65 — image 3",
-              "hi": "लेख 65 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article37 — image 1",
+            "hi": "लेख 37 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "However this understanding of liberation is fraudulent and incomplete. In some ways, the choices open to women in today’s consumerist society are few. Beauty contests and modeling have resulted in the commodification of women as sex objects as never before. The psychological trauma suffered by women who do not conform to these models, the deep-rooted sense of insecurity and inferiority resulting from competition between women, brought about by standards set by the market are some of the mental costs that women have to pay. Besides, these are images that only a certain class of women can realistically hope to attain. For the working class woman, these representations only serve to increase the gulf between her and the upper class woman, making any hope of solidarity a bleak thought."
@@ -65,6 +82,23 @@
       "content": {
         "en": "While breaking up into parts helps to sell the whole, it establishes that women are not human. Such dehumanization serves to justify violence against women, since it projects women solely as sex objects."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article37 — image 2",
+            "hi": "लेख 37 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -107,34 +141,6 @@
       "content": {
         "en": "The image of the beautiful and glamourous model is an insult to the reality of the vast majority of Indian women, whose skins are unprotected, hands calloused, who with back breaking labour through the day, display immense strength in the struggle for survival."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article37 — image 1",
-            "hi": "लेख 37 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article37 — image 2",
-            "hi": "लेख 37 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -186,6 +192,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article37 — image 1",
+              "hi": "लेख 37 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "भेजने के लिए उनके परिवारजनों को प्रोत्साहित किया है। यह प्रवृत्ति लोगों की जीवन शैलियों में ऐसा बदलाव ला रही है जो सतही तौर से मुक्तिवादी दिखता है। कुछ हद तक यह औरतों को ऐसे मौके देगा, जिससे वे अपने जीवन के कुछ निर्णय खुद ले सकती हैं जैसे जीवन साथी का चयन, बाहर घूमने की स्वतंत्रता इत्यादि। लेकिन मुक्ति/ स्वतंत्रता की यह परिभाषा अपूर्ण ही नहीं, भ्रामक भी है। आज के उपभोक्तावादी समाज में औरत के सामने बहुत ही सीमित विकल्प हैं।"
@@ -220,6 +243,23 @@
         "content": {
           "hi": "औरतों के शरीर व मानस का इस प्रकार विभाजन करना इस सोच का प्रमाण है कि औरतें मानव नहीं हैं। मानवता की समाप्ति का अर्थ है औरतों के प्रति बढ़ती हिंसा, क्योंकि ऐसी हालत में औरतें उपभोग की वस्तु मात्र रह जाती हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article37 — image 2",
+              "hi": "लेख 37 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -294,34 +334,6 @@
         "content": {
           "hi": "चिकनी चमड़ी की औरत की यह छवि भारतीय औरतों की असलियत से मेल नहीं खाती है। अधिकांश भारतीय औरतों की धूप में झुलसी त्वचा, मेहनत से कड़े हाथ और काम के बोझ से झुकी कमर इस मोम की गुड़िया से कहीं अधिक श्रेष्ठ व आदरणीय है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article37 — image 1",
-              "hi": "लेख 37 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article37 — image 2",
-              "hi": "लेख 37 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

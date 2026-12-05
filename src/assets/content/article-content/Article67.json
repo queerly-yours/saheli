@@ -36,6 +36,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article67 — image 1",
+            "hi": "लेख 67 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "These violent responses to instances of choice relationships – whether inter-caste, inter-religious, or marriages that in some way are seen as going against the rules of marriage – indicate the extent to which parents or a community are willing to go in order to reproduce caste and to keep community lines separate.  But is it the ‘blood purity’ of the caste group that motivates these parents and these communities to kill their daughters or sons?  The number of inter-caste and interreligious marriages in contemporary India, (and not only in recent times), in which the parents and community did not react in this violent way, will convince us that something else is at play. For example, how do we explain the large number of marriages between men in Haryana and women from different states, such as Assam, Kerala, and Uttar Pradesh? These marriages are not only across region, but are also across caste.  In these cases, does the low sex ratio and the dearth of women in Haryana, coupled with ideas of compulsory marriage, suspend blood purity considerations?  Why is it that people turn a blind eye in these cases?"
@@ -57,7 +74,7 @@
             "type": "paragraph",
             "class": "",
             "content": {
-              "en": "These and many other cases indicate that marriages or relationships that go against prescribed rules of marriage are made ‘a problem’ when power has to be asserted. The woman is ‘taught a lesson’ for defying the authority of her parents and/or brothers, or the man killed for daring to love a woman as in the cases of NitishKataria (in Delhi) and Rizwanur Rahman (in Calcutta).  Cases in Haryana have shown that even in instances of marriages arranged by the family, with the consent of the community, months or years later a ‘problem’ is found with the marriage. In many cases in which the "
+              "en": "These and many other cases indicate that marriages or relationships that go against prescribed rules of marriage are made ‘a problem’ when power has to be asserted. The woman is ‘taught a lesson’ for defying the authority of her parents and/or brothers, or the man killed for daring to love a woman as in the cases of Nitish Kataria (in Delhi) and Rizwanur Rahman (in Calcutta).  Cases in Haryana have shown that even in instances of marriages arranged by the family, with the consent of the community, months or years later a ‘problem’ is found with the marriage. In many cases in which the "
             }
           },
           {
@@ -106,9 +123,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article67 — image 2",
+            "hi": "लेख 67 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "Cases of killings also show that there are other hierarchies that are being protected – the violent response to cases of intra-village marriage is a response, as Prof.PremChowdhry has argued, to the fear that women will assert their right to their share of property if they stay within the village after marriage."
+        "en": "Cases of killings also show that there are other hierarchies that are being protected – the violent response to cases of intra-village marriage is a response, as Prof. Prem Chowdhry has argued, to the fear that women will assert their right to their share of property if they stay within the village after marriage."
       }
     },
     {
@@ -116,6 +150,23 @@
       "content": {
         "en": "In the face of these murders, we need to cry out louder for our Constitutional rights – the right to life and liberty, the right to equality and so on. We also have to reiterate our right to choice and our right to love irrespective of caste, gotra, religion, region, gender."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article67 — image 3",
+            "hi": "लेख 67 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -279,51 +330,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article67 — image 1",
-            "hi": "लेख 67 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article67 — image 2",
-            "hi": "लेख 67 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article67 — image 3",
-            "hi": "लेख 67 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -341,9 +347,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article67 — image 1",
+              "hi": "लेख 67 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "अपनी मर्जी से बनाए रिश्तों पर इतनी हिंसात्मक प्रतिक्रिया, परिवार समुदाय व जाति के विभाजन को बनाए रखने के लिए किसी भी हद तक जाने की इच्छाशक्ति को उजागर करती है। ये रिश्ते चाहे जाति, धर्म और क्षेत्र की सीमाओं को लांघे या विवाह के तय नियमों को तोड़ें, पर क्या जाति की तथाकथित शुद्धता को बनाए रखना ही मां-बाप और समुदाय को अपने बेटे या बेटी की हत्या करने के लिए प्रेरित करता है? इसका जवाब ढूंढने के समुदाय लिए यह ध्यान में रखना जरूरी है कि अंतरजातीय और अंर्त धार्मिक विवाहों के पिछले (हाल के समय में ही नहीं) कई मामलों में मां-बाप और ने कोई हिंसात्मक कार्रवाई नहीं की। मिसाल के तौर पर हरियाणा के पुरुषों के असम, केरल और उत्तर प्रदेश की महिलाओं के साथ विवाह के बढ़ते मामले | ये शादियां क्षेत्र के ही नहीं जाति के दायरे के भी बाहर हैं। इन मामलों में क्या हरियाणा में घटता लिंग अनुपात और उसके फलस्वरूप शादी के लिए महिलाओं की कम संख्या, जाति की 'शुद्धता' बनाए रखने की जरूरत को कम कर देती है ?"
+          "hi": "अपनी मर्जी से बनाए रिश्तों पर इतनी हिंसात्मक प्रतिक्रिया, परिवार समुदाय व जाति के विभाजन को बनाए रखने के लिए किसी भी हद तक जाने की इच्छाशक्ति को उजागर करती है। ये रिश्ते चाहे जाति, धर्म और क्षेत्र की सीमाओं को लांघे या विवाह के तय नियमों को तोड़ें, पर क्या जाति की तथाकथित शुद्धता को बनाए रखना ही मां-बाप और समुदाय को अपने बेटे या बेटी की हत्या करने के लिए प्रेरित करता है? इसका जवाब ढूंढने के समुदाय लिए यह ध्यान में रखना जरूरी है कि अंतरजातीय और अंर्त धार्मिक विवाहों के पिछले (हाल के समय में ही नहीं) कई मामलों में मां-बाप और ने कोई हिंसात्मक कार्रवाई नहीं की। मिसाल के तौर पर हरियाणा के पुरुषों के असम, केरल और उत्तर प्रदेश की महिलाओं के साथ विवाह के बढ़ते मामले | ये शादियां क्षेत्र के ही नहीं जाति के दायरे के भी बाहर हैं। इन मामलों में क्या हरियाणा में घटता लिंग अनुपात और उसके फलस्वरूप शादी के लिए महिलाओं की कम संख्या, जाति की 'शुद्धता' बनाए रखने की जरूरत को कम कर देती है?"
         }
       },
       {
@@ -351,6 +374,23 @@
         "content": {
           "hi": "ये और इस तरह के कई मामले दर्शाते हैं कि जब ताकत दिखानी हो या इस्तेमाल करनी हो, तभी शादी और शादी के नियमों पर सवाल उठाते रिश्तों को गलत बताया जाता है । महिला को अपने मां-बाप या भाइयों की 'अवज्ञा' करने पर सबक सिखाया जाता है या नितिश कटारिया (दिल्ली में ) और रिजवानुर रहमान ( कोलकाता में) की तरह पुरुष को ऐसी महिला से प्यार करने पर जान से मार दिया जाता है। हरियाणा में ऐसे मामले भी देखे गए हैं जहां रिश्ता, परिवार की पसंद से और शादी, समुदाय की मर्जी से होने के बावजूद, कुछ महीनों या सालों के बाद उसमें 'समस्या' बता दी जाती है। दरअसल खाप पंचायतें परम्परा की परिभाषा के नए दायरे बनाते हुए गोत्र को 'संबंधी या रिश्तेदार' का समकक्ष रही हैं। इसके चलते नियमानुसार की गई शादियों में भी युगल के गोत्र या परिवार को 'समस्या' बताया जाने लगा है। गोत्र के ये नए नियम, किसी भी क्षेत्र की ज्यादा प्रभावशाली जाति बनाती है और फिर इसे ताकत दिखाने का एक तरीका बना लिया जाता है। यानि प्रेमी युगलों की ये हत्याएं कहीं ना कहीं नियंत्रण और शक्ति जताने के लिए की जा रही हैं। इसी वजह से 'ऑनर किलिंग' की शब्दावली उपयुक्त नहीं है, क्योंकि इससे ये साफ नहीं होता कि 'ऑनर' यानि इज्जत की परिभाषा सांस्कृतिक ही नहीं बल्कि ताकत दिखाने से भी जुड़ी है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article67 — image 2",
+              "hi": "लेख 67 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -369,6 +409,23 @@
         "content": {
           "hi": "चुनने का अधिकार एक और मुद्दे को सामने लाता है। महिला के 'नहीं' कहने का हक को को, अपने मां-बाप की पसंद को, भाई के फरमान को, समुदाय या उस आदमी को जिसने महिला को अपना बनाने का इरादा कर लिया हो। 'नहीं' कहे जाने पर प्रेमी युवक के ऐसिड फेंकने और हत्या करने के बढ़ते मामले ये दर्शाते हैं कि महिला के 'नहीं' कहने के अधिकार को और जोर से दोहराने की जरूरत है। हाल में आईआईटी में पढ़ने वाली एक छात्रा ने अपने दोस्त को शादी के लिए 'नहीं' कहा तो उसने छात्रा को जान से मार दिया। एक दूसरे मामले में एक आदमी और उसके दोस्त ने एक महिला द्वारा ठुकराए जाने के बाद, उसे और उसकी बहन पर ऐसिड फेंक दोनों को नेत्रहीन कर दिया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article67 — image 3",
+              "hi": "लेख 67 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -541,51 +598,6 @@
                 }
               ]
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article67 — image 1",
-              "hi": "लेख 67 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article67 — image 2",
-              "hi": "लेख 67 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article67 — image 3",
-              "hi": "लेख 67 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

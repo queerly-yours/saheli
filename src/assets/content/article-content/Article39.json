@@ -100,6 +100,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article39 — image 1",
+            "hi": "लेख 39 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -162,23 +179,6 @@
       "content": {
         "en": "One of her friends of 30 years standing, Alida Brill, describes her as a ‘mapmaker’ - somebody who began to draw maps, however imperfect. She says ‘Early maps are never perfect. They have errors, omit essential places, and warn of mythical dragons. And some continents depicted turn out not to exist at all. Yet, lacking such early chartings, we would drift without any direction at all.’ Thus, despite her limitations in the worldview of feminism as we see and understand it today, Friedan has her own place in the women’s liberation movement and she needs to be duly acknowledged for her rightful place."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article39 — image 1",
-            "hi": "लेख 39 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -215,6 +215,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article39 — image 1",
+              "hi": "लेख 39 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अपने जीवनकाल में फ्रीडन ने कई किताबें लिखीं - फाउन्टेन ऑफ ऐज, इट चेन्जड माई लाईफ राइटिन्ग्ज आन विमेन्स मूवमेन्ट लाईफ सो फार, द सैकेन्ड स्टेज | 1993 में फ्रीडन ने अपनी पुस्तक 'द फाउन्टेन ऑफ ऐज' में बूढ़े लोगों के सवालों को उठाया |"
@@ -231,23 +248,6 @@
         "content": {
           "hi": "एलिंडा फ्रिल, जो कि उनकी तीन दशकों तक मित्र रहीं ने फ्रीडन का एक 'मानचित्र बनाने वाली’के रूप में वर्णन किया - ऐसी महिला जिन्होंने मानचित्र बनाने शुरू किए, चाहें वे बिल्कुल सही नहीं थे। फ्रिल का कहना था कि \"शुरूआती नक्शे” कभी पूर्णतया सही नहीं होते। उनमें गलतियाँ होती हैं, वे महत्वपूर्ण स्थानों को शामिल करना भूल जाते हैं और कभी-कभी इनमें ऐसे महाद्वीप दिखाए गए होते हैं, जो कि पता चलता है कि वे हैं ही नहीं। पूर्ण रूप से सही दिशा न होने से कई बार हम किसी एक दिशा में भटक जाते हैं इसलिए चाहें फ्रीडन नारीवाद के वृहत रूप, जैसे कि आज हम देखते या समझते हैं, को ग्रहण नहीं कर पाईं, उनका महिला मुक्ति आन्दोलन में अपना स्थान है और यह स्थान उन्हें दिया ही जाना चाहिए।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article39 — image 1",
-              "hi": "लेख 39 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

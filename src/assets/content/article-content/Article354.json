@@ -1,6 +1,23 @@
 {
   "sections": [
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article354 — image 1",
+            "hi": "लेख 354 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "customYellowBox",
       "items": [
         {
@@ -22,27 +39,27 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article354 — image 1",
-            "hi": "लेख 354 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
     "hi": [
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article354 — image 1",
+              "hi": "लेख 354 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
       {
         "type": "customYellowBox",
         "items": [
@@ -63,23 +80,6 @@
             "content": {
               "hi": "लेकिन प्रबन्ध समिति ने अपनी जिम्मेदारियों को त्याग कर पचौरी को अपना समर्थन देना जारी रखा है। उन्होंने वक्तव्य जारी किया कि 'टेरी' की प्रबन्ध समिति द्वारा समीक्षा किए जाने तक पचौरी 'टेरी', 'टेरी' की प्रबन्ध समिति और 'टेरी' विश्वविद्यालय से छुट्टी पर रहेंगे। यौन उत्पीड़न के दोषी, जिसके खिलाफ मामला अदालत में लंबित है, को तनख्वाह समेत छुट्टी पर भेजने का मतलब है कि प्रबन्ध समिति न केवल कानून के खिलाफ काम कर रही है बल्कि यह रवैया निकाय में जेंडर न्याय के प्रति उसकी प्रतिबद्धता पर भी सवाल उठाता है। और यह कार्यस्थल पर यौन उत्पीड़न के खिलाफ महिलाओं का संरक्षण संबंधी 2015 के कानून के संदर्भ में महिला अधिकार एक्टिविस्टों की चिंताओं की भी पुष्टि करता है, क्योंकि यह कानून महिला कर्मियों की सुरक्षा की जिम्मेवारी नियोक्ताओं पर डालता है।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article354 — image 1",
-              "hi": "लेख 354 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

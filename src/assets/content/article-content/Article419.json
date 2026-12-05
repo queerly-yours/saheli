@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article419 — image 1",
+            "hi": "लेख 419 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "CHIPKO MOVEMENT"
@@ -41,6 +58,23 @@
       "content": {
         "en": "Bhanwari from Rajasthan is well known for her courageous fight for social change. Working as a Sathin in Bhateri village of Rajasthan, she has been challenging traditional casteist and patriarchal norms in society. While fighting against child marriage, she encountered the wrath of the upper castes and was gang raped by members of the powerful Gujar community. Despite this attempt to crush her, Bhanwari boldly continues to fight for justice, viewing her struggle as the struggle of all women."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article419 — image 2",
+            "hi": "लेख 419 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -79,6 +113,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article419 — image 3",
+            "hi": "लेख 419 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "KAMLESH"
@@ -95,51 +146,6 @@
       "content": {
         "en": "The Bhopal Gas Tragedy affected women l agitate for their rights"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article419 — image 1",
-            "hi": "लेख 419 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article419 — image 2",
-            "hi": "लेख 419 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article419 — image 3",
-            "hi": "लेख 419 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -181,6 +187,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article419 — image 1",
+              "hi": "लेख 419 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "चिपको आंदोलन"
@@ -199,6 +222,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article419 — image 2",
+              "hi": "लेख 419 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "रानी गुदियालो"
@@ -207,7 +247,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "उत्तर पूर्व के पहाड़ी इलाकों में रानी गुदियालो का नाम बच्चे-बच्चे को पता है। उत्तरी कचार पहाड़ी क्षेत्र से आज़ादी से पूर्व के सिविल अवज्ञा और जनजाति आंदोलनों को इन्होंने बखूबी नेतृत्व दिया ! तेरह साल की छोटी उम्र में ही वे गांव वालों को संगठित करके सत्याग्रह आयोजित करती थीं । जब आंदोलन बढ़ने लगा तो अंग्रेज गुदियालो के पीछे पड़ गये गुदियालो अपने साथियों सहित जंगलों में जा छिपीं। कुलियों से जबरदस्ती लिए जाने वाले लगान तथा बंधुआ मजदूरी के खिलाफ उन्होंने निरन्तर लड़ाई की।"
+          "hi": "उत्तर पूर्व के पहाड़ी इलाकों में रानी गुदियालो का नाम बच्चे-बच्चे को पता है। उत्तरी कचार पहाड़ी क्षेत्र से आज़ादी से पूर्व के सिविल अवज्ञा और जनजाति आंदोलनों को इन्होंने बखूबी नेतृत्व दिया! तेरह साल की छोटी उम्र में ही वे गांव वालों को संगठित करके सत्याग्रह आयोजित करती थीं । जब आंदोलन बढ़ने लगा तो अंग्रेज गुदियालो के पीछे पड़ गये गुदियालो अपने साथियों सहित जंगलों में जा छिपीं। कुलियों से जबरदस्ती लिए जाने वाले लगान तथा बंधुआ मजदूरी के खिलाफ उन्होंने निरन्तर लड़ाई की।"
         }
       },
       {
@@ -235,48 +275,8 @@
         }
       },
       {
-        "type": "subHeading",
-        "content": {
-          "hi": "कमलेश"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कमलेश का पति ट्रक ड्राइवर हैं। और वो अपने बच्चों के साथ घर में अकेली ही रहती है। मकान मालिक ने घर खाली करने के लिये मुकदमा किया और कमलेश का परिवार उसके खिलाफ कोर्ट से स्टे आर्डर लेकर आया । तब मकान मालिक ने पुलिस के साथ मिलकर कमलेश तथा उसके छोटे-छोटे बच्चों को मारा-पीटा। झूठे इल्जाम लगाकर उसे पुलिस थाने ले जाया गया जहां उस पर ज्यादती की गई। उसके 6 साल के बच्चे नरेश को इतना पीटा कि उसे जान ही गंवानी पड़ी। सहेली के सहयोग से इस प्रकरण के खिलाफ पुलिस आयुक्त, राज्यपाल तथा गृह मंत्र के सामने बार-बार अपील की गई लेकिन कोई असर नहीं हुआ । अब कमलेश पिछले 10 साल से कोर्ट में पुलिस के खिलाफ केस लड़ रही है। फिर भी अपराधी पुलिस अफसर अपनी नौकरी पर कायम हैं । कमलेश को तरह-तरह की धमकियां दी जाती हैं, पैसों का लालच दिया जाता है और अन्य हथकण्डे अपनाये जाते हैं कि तंग आकर वो कोर्ट से अपना केस वापस ले ले। किन्तु कमलेश ने हार नहीं मानी है। वो उन सामान्य व बहादुर औरतों में से एक है जो अन्याय के विरुद्ध निरन्तर संघर्ष कर रही हैं और जिनके नाम शायद कभी भी अख़बारों के पन्नों पर नहीं आयेंगे।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article419 — image 1",
-              "hi": "लेख 419 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article419 — image 2",
-              "hi": "लेख 419 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -290,6 +290,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "कमलेश"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कमलेश का पति ट्रक ड्राइवर हैं। और वो अपने बच्चों के साथ घर में अकेली ही रहती है। मकान मालिक ने घर खाली करने के लिये मुकदमा किया और कमलेश का परिवार उसके खिलाफ कोर्ट से स्टे आर्डर लेकर आया । तब मकान मालिक ने पुलिस के साथ मिलकर कमलेश तथा उसके छोटे-छोटे बच्चों को मारा-पीटा। झूठे इल्जाम लगाकर उसे पुलिस थाने ले जाया गया जहां उस पर ज्यादती की गई। उसके 6 साल के बच्चे नरेश को इतना पीटा कि उसे जान ही गंवानी पड़ी। सहेली के सहयोग से इस प्रकरण के खिलाफ पुलिस आयुक्त, राज्यपाल तथा गृह मंत्र के सामने बार-बार अपील की गई लेकिन कोई असर नहीं हुआ । अब कमलेश पिछले 10 साल से कोर्ट में पुलिस के खिलाफ केस लड़ रही है। फिर भी अपराधी पुलिस अफसर अपनी नौकरी पर कायम हैं । कमलेश को तरह-तरह की धमकियां दी जाती हैं, पैसों का लालच दिया जाता है और अन्य हथकण्डे अपनाये जाते हैं कि तंग आकर वो कोर्ट से अपना केस वापस ले ले। किन्तु कमलेश ने हार नहीं मानी है। वो उन सामान्य व बहादुर औरतों में से एक है जो अन्याय के विरुद्ध निरन्तर संघर्ष कर रही हैं और जिनके नाम शायद कभी भी अख़बारों के पन्नों पर नहीं आयेंगे।"
+        }
       }
     ]
   }

@@ -79,6 +79,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article115 — image 1",
+            "hi": "लेख 115 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Dignity‘. Regarding participation of women in violence, she said that the propaganda has motivated them to do it for safeguarding their religion Ahmedabad has a large working class [Dalits and OBCs] which was mobilised in the first 72 hours."
@@ -161,6 +178,23 @@
       "content": {
         "en": "At the same time, she said she draws hope from the fact that women have organised themselves internationally to confront such problems. Women have been able to bring the issues into the public arena but there are more challenges. Most often, women have not been able to move beyond bringing out investigative reports. As for getting justice, in accordance with either national or international laws, it is still very difficult. Even though Women in Black have been very active in Bosnia, and gained international recognition, their work is often trivialised and not accorded enough seriousness. Seema also spoke of the Comfort Women, victims of sexual crimes by the Japanese state who have finally, fifty years later, been able to force the Japanese government to recognise the violence meted out to them through trials in Japan, Korea, Netherlands, Philippines and Malaysia. The government acknowledged its role in these war crimes and has given compensation. This is one of the few instances when there has been some ‘success’ in bringing crimes against women into the public arena. Yet, much remains to be done."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article115 — image 2",
+            "hi": "लेख 115 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -253,6 +287,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article115 — image 3",
+            "hi": "लेख 115 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "As an activist on democratic rights for many years, she aired her disillusionment with the movement and spoke of how we need to think afresh if we have to make any impact whatsoever, In fact she said that the complicity of the state in the genocide in Gujarat, raised more questions and new challenges in terms of how we are going to combat the unconditional approval that the Chief Minister of Gujarat, Narendra Modi has received from the Prime Minister and the Deputy Prime Minister, and the consequent legitimisation of the horrors that occurred over almost four months in Gujarat."
@@ -323,6 +374,23 @@
       "content": {
         "en": "As for the dalit women‘s movement, she highlighted that it also bore some of the contradictions of the dalit movement, and even more importantly, woman within the dalit movement were yet to be accorded real positions of power. But she said she believed that dalit women can pose a challenge to increasing right wing mobilisation, but they need to prepare themselves. At the same time, other sections of society also have to get together and put up a challenge. At the end, she reasserted the need for broader and more consistent networking. She pointed out that despite the fact that we get together in moments of crises we are not able to sustain our work together, and that is our major weakness."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article115 — image 4",
+            "hi": "लेख 115 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -433,62 +501,6 @@
       "content": {
         "en": "At the end of the meeting, many of us felt that we had covered much ground; but so much more needs to be done: In terms of deliberations, in terms of strategies and in terms of actions on the ground."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article115 — image 1",
-            "hi": "लेख 115 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article115 — image 2",
-            "hi": "लेख 115 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article115 — image 3",
-            "hi": "लेख 115 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article115 — image 4",
-            "hi": "लेख 115 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -572,6 +584,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article115 — image 1",
+              "hi": "लेख 115 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -718,6 +747,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article115 — image 2",
+              "hi": "लेख 115 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -834,6 +880,23 @@
         "content": {
           "hi": "इस प्रस्तुति के बाद दिल्ली विश्वविद्यालय के शिक्षा विभाग की फरीदा खान ने “वर्तमान संदर्भ में मुस्लिम महिलाओं की पहचान के सवाल\" पर चर्चा की। मुस्लिम महिलाओं की पहचान के मुद्दे की बात करते हुए, फरीदा ने अपने निजी अनुभवों का भी विवरण दिया। उन्होंने बताया कि हालांकि वे कश्मीर के एक परंपरागत परिवार में जन्मी थीं लेकिन वे बहुत धार्मिक नहीं थी और स्वयं को कभी 'मुस्लिम औरत' के रूप मे नहीं देखा था, बल्कि हमेशा एक भारतीय महिला की हैसियत से ही देखा। लेकिन गुजरात जनसंहार के बाद हालात आकस्मिक रूप से बदल गए हैं। अव अचानक अनुभव हो रहा है कि वह और उसकी तरह की अन्य स्त्रियां कैसे (तथाकथित) 'हिंदू' संस्कृति से घिरी हुई हैं। इसके अलावा गुजरात जनसंहार के बाद एकाएक उनसे यह अपेक्षा की जा रही है कि वह 'मुस्लिम होने के नाते' बोलें। और उन्होंने बहुत ही उचित सवाल उठाया कि वे ऐसा क्यों करें।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article115 — image 3",
+              "hi": "लेख 115 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -969,6 +1032,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article115 — image 4",
+              "hi": "लेख 115 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दलित महिला आंदोलन के संदर्भ में, रजनी ने इस बात की ओर ध्यान आकर्षित किया कि दलित आंदोलन की तरह ही इस आंदोलन में भी कई अंतर्विरोध हैं और इस से भी अधिक महत्त्व की बात है कि दलित आंदोलन में कार्यरत महिलाओं को वास्तविक सत्ता से अभी भी दूर रखा जाता है। रजनी का मानना है कि दलित महिला आंदोलन दक्षिणपंथी ताकतों को चुनौती दे सकता है लेकिन इसके लिए उसे तैयार करने की ज़रूरत है। साथ ही, समाज के अन्य हिस्सों को भी इकठ्ठा होकर चुनौती देनी होगी। अंत में रजनी ने कहा कि व्यापक स्तर पर और सतत तरीके की नेटवर्किंग की ज़रूरत है। उन्होंने इस बात की ओर भी ध्यान दिलाया कि बेशक हम संकट की स्थितियों में इकठ्ठा हो जाते हैं लेकिन अपने काम को मिलकर जारी नहीं रख पाते और यही हमारी सबसे बड़ी कमज़ोरी है।"
@@ -1018,7 +1098,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "काम और रणनीतियों के कई पहलुओं पर भी चर्चा हुई। गुजरात में जारी कार्य: जनसंहार के बाद आतंक व उत्पीड़न के माहौल और जनसंहार की कुरूपता के वावजूद, गुजरात में अनेक व्यक्तियों और संगठनों द्वारा किए गए अनथक काम की बैठक में प्रशंसा की गई। इसके साथ ही, गुजरात के कई समूहों ने जारी राहत कार्य और काउंसलिंग, दस्तावेज़ीकरण, चर्चा और जन चेतना कार्यक्रमों, इत्यादि के लिए और अधिक कार्यकर्ताओं की ज़रूरत पर जोर दिया। कई बहुत ही कठिन चुनौतियां हैं जैसे, लोगों के बीच इस मुद्दे पर बात करना, विशेष रूप से बहुसंख्यक समुदाय की महिलाओं के साथ, सभी श्रेणी के घरों में बढ़ती हिंसा, बचे हुए परिवारों में हो रही आत्महत्याएं, इत्यादि। बहुत से छात्र जानना चाहते थे कि इन परिस्थितियों में वे किस प्रकार सहायता कर सकते थे गुजरात में जाकर या वहीं से जहां वे रहते और पढ़ते हैं। उन छात्रों को अमन एकता मंच और उसकी विभिन्न गतिविधियों से अवगत कराया गया !"
+          "hi": "काम और रणनीतियों के कई पहलुओं पर भी चर्चा हुई। गुजरात में जारी कार्य: जनसंहार के बाद आतंक व उत्पीड़न के माहौल और जनसंहार की कुरूपता के वावजूद, गुजरात में अनेक व्यक्तियों और संगठनों द्वारा किए गए अनथक काम की बैठक में प्रशंसा की गई। इसके साथ ही, गुजरात के कई समूहों ने जारी राहत कार्य और काउंसलिंग, दस्तावेज़ीकरण, चर्चा और जन चेतना कार्यक्रमों, इत्यादि के लिए और अधिक कार्यकर्ताओं की ज़रूरत पर जोर दिया। कई बहुत ही कठिन चुनौतियां हैं जैसे, लोगों के बीच इस मुद्दे पर बात करना, विशेष रूप से बहुसंख्यक समुदाय की महिलाओं के साथ, सभी श्रेणी के घरों में बढ़ती हिंसा, बचे हुए परिवारों में हो रही आत्महत्याएं, इत्यादि। बहुत से छात्र जानना चाहते थे कि इन परिस्थितियों में वे किस प्रकार सहायता कर सकते थे गुजरात में जाकर या वहीं से जहां वे रहते और पढ़ते हैं। उन छात्रों को अमन एकता मंच और उसकी विभिन्न गतिविधियों से अवगत कराया गया!"
         }
       },
       {
@@ -1164,62 +1244,6 @@
         "content": {
           "hi": "बैठक के अंत में, हम में से बहुतों ने महसूस किया कि हालांकि हमने काफी काम किया है लेकिन बहस और रणनीतियों के स्तर पर अभी भी बहुत कुछ करने को बाकी है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article115 — image 1",
-              "hi": "लेख 115 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article115 — image 2",
-              "hi": "लेख 115 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article115 — image 3",
-              "hi": "लेख 115 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article115 — image 4",
-              "hi": "लेख 115 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

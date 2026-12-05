@@ -176,6 +176,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article261 — image 2",
+            "hi": "लेख 261 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Events that define history have had a significant impact on the women’s movement. The communal riots in 1984 following the assassination of Indira Gandhi was a watershed of sorts for women’s groups, who responded wholeheartedly to the situation. Jaya Srivastava from Ankur, who worked along with Saheli, and other groups to resettle Sikh widows talked about their work with the 940 women, of whom about 100-200 became close to the groups working with them. “It was a daunting task — we were clueless about how to support these women to rebuild their lives,” said Jaya. She spoke of the challenges of trying to tackle problems on a day to day basis — one woman, with four children who married again so that there would be someone to look after her children, two girls who wanted to marry outside the community. Building support systems was a challenge then, and continues to be so even today."
@@ -348,6 +365,23 @@
       "content": {
         "en": "But along with the spread of feminism has come a certain institutionalisation, and the State as well as market forces have all adopted the language of the movement. Alongside has come a strong backlash, especially in the media. Although reality is starkly oppressive for the majority of women in India, the access to resources and autonomy that certain sections of women have managed to achieve has been projected as an achievement of all women. And is the women’s movement capable of grappling with these challenges?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article261 — newsletter illustration 3",
+            "hi": "लेख 261 — पत्रिका का चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -678,40 +712,6 @@
       "content": {
         "en": "****"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article261 — image 2",
-            "hi": "लेख 261 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article261 — newsletter illustration 3",
-            "hi": "लेख 261 — पत्रिका का चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -888,6 +888,23 @@
         "content": {
           "hi": "स्वायत्त महिला आंदोलन के इतिहास की बात करते हुए पैमिला फिलीपोज़ ने आंदोलन के एक और प्रमुख अभियान को याद किया। इस अभियान की शुरूआत एक पत्र से हुई थी जो लोतिका सरकार व तीन अन्य साथियों ने मिलकर लिखा था। इस पत्र में उन्होंने मथुरा बलात्कार मामले में सर्वोच्च न्यायालय के निर्णय की आलोचना की थी। पुलिस हिरासत में महिलाओं के प्रति हिंसा और बलात्कार कानून में संशोधन संबंधित मुद्दों पर अभियान चलाने के लिए मुंबई में बलात्कार विरोधी मंच का गठन हुआ था। बाद में उसका दायरा बढ़ाकर उसे नारी अत्याचार विरोधी मंच का नाम दिया गया और आज वह इसी नाम से जाना जाता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article261 — image 2",
+              "hi": "लेख 261 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1074,6 +1091,23 @@
         "content": {
           "hi": "एक्शन इण्डिया की भारती, जो सहेली के शुरूआती काल में सहेली की सदस्या थीं, ने कहा, \"अपने बारे में यह कह सकती हूं कि मैंने अपना कार्यकर्ती का जीवन नारीवाद सोच के साथ शुरू नहीं किया था। पहले मैं यू.पी. के एक गांव के जन-आंदोलन में कार्यरत थी। सहेली में आने के बाद मैं नारीवादी आंदोलन के साथ जुड़ी। और इसी आंदोलन के कारण मां के साथ मेरी करीबी बढ़ी।\" आगे उसने कहा कि \"नारीवादी आंदोलन के अपने अंतर्द्वंद है और इसमें आपसी कड़वाहट भी बहुत है। परंतु इनके बावजूद आंदोलन की व्यापकता को नकारा नहीं जा सकता। देश के चारों कोनों में किसी भी गांव में जाने पर वहां नारीवाद की आवाज सुनाई देती हैं- कहीं पूरी गूंज के साथ और कहीं दबी आवाज में।\""
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article261 — newsletter illustration 3",
+              "hi": "लेख 261 — पत्रिका का चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1280,40 +1314,6 @@
         "content": {
           "hi": "वहां मौजूद सभी सहेलियों और प्रतिभागियों के लिए यह एक ऐतिहासिक दिन था। सहेली के लिए सवालों का सिलसिला कभी खत्म नहीं होता। उन सवालों के जवाब या हल ढूंढना कोई सरल बात नहीं। लेकिन हमें उम्मीद है कि मुद्दों पर बहस को जारी रखने और अपनी राजनीति स्पष्ट कर रणनीतियां तय कर पाने से हम आंदोलन को आगे बढ़ा पाएंगी। यही उम्मीद हमें शक्ति प्रदान करती है और हमारा उत्साह बढ़ाती है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article261 — image 2",
-              "hi": "लेख 261 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article261 — newsletter illustration 3",
-              "hi": "लेख 261 — पत्रिका का चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

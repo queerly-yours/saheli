@@ -118,6 +118,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article368 — image 1",
+            "hi": "लेख 368 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Who has been the subject of these movements, which 'woman' has had centre stage in these campaigns and discussions and who has been left behind/ out/ on the margins?"
@@ -200,6 +217,23 @@
       "content": {
         "en": "In particular we could look at: How do we look at partnerships with the state along with constant targeting and persecution of some parts of the movements? What impact does our relationship with the state have on our own ways of being and doing? Does it have something to do with the 9-5isation of our movements? How do we deal with the issues relating to service providing as opposed to social change; the fact of gender mainstreaming and its impact on the work of groups and campaigns; nationalism and how it impacts our work/solidarities. How all kinds of funding (or absence of it) impacts our work. What are the visions of systemic change?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article368 — image 2",
+            "hi": "लेख 368 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -304,6 +338,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article368 — image 3",
+            "hi": "लेख 368 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The speakers and other participants raised many questions. Does a disabled person need special training to take care of her health and hygiene with even more care required during illnesses? How does she negotiate the possible different nature of personal relationships when even able-bodied persons do not have guidance or counselling available? What kind of sex-education can be had? How to ensure self-sufficiency and self-sustainability for the disabled? How to prevent sexual and other physical abuse of the person? How to cope with mental instability and psychological problems if they arise? How to prevent recurrence of hysterectomies as a major form of violence on the bodies of mentally handicapped women? In which way technological developments can create hurdles for  the disabled person? On the other hand, how to make best use of technologies to overcome disabilities? What will be the notions of beauty? Can and should disabled women consider having biological children? if a woman wishes to have a biological child can assisted reproductive technology be used? When physical disability strikes due to illnesses in later life such as cancer, diabetes, stroke etc. how does the society, physician, family and the individual concerned look at it and handle it?"
@@ -334,6 +385,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article368 — image 4",
+            "hi": "लेख 368 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "While the debate was extremely lively it was obvious that there is a serious dilemma in front of the feminist movement regarding abortion of the disabled foetus and someone wondered whether lack of energy in working to prevent sex-selective abortions is because of this dilemma! It was also speculated that those women who do think about pregnancy, child-bearing, child-rearing seriously may have a child of a certain kind in their mind and a right to have that kind of child may be the basic premise with which they begin the process of motherhood. Should this right be denied? Since disability cannot be painted with a single brush-stroke, no uni-dimensional answer is possible either! Finally, the co-ordinators of the session had to put a stop to further discussions after getting a sense from the house that the complex nature of the issues involved need to be analysed further, more cycles of debate are essential and at least today the potential answers can be seen as various shades of grey."
@@ -362,6 +430,23 @@
       "content": {
         "en": "She began by asking if technology will ever be able to determine whether the child born today would be transgender or homosexual when it grows up! She described the physical and mental violence she had to face because while growing up she looked like a boy and felt like a girl. Unlike people who fit into male and female categories, trans people have no way to get advice, learn, understand what they are and why they feel what they feel. She also said that upper class people can live on their own and may not have pressures to earn money. People from poor households like hers mostly have no option but to join the hijra community with begging or sex work as two major options of livelihood, whether the person is educated or illiterate. She also highlighted physical trauma and expense of sex-change operations. Finding a partner who would understand the trauma and struggle the individual with male-to-female change has gone through and establish a durable relationship is extremely difficult. Apart from being treated as social outcasts for most of their lives such people are also legal outcasts. The situation is changing very slowly and in some application forms 'other' is a category which has made an appearance. After the sharing of her story it was apparent to the participants that despite an active support from the feminist movement and participation in the LGBT movement many complexities of life of 'others' remain beyond comprehension."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article368 — newsletter illustration 5",
+            "hi": "लेख 368 — पत्रिका का चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -416,79 +501,6 @@
       "content": {
         "en": "The session lasted for more than two hours. About 35 people actively engaged in the discussions whereas there were many others who were enjoying the conversations. Many of the areas which we initially thought could and should be addressed remained unaddressed; some areas simply got left behind because some of the speaker participants could not attend the meeting."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article368 — image 1",
-            "hi": "लेख 368 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article368 — image 2",
-            "hi": "लेख 368 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article368 — image 3",
-            "hi": "लेख 368 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article368 — image 4",
-            "hi": "लेख 368 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article368 — newsletter illustration 5",
-            "hi": "लेख 368 — पत्रिका का चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -605,6 +617,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article368 — image 1",
+              "hi": "लेख 368 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इन आंदोलनों का विषय कौन रही है; कौन सी 'महिला' इन अभियानों व चर्चाओं के केंद्र में रही और किसको या किनको इनसे बाहर या हाशिए पर रखा गया?"
@@ -689,6 +718,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article368 — image 2",
+              "hi": "लेख 368 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "सत्र 6: नारीवादी लामबंदी के तरीके"
@@ -721,7 +767,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "अंत में लगा इस बैठक की योजना व इसके आयोजन के लिए जो भी समय लगा वो सफल रहा। हमें कई बहनों (और कुछ प्रेमियों !) से काफी अर्से के बाद मिलने का मौका मिला। चर्चाएं सुबह से देर रात तक किसी न किसी कमरे में जारी रहीं। और कोई भी नारीवादी सभा कुछ अड्डा बाज़ी व कुछ गाने-बजाने के बिना कैसे पूरी हो सकती है इसका लुत्फ हमने एक शाम को उठाया। ."
+          "hi": "अंत में लगा इस बैठक की योजना व इसके आयोजन के लिए जो भी समय लगा वो सफल रहा। हमें कई बहनों (और कुछ प्रेमियों!) से काफी अर्से के बाद मिलने का मौका मिला। चर्चाएं सुबह से देर रात तक किसी न किसी कमरे में जारी रहीं। और कोई भी नारीवादी सभा कुछ अड्डा बाज़ी व कुछ गाने-बजाने के बिना कैसे पूरी हो सकती है इसका लुत्फ हमने एक शाम को उठाया। ."
         }
       },
       {
@@ -733,7 +779,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "हम पूरी तरह से उत्साहित होकर दिल्ली वापस आई, कुछ थकी हुई लेकिन और अधिक पाने की चाहत के साथ !"
+          "hi": "हम पूरी तरह से उत्साहित होकर दिल्ली वापस आई, कुछ थकी हुई लेकिन और अधिक पाने की चाहत के साथ!"
         }
       },
       {
@@ -791,6 +837,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article368 — image 3",
+              "hi": "लेख 368 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "वक्ताओं और अन्य सहभागियों ने कई सवाल उठाए। क्या किसी निःशक्त महिला को अपने स्वास्थ्य व स्वच्छता का ध्यान रखने के लिए किसी खास प्रशिक्षण की आवश्यकता है तथा बीमारी के दौरान और भी अधिक देख-भाल की ज़रूरत पड़ती होगी? वो कैसे विभिन्न प्रकृति के निजी संबंधों को संभालती होगी जबकि ‘सक्षम’ शरीर के लोगों को भी परामर्श व मार्गदर्शन उपलब्ध नहीं? किस प्रकार की सेक्स शिक्षा की व्यवस्था होनी चाहिए? निःशक्त व्यक्ति के लिए आत्मनिर्भरता और जीविकोर्पाजन कैसे सुनिश्चित किए जा सकते हैं? व्यक्ति के यौन एवं अन्य शारीरिक शोषण को कैसे रोक सकते हैं? यदि कोई मानसिक अस्थिरता या मनोवैज्ञानिक समस्या उत्पन्न होती है तो उससे कैसे निपटा जाए? मानसिक रूप से निःशक्त महिलाओं के गर्भाशय निकालने की हिंसात्मक प्रवृत्ति को दोहराए जाने से कैसे रोक सकते हैं? तकनीकी विकास निःशक्त व्यक्ति के लिए किस प्रकार की बाधाएँ उत्पन्न कर सकते हैं? दूसरी ओर ऐसे विचार भी सामने आए कि निःशक्तता पर काबू पाने के लिए तकनीकों का सदुपयोग कैसे किया जा सकता है? सुंदरता की धारणाएँ कैसी होंगी? क्या निःशक्त महिलाओं को जैविक बच्चे पैदा करने के बारे में सोचना चाहिए या वे ऐसा सोच सकती हैं? यदि कोई महिला जैविक बच्चा पैदा करना चाहती है तो क्या सहायक प्रजनन तकनीक का इस्तेमाल किया जा सकता है? बाद के जीवन में किसी बीमारी, जैसे कैंसर, मधुमेह, दिल का दौरा, आदि के कारण यदि शारीरिक निःशक्तता उत्पन्न होती है तो समाज, चिकित्सक, परिवार तथा संबंधित व्यक्ति उस स्थिति को कैसे देखते हैं और उससे कैसे जूझते हैं?"
@@ -827,6 +890,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article368 — image 4",
+              "hi": "लेख 368 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "बहस काफी दिलचस्प थी और यह बात स्पष्ट रूप से उभर कर आई कि नारीवादी आंदोलन के लिए निःशक्त भ्रूण के गर्भपात के मुद्दे पर गंभीर दुविधा थी और किसी एक ने शक जाहिर किया कि लिंग - चयनात्मक गर्भपात की रोकथाम के लिए कार्यवाही में जोश की कमी का कारण कहीं यह दुविधा तो नहीं थी। इस बात का भी अंदाजा लगाया गया कि जो महिलाएँ गर्भावस्था जारी रख बच्चे को पैदा करने और उसे पालने-पोसने के बारे में गंभीरता से सोचती हैं तो शायद उनके दिमाग में कहीं न कहीं किसी खास तरह के बच्चे की छवि होती होगी और उस बच्चे को जन्म देने का अधिकार उनके मातृत्व की प्रक्रिया की ओर बढ़ने में मूल आधार हो सकता है। तो सवाल उठता है कि क्या उन्हें इस अधिकार से वंचित रखा जाए? चूँकि निःशक्तता कोई ऐसा जीव या पदार्थ नहीं कि एक बार ब्रश फेरने से उसे रेखांकित किया जा सके, इसलिए कोई एक -आयामी जवाब भी संभव नहीं! अंत में, सत्र की संयोजिकाओं को इस बहस को यहीं रोकना पड़ा क्योंकि इस बात का अहसास हो गया था कि मुद्दों की जटिलताओं के मद्देनज़र उनका और विश्लेषण करने तथा बहस का सिलसिला जारी रखने की ज़रूरत है और कम से कम आज के सत्र में जो संभावित जवाब आए, उन्हें एक धुँधले प्रतिबिम्ब की तरह देख सकते हैं जिन्हें आगे स्पष्ट करने की आवश्यकता है।"
@@ -851,6 +931,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article368 — newsletter illustration 5",
+              "hi": "लेख 368 — पत्रिका का चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "एक नवजात शरीर के बाहरी जननांगों की पहचान के आधार पर जेंडर निर्धारित करने की समस्याओं को भी संबोधित किया गया। जन्म से ही जेंडर निर्धारित कर देने पर व्यक्ति को उसी निर्धारित जेंडर के अनुसार व्यवहार करने, उससे समझौता करने, उसी साँचे में ढलने और सहज होने के लिए मजबूर किया जाता है। संयोग से जिनके निर्धारित लिंग और उनके जेंडर में द्वन्द्व नहीं होता (जिन्हें सिस - जेंडर यानि कि जन्म-निर्धारित जेंडर के रूप में माना जाता है), वे इस निर्धारण के ज्ञान पर सवाल नहीं उठाते और बहुसंख्यक इस श्रेणी के होते हैं लेकिन, जो द्वन्द्व का सामना करते हैं (जिन्हें ट्रान्सजेंडर माना जाता है), वे लोग सवाल करते हैं। जब सिस - महिला के प्रति पुरुषों की 'घूरती निगाहें' दिक्कत देती हैं तो ट्रान्स - लोगों के प्रति वही नज़र बदतर हो सकती है।"
@@ -865,7 +962,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "'युवा' नारीवादियों द्वारा चलाए और उन्हीं के नेतृत्व में जारी हाल के कुछ अभियानों ने इस बात की गुंजाइश पैदा की है कि उनके अभियानों के लिए 'अधेड़' नारीवादियों के उत्साह के अलग स्तरों और समर्थन के बारे में चर्चा की जा सके। दो उदाहरण दिए गए 'गुलाबी (पिंक) चड्डी' अभियान और दूसरा 'बेशर्मी / बदचलन मोर्चा (स्लट वॉक)'। अभियानों के नाम खुद उन मुद्दों को ज़ाहिर करते हैं जिनपर पारंपरिक रूप से खुलकर और सार्वजनिक तौर पर चर्चा या बहस नहीं होती - महिलाओं के अंतर्वस्त्र और अपने शरीर का इस्तेमाल कर नकद वसूली करने वाली महिलाएँ !"
+          "hi": "'युवा' नारीवादियों द्वारा चलाए और उन्हीं के नेतृत्व में जारी हाल के कुछ अभियानों ने इस बात की गुंजाइश पैदा की है कि उनके अभियानों के लिए 'अधेड़' नारीवादियों के उत्साह के अलग स्तरों और समर्थन के बारे में चर्चा की जा सके। दो उदाहरण दिए गए 'गुलाबी (पिंक) चड्डी' अभियान और दूसरा 'बेशर्मी / बदचलन मोर्चा (स्लट वॉक)'। अभियानों के नाम खुद उन मुद्दों को ज़ाहिर करते हैं जिनपर पारंपरिक रूप से खुलकर और सार्वजनिक तौर पर चर्चा या बहस नहीं होती - महिलाओं के अंतर्वस्त्र और अपने शरीर का इस्तेमाल कर नकद वसूली करने वाली महिलाएँ!"
         }
       },
       {
@@ -877,7 +974,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "यह बात भी उठी कि हम आलोचना करने, खारिज करने और विकल्पों के सुझाव देने में देरी नहीं करतीं , लेकिन वास्तविक भागीदारी से दूर भागती हैं। और जब हम भाग लेती हैं तो अपनी राजनीतिक मजबूरियों के कारण या फिर जब हम अपनी भागीदारी को किसी 'गंभीर' मुद्दे के साथ जोड़ पाती हैं ! उदाहरण के लिए, 'गुलाबी चड्डी' अभियान के लिए शुरु में महिला समूह और अन्य नारीवादी निरुत्साही थे, लेकिन दक्षिणपंथी ताकतों के प्रतिघात को देखते हुए बहुत से नारीवादी इस अभियान को ताकत व समर्थन देने के लिए जुड़े।"
+          "hi": "यह बात भी उठी कि हम आलोचना करने, खारिज करने और विकल्पों के सुझाव देने में देरी नहीं करतीं, लेकिन वास्तविक भागीदारी से दूर भागती हैं। और जब हम भाग लेती हैं तो अपनी राजनीतिक मजबूरियों के कारण या फिर जब हम अपनी भागीदारी को किसी 'गंभीर' मुद्दे के साथ जोड़ पाती हैं! उदाहरण के लिए, 'गुलाबी चड्डी' अभियान के लिए शुरु में महिला समूह और अन्य नारीवादी निरुत्साही थे, लेकिन दक्षिणपंथी ताकतों के प्रतिघात को देखते हुए बहुत से नारीवादी इस अभियान को ताकत व समर्थन देने के लिए जुड़े।"
         }
       },
       {
@@ -891,79 +988,6 @@
         "content": {
           "hi": "यह सत्र दो घंटों से ज़्यादा चला। करीब 35 महिलाएँ सक्रिय रूप से चर्चा में भाग ले रही थीं जबकि कई अन्य इस बातचीत को दिलचस्पी के साथ सुन रही थी। हम कई बिंदुओं को संबोधित नहीं कर पाए हालांकि शुरु में हमने सोचा था कि उन पर चर्चा ज़रूर करनी व होनी चाहिए। कुछ पहलू इसलिए छूट गए क्योंकि कुछ वक्ता बैठक में शामिल नहीं हो पाई। कुल मिलाकर सत्र ज्ञानवर्धक और दिलचस्प रहा।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article368 — image 1",
-              "hi": "लेख 368 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article368 — image 2",
-              "hi": "लेख 368 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article368 — image 3",
-              "hi": "लेख 368 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article368 — image 4",
-              "hi": "लेख 368 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article368 — newsletter illustration 5",
-              "hi": "लेख 368 — पत्रिका का चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

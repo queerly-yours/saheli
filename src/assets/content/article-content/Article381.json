@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article381 — image 1",
+            "hi": "लेख 381 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Her account of the case and all the arguments surrounding it are nothing less than thorough. While most people may be aware of at least some of the details surrounding the issue, it's interesting to look at the way arguments evolve in groups like the FOB. Many of the details of events in the campaign were ones that actually took place - for instance, the protest in which activists burst into the Union Carbide office in Delhi, a contentious event which led to a great deal of argument among activists across the political spectrum. While the book itself is a work of fiction, there are many things and conversations that are familiar. It helps that the characters are believable - for the most part, committed and passionate individuals, while at the same time struggling with their own fears, personal convictions and egos. For instance, the protagonist, Avidha, is a committed journalist, dealing with a bad relationship she can't completely let go of, constantly questions herself - her weakness in dealing with the married man she is in love with, and what she sees as her faltering commitment to the campaign."
@@ -31,44 +48,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "We see different approaches towards activism and the clashes that come with them, as well as the tensions that arise between people who work very closely together and are also part of each other's lives. The book often seems to illustrate what we already know -\tthat one's personal and political lives are never separate. Things like power, love, camaraderie, and self-doubt are constantly looked at and described, in ways that would not be out of place in any other kind of novel, but there is a unique gaze here - that friendships and intimacy are linked to politics in many ways, that personality and relationships have a role to play in political interactions - these are connections and patterns that, as feminists, we are both doomed and privileged to play out, often consciously."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The book does not sugarcoat the experience of political activism. Along with the intense idealism and the kind of bonds that form between people, there is the frustration and bitterness, the unpleasantness and judgement. We are made to see the commitment, but also the inconsistencies in how these people choose to live, in how they choose to relate to and treat each other. A novel like this needs to be self-deprecating, which it quite successfully is - this is made particularly clear in the bit where the activists from Delhi and those from Bhopal come together in Delhi to protest. Important questions are thrown up about class, what it means for a group of largely middle-class and relatively privileged activists to represent a group of decidedly disenfranchised people, and the compromises that wind up being made. In this scenario, the effectiveness of the story is in not stating these discrepancies outright, but in illustrating them through conversations and actual situations. This is, unfortunately, not true of the entire book, in which at a few points it feels like one is being told about fairly complex dynamics that would be better shown to the reader in other ways."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The real strength of the novel, however, is in its portrayal of the activists involved in the Friends of Bhopal. Each of the major characters is fleshed out complete with histories and distinct personalities. Again, it is the relationships between these people that are complex and significant. When the main character, Avidha, makes a decision that forces her to alienate herself from her parents she turns to her 'circle', in which she feels a similar lack of support in the beginning. Eventually, though, there is an acceptance - an almost familial acceptance although, to the book's credit, this comparison is only made a couple of times. What is striking is that while the characters in the book are outspoken and vocal, it is the quieter, most unexpected moments that are moving."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "So many years after the tragedy, this is a significant book, both as a reminder of the events of the tragedy and the case surrounding it, and as an affectionate looking back at the campaign and the people who were involved in it."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article381 — image 1",
-            "hi": "लेख 381 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
         {
           "type": "image",
           "url": "/2.jpg",
@@ -83,8 +65,20 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "We see different approaches towards activism and the clashes that come with them, as well as the tensions that arise between people who work very closely together and are also part of each other's lives. The book often seems to illustrate what we already know -\tthat one's personal and political lives are never separate. Things like power, love, camaraderie, and self-doubt are constantly looked at and described, in ways that would not be out of place in any other kind of novel, but there is a unique gaze here - that friendships and intimacy are linked to politics in many ways, that personality and relationships have a role to play in political interactions - these are connections and patterns that, as feminists, we are both doomed and privileged to play out, often consciously."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The book does not sugarcoat the experience of political activism. Along with the intense idealism and the kind of bonds that form between people, there is the frustration and bitterness, the unpleasantness and judgement. We are made to see the commitment, but also the inconsistencies in how these people choose to live, in how they choose to relate to and treat each other. A novel like this needs to be self-deprecating, which it quite successfully is - this is made particularly clear in the bit where the activists from Delhi and those from Bhopal come together in Delhi to protest. Important questions are thrown up about class, what it means for a group of largely middle-class and relatively privileged activists to represent a group of decidedly disenfranchised people, and the compromises that wind up being made. In this scenario, the effectiveness of the story is in not stating these discrepancies outright, but in illustrating them through conversations and actual situations. This is, unfortunately, not true of the entire book, in which at a few points it feels like one is being told about fairly complex dynamics that would be better shown to the reader in other ways."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -98,6 +92,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The real strength of the novel, however, is in its portrayal of the activists involved in the Friends of Bhopal. Each of the major characters is fleshed out complete with histories and distinct personalities. Again, it is the relationships between these people that are complex and significant. When the main character, Avidha, makes a decision that forces her to alienate herself from her parents she turns to her 'circle', in which she feels a similar lack of support in the beginning. Eventually, though, there is an acceptance - an almost familial acceptance although, to the book's credit, this comparison is only made a couple of times. What is striking is that while the characters in the book are outspoken and vocal, it is the quieter, most unexpected moments that are moving."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "So many years after the tragedy, this is a significant book, both as a reminder of the events of the tragedy and the case surrounding it, and as an affectionate looking back at the campaign and the people who were involved in it."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -121,6 +127,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article381 — image 1",
+              "hi": "लेख 381 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "किताब में केस व उसकी दलीलों का विस्तृत वर्णन किया गया है। हालांकि कई लोगों को केस की दलीलों के बारे में पता होगा, लेकिन फ्रैन्ड्ज़ ऑफ भोपाल जैसे समूहों में किस तरह से चर्चाएं होती हैं, यह अत्यंत रुचिकर रूप से प्रस्तुत किया गया है। अभियान के कई वाकयात वैसे ही दिए गए हैं जैसे वे हुए थे - जैसे कि, एक विरोध प्रदर्शन के दौरान कार्यकर्ताओं का दिल्ली में यूनियन कार्बाइड के औफिस में घुस जाना, एक ऐसी घटना जिस पर देश भर के कार्यकर्ताओं का भी मतभेद रहा । हालांकि यह किताब एक काल्पनिक"
@@ -139,44 +162,9 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "अभियान में जुड़े लोगों के काम करने के अलग अलग तरीकों ओर उनसे जुड़े मतभेदों के कारण साथ में काम करने वाले और एक दूसरे की जिंदगियों का हिस्सा बने लोगों के बीच तनाव भी देखने को मिलते हैं। कई जगहों पर किताब उस तथ्य की पुष्टि करती है जो हम अच्छी तरह से जानते हैं कि हमारे निजी व राजनैतिक जीवन में कोई अंतर नहीं होता । शक्ति, प्रेम, सौहार्द और आत्मसंदेह को पूरी किताब में समय समय पर दिखाया गया है - जो किसी अन्य किताब में शायद अजीब नहीं लगता, पर यहां उसे एक अलग नज़र से देखा गया है - कि दोस्तियां और प्रेम हमारी राजनीति से जुड़े होते हैं, कि हमारे व्यक्तित्व और रिश्तों की हमारे राजनैतिक जीवन में अहम भूमिका होती है - यह ऐसे जुड़ाव और मिसालें हैं, जिन्हें नारीवादी होने के नाते, निभाने के लिए हम अभिशप्त भी हैं और हमें ही इन्हें निभाने का गौरव भी प्राप्त है।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इस किताब में राजनैतिक कार्यकर्ता के जीवन को बढ़ा चढ़ा के नहीं दिखाया गया है । गहन आदर्शवाद और लोगों के बीच गहरे रिश्तों के साथ साथ, हताशा और कड़वाहट, विद्वेश और पूर्वधारणाएं भी होती हैं। जहां हमें कार्य के प्रति समर्पण की भावना दिखाई गई है वहीं इन लोगों के जीवन व्यतीत करने और उनके रिश्तों की असंगतियों को भी दिखाया गया है । ऐसी कहानी का आत्म विरोधी होना ज़रूरी है, जो यह सफलता से हासिल कर लेती है - विशेषकर उस समय, जब दिल्ली और भोपाल के कार्यकर्ता दिल्ली में विरोध प्रदर्शन के लिए एकत्रित होते हैं । इस समय कई अहम सवाल उठते हैं - कार्यकर्ताओं के बीच वर्ग की असमानता, कि मध्यम वर्गीय कार्यकर्ताओं द्वारा अधिकार - वंचित लोगों का प्रतिनिधित्व किए जाने का क्या मतलब होता है, और उसके कारण किस प्रकार के समझौते करने पड़ जाते हैं। ऐसी स्थिति में, यह कहानी इन मतभेदों को स्पष्ट न कहते हुए, लोगों के बीच बातचीत और वास्तविक घटनाओं के माध्यम से दर्शाती है। लेकिन ऐसा पूरी किताब के विषय में नहीं कहा जा सकता, क्योंकि कई जगह ऐसा लगता है कि प्रक्रियाओं के विषय जटिल कुछ बताया जा रहा है, जिसे किसी और तरह बताया जाता तो पढ़ने में और अच्छा लगता ।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "लेकिन इस किताब की सबसे बड़ी मज़बूती है, फ्रैन्ड्ज़ ऑफ भोपाल समूह के कार्यकर्ताओं का निरूपण । सभी प्रमुख किरदारों के व्यक्तित्व को अच्छी तरह से, उनके इतिहास व चरित्र चित्रण के साथ पेश किया गया है। इन किरदारों के बीच आपसी रिश्ते जटिल व महत्वपूर्ण हैं । जब प्रमुख नायिका, अविधा एक ऐसा निर्णय लेती है जिसके कारण वह अपने मां-बाप से अलग होने के लिए मजबूर हो जाती है, तो वह अपने दोस्तों की ओर मुख करती है, लेकिन वहां भी उसे शुरुआत में कोई सहयोग नहीं मिलता । अंततः हालांकि उसे स्वीकार कर लिया जाता है - जो एक परिवार में स्वीकार किए जाने जैसा ही होता है - लेखक को श्रेय देना होगा कि उसने यह तुलना बार बार नहीं दोहराई है । इस कहानी के पात्र हालांकि काफी मुखर हैं, उनके बीच चुप्पी भरे पल मार्मिक हैं।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इस त्रासदी के इतने वर्षों बाद इससे जुड़ी घटनाओं और कोर्ट केस की याद दिलाने के साथ साथ अभियान और उसमें जुड़े कार्यकर्ताओं की ओर एक स्नेह भरी नज़र डालने के उद्देश्य से लिखी गई यह किताब काफी महत्वपूर्ण है।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article381 — image 1",
-              "hi": "लेख 381 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/2.jpg",
@@ -191,8 +179,20 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "अभियान में जुड़े लोगों के काम करने के अलग अलग तरीकों ओर उनसे जुड़े मतभेदों के कारण साथ में काम करने वाले और एक दूसरे की जिंदगियों का हिस्सा बने लोगों के बीच तनाव भी देखने को मिलते हैं। कई जगहों पर किताब उस तथ्य की पुष्टि करती है जो हम अच्छी तरह से जानते हैं कि हमारे निजी व राजनैतिक जीवन में कोई अंतर नहीं होता । शक्ति, प्रेम, सौहार्द और आत्मसंदेह को पूरी किताब में समय समय पर दिखाया गया है - जो किसी अन्य किताब में शायद अजीब नहीं लगता, पर यहां उसे एक अलग नज़र से देखा गया है - कि दोस्तियां और प्रेम हमारी राजनीति से जुड़े होते हैं, कि हमारे व्यक्तित्व और रिश्तों की हमारे राजनैतिक जीवन में अहम भूमिका होती है - यह ऐसे जुड़ाव और मिसालें हैं, जिन्हें नारीवादी होने के नाते, निभाने के लिए हम अभिशप्त भी हैं और हमें ही इन्हें निभाने का गौरव भी प्राप्त है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस किताब में राजनैतिक कार्यकर्ता के जीवन को बढ़ा चढ़ा के नहीं दिखाया गया है । गहन आदर्शवाद और लोगों के बीच गहरे रिश्तों के साथ साथ, हताशा और कड़वाहट, विद्वेश और पूर्वधारणाएं भी होती हैं। जहां हमें कार्य के प्रति समर्पण की भावना दिखाई गई है वहीं इन लोगों के जीवन व्यतीत करने और उनके रिश्तों की असंगतियों को भी दिखाया गया है । ऐसी कहानी का आत्म विरोधी होना ज़रूरी है, जो यह सफलता से हासिल कर लेती है - विशेषकर उस समय, जब दिल्ली और भोपाल के कार्यकर्ता दिल्ली में विरोध प्रदर्शन के लिए एकत्रित होते हैं । इस समय कई अहम सवाल उठते हैं - कार्यकर्ताओं के बीच वर्ग की असमानता, कि मध्यम वर्गीय कार्यकर्ताओं द्वारा अधिकार - वंचित लोगों का प्रतिनिधित्व किए जाने का क्या मतलब होता है, और उसके कारण किस प्रकार के समझौते करने पड़ जाते हैं। ऐसी स्थिति में, यह कहानी इन मतभेदों को स्पष्ट न कहते हुए, लोगों के बीच बातचीत और वास्तविक घटनाओं के माध्यम से दर्शाती है। लेकिन ऐसा पूरी किताब के विषय में नहीं कहा जा सकता, क्योंकि कई जगह ऐसा लगता है कि प्रक्रियाओं के विषय जटिल कुछ बताया जा रहा है, जिसे किसी और तरह बताया जाता तो पढ़ने में और अच्छा लगता ।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -206,6 +206,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लेकिन इस किताब की सबसे बड़ी मज़बूती है, फ्रैन्ड्ज़ ऑफ भोपाल समूह के कार्यकर्ताओं का निरूपण । सभी प्रमुख किरदारों के व्यक्तित्व को अच्छी तरह से, उनके इतिहास व चरित्र चित्रण के साथ पेश किया गया है। इन किरदारों के बीच आपसी रिश्ते जटिल व महत्वपूर्ण हैं । जब प्रमुख नायिका, अविधा एक ऐसा निर्णय लेती है जिसके कारण वह अपने मां-बाप से अलग होने के लिए मजबूर हो जाती है, तो वह अपने दोस्तों की ओर मुख करती है, लेकिन वहां भी उसे शुरुआत में कोई सहयोग नहीं मिलता । अंततः हालांकि उसे स्वीकार कर लिया जाता है - जो एक परिवार में स्वीकार किए जाने जैसा ही होता है - लेखक को श्रेय देना होगा कि उसने यह तुलना बार बार नहीं दोहराई है । इस कहानी के पात्र हालांकि काफी मुखर हैं, उनके बीच चुप्पी भरे पल मार्मिक हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस त्रासदी के इतने वर्षों बाद इससे जुड़ी घटनाओं और कोर्ट केस की याद दिलाने के साथ साथ अभियान और उसमें जुड़े कार्यकर्ताओं की ओर एक स्नेह भरी नज़र डालने के उद्देश्य से लिखी गई यह किताब काफी महत्वपूर्ण है।"
+        }
       }
     ]
   }

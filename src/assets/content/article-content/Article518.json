@@ -7,6 +7,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article518 — image 1",
+            "hi": "लेख 518 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "According to the Anti-dowry Cell set up by the Police Commissioner, Delhi;"
@@ -223,6 +240,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article518 — image 2",
+            "hi": "लेख 518 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In Saheli, women daily recall the mental and physical torture they are being subjected to."
@@ -233,6 +267,23 @@
       "content": {
         "en": "But we cannot generalise that such incidents happen within the first few years of marriage, nor are they all related to \"dowry demands\". An alcoholic husband will force his wife to part with household money to buy his drinks, or not give her enough. A working woman will hand over her entire pay packet to her husband or mother-in-law and will ask for travel and lunch allowance. A husband will sell his wife's jewellery for developing his business, depriving her of her savings and security."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article518 — image 3",
+            "hi": "लेख 518 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -351,51 +402,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article518 — image 1",
-            "hi": "लेख 518 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article518 — image 2",
-            "hi": "लेख 518 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article518 — image 3",
-            "hi": "लेख 518 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -406,6 +412,23 @@
           "hi": "हर सुबह जब हम अखबार खोलते हैं, तो हमें एक या दो ऐसी महिलाओं की खबरें मिलती हैं जो \"खाना बनाते समय\" या \"दूध गर्म करते समय\" जल गईं। इन घटनाओं को आमतौर पर \"दहेज हत्या\" कहा जाता है। जलने की ये घटनाएँ महिलाओं पर होने वाली हिंसा का एक चरम रूप हैं। दुनिया के किसी भी अन्य देश में महिलाओं को \"कम दहेज\" लाने के कारण जलाकर मार डालने की घटनाएँ सामने नहीं आई हैं। दिल्ली में, ऐसी घटनाओं ने चिंताजनक रूप ले लिया है। क्या ये दुर्घटनाएँ हैं? आत्महत्याएँ हैं? या हत्याएँ हैं?"
         },
         "class": "fw-bold"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article518 — image 1",
+              "hi": "लेख 518 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -506,6 +529,34 @@
           "hi": "लेकिन हम यह आम राय नहीं बना सकते कि ऐसी घटनाएँ शादी के शुरुआती कुछ सालों में ही होती हैं, और न ही ये सभी घटनाएँ \"दहेज की माँग\" से जुड़ी होती हैं। एक शराबी पति अपनी पत्नी से घर-खर्च के पैसे देने के लिए मजबूर करेगा जिससे कि वो अपने लिए शराब खरीद सके, या उसे ज़रूरत अनुसार पैसे नहीं देगा। एक कामकाजी महिला अपनी पूरी तनख्वाह अपने पति या सास को सौंप देगी, और फिर उनसे आने-जाने और दोपहर के खाने के लिए खर्चा माँगेगी। एक पति अपना कारोबार बढ़ाने के लिए अपनी पत्नी के गहने बेच देगा, जिससे औरत अपनी बचत और सुरक्षा दोनों से वंचित हो जाती है।"
         },
         "class": "fw-bold"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article518 — image 2",
+              "hi": "लेख 518 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article518 — image 3",
+              "hi": "लेख 518 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -628,51 +679,6 @@
             "content": {
               "hi": "हम आपसे अनुरोध करते हैं कि उपरोक्त मामले पर चर्चा के लिए कोई सुविधाजनक समय दिया जाए।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article518 — image 1",
-              "hi": "लेख 518 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article518 — image 2",
-              "hi": "लेख 518 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article518 — image 3",
-              "hi": "लेख 518 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

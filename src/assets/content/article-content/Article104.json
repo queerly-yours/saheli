@@ -19,16 +19,67 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article104 — image 1",
+            "hi": "लेख 104 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "LABIA’s report looks at the various aspects of respondents’ lives in order to understand how gender identities are negotiated in different spaces, as well as the kinds of violence people face when they refuse to conform to normative forms of gender expression. The study reveals experiences of violence that respondents faced within their natal homes, and talks about how the family is very often a site of oppression, especially for those who do not conform to gender norms. The report also looks at how violence and intolerance in educational institutions and workspaces often limits access to education and work for trans* and other non-normatively identified people. An interesting aspect that this study reveals was to do with the threat that was very often experienced in public spaces – for many trans* people, women-only spaces are often major sites of harassment, for example, women’s toilets or compartments on trains. The report addresses problems of access to services because of the individual’s gender transgression."
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article104 — image 2",
+            "hi": "लेख 104 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "One of the major themes in ‘Breaking the Binary’ is of examining queer feminist groups and spaces and their engagements with gender and transgender identity, beginning with LABIA itself. The report also talks about other groups that LABIA engaged with during the course of the study, like Sappho, Sahayatrika, LesBiT and Sampoorna. The study raises questions about how queer and feminist groups can evolve a better understanding of gender as non-binary and nuanced, as part of the struggles against heteronormativity and patriarchy. It further goes on to point out how violence against gender transgressive PAGFB needs to be understood not only in terms of public spaces but private spaces as well, and how the demands of groups dealing with these issues need to be expanded to include this reality."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article104 — image 3",
+            "hi": "लेख 104 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -64,6 +115,23 @@
       "content": {
         "en": "An important concern that ‘Towards Gender Inclusivity’ addresses at length is what demands can and should be made of the state, and this is among the conversations conducted through interviews. The report expresses misgivings with the consultation processes around these issues, as well as with the idea of state-recognised gender identity, which runs the risk of creating even more problems, such as only including certain fixed identities, leaving no room for a nuanced and flexible understanding of gender. The study explores, in detail, the possibility of using existing laws to fight violence and discrimination against people with non-normative gender identities, rather than creating new laws."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article104 — image 4",
+            "hi": "लेख 104 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -140,62 +208,6 @@
       "content": {
         "en": "~~~~The report can be downloaded from orinam.net/towardsgender-inclusivity-sunilmohan-and-sumathi-murthy/"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article104 — image 1",
-            "hi": "लेख 104 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article104 — image 2",
-            "hi": "लेख 104 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article104 — image 3",
-            "hi": "लेख 104 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article104 — image 4",
-            "hi": "लेख 104 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -219,16 +231,67 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article104 — image 1",
+              "hi": "लेख 104 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "लाबिया की रिपोर्ट भागीदारों के जीवन के विभिन्न पहलुओं पर नज़र डालती है, यह समझने के लिए कि अलग-अलग जगहों और क्षेत्रों में जेंडर पहचानों के साथ लोगों को किस तरह के समझौते करने पड़ते हैं और मानकीय लिंग अभिव्यक्ति के अनुरूप न चलने पर उन लोगों को किस तरह की हिंसा का सामना करना पड़ता है। अध्ययन उत्तरदाताओं के अपने जन्म घरों में हिंसा का सामना करने के अनुभव दर्शाता है और बताता है कि किस तरह अक्सर परिवार ही उत्पीड़न स्थल बन जाता है, खासकर उन के लिए जो मानकीय लैंगिक व्यवहार के अनुरूप नहीं चलते। रिपोर्ट में यह भी बताया गया है कि शैक्षिक संस्थानों तथा कार्यस्थलों में हिंसा व असहिष्णुता ट्रान्स-लोगों और अन्य गैर-मानकीय पहचान के लोगों के लिए शिक्षा व काम के अवसरों की पहुँच में बाधा डालते हैं। यह रिपोर्ट एक दिलचस्प पहलू पर प्रकाश डालती है, जिसका संबंध सार्वजनिक स्थलों पर बहुत बार खतरों का सामना करने से है कई-ट्रान्स-लोगों के लिए केवल महिलाओं के लिए आरक्षित स्थान, जैसे शौचालय, रेल में महिलाओं के डिब्बे, उत्पीड़न की अक्सर मुख्य जगह होती हैं। मानकीय लिंग व्यवहार का उल्लंघन करने पर व्यक्ति के लिए सेवाओं की पहुँच की समस्या को भी यह रिपोर्ट संबोधित करती है।"
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article104 — image 2",
+              "hi": "लेख 104 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "'ब्रेकिंग द बाइनरी' का एक मुख्य विषय है क्वीयर समलैंगिक नारीवादी समूहों व स्थानों तथा लिंग एवं ट्रान्सजेंडर पहचान के सवाल पर उनके कार्यों की जाँच करना, जिसकी शुरुआत लाबिया से की। रिपोर्ट अन्य समूहों, जैसे सैफो, सहयात्रिका, लेस्बिट और समपूर्ण के बारे में भी बात करती है जिनके साथ लाबिया ने अध्ययन के दौरान काम किया। अध्ययन के अनुसार, विषमलैंगिकता के मानकीकरण व पितृसत्ता के खिलाफ संघर्षों में क्वियर और नारीवादी समूह जेंडर के गैर-बाइनरी होने एवं लिंग की बारीकियों की एक बेहतर समझ विकसित कर सकते हैं। अध्ययन यह भी बताता है कि मानकीय लिंग व्यवहार का उल्लंघन करने पर व्यक्ति के खिलाफ हिंसा को केवल सार्वजनिक स्थलों के संदर्भ में ही नहीं बल्कि निजी स्थलों के संदर्भ में भी देखने की ज़रूरत है। और इन मुद्दों पर कार्यरत समूहों की मांगों में इस हकीकत को शामिल करने के लिए उन्हें विस्तारित करना चाहिए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article104 — image 3",
+              "hi": "लेख 104 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -241,6 +304,23 @@
         "content": {
           "hi": "'टुवर्डस् जेंडर इन्क्लूसिविटी’ रिपोर्ट एक महत्वपूर्ण चिंता को विस्तार से संबोधित करती है कि राज्य से कौन सी मांगे की जा सकती हैं या कौन सी करनी चाहिए, और यह साक्षात्कार के माध्यम से आयोजित बातचीत के दौरान चर्चा का विषय रहा। यह रिपोर्ट इन मुद्दों संबंधी परामर्श प्रक्रियाओं पर आशंका व्यक्त करती है। और साथ ही राज्य की मान्यता प्राप्त जेंडर पहचान के विचार का भी भय जाहिर करती है जिससे समस्याएं और अधिक बढ़ सकती हैं। उदाहरण के लिए, जेंडर की सूक्ष्म व लचीली समझ के लिए कोई जगह न छोड़कर केवल कुछ निश्चित पहचानों को शामिल करना। यह अध्ययन गैर-मानकीय जेंडर पहचान वाले लोगों के खिलाफ हिंसा और भेद-भाव से लड़ने के लिए नए कानून बनाने के बजाय मौजूदा कानून उपयोग करने की संभावना की पड़ताल भी विस्तार से करता है। दोनों रिपोर्टें लोगों द्वारा चुनी पहचान की जटिलताओं को मानते हुए गैर-मानकीय जेंडरों और यौनिकताओं को समझने की ज़रूरत पर ज़ोर देती हैं। जैसा कि 'टुवर्डस् जेंडर इन्क्लूसिविटी के आखिरी अध्याय में कहा, “सही मायने में 'निजी' को अपनाने का अर्थ है अपनी बहुत ही 'निजी'-चाहतों को अपनी यौनिक करीबियों एवं अपने शरीरों के बारे में अपनी धारणाओं समेत-अपनी राजनीति में शामिल करना\"। \"ब्रेकिंग द बाइनरी' ने भी बिल्कुल सही निष्कर्ष निकाला कि “जेंडर सहमति से तय होना चाहिए\"।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article104 — image 4",
+              "hi": "लेख 104 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -265,62 +345,6 @@
         "content": {
           "hi": "रिपोर्ट orinam.net/ towards- gender-inclusivity-sunil-mohan-and-sumathi-murthy/  डाउनलोड कर सकते हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article104 — image 1",
-              "hi": "लेख 104 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article104 — image 2",
-              "hi": "लेख 104 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article104 — image 3",
-              "hi": "लेख 104 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article104 — image 4",
-              "hi": "लेख 104 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

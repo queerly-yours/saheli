@@ -13,26 +13,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Women activists and lawyers have repeatedly asserted that capital punishment for rape is no answer when women who are raped have to endure a cumbersome and traumatic process of prosecution, face hostile police, defence lawyers and judges, and be subject to humiliating and insensitive questioning in the presence of men and the rapists in courts. Moreover, loopholes in the procedures most often work to the benefit of the accused, long drawn trials compel the victim to live with the trauma for years. Not to mention the commonplace collusion of police and the investigating authorities with the culprits."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "In case after case, we have seen that it is not the lack of sufﬁcient deterrence in the form of stringent punishment like death sentence, but the manner in which the legal and judicial systems work to ‘safeguard’ the rapist instead of the victim. In addition of course, is the fact that given social prejudices which compel the women to live a life of shame instead of the rapist. We ask the Home Minister to find out the reasons given in various judgements for granting acquittals or for giving very insigniﬁcant punishments and then make his decisions instead of trying to make political gain through dangerous populist statements."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Capital punishment is nothing but cold-blooded execution by the State, legitimised by law. Arguing against capital punishment for rape in no way implies leniency towards rapists. Rape is a heinous crime that must be severely punished. A swift, effective and sensitive legal system is likely to be the most effective deterrent."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -44,7 +26,25 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Women activists and lawyers have repeatedly asserted that capital punishment for rape is no answer when women who are raped have to endure a cumbersome and traumatic process of prosecution, face hostile police, defence lawyers and judges, and be subject to humiliating and insensitive questioning in the presence of men and the rapists in courts. Moreover, loopholes in the procedures most often work to the benefit of the accused, long drawn trials compel the victim to live with the trauma for years. Not to mention the commonplace collusion of police and the investigating authorities with the culprits."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In case after case, we have seen that it is not the lack of sufficient deterrence in the form of stringent punishment like death sentence, but the manner in which the legal and judicial systems work to ‘safeguard’ the rapist instead of the victim. In addition of course, is the fact that given social prejudices which compel the women to live a life of shame instead of the rapist. We ask the Home Minister to find out the reasons given in various judgements for granting acquittals or for giving very insignificant punishments and then make his decisions instead of trying to make political gain through dangerous populist statements."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/2.jpg",
@@ -57,6 +57,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Capital punishment is nothing but cold-blooded execution by the State, legitimised by law. Arguing against capital punishment for rape in no way implies leniency towards rapists. Rape is a heinous crime that must be severely punished. A swift, effective and sensitive legal system is likely to be the most effective deterrent."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -74,10 +80,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article70 — image 1",
+              "hi": "लेख 70 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "महिला ऐक्टिविस्टों और वकीलों ने कई बार इस बात पर जोर दिया कि बलात्कार जैसे अपराध का हल मृत्युदण्ड नहीं है, जबकि अक्सर हमें यही देखने को मिला कि न्याय प्रणालियों व जांच प्रक्रियाओं की खामियां अपराधी के पक्ष में ही काम करती हैं। लम्बे अर्से तक चलने वाले मुकदमे के कारण पीड़ित महिला उस मानसिक सदमे को सालों तक झेलने के लिए मजबूर होती है। यही नहीं, बलात्कार की शिकार महिलाओं को मुकदमे के दौरान पुलिस, वकीलों और जजों के प्रतिरोधी रवैये का ही सामना नहीं करना पड़ता वल्कि बलात्कारियों व अन्य पुरुषों की मौजूदगी में उन्हें अपमानजनक व असंवेदनशील सवालों से भी जूझना पड़ता हैं। इसके अलावा, अपराधियों के साथ पुलिस व जांच अधिकारियों की मिलीभगत की बात किसी से छिपी नहीं है। बलात्कार के अनेक मुकदमों में हमने यही देखा कि अपराधी के छूट जाने का कारण मृत्युदण्ड जैसी कड़ी सज़ाओं की कमी नहीं वल्कि वे कानूनी और न्यायिक व्यवस्थाएं थीं जो पीड़िता के बजाय वलात्कारी के हितों का ही 'संरक्षण' करती थीं। इसके अलावा, सामाजिक पूर्वाग्रह बलात्कारी के बजाय पीड़ित महिला को ही शर्मनाक जिंदगी बिताने के लिए मजबूर करते हैं। हम गृह मंत्री से मांग करते हैं कि वे उन सभी न्यायिक फैसलों में दिए गए कारणों की जांच करें जिनमें बलात्कारियों को या तो छोड़ दिया गया या फिर बहुत ही मामूली सज़ा दी गई। उसके बाद ही इस विषय पर अपना निर्णय लें और राजनैतिक लाभ के लिए ऐसे खतरनाक लोकवादी (पाप्युलिस्ट) वक्तव्यों का सहारा न लें।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article70 — image 2",
+              "hi": "लेख 70 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -132,34 +172,6 @@
         "content": {
           "hi": "और यह केवल 2001 में दर्ज किए मामलों की संख्या है..."
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article70 — image 1",
-              "hi": "लेख 70 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article70 — image 2",
-              "hi": "लेख 70 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

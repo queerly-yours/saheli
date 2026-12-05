@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article463 — image 1",
+            "hi": "लेख 463 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Then one day, almost 6 weeks later she saw him. She recognized his face instantly. She would never forget those faces in all her life. Suddenly, her mind exploded. No, she would not hold her tongue and drown in silence. She was going to speak. To take action. Revenge her wrong. She wanted to be free again, to regain her self-respect."
@@ -71,23 +88,6 @@
       "content": {
         "en": "Another woman silenced."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article463 — image 1",
-            "hi": "लेख 463 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -142,6 +142,23 @@
         "class": "fs-italic"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article463 — image 1",
+              "hi": "लेख 463 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "फिर एक दिन, लगभग 6 हफ़्ते बाद, उसने उसे देखा। उसने तुरंत उसका चेहरा पहचान लिया। वह अपनी पूरी ज़िंदगी में उन चेहरों को कभी नहीं भूल सकती थी। अचानक, उसका दिमाग़ फट-सा गया। नहीं, अब वह चुप नहीं रहेगी और खामोशी में डूबकर नहीं मरेगी। वह अब बोलेगी। कदम उठाएगी। अपने साथ हुए अन्याय का बदला लेगी। वह फिर से आज़ाद होना चाहती थी, अपना आत्म-सम्मान वापस पाना चाहती थी।"
@@ -182,23 +199,6 @@
           "hi": "एक और औरत को चुप करा दिया गया।"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article463 — image 1",
-              "hi": "लेख 463 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

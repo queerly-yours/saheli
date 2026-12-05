@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article188 — image 1",
+            "hi": "लेख 188 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Another motivating factor in reaching out to young women stems from a historic view of the women’s movement. Through its peaks and troughs, over the last century, we find that each time women are forced to raise the same issues, make the same demands. The gains made do not seem to carry over from one generation to the other."
@@ -31,38 +48,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Our experience with these programmes has been mixed. Many women have not heard about women’s organisations and hardly know how to react. Sometimes, we find ourselves having to live down the myth propagated about us such as ‘those weird, aggressive, immoral man-hating women’. The heterogeneity of the group also poses problems at times. As in any group, the vocal English speaking women tend to dominate. Those seeking information do not always get enough. Though many of the issues touch upon their lives (eg as dowry, sexual harassment, media, health) the women find it hard to look at these issues personally. Their education, family and social environment, have already created such strong stereotypes, myths and illusions that they find it easier to views these issues as someone else’s problem rather than their own."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "However, this is not to say that college students are apathetic to their environment. Women students have protested vehemently against sexual harassment on the campus. They participated in the Anti-Sati demonstrations and our campaign against obscene hoardings. More and more colleges are also organizing workshops on the legal rights of women. In the last few years, several colleges have started women’s development cells. This is a positive step though it will take time for these colleges to develop programmes of interest to their students."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "On our part, we see a need to do more preparatory work. We need to do more preparatory work. We need to spend more time building up informal networks with younger women, as also preparing material on issues of interest. We believe there is a vast potential among young women to carry forward the fight for women’s liberation. It is for us to build the bridges and carry the movement forward."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article188 — image 1",
-            "hi": "लेख 188 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
         {
           "type": "image",
           "url": "/2.jpg",
@@ -77,8 +65,14 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "Our experience with these programmes has been mixed. Many women have not heard about women’s organisations and hardly know how to react. Sometimes, we find ourselves having to live down the myth propagated about us such as ‘those weird, aggressive, immoral man-hating women’. The heterogeneity of the group also poses problems at times. As in any group, the vocal English speaking women tend to dominate. Those seeking information do not always get enough. Though many of the issues touch upon their lives (eg as dowry, sexual harassment, media, health) the women find it hard to look at these issues personally. Their education, family and social environment, have already created such strong stereotypes, myths and illusions that they find it easier to views these issues as someone else’s problem rather than their own."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -90,7 +84,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "However, this is not to say that college students are apathetic to their environment. Women students have protested vehemently against sexual harassment on the campus. They participated in the Anti-Sati demonstrations and our campaign against obscene hoardings. More and more colleges are also organizing workshops on the legal rights of women. In the last few years, several colleges have started women’s development cells. This is a positive step though it will take time for these colleges to develop programmes of interest to their students."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/4.jpg",
@@ -103,6 +109,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "On our part, we see a need to do more preparatory work. We need to do more preparatory work. We need to spend more time building up informal networks with younger women, as also preparing material on issues of interest. We believe there is a vast potential among young women to carry forward the fight for women’s liberation. It is for us to build the bridges and carry the movement forward."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -120,6 +132,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article188 — image 1",
+              "hi": "लेख 188 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "कम उम्र की महिलाओं तक पहुँचने का एक और प्रेरक कारण महिला आंदोलन का ऐतिहासिक दृष्टिकोण है। पिछली एक सदी के दौरान इसके उतार-चढ़ावों के बीच हम देखते हैं कि हर बार महिलाओं को वही मुद्दे फिर से उठाने और वही माँगें दोहराने के लिए मजबूर होना पड़ता है। एक पीढ़ी द्वारा हासिल की गई उपलब्धियाँ अगली पीढ़ी तक पहुँचती हुई दिखाई नहीं देतीं।"
@@ -132,38 +161,9 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "इन कार्यक्रमों के साथ हमारा अनुभव मिला-जुला रहा है। कई महिलाओं/छात्राओं ने महिला संगठनों के बारे में नहीं सुना है और उन्हें यह भी मुश्किल से पता होता है कि कैसी प्रतिक्रिया दें। कभी-कभी हमें हमारे बारे में फैलाए गए मिथकों का असर कम करने के लिए प्रयास करना पड़ता है, जैसे कि 'वे अजीब, आक्रामक, अनैतिक, पुरुष-विरोधी महिलाएँ हैं'। समूह की विविधता भी कई बार समस्या पैदा करती है। किसी भी समूह की तरह, मुखर अंग्रेज़ी बोलने वाली महिलाएँ अक्सर हावी हो जाती हैं। जानकारी पाने की इच्छा रखने वाली महिलाओं को हमेशा पर्याप्त जानकारी नहीं मिल पाती। हालाँकि कई मुद्दे उनके जीवन को प्रभावित करते हैं, (जैसे दहेज, यौन उत्पीड़न, मीडिया, स्वास्थ्य) फिर भी महिलाओं के लिए इन मुद्दों को व्यक्तिगत रूप से देखना कठिन होता है। उनकी शिक्षा, पारिवारिक और सामाजिक वातावरण ने पहले ही इतने मजबूत रूढ़िवादी विचार, मिथक और भ्रम पैदा कर दिए हैं कि उन्हें इन मुद्दों को अपनी समस्या के बजाय किसी और की समस्या के रूप में देखना आसान लगता है।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हालाँकि, इसका यह अर्थ नहीं है कि कॉलेज की छात्राएँ अपने परिवेश के प्रति उदासीन हैं। महिला छात्राओं ने परिसर में यौन उत्पीड़न के खिलाफ जोरदार विरोध किया है। उन्होंने सती-विरोधी प्रदर्शनों और अश्लील होर्डिंग्स के खिलाफ हमारे अभियान में भाग लिया। अधिक से अधिक कॉलेज अब महिलाओं के कानूनी अधिकारों पर कार्यशालाएँ भी आयोजित कर रहे हैं। पिछले कुछ वर्षों में कई कॉलेजों ने महिला विकास प्रकोष्ठ शुरू किए हैं। यह एक सकारात्मक कदम है, हालाँकि इन कॉलेजों को अपनी छात्राओं की रुचि के कार्यक्रम विकसित करने में समय लगेगा।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हमारी ओर से, हम अधिक तैयारी का काम करने की ज़रुरत देखते हैं। हमें युवा महिलाओं के साथ अनौपचारिक नेटवर्क बनाने में अधिक समय देना होगा, साथ ही रुचि के मुद्दों पर सामग्री भी तैयार करनी होगी। हमारा मानना है कि छात्राओं में महिलाओं की मुक्ति के संघर्ष को आगे बढ़ाने की अपार क्षमता है। यह हम पर निर्भर है कि हम सेतु बनाएँ और आंदोलन को आगे बढ़ाएँ।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article188 — image 1",
-              "hi": "लेख 188 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/2.jpg",
@@ -178,8 +178,14 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "इन कार्यक्रमों के साथ हमारा अनुभव मिला-जुला रहा है। कई महिलाओं/छात्राओं ने महिला संगठनों के बारे में नहीं सुना है और उन्हें यह भी मुश्किल से पता होता है कि कैसी प्रतिक्रिया दें। कभी-कभी हमें हमारे बारे में फैलाए गए मिथकों का असर कम करने के लिए प्रयास करना पड़ता है, जैसे कि 'वे अजीब, आक्रामक, अनैतिक, पुरुष-विरोधी महिलाएँ हैं'। समूह की विविधता भी कई बार समस्या पैदा करती है। किसी भी समूह की तरह, मुखर अंग्रेज़ी बोलने वाली महिलाएँ अक्सर हावी हो जाती हैं। जानकारी पाने की इच्छा रखने वाली महिलाओं को हमेशा पर्याप्त जानकारी नहीं मिल पाती। हालाँकि कई मुद्दे उनके जीवन को प्रभावित करते हैं, (जैसे दहेज, यौन उत्पीड़न, मीडिया, स्वास्थ्य) फिर भी महिलाओं के लिए इन मुद्दों को व्यक्तिगत रूप से देखना कठिन होता है। उनकी शिक्षा, पारिवारिक और सामाजिक वातावरण ने पहले ही इतने मजबूत रूढ़िवादी विचार, मिथक और भ्रम पैदा कर दिए हैं कि उन्हें इन मुद्दों को अपनी समस्या के बजाय किसी और की समस्या के रूप में देखना आसान लगता है।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -191,7 +197,19 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हालाँकि, इसका यह अर्थ नहीं है कि कॉलेज की छात्राएँ अपने परिवेश के प्रति उदासीन हैं। महिला छात्राओं ने परिसर में यौन उत्पीड़न के खिलाफ जोरदार विरोध किया है। उन्होंने सती-विरोधी प्रदर्शनों और अश्लील होर्डिंग्स के खिलाफ हमारे अभियान में भाग लिया। अधिक से अधिक कॉलेज अब महिलाओं के कानूनी अधिकारों पर कार्यशालाएँ भी आयोजित कर रहे हैं। पिछले कुछ वर्षों में कई कॉलेजों ने महिला विकास प्रकोष्ठ शुरू किए हैं। यह एक सकारात्मक कदम है, हालाँकि इन कॉलेजों को अपनी छात्राओं की रुचि के कार्यक्रम विकसित करने में समय लगेगा।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
           {
             "type": "image",
             "url": "/4.jpg",
@@ -204,6 +222,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारी ओर से, हम अधिक तैयारी का काम करने की ज़रुरत देखते हैं। हमें युवा महिलाओं के साथ अनौपचारिक नेटवर्क बनाने में अधिक समय देना होगा, साथ ही रुचि के मुद्दों पर सामग्री भी तैयार करनी होगी। हमारा मानना है कि छात्राओं में महिलाओं की मुक्ति के संघर्ष को आगे बढ़ाने की अपार क्षमता है। यह हम पर निर्भर है कि हम सेतु बनाएँ और आंदोलन को आगे बढ़ाएँ।"
+        }
       }
     ]
   }

@@ -147,16 +147,10 @@ a:active {
 
 .article-subheading {
   font-size: 18px;
-  color: #ae84e8;
+  color: #a87be6;
   margin: 24px 0 8px 0;
   
-  &.subh-en {
-    font-weight: 500;
-  }
-
-  &.subh-hi {
-    font-weight: 600;
-  }
+  font-weight: 600;
 }
 
 .article-poetry {
@@ -169,9 +163,28 @@ a:active {
   .article-poetry { margin: 0; line-height: 1.8; white-space: pre-wrap; }
 }
 
+.article-container .article-subheading {
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.article-container[lang='hi'] {
+  .article-subheading { font-size: 20px; line-height: 1.55; }
+  .quote-text { font-size: clamp(21px, 2.8vw, 26px); line-height: 1.6; font-weight: 400; }
+}
+
 .image-combo.editorial-figure {
   margin: 24px 0;
   img { max-width: 100%; height: auto; }
+}
+
+:host .article-container .custom-yellow-box .article-subheading {
+  color: #a87be6;
+  font-size: 18px;
+}
+:host .article-container[lang='hi'] .custom-yellow-box .article-subheading {
+  font-size: 20px;
+  line-height: 1.55;
 }
 
 .article-poetry-author {
@@ -250,7 +263,7 @@ a:active {
   }
 
   .article-subheading {
-    color: inherit;
+    color: #a87be6;
     font-weight: 700;
     line-height: 1.4;
     margin: 22px 0 10px;
@@ -442,43 +455,30 @@ a:active {
 }
 
 .image-combo {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 66.666%;
+  max-width: 66.666%;
   gap: 16px;
-  justify-content: flex-start;
+  align-items: start;
   margin: 24px 0;
 
+  .image-row { display: flex; gap: 16px; align-items: start; }
   .image-combo-item {
+    flex-basis: 0;
     display: flex;
     flex-direction: column;
-    flex: 1 1 220px;
-    width: auto;
     min-width: 0;
-
     img {
-      width: min(100%, 66.666%);
-      max-width: 66.666%;
+      display: block;
+      width: 100%;
+      max-width: 100%;
       height: auto;
+      object-fit: contain;
     }
   }
-}
-
-.image-combo.newsletter-images {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: 12px;
-
-  .image-combo-item img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-  }
-
-  &.newsletter-triptych { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  &.newsletter-single { grid-template-columns: minmax(0, 1fr); max-width: 480px; }
-  &.newsletter-emblem { grid-template-columns: minmax(0, 1fr); max-width: 220px; margin-inline: auto; }
+  &.newsletter-single { width: min(66.666%, 480px); }
+  &.newsletter-emblem { width: min(66.666%, 220px); }
 }
 
 .custom-yellow-box.newsletter-poem {
@@ -502,8 +502,8 @@ a:active {
 }
 
 @media (max-width: 640px) {
-  .image-combo.newsletter-images,
-  .image-combo.newsletter-images.newsletter-triptych { grid-template-columns: minmax(0, 1fr); }
+  .image-combo .image-row { flex-direction: column; }
+  .image-combo .image-combo-item { width: 100%; }
   .custom-yellow-box.newsletter-poem {
     grid-template-columns: minmax(0, 1fr);
     > .image-combo { grid-column: 1; grid-row: auto; margin-top: 16px; }

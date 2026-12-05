@@ -49,6 +49,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article191 — image 1",
+            "hi": "लेख 191 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "By the mid 1980s, Shahjehan Apa and Satyarani Chadha were already icons, symbols of hope for many other women facing domestic violence, as well as abuse and murder in the name of dowry. Joined by their own personal pain and what was by now a growing political conviction, they initiated a forum for parents of dowry victims to come together. What started as a parents association crystallised as an NGO called Shaktishalini in 1987, one of the first non-governmental shelters for women in crisis in Delhi. Continuing Saheli’s long association with both of them, we inevitably sent women to them for legal aid and refuge after we stopped our crisis intervention work., Apa and Satyarani’s fight for justice had now become a fight for justice for every newest entrant to Shaktishalini."
@@ -61,38 +78,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Vina-di’s association with women’s studies and the movement are well known, but what was less public was knowledge that she lived through the last phases of the Indian independence movement to get rid of the “damned British” as she would say. Quite the rolling stone, she changed several jobs before starting the Centre for Women’s Development Studies in Delhi at the age of 53 – an institute that continues to make women’s studies history to this date. But even that was not enough for Vina-di. The once wide-eyed constitutionalist became one of India’s leading women’s activists, organising women against dowry deaths, economic rights, sex selection and many other issues well unto the end."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Separated by geography, time and age from all these women, was the Pune based Sharmila Rege. At first sight she may have seemed like a frail little woman at the table she was seated at, the podium she was speaking from or the classrooms she was teaching in. But that was only until you heard Sharmila speak, or picked up a book or paper she had written and were confronted with her voice of conviction, her clarity of thought, and the fearlessness with which she pushed against the boundaries. Questioning entrenched knowledge systems, posing hard questions about the invisibility of caste and non brahmin perspectives on caste and asking self-reflexively why the world of academics remained so wilfully ignorant of what she called the divide between the ‘theoretical brahmans’ and the ‘empirical shudras’. Sharmila’s work on caste and patriarchy was – and remains – perhaps the single most important contribution to the feminist understanding of, and engagement with, caste."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "In her last published work, “Against the Madness of Manu”, she argued for Ambedkar’s vision and politics to be central to our feminisms by invoking his ideological fight against Brahminical patriarchy, and work on how the caste system engenders graded violence against women. Even as she pushed us to re-think the boundaries of our feminisms, and re-examine the role of caste in our politics (often taking us way out of our comfort zones), Sharmila was aware that she was straining friendships and solidarities. But she believed in the resilience of our shared politics, sometimes even more than we did. With humour, heart and conviction, she took us on feminist journeys unanticipated. Just as she did with countless students she taught at the Krantijyoti Savitribai Phule Women’s Studies Centre for over a decade. And as her work will do for generations of others to come."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article191 — image 1",
-            "hi": "लेख 191 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
         {
           "type": "image",
           "url": "/2.jpg",
@@ -107,8 +95,20 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "Vina-di’s association with women’s studies and the movement are well known, but what was less public was knowledge that she lived through the last phases of the Indian independence movement to get rid of the “damned British” as she would say. Quite the rolling stone, she changed several jobs before starting the Centre for Women’s Development Studies in Delhi at the age of 53 – an institute that continues to make women’s studies history to this date. But even that was not enough for Vina-di. The once wide-eyed constitutionalist became one of India’s leading women’s activists, organising women against dowry deaths, economic rights, sex selection and many other issues well unto the end."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Separated by geography, time and age from all these women, was the Pune based Sharmila Rege. At first sight she may have seemed like a frail little woman at the table she was seated at, the podium she was speaking from or the classrooms she was teaching in. But that was only until you heard Sharmila speak, or picked up a book or paper she had written and were confronted with her voice of conviction, her clarity of thought, and the fearlessness with which she pushed against the boundaries. Questioning entrenched knowledge systems, posing hard questions about the invisibility of caste and non brahmin perspectives on caste and asking self-reflexively why the world of academics remained so wilfully ignorant of what she called the divide between the ‘theoretical brahmans’ and the ‘empirical shudras’. Sharmila’s work on caste and patriarchy was – and remains – perhaps the single most important contribution to the feminist understanding of, and engagement with, caste."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -122,6 +122,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In her last published work, “Against the Madness of Manu”, she argued for Ambedkar’s vision and politics to be central to our feminisms by invoking his ideological fight against Brahminical patriarchy, and work on how the caste system engenders graded violence against women. Even as she pushed us to re-think the boundaries of our feminisms, and re-examine the role of caste in our politics (often taking us way out of our comfort zones), Sharmila was aware that she was straining friendships and solidarities. But she believed in the resilience of our shared politics, sometimes even more than we did. With humour, heart and conviction, she took us on feminist journeys unanticipated. Just as she did with countless students she taught at the Krantijyoti Savitribai Phule Women’s Studies Centre for over a decade. And as her work will do for generations of others to come."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -147,7 +153,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "सलाम शाहजहां आपा, एक बेझिझक आवाज़ ! रेल पटरियों पर एक दुर्घटना में उनकी जान गई।"
+          "hi": "सलाम शाहजहां आपा, एक बेझिझक आवाज़! रेल पटरियों पर एक दुर्घटना में उनकी जान गई।"
         }
       },
       {
@@ -175,6 +181,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article191 — image 1",
+              "hi": "लेख 191 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "1980 के मध्य तक, शाहजहां आपा और सत्यरानी चड्डा जो पहले ही प्रतीक बन चुकी थीं, कई अन्य महिलाओं, जो घरेलू हिंसा और दहेज के नाम पर शोषण व हत्या का सामना कर रही थीं, के लिए आशा का एक प्रतीक थीं। अपने स्वयं के निजी दर्द के साथ और एक बढ़ते हुए राजनीतिक विश्वास के साथ उन्होंने दहेज पीड़िताओं के माता-पिताओं के एक साथ आने के लिए एक मंच शुरु किया। जो एक अभिभावक संघ के रूप में शुरु हुआ, उसने बाद में 1987 में 'शक्तिशालिनी' नामक एक गैर-सरकारी संगठन को एक निश्चित रूप दिया, जो दिल्ली में संकटग्रस्त महिलाओं के लिए पहले गैर-सरकारी आश्रयों में से एक था। उन दोनों के साथ सहेली के लंबे सहयोग को आगे बढ़ाते हुए, अपने संकट हस्तक्षेप का काम बंद करने के बाद, हम कानूनी सहायता और आश्रय के लिए महिलाओं को उन्हीं के पास ही भेजती थीं। आपा और सत्यरानी की न्याय के लिए लड़ाई अब 'शक्तिशालिनी' में आने वाली हर नई महिला के लिए न्याय की लड़ाई बन गई थी।"
@@ -185,6 +208,23 @@
         "content": {
           "hi": "वीना मजुमदार, जो उसी समय के दौरान अपने खुद का इतिहास बना रही थीं और, जैसे वे खुद का भिन्न रूपों में वर्णन करती थीं, वे एक महिला कार्यकर्ता, नारीवादी और 'मुसीबत' पैदा करने वाली भी बन रही थीं। लेकिन नारीवादियों की पीढ़ियों के लिए, वीना-दी भारतीय महिला आंदोलन की श्रेष्ठ पुरानी महिलाओं में से एक थीं, दक्षिण एशिया में महिला अध्ययन की दादी थीं (उनकी पसंदीदा उपाधि), और सबसे महत्वपूर्ण, जानी मानी नारीवादी, लोतिका सरकार के साथ, 'रिपोर्ट ऑफ द कमेटी ऑन स्टेटस ऑफ विमेन इन इंडिया' की सह-लेखिका थीं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article191 — image 2",
+              "hi": "लेख 191 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -200,35 +240,7 @@
       },
       {
         "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article191 — image 1",
-              "hi": "लेख 191 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article191 — image 2",
-              "hi": "लेख 191 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",

@@ -14,10 +14,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article340 — image 1",
+            "hi": "लेख 340 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Time and again women's movements in India have confronted issues of community identity versus the rights of women. In almost every instance, communities and their leaders have chosen to sacrifice the rights of women to safeguard patriarchal practices in the name of tradition and custom. In the present imbroglio, NTAC has used threats and violence to prevent women from filing their nominations, or even withdrawing their papers. Through all this, the state government has remained a silent spectator and tried to wash its hands off the issue of women's representation in local bodies. It cancelled the elections to local bodies under pressure from these tribal bodies by merely citing law and order concerns. In the process, the State has become complicit in protecting patriarchal traditions to the detriment of principles of gender equality. What is not being asserted is that Urban Local Bodies are not traditional Naga institutions recognised by Article 371(A) of the Constitution, but rather, Constitutional bodies under Part IX of the Constitution over which the traditional Naga bodies have no mandate."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article340 — image 2",
+            "hi": "लेख 340 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -59,34 +93,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article340 — image 1",
-            "hi": "लेख 340 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article340 — image 2",
-            "hi": "लेख 340 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {

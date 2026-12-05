@@ -67,9 +67,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article288 — image 1",
+            "hi": "लेख 288 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "The response of the State was immediate. No movement drew such a response and such an orchestration from the State. The elements of the National Perspective Plan for women included the unfulfilled demands of the women’s movement like a ban on injectable contraceptives, ban on sex determination and enactment of a Universal Civil Code, and a lot of demands of the women’s movement which were yet to gain force, like child care and support services, training and employment, gender sensitization etc."
+        "en": "The response of the State was immediate. No movement drew such a response and such an orchestration from the State. The elements of the National Perspective Plan for women included the unfulfilled demands of the women’s movement like a ban on injectable contraceptives, ban on sex determination and enactment of a Uniform Civil Code, and a lot of demands of the women’s movement which were yet to gain force, like child care and support services, training and employment, gender sensitization etc."
       }
     },
     {
@@ -121,15 +138,32 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article288 — image 2",
+            "hi": "लेख 288 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "Officials of the WDP in Rajasthan were jolted out of their complacency when rumblings began among the Sathins, the village level functionaries of the programme. The Sathins, who had now empowered themselves in the true sense, began agitating for a raise in their measly monthly honorarium of Rs 200; better service condition;, and protested against arbitrary dismissals and retrenchment. In 1993 the Sathins registered a Union in the face of victimisation and harassment from the authorities. The supervisory level Prachetas had already unionised in ’92, and today, both Unions are taking up issues of these women workers who no longer are willing to be fooled by the mask of progressiveness donned by the State. Sayoginis in Karnataka have also recently unionized, effectively revealing the waves of unrest among the lower rungs of workers in such programmes."
+        "en": "Officials of the WDP in Rajasthan were jolted out of their complacency when rumblings began among the Sathins, the village level functionaries of the programme. The Sathins, who had now empowered themselves in the true sense, began agitating for a raise in their measly monthly honorarium of Rs 200; better service conditions; and protested against arbitrary dismissals and retrenchment. In 1993 the Sathins registered a Union in the face of victimisation and harassment from the authorities. The supervisory level Prachetas had already unionised in ’92, and today, both Unions are taking up issues of these women workers who no longer are willing to be fooled by the mask of progressiveness donned by the State. Sahyoginis in Karnataka have also recently unionized, effectively revealing the waves of unrest among the lower rungs of workers in such programmes."
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "The government has conveniently adopted an organizational form containing all the weaknesses of NGO structures: arbitrariness in the name of flexibility, exploitation of workers in the name of “working for the people”, and paltry salaries in the name of voluntarism. Many activists from the women’s movement have joined these programmes because of the seeming potential of reaching out to large numbers of women. However, the women’s movement needs to be more wary of co-option, and a sophisticated State response to women’s issues, which has tended to take the wind out of our sales. It is time to systematically question the government and its policies for women, and stand firm against all attempts of compromise and take over."
+        "en": "The government has conveniently adopted an organizational form containing all the weaknesses of NGO structures: arbitrariness in the name of flexibility, exploitation of workers in the name of “working for the people”, and paltry salaries in the name of voluntarism. Many activists from the women’s movement have joined these programmes because of the seeming potential of reaching out to large numbers of women. However, the women’s movement needs to be more wary of co-option, and a sophisticated State response to women’s issues, which has tended to take the wind out of our sails. It is time to systematically question the government and its policies for women, and stand firm against all attempts of compromise and take over."
       }
     },
     {
@@ -167,6 +201,23 @@
       "content": {
         "en": "-Discover that the documents being prepared for Beijing Conference are devoid of content since they do not identify the root causes for the deterioration in the status of women. They are thus only statements of good intentions. They do not challenge existing global hierarchies."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article288 — image 3",
+            "hi": "लेख 288 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -223,7 +274,7 @@
           {
             "type": "text",
             "class": "",
-            "text": "We oppose the end in food subsidy since the government should have the responsibility for providing food security. In order to ensure essential commodities at affordable prices to all consumers, the Public Distribution system should be strengthened expanded and the anomalies in the present system should be removed. Land under cultivation should not be indiscriminately diverted for commercial or industrial uses as a part of government policy. Cash crops and food exports have to be curtailed to favour production for Indians.",
+            "text": "We oppose the end in food subsidy since the government should have the responsibility for providing food security. In order to ensure essential commodities at affordable prices to all consumers, the Public Distribution system should be strengthened, expanded and the anomalies in the present system should be removed. Land under cultivation should not be indiscriminately diverted for commercial or industrial uses as a part of government policy. Cash crops and food exports have to be curtailed to favour production for Indians.",
             "value": 4
           },
           {
@@ -363,7 +414,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Thanks to the donor agencies from the first world these women are now being ably assisted by participants from a large number of NGOs who got drawn into working with women as funds for such work flooded the country in the decade of 75-85. Any work the people chose to do with women got funding. With funding came networking and mirror-imaging of ideas and development programmes through the globe. Some funds were set aside from development activities to do the so-called “movement”- one could do a street play saying just what one pleased and could get funds from foreign agencies. Such freedom and resources made many women’s groups join the network unwittingly. Of course some activities received marginal funds whereas some in the first world such as the International Women’s Health Coalition etc. received large amounts, so that as the first world continued to dominate over the Third World, the women of the First World started influencing others through these networks."
+        "en": "Thanks to the donor agencies from the first world these women are now being ably assisted by participants from a large number of NGOs who got drawn into working with women as funds for such work flooded the country in the decade of 75-85. Any work the people chose to do with women got funding. With funding came networking and mirror-imaging of ideas and development programmes through the globe. Some funds were set aside from development activities to do the so-called “movement”- one could do a street play saying just what one pleased and could get funds from foreign agencies. Such freedom and resources made many women’s groups join the network unwittingly. Of course, some activities received marginal funds whereas some in the first world such as the International Women’s Health Coalition etc. received large amounts, so that as the first world continued to dominate over the Third World, the women of the First World started influencing others through these networks."
       }
     },
     {
@@ -375,7 +426,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "In the Beijing preparations, the manifest motive of this process of networking became clear. The entire process of preparation in India was coordinated by Unit set up by donor agencies, involving primarily the NGOs which were being funded by these agencies. This co-ordination was not just to facilitate travel but to fashion ideas as well. The problem is that the process of running the women’s movement with foreign funds has been so legitimized in the past 15 years, that those who tayed away from this exercise were few in number."
+        "en": "In the Beijing preparations, the manifest motive of this process of networking became clear. The entire process of preparation in India was coordinated by Unit set up by donor agencies, involving primarily the NGOs which were being funded by these agencies. This co-ordination was not just to facilitate travel but to fashion ideas as well. The problem is that the process of running the women’s movement with foreign funds has been so legitimized in the past 15 years, that those who stayed away from this exercise were few in number."
       }
     },
     {
@@ -383,6 +434,23 @@
       "content": {
         "en": "It will not be out of place to mention the role of political parties. Today, every party has a women’s wing and includes in its election manifesto a few lollypops for women according to its own understanding of women’s issues. While a right wing party like the BJP promises Hindu women cheaper kumkum and bindi, the Janata Dal got its manifesto written by a feminist journalist. Reservation for women is limited to the lowest unit of democracy, namely, Panchayat Raj institution. But party posts remain elusive for women and their representation in the elected bodies. In addition, there is no code of conduct to weed out men known to participate in and perpetuate crimes against women."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article288 — image 4",
+            "hi": "लेख 288 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -429,7 +497,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Left party response to the new wave of feminism was one of open hostility in the beginning. This situation has changed substantially in the last two decades. Beginning roughly around 1989, the first link-up started with the Patna Conference. The extreme Left and the CPI women’s wing have made their alliances with the autonomous women’s movement open, followed later by the CPM. But blaming everything on the State including wife-battering is a limitation of the Left parties. The autonomous movement was compelled by the events of the country and has been taking a position on issues relating to civil liberties, communalism, economic policies, workers’ rights and the Dunkel draft. A new unity is thus being forged across organizations. An example of this is was the independent women’s initiative in the form of a convention in February ’95 to make a joint declaration on Beijing."
+        "en": "Left party response to the new wave of feminism was one of open hostility in the beginning. This situation has changed substantially in the last two decades. Beginning roughly around 1989, the first link-up started with the Patna Conference. The extreme Left and the CPI women’s wing have made their alliances with the autonomous women’s movement open, followed later by the CPM. But blaming everything on the State including wife-battering is a limitation of the Left parties. The autonomous movement was compelled by the events of the country and has been taking a position on issues relating to civil liberties, communalism, economic policies, workers’ rights and the Dunkel draft. A new unity is thus being forged across organizations. An example of this was the independent women’s initiative in the form of a convention in February ’95 to make a joint declaration on Beijing."
       }
     },
     {
@@ -437,62 +505,6 @@
       "content": {
         "en": "For the women’s movement it is important to debate on these issues and to combat the subtle forms of cooption through funding, ‘dialogue’ and networking. It is necessary that we reclaim our own analysis of these struggles. The role of the autonomous women’s movement is not over, with everyone having noticed women. We have been and have to be the leading edge, the link between various agencies working for change. We have to keep in focus the patriarchal and anti-people bias of the State without relinquishing our struggle to broaden the definition of politics and attacking the patriarchy inherent in the family as well as other structures."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article288 — image 1",
-            "hi": "लेख 288 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article288 — image 2",
-            "hi": "लेख 288 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article288 — image 3",
-            "hi": "लेख 288 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article288 — image 4",
-            "hi": "लेख 288 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -538,6 +550,23 @@
         "content": {
           "hi": "लोगों के भीतर खपत की चाहत पैदा किए बगैर और उपभोक्ता संस्कृति के प्रचलन बिना खगोलीकरण संभव नहीं हुआ है। इस बदलाव से जुड़े हुए हैं - महिलाओं को उपभोग की वस्तु में तब्दील करने के व्यापक प्रयास। एक तरफ तो प्रचार माध्यम सपने बेचने में मशगूल हैं, दूसरी तरफ नारी टूटते पारिवारिक जीवन को बचाने के क्रम में घर-बाहर दोनों ही जगह बढ़ती हुई मेहनत की जरूरत के बोझ तले दबी जा रही है। परिवार में टूटन और एकाकीकरण महिलाओं के लिए नई अनिश्चितताएं और मुसीबतें पैदा कर रहा है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article288 — image 1",
+              "hi": "लेख 288 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -586,6 +615,23 @@
         "content": {
           "hi": "उधर राज्य ने पहले तो लोगों के कल्याण का जिम्मा लिया, लेकिन फिर सत्ता पर एक निरंतर सिकुड़ते अभिजात्य वर्ग के नियंत्रण के चलते उसने इस जिम्मेदारी से जल्दी ही हाथ खींच लिया। महिला मुद्दों को छोड़कर बाकी मुख्य नीतियों का मार्गदर्शक इस संकीर्ण शासक वर्ग का स्वार्थ था। इस अंतर को भारतीय राज्य की प्रतिक्रियाओं में साफ देखा जा सकता है। परिणामस्वरूप, 70 के दशक में दहेज और बलात्कार जैसे मुद्दों पर आंदोलनों को जल्दी ही कानून में संशोधन के जरिए \"पुरस्कृत” किया गया। पुरस्कार मनचाहे नहीं थे बल्कि उन्होंने नारी आंदोलन की मांगों पर ठंडा पानी उंडेल दिया था। बल्कि 80 की दशक में जिन सामाजिक कानूनों का निर्माण किया गया वे भी कार्यान्वयन मशीनरी के अभाव में लागू नहीं किए गए। और भारतीय राज्य, जिसने इस दौरान अपनी पुलिसिया व अर्ध-सैनिक ताकत को कई गुना बढ़ा लिया था, ने इन सामाजिक कानूनों को लागू करने में असमर्थता प्रकट की और अपना हाथ खींचते हुए नारी संगठनों से असंवैधानिक पुलिस की भूमिका निभाने और इनके कार्यान्वयन की जिम्मेदारी लेने का आग्रह किया। 1980 के दशक में “महिला, युवा व खेलकूद\" नामक एक अलग विभाग का निर्माण किया गया जो अपने आप में काफी विचित्र मिश्रण था। यह कहने की जरूरत नहीं कि इस नए विभाग के जरिए महिलाओं के लिए पहले से चलते जा रहे कल्याण कार्यक्रमों को प्रशासित करने के सिवाय असलियत में और कोई परिवर्तन नहीं आया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article288 — image 2",
+              "hi": "लेख 288 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "customYellowBox",
@@ -820,6 +866,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article288 — image 3",
+              "hi": "लेख 288 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "विभिन्न अंतरराष्ट्रीय सम्मेलनों में ऐसी महिलाओं का गुट, जो कभी भी तीसरी दुनिया के गरीबों व उत्पीड़ितों का सवाल नहीं उठाता, धीरे-धीरे ताकतवर बनता गया और पांच सितारा होटलों में आयोजित कॉकटेल पार्टियों के बलबूते प्रचार माध्यमों में भी छा गया। इस कड़वी दवा का पहला स्वाद तब मिला जब काहिरा सम्मेलन के दौरान अमरीका की कुछ महिलाओं ने गरीब देशों के विकास के कार्यक्रमों की जरूरतों को, पाश्चात्य देशों में गर्भपात के अधिकार पर खतरे के मुद्दे के सामने गौण बना दिया। 1995 में सामाजिक शिखर सम्मेलन के दौरान उन्होंने गरीबी व भेदभाव की बात तो की, लेकिन असमान व्यापारिक संबंधों या उत्तर की दान से बनी थकान के बहाने अनुदान न बढ़ाने की धोखधड़ी पर कोई सवाल नहीं उठाया, जबकि उत्तर इन व्यापारिक संबंधों और सूदखोरी के जरिए और ज्यादा धनी बनता जा रहा है दान देकर गरीब नहीं। पेइचिंग में भी उन्होंने \"सबके लिए स्वास्थ्य सुविधा” के मुकाबले गर्भपात के मुद्दे को खड़ा कर दिया है।"
@@ -883,6 +946,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article288 — image 4",
+              "hi": "लेख 288 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "बढ़ते कदम"
@@ -905,62 +985,6 @@
         "content": {
           "hi": "आज यह जरूरी बन गया है कि नारी आंदोलन इन मुद्दों पर बहस चलाए और अनुदान, 'संवाद' व नेटवर्किंग के जरिए जारी सहयोजन की धूर्त प्रक्रिया की रोकथाम करे। आज, अपने संघर्ष में निहित अपनी सोच को फिर सही जगह देने की जरूरत है। औरतें चूंकि सबकी निगाह में आ गई हैं, इसलिए स्वायत्त नारी आंदोलन की भूमिका समाप्त नहीं हो जाती। स्वायत्त नारी आंदोलन मुद्दों को उठाने में आगे रहा है। हमें यह स्थान बनाए रखना है और विभिन्न परिवर्तनकारी शक्तियों के बीच कड़ी जोड़ने की अपनी भूमिका को जारी रखना है। हमें एक ओर राज्य की पितृसत्तात्मक व जन-विरोधी प्रवृत्तियों के खिलाफ अपनी लड़ाई को केन्द्रित करना होगा, और दूसरी ओर राजनीति की परिभाषा को विस्तारित करने और परिवार व उस जैसी दूसरी संस्थाओं में अंतर्निहित पितृसत्ता के खिलाफ संघर्ष चालू रखना होगा।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article288 — image 1",
-              "hi": "लेख 288 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article288 — image 2",
-              "hi": "लेख 288 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article288 — image 3",
-              "hi": "लेख 288 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article288 — image 4",
-              "hi": "लेख 288 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

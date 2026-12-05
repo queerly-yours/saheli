@@ -67,6 +67,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article124 — image 1",
+            "hi": "लेख 124 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Global trends with respect to laws relating to homosexuality including the Yogyakarta Principles, the decision of the South African Constitutional Court, the Fijian High Court, the High Court of Hong Kong, the European Court of Human Rights, the Nepalese Supreme Court, and the UN Human Rights Committee have also been cited to support the argument that moral disapproval could not be adequate rationale to keep Section 377 on the statute book. “If it is a law which impinges on the dignity of an individual, not in a nebulous sense, but affecting the core of the identity of a person, and morality is insufficient reason in a case like this where you are criminalising a category and affecting a person in all aspects of their lives. After all, sexual orientation and gender identity are part of the core of the identity of LGBT persons. You cannot take this away.” Drawing from a wider canvas, it was argued that in many parts of India, men identify themselves by their caste. Women often identify by gender. For some, religious identity is paramount. When you are enumerating identity, a heterosexual person may not consider sexual orientation as important, but for a homosexual, sexual identity may be paramount. Sexual orientation is often the first thing that governs a person’s life. Hence, “if the court did not declare its relief limiting the scope of Section 377, it would cast a doubt on whether LGBT persons enjoyed ‘full moral citizenship’ of this country.”"
@@ -81,7 +98,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "The interpretation with respect to Section 377 urged by Voices Against 377 is in keeping with contemporary understanding of sexual orientation and gender identity. \"It is consistent with Indian constitutional values ; it is consistent with international human rights standards; it is consistent with the developments in this field of the law worldwide as reflected from legislative changes and decisions of the superior courts in countries across the world\", it was said in court. \"At its root, this case is about the Emancipation of a large segment of our people. All of them Indian, all of them citizens. The Constitution of India in one of the great emancipatory charters, lifting as it does from the status of wretchedness and subordination –- communities, castes, tribes and women –- to full citizenship. This case is about an invisible minority of Indians that seek to unlock the assured liberties enshrined in the Constitution, but denied to them in an aspect of life that matters most to them: their own identity; their own sexuality; their own self. \""
+        "en": "The interpretation with respect to Section 377 urged by Voices Against 377 is in keeping with contemporary understanding of sexual orientation and gender identity. \"It is consistent with Indian constitutional values; it is consistent with international human rights standards; it is consistent with the developments in this field of the law worldwide as reflected from legislative changes and decisions of the superior courts in countries across the world\", it was said in court. \"At its root, this case is about the Emancipation of a large segment of our people. All of them Indian, all of them citizens. The Constitution of India in one of the great emancipatory charters, lifting as it does from the status of wretchedness and subordination –- communities, castes, tribes and women –- to full citizenship. This case is about an invisible minority of Indians that seek to unlock the assured liberties enshrined in the Constitution, but denied to them in an aspect of life that matters most to them: their own identity; their own sexuality; their own self. \""
       }
     },
     {
@@ -89,23 +106,6 @@
       "content": {
         "en": "Hence to blot, to taint, to stigmatize and to criminalize an individual for no fault of his or hers, is manifestly unjust. To be condemned to lifelong criminality shreds the fabric of our Constitution. For the male homosexual in particular and by its expanded application to lesbians and transgender as well, Section 377 has worked to silence the promise and spirit of the Constitution of India that recognises, protects and celebrates diversity."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article124 — image 1",
-            "hi": "लेख 124 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -113,7 +113,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "पिछले 2 महीनों में अखबारों में धारा 377 नाम के कानून पर काफी खबरें और मत प्रकाशित किए गए हैं। मंत्रियों, मंत्रालयों, सरकारी विभागों प्रधानमंत्री से लेकर राष्ट्रीय एड्स नियंत्रण संस्थान (नाको), गृह मंत्रालय और स्वास्थ्य मंत्रालय तक सभी अंधाधुध तरीके से लैंगिकता और स्वास्थ्य, नैतिकता और भारतीयता, समलैंगिकता और विषमलैंगिकता पर अपनी-अपनी राय देने में जुटे हुए थे। इतनी उत्तेजना और इस रुचि के पीछे आखिर क्या कारण है ? साफतौर से इसका एक कारण रहीं कोलकाता, दिल्ली, बंगलूरू और मुंबई में निकाली गई समलिंगी (गे) गर्व पदयात्राएं और दूसरी तरफ उच्च न्यायालय, दिल्ली में चल रहे धारा 377 पर पुनर्विचार का केस |"
+          "hi": "पिछले 2 महीनों में अखबारों में धारा 377 नाम के कानून पर काफी खबरें और मत प्रकाशित किए गए हैं। मंत्रियों, मंत्रालयों, सरकारी विभागों प्रधानमंत्री से लेकर राष्ट्रीय एड्स नियंत्रण संस्थान (नाको), गृह मंत्रालय और स्वास्थ्य मंत्रालय तक सभी अंधाधुध तरीके से लैंगिकता और स्वास्थ्य, नैतिकता और भारतीयता, समलैंगिकता और विषमलैंगिकता पर अपनी-अपनी राय देने में जुटे हुए थे। इतनी उत्तेजना और इस रुचि के पीछे आखिर क्या कारण है? साफतौर से इसका एक कारण रहीं कोलकाता, दिल्ली, बंगलूरू और मुंबई में निकाली गई समलिंगी (गे) गर्व पदयात्राएं और दूसरी तरफ उच्च न्यायालय, दिल्ली में चल रहे धारा 377 पर पुनर्विचार का केस |"
         }
       },
       {
@@ -154,6 +154,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article124 — image 1",
+              "hi": "लेख 124 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "भूमण्डलीय कानूनी बदलावों, जैसे योग्यकर्ता सिद्धांत, दक्षिण अफ्रीका संवैधानिक न्यायालय, फीज़ि उच्च न्यायालय, हांग कांग का उच्च न्यायालय, यूरोप का मानवाधिकार न्यायालय, नेपाल सर्वोच्च न्यायालय के निर्णयों और संयुक्त राष्ट्र मानवाधिकार कमेटी के उदाहरणों के माध्यम से साबित करने की कोशिश की जा रही है कि नैतिक आपत्ति धारा 377 को बरकरार रखने का कारण नहीं हो सकती । \"अगर कोई कानून इंसान के सम्मान पर प्रभाव डालता हो, जो उस इंसान की मूल पहचान को प्रभावित करे, तो नैतिकता अपने आप में उस कानून को बरकारार रखे जाने का कारण नहीं बन सकती। ऐसा कानून एक श्रेणी के लोगों को आपराधिक करार देता है जिससे उनकी जिंदगी के हर पहलू पर असर पड़ेगा । लैंगिक रुझान और जैंडर पहचान आखिर एल. जी. बी. टी. समुदाय के लिए उनकी पहचान के मुद्दे हैं। आप उनसे यह अधिकार छीन नहीं सकते।\" भारत के अन्य क्षेत्रों के अनुभवों के आधार पर दलील दी गई कि देश में पुरुष अकसर अपनी जाति से अपनी पहचान करते हैं, और औरतें अपने जैंडर से कुछ लोगों के लिए उनकी धार्मिक पहचान ज़्यादा महत्व रखती है। और जब आप पहचान की गणना कर रहे हों तो एक विषमलिंगी व्यक्ति चाहे अपनी पहचान अपने लैंगिक रुझान से न करे लेकिन एक समलिंगी व्यक्ति के लिए यह पहचान महत्वपूर्ण हो सकती है । लैंगिक रुझान अक्सर व्यक्ति की जिंदगी का एक महत्वपूर्ण और प्राथमिक पहलू होता है । इसलिए, \"अगर न्यायालय ने धारा 377 के प्रभाव को सीमित नहीं किया तो यह शक बना रहेगा कि एल. जी. बी. टी. समुदाय को इस देश की 'संपूर्ण नैतिक नागरिकता हासिल है या नहीं ।\""
@@ -162,7 +179,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "एल. जी. बी. टी. समुदाय द्वारा धारा 377 के अतिरिक्त किए गए अपराधों के विषय पर उपयुक्त दिशानिर्देश दिए जाने की ज़रूरत को अधोरेखित करते हुए, तर्क दिया गया कि पुलिस वाले अक्सर धारा 377 के अंतर्गत किए अपराधों में विषमलिंगी लोगों के मुकाबले एल. जी. बी. टी. समुदाय के खिलाफ अलग रुख अपनाते हैं। इससे भेद-भाव बढ़ता है, खासकर जब धारा 377 के अंतर्गत किया गए अपराध में जमानत नहीं हो पाती और आजीवन कैद की सज़ा भी हो सकती है। इसके विपरीत, एक विषमलिंगी व्यक्ति को समान अपराध के लिए (धारा 294 के अंतर्गत) हल्की सज़ा का प्रावधान है - 3 महीने कारावास और जमानत भी मिल जाती है !"
+          "hi": "एल. जी. बी. टी. समुदाय द्वारा धारा 377 के अतिरिक्त किए गए अपराधों के विषय पर उपयुक्त दिशानिर्देश दिए जाने की ज़रूरत को अधोरेखित करते हुए, तर्क दिया गया कि पुलिस वाले अक्सर धारा 377 के अंतर्गत किए अपराधों में विषमलिंगी लोगों के मुकाबले एल. जी. बी. टी. समुदाय के खिलाफ अलग रुख अपनाते हैं। इससे भेद-भाव बढ़ता है, खासकर जब धारा 377 के अंतर्गत किया गए अपराध में जमानत नहीं हो पाती और आजीवन कैद की सज़ा भी हो सकती है। इसके विपरीत, एक विषमलिंगी व्यक्ति को समान अपराध के लिए (धारा 294 के अंतर्गत) हल्की सज़ा का प्रावधान है - 3 महीने कारावास और जमानत भी मिल जाती है!"
         }
       },
       {
@@ -182,23 +199,6 @@
         "content": {
           "hi": "377 के विरूद्ध अभियान दिल्ली की गैर सरकारी संस्थाओं और प्रगतिशील संगठनों का समन्वय है जिसमे एमनेस्टी इंटरनेशनल इंडिया, अंजुमन, ब्रेकथ्रू, क्रिया, हक़, सेंटर फॉर चाइल्ड राइट्स, जागोरी, निगाह मीडिया कलेक्टिव, निरंतर, पार्टनर्स इन लॉ एंड डिवेलपमेंट, प्रिज्म, सहेली, समा, और तारशी शामिल है।  यह विभिन्न सामाजिक आंदोलनों का समागम है जहां संगठन अपनी-अपनी समाज लेकर आते हैं और धरा ३७७ के विरुद्ध चर्चा कर इस प्रावधान, जो व्यसकों की सहमति के योनिक संबंधों को आपराधिक करार देते हुए उन्हें क़ुदरती कायदे मानता है, के खिलाफ लड़ रहे है।  अधिक जानकारी के लिए लॉग ओन करें www.voicesagainst377.org"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article124 — image 1",
-              "hi": "लेख 124 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

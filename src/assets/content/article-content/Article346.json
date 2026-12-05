@@ -19,20 +19,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "All of us at Saheli will cherish and miss our association with Priya. A strong believer in autonomous, collective politics, she extended her solidarity to us in a number of ways, attending meetings at the office, helping distribute materials and showing up to performances of our street plays. In doing so, she further pushed us to challenge our own politics of solidarity, questioning the relative lack of efforts in the direction of issues in other South Asian countries like Sri Lanka. In 2009, we came together to organise a dharna against the violence in Sri Lanka, speaking out against the Sri Lankan government and the LTTE, as well as the Indian State's complicity in the conflicts of its neighbours."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "In saying goodbye to Priya, we remember her resolute opposition to fundamentalisms of every kind, the lightness and love with which she responded to her own struggles and those of others, and above all to revel in friends, dancing and beaches as best we can."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -46,6 +34,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "All of us at Saheli will cherish and miss our association with Priya. A strong believer in autonomous, collective politics, she extended her solidarity to us in a number of ways, attending meetings at the office, helping distribute materials and showing up to performances of our street plays. In doing so, she further pushed us to challenge our own politics of solidarity, questioning the relative lack of efforts in the direction of issues in other South Asian countries like Sri Lanka. In 2009, we came together to organise a dharna against the violence in Sri Lanka, speaking out against the Sri Lankan government and the LTTE, as well as the Indian State's complicity in the conflicts of its neighbours."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In saying goodbye to Priya, we remember her resolute opposition to fundamentalisms of every kind, the lightness and love with which she responded to her own struggles and those of others, and above all to revel in friends, dancing and beaches as best we can."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -85,20 +85,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "सहेली में हम सब प्रिया के साथ को मन में संजोए रखेंगे। स्वायत्त और सामूहिक राजनीति की दृढ़ समर्थक के रूप में उसने कई तरीकों से हमारे साथ एकजुटता बनाए रखी थी। वह अक्सर हमारी बैठकों में शामिल होती थी, सहेली द्वारा छापी गई सामग्री को बांटती थी और हमारे नाटकों को देखने आती थी। इस प्रक्रिया में वह हमें यह भी याद दिलाती थी कि हमें एकजुटता की राजनीति की चुनौतियों को समझने की जरूरत है। वह अकसर श्रीलंका जैसे और दक्षिण एशियाई देशों की समस्याओं और मुद्दों पर हमारी कोशिशों के अभाव की ओर संकेत करती थी। 2009 में हमने मिलकर श्रीलंका में जारी हिंसा के खिलाफ धरना किया जहाँ हम श्रीलंका की सरकार और एल.टी.टी.ई. के खिलाफ बोले और भारतीय राज्य की अपने पड़ोसी देशों में हो रहे आन्तरिक युद्धों में मिलीभगत के खिलाफ आवाज उठाई।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "प्रिया को अलविदा कहते हुए हम याद करते हैं कि उसने हमेशा सब प्रकार के कट्टरवाद का विरोध किया, वह किस प्रकार अपने जीवन और दूसरों के संघर्षो का प्यार और जिंदादिली से सामना करती थी और कैसे वह समुद्र, दोस्तों और डांस को जी जान से चाहती थी।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -112,6 +100,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सहेली में हम सब प्रिया के साथ को मन में संजोए रखेंगे। स्वायत्त और सामूहिक राजनीति की दृढ़ समर्थक के रूप में उसने कई तरीकों से हमारे साथ एकजुटता बनाए रखी थी। वह अक्सर हमारी बैठकों में शामिल होती थी, सहेली द्वारा छापी गई सामग्री को बांटती थी और हमारे नाटकों को देखने आती थी। इस प्रक्रिया में वह हमें यह भी याद दिलाती थी कि हमें एकजुटता की राजनीति की चुनौतियों को समझने की जरूरत है। वह अकसर श्रीलंका जैसे और दक्षिण एशियाई देशों की समस्याओं और मुद्दों पर हमारी कोशिशों के अभाव की ओर संकेत करती थी। 2009 में हमने मिलकर श्रीलंका में जारी हिंसा के खिलाफ धरना किया जहाँ हम श्रीलंका की सरकार और एल.टी.टी.ई. के खिलाफ बोले और भारतीय राज्य की अपने पड़ोसी देशों में हो रहे आन्तरिक युद्धों में मिलीभगत के खिलाफ आवाज उठाई।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "प्रिया को अलविदा कहते हुए हम याद करते हैं कि उसने हमेशा सब प्रकार के कट्टरवाद का विरोध किया, वह किस प्रकार अपने जीवन और दूसरों के संघर्षो का प्यार और जिंदादिली से सामना करती थी और कैसे वह समुद्र, दोस्तों और डांस को जी जान से चाहती थी।"
+        }
       }
     ]
   }

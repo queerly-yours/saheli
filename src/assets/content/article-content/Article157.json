@@ -8,6 +8,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article157 — image 1",
+            "hi": "लेख 157 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Saheli has always been a very inclusive space and, as a result, often attracts rather unexpected guests. Some years ago, it wouldn’t have been a rare event to walk into the Saheli office to find certain female creatures taking refuge there, or rather trying desperately to get out! No, this was not a Saheli member - it was, in fact, a feline creature who felt she belonged in the office. And when that particular problem was fixed, then there was an influx of rats (presumably because of the lack of cats).",
@@ -30,6 +47,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article157 — image 2",
+            "hi": "लेख 157 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Once the signed accounts are delivered by the auditor, everyone heaves a sigh of relief, congratulates each other for having survived this yet another time and orders for another round of chai – peace reigns in Saheli once again, at least until the next year.",
@@ -42,6 +76,23 @@
         "en": "But that’s if you don’t count the fight against time to deposit cheques in the bank, pay various bills, make endless rounds of the electricity and water offices to rectify faulty bills… in the midst of full working days at another end of town!",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article157 — image 3",
+            "hi": "लेख 157 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -66,6 +117,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article157 — image 4",
+            "hi": "लेख 157 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "The Collective binge",
@@ -79,6 +147,23 @@
         "en": "Maintenance of the office is definitely of great importance, but when it comes to the maintenance of the Saheli women, it doesn’t take much to do the trick. No document on Saheli can be complete without mention of one of the most important aspects of life under the flyover: food. At Saturday meetings, lunch is always the first thing on the agenda and the most important (we do believe in consistency). Democratic decision making set aside, first-time volunteers to Saheli are often coerced into eating pudina paranthas and dal makhni from Temptations, but a longer stay tends to make it a lifelong habit. When you begin to smell tandoori roti everywhere and crave mixed raita on Saturday afternoons, you know there’s no turning back – that office under flyover has you in its clutches. Soon, a perfectly normal Saturday is one with at least 11 rounds of chai… that life-giving substance, offered to us by the never-tiring Babaji (in the early days), Harish (till recently) and now Ramu. And thanks to Sardarji’s shop downstairs, we happily munch our way through weekly meetings, lengthy annual meetings, through good times and bad. And if that’s not enough to satiate our desire (for activism, of course), we often meet each other over breakfast, lunch, dinner, tea, coffee and sometimes beer (shhhh..).",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article157 — image 5",
+            "hi": "लेख 157 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -115,79 +200,6 @@
         "en": "In the midst of this, some Sahelis do complain about their ever-expanding waistlines but these are countered with a charming, \"Oh come on!\" and other such comments and offerings of more food. Activism is all very nice but one thing that will always bring women under the flyover is that tantalising smell emanating from Deez biryani (though surpringly hardly anyone in saheli eats buryani) and hopefully, they will climb the steps up to the office, stick around for many more meals together and work in solidarity!",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article157 — image 1",
-            "hi": "लेख 157 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article157 — image 2",
-            "hi": "लेख 157 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article157 — image 3",
-            "hi": "लेख 157 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article157 — image 4",
-            "hi": "लेख 157 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article157 — image 5",
-            "hi": "लेख 157 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -207,8 +219,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "बेशक, किसी सहेली जैसे संगठन को बनाए रखने के लिए जो काम करने होते हैं, वो सिर्फ़ घर के काम तक ही सीमित नहीं हैं। हिसाब किताब, मरम्मत का काम और फाइलिंग (या इसकी कमी) भी सहेली (और सहेलियों) के जीवन में एक बड़ी भूमिका निभाती है। और ऐसा होता है कि किसी जगह का भौतिक रखरखाव करने से व्यक्ति को उसके प्रति ज़िम्मेदारी महसूस होती है, व्यक्ति इसे अपना समझने लगता है और इससे ऐसा लगाव हो जाता है जो ज़्यादातर को शायद समझ में ना आये। उदाहरण के लिए, एक वो 'लाल फ़ाइल' को लें, जो अब कट-फट चुकी है, या ये कुछ टूटी-फूटी बेंत की कुर्सियां, सहेली के शुरुआती दिनों से ही यहाँ मौजूद है...इन्हें फेंकने की कोई भी कोशिश सभी सहेलियों के गुस्से का कारण बनेगी !"
+          "hi": "बेशक, किसी सहेली जैसे संगठन को बनाए रखने के लिए जो काम करने होते हैं, वो सिर्फ़ घर के काम तक ही सीमित नहीं हैं। हिसाब किताब, मरम्मत का काम और फाइलिंग (या इसकी कमी) भी सहेली (और सहेलियों) के जीवन में एक बड़ी भूमिका निभाती है। और ऐसा होता है कि किसी जगह का भौतिक रखरखाव करने से व्यक्ति को उसके प्रति ज़िम्मेदारी महसूस होती है, व्यक्ति इसे अपना समझने लगता है और इससे ऐसा लगाव हो जाता है जो ज़्यादातर को शायद समझ में ना आये। उदाहरण के लिए, एक वो 'लाल फ़ाइल' को लें, जो अब कट-फट चुकी है, या ये कुछ टूटी-फूटी बेंत की कुर्सियां, सहेली के शुरुआती दिनों से ही यहाँ मौजूद है...इन्हें फेंकने की कोई भी कोशिश सभी सहेलियों के गुस्से का कारण बनेगी!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article157 — image 1",
+              "hi": "लेख 157 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -236,6 +265,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article157 — image 2",
+              "hi": "लेख 157 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जब ऑडिटर दस्तख़त किए हुए अकाउंट्स दे देता है, तो सब राहत की सांस लेते हैं, एक दूसरे को एक और वित्तीय साल से निकल आने की बधाई देते हैं और चाय के एक और राउंड का ऑर्डर देते हैं- सहेली में एक बार फिर शांति कायम हो जाती है, कम से कम अगले साल तक। लेकिन यह तब है जब आप बैंक में चेक जमा करने के लिए समय के साथ लड़ाई को इसमें नहीं गिनते, अलग-अलग बिल भरो, गड़बड़ बिलों को ठीक करवाने के लिए बिजली और पानी के ऑफिस के चक्कर काटो... शहर के दूसरे छोर पर एक पूरे वर्किंग डे के बीच!"
@@ -259,6 +305,23 @@
           "hi": "विजया, तुम्हारा जो अकाउंट्स का थैला तुम मेरे घर छोड़ आयी थी, वो अब फ्रिज में है! हिंदी सेक्सुअल हैरेसमेंट रिपोर्ट के नेगेटिव्स भी हैं। क्या हम उनके लिए कोई दराज़ खाली कर सकते हैं? वाणी, फरवरी 1999"
         },
         "class": "fw-bold fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article157 — image 3",
+              "hi": "लेख 157 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -292,6 +355,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article157 — image 4",
+              "hi": "लेख 157 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "सामूहिक बिंज"
@@ -302,6 +382,23 @@
         "content": {
           "hi": "ऑफिस का रखरखाव बेशक बहुत ज़रूरी है, लेकिन जब बात सहेलियों के रख रखाव की आती है तो ये करने में कुछ ज़्यादा नहीं लगता। सहेली पर कोई दस्तावेज़ तब तक पूरा नहीं है, जब तक इसमें उस एक चीज़ का ज़िक्र न आये जो फ्लाईओवर के नीचे जीवन के सबसे महत्वपूर्ण पहलुओं में से एक है - खाना। शनिवार की मीटिंग में, दोपहर का खाना हमेशा एजेंडे में पहली और सबसे महत्वपूर्ण आईटम होता है। (हम निरंतरता में विश्वास करते हैं)। लोकतांत्रिक फ़ैसले लेने की प्रक्रिया एक बात है, पर पहली बार सहेली में शामिल होने वालों को लालच के तौर पर अक्सर पुदीना परांठे और दाल मक्खनी खाने के लिए मजबूर किया जाता है, लेकिन ज़्यादा समय तक रुकने तक यह उनकी जिन्दगी भर की आदत हो जाती है। जब आपको हर जगह तंदूरी रोटी की महक आने लगे और शनिवार दोपहर को मिक्स्ड रायता खाने का मन करे, तो आप जानते हैं कि अब यहाँ से कोई वापसी नहीं है – उस फ्लाईओवर के नीचे वाले ऑफिस ने आपको अपनी गिरफ़्त में ले लिया है। जल्द ही, एक बिल्कुल सामान्य शनिवार ऐसा होगा जब कम से कम चाय, उस जीवन देने वाली चीज़, के 11 राउंड... जो हमें शुरुआती दिनों में कभी न थकने वाले बाबाजी ने दी, हरीश (हाल तक) और अब रामू देते हैं। और नीचे सरदारजी की दुकान का शुक्रिया, हम अच्छे और बुरे दोनों समय में, खुशी-खुशी साप्ताहिक और लंबी वार्षिक बैठकों में नमकीन चबाते हुए आते हैं, और अगर यह हमारी इच्छा पूरी करने के लिए काफी नहीं है (बेशक, एक्टिविज़्म के लिए), तो हम अक्सर ब्रेकफ़ास्ट, लंच, डिनर, चाय कॉफी और कभी-कभी बीयर (शशश .. ) के लिए एक-दूसरे से मिलते हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article157 — image 5",
+              "hi": "लेख 157 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -343,79 +440,6 @@
         "content": {
           "hi": "हरीश ने चाय की कीमत 75 पैसे प्रति ग्लास से बढ़ाकर 1 रुपये कर दी है!!! डेली डायरी, सितंबर 1991"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article157 — image 1",
-              "hi": "लेख 157 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article157 — image 2",
-              "hi": "लेख 157 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article157 — image 3",
-              "hi": "लेख 157 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article157 — image 4",
-              "hi": "लेख 157 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article157 — image 5",
-              "hi": "लेख 157 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -502,6 +502,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article107 — image 3",
+            "hi": "लेख 107 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The fact that many Muslim shops without obvious. Muslim names and commercial establishments with Muslim sleeping partners were also destroyed and burnt indicates that leaders of the mobs had access to official information like records from tax and excise departments - again confirming the complicity of the administration in the attacks. Fact finding reports also suggest that prior planning for a communal attack was made months in advance. Weapons like talwaars and trishuls were distributed on a large scale in the cities and villages. According to reports, since mid-February, LPG cylinders were in short supply in Ahmedabad. Consumers had to queue up for them ­ so, how did the mobs have access to so many cylinders to blow up homes, shops, Masjids and dargahs? Similarly, the transportation of these heavy cylinders by tempos to ·various places also indicates meticulous arrangements. Petrol and other inflammable material was also stocked up in cans and drums in readiness for the attack.",
@@ -1098,23 +1115,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article107 — image 3",
-            "hi": "लेख 107 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1282,6 +1282,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article107 — image 1",
+              "hi": "लेख 107 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "नफरत भरी मुहीम से जनसंहार की ओर"
@@ -1290,7 +1307,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "गुजरात में हिंसा का आन्दोलन बहुत ही सुव्यवस्थित ढंग से चलाया गया है। आर. एस. एस. और विहिप द्वारा ऐसी पर्चियों का बांटना जिसमें 'सच्चे' हिन्दुओं को मुस्लिमों का आर्थिक बहिष्कार करने के लिए कहा गया है यानि की उन्हें काम न देना या फिर उनके लिए काम न करना। विहिप के पर्चे तो और भी हिंसा भड़काने वाले हैं। एक गुजराती पर्चा जिसका नाम 'जिहाद' है कहता है, \"आपकी जिन्दगी खतरे में है - आपको कभी भी मार डाला जा सकता है। भगवान् श्रीकृष्ण ने अर्जुन से कहा, 'अपना हथियार उठाओ और अधर्मियों का विनाश कर दो।\" विहिप के एक और पर्चा द्वारा, जिसे एक 'सच्चे हिन्दुराष्ट्रवादी ने लिखा था और जिसका नाम था \" एक ही हल है आर्थिक बहिष्कार”।  हिन्दुओं को आर्थिक बहिष्कार आन्दोलन का हिस्सा बनने के लिए उकसाया जा रहा था और कसम खाने के लिए कह रहा था कि 'मैं मुसलमान दुकानदार से कुछ नहीं खरीदूंगा और मैं अपना सामान इन लोगों को नहीं बेचूंगा'। कई ऐसे पर्चे पिछले कुछ सालों से जोर-शोर से बाँटे जा रहे हैं। हिंसा के शुरू हो जाने पर भी पर्चों का ज़हर फैलता रहा। 28 मार्च का एक पर्चा कहता है: 'उठो ! जागो ! एक हो जाओ ! ईंट का जवाब पत्थर दो। आज अल्पसंख्यक कौम बहुसंख्यक कौम को नष्ट कर रही है। दुश्मन का विनाश कर दो। धरती से पाप का बोझ कम कर दो।'"
+          "hi": "गुजरात में हिंसा का आन्दोलन बहुत ही सुव्यवस्थित ढंग से चलाया गया है। आर. एस. एस. और विहिप द्वारा ऐसी पर्चियों का बांटना जिसमें 'सच्चे' हिन्दुओं को मुस्लिमों का आर्थिक बहिष्कार करने के लिए कहा गया है यानि की उन्हें काम न देना या फिर उनके लिए काम न करना। विहिप के पर्चे तो और भी हिंसा भड़काने वाले हैं। एक गुजराती पर्चा जिसका नाम 'जिहाद' है कहता है, \"आपकी जिन्दगी खतरे में है - आपको कभी भी मार डाला जा सकता है। भगवान् श्रीकृष्ण ने अर्जुन से कहा, 'अपना हथियार उठाओ और अधर्मियों का विनाश कर दो।\" विहिप के एक और पर्चा द्वारा, जिसे एक 'सच्चे हिन्दुराष्ट्रवादी ने लिखा था और जिसका नाम था \" एक ही हल है आर्थिक बहिष्कार”।  हिन्दुओं को आर्थिक बहिष्कार आन्दोलन का हिस्सा बनने के लिए उकसाया जा रहा था और कसम खाने के लिए कह रहा था कि 'मैं मुसलमान दुकानदार से कुछ नहीं खरीदूंगा और मैं अपना सामान इन लोगों को नहीं बेचूंगा'। कई ऐसे पर्चे पिछले कुछ सालों से जोर-शोर से बाँटे जा रहे हैं। हिंसा के शुरू हो जाने पर भी पर्चों का ज़हर फैलता रहा। 28 मार्च का एक पर्चा कहता है: 'उठो! जागो! एक हो जाओ! ईंट का जवाब पत्थर दो। आज अल्पसंख्यक कौम बहुसंख्यक कौम को नष्ट कर रही है। दुश्मन का विनाश कर दो। धरती से पाप का बोझ कम कर दो।'"
         }
       },
       {
@@ -1376,6 +1393,23 @@
         "content": {
           "hi": "जहाँ राष्ट्रीय प्रेस ने अपनी जिम्मेवारी निभाते हुए इस नरसंहार में राजनीति, प्रशासन और पुलिस की मिलीभगत से परदा हटाया, वहाँ गुजराती प्रेस ने मुसलमानों के खिलाफ आन्दोलन को भड़काने और कड़वा करने में बहुत बड़ी भूमिका निभाई। उत्तेजक ख़बरें, अफवाहों को वैध बनाने और रूढ धारणा को बढ़ावा देकर स्थानीय प्रेस ने हिंसा में एक सक्रिय भूमिका निभाई। वहाँ की केबल चैनलों ने भी गुजरात की साम्प्रदायिक सरकार का साथ दिया। 27 फरवरी को गोधरा काण्ड में मरे लोगों के शवों के आगमन का समय रेडियो द्वारा घोषित किया गया ताकि उत्तेजित लोगों की भीड़, पहले बड़ौदा और फिर अहमदाबाद में जमा हो सके। स्थानीय टी.वी. चैनलों ने भी शवों की तसवीरें दिखाई जिससे जनता का क्रोध और बढ़ सके। 'सन्देश' की इन सब में क्या भूमिका थी हम पहले ही देख चुके है। 'सन्देश' और 'गुजरात समाचार' ने ऐसे लेख भी छापे जहाँ मुसलमानों की देशभक्ति पर शंका प्रकट कर उन्हें आतंकवादी कहकर आई. एस. आई. और उस जैसे अन्य विदेशी आतंकवादी गुटों से जुड़ा बताया गया। उड़ती हुई ख़बरों जिनका कोई मूल नहीं था - जैसे मुसलमानों ने गायों को हलाल किया (बड़ौदा में एक के बाद एक मरा हुआ बछड़ा पैदा हुआ था) ने समुदायों के बीच तनाव को और गहरा किया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article107 — image 2",
+              "hi": "लेख 107 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1484,6 +1518,23 @@
         "content": {
           "hi": "असमानता और दमन की हर व्यवस्था में, पुरुष प्रधानता प्रभुत्व, हिंसा की आशंका और समाज के कई स्तरों की हामी पर निर्भर करती है। जाति, वर्ग के ढांचे, धार्मिक वर्गीकरण, सांस्कृतिक रीतियां और अन्य राजनीतिक प्रक्रियाएं पितृसत्ता को गहराई में प्रभावित करते हैं। हालांकि नारी आन्दोलन ने कुछ हद तक जाति और वर्ग के ढांचों का लिंग से सम्बन्ध समझने का प्रयास किया है, धर्म ऐसा क्षेत्र है जिसका नए ढंग से विश्लेषण करना ज़रूरी है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article107 — image 3",
+              "hi": "लेख 107 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1958,51 +2009,6 @@
         "content": {
           "hi": "यह पूरी प्रदर्शनी माइक्रोसॉफ्ट वर्ड फाइल या ए-4 साइज के प्रिन्ट-आउट में उपलब्ध है। पूरी जानकारी के लिए हमसे सम्पर्क कर सकते हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article107 — image 1",
-              "hi": "लेख 107 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article107 — image 2",
-              "hi": "लेख 107 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article107 — image 3",
-              "hi": "लेख 107 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -124,6 +124,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article109 — image 1",
+            "hi": "लेख 109 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Yet, at Saheli, the attempt has been to tackle the more obvious manifestations of power in a spirit of co-operation and to recognise every member’s contribution. For instance, it has been a policy not to attribute newsletter articles to any one or two persons names, since this would lead to a public recognition only of those who were articulate and had the ability to write. Similarly, it would fail to acknowledge the inputs of others into the newsletter – be it to type, translate, proof, edit or even post the newsletters.",
@@ -208,6 +225,23 @@
         "en": "While planning out activities in Collective meetings was a norm of functioning, individual initiative was also able to enthuse Saheli to carry out particular campaigns. For instance, when Jyotika arrived one day fretting and fuming about an objectionable hoarding near the Saheli office, no one in the group had any problems responding to the issue and the strategy of blackening the hoarding quickly found favour. We were taking direct action, and articulating an issue from the feminist perspective. There was collective functioning, the financial cost was almost nil and the public attention was great! Everybody was so excited. What a perfect way to be! It was only later that we would get into the more complicated task of defining ‘obscenity’ and how the law on it would soon get used against women and the freedom of expression! These are challenges we haven’t really been able to respond to adequately.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article109 — image 2",
+            "hi": "लेख 109 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -310,34 +344,6 @@
         "en": "While the ‘co-ordinator of the month’ formula has been one of the most successful models of sharing power (and learning to respect it at least for 30 days at a time), we are aware that there is no single solution to address issues of hierarchy and inequalities in organisations. Times change, individuals are different, and the needs of the group also alter over time. Each response has been accompanied by much soul searching and discussions, sometimes to the point of paralysis. Yet, giving up the goal of collective functioning would be like giving up a dream.",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article109 — image 1",
-            "hi": "लेख 109 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article109 — image 2",
-            "hi": "लेख 109 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -508,6 +514,23 @@
         "class": "fs-italic"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article109 — image 1",
+              "hi": "लेख 109 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "कुछ तारीखें हमेशा के लिए समूह की याद में अंकित रहेंगी, चाहे उस समय सहेली में असल में वे लोग मौजूद थे या नहीं। कुछ कड़वे अनुभवों का इतिहास जिन्होंने कई फैसलों और रणनीतियों पर असर डाला। 1986 का 'विभाजन' ...1990 में केस वर्क बंद करने का फ़ैसला... सहेली के लिए निर्णायक साल रहे, जहाँ घटनाओं को उन सालों के ‘पहले' और ‘बाद' के समय के मापदंड पर देखा और मापा गया। विदेशी संस्थागत फंडिंग, दोहरी पहचान के मुद्दे, केस वर्क और उसका बंद होना, पेड फुल टाइमर्स को बंद करने का फैसला... इन सभी घटनाक्रमों ने सहेली के लोगों को बहुत ज़्यादा प्रभावित किया। ज़ख्म गहरे हैं, लेकिन उम्मीद है कि हम अभी भी दूरियों को पुल बनाकर पाट सकते हैं..."
@@ -662,6 +685,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article109 — image 2",
+              "hi": "लेख 109 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पहले कुछ सालों से, हममें से कुछ एक दूसरे को ईमेल करते और फिर संतुलन बनाने के लिए उनके साथ लंबी चर्चाएँ करते जिनके पास ईमेल नहीं थी। पर आज, दिलचस्प बात यह है कि सहेली में ईमेल (जैसे कि हमें अंदाज़ा है कि काफ़ी दूसरे समूहों और ई-सूचियों में भी) सबसे जानकारी साँझा करने और हर किसी को अपनी बात रखने की संभावना देने का सबसे व्यापक रूप से इस्तेमाल किया जाने वाला तरीका बन गया है। परन्तु, असमानताएँ तो अभी भी हैं, जैसे यह माध्यम किसके लिये ज़्यादा सुविधापूर्ण है, किसे इस तक कितनी पहुँच प्राप्त है, कौन ईमेल पर ख़ुशी और ग़ुस्सा व्यक्त करने के लिए कितना आज़ाद महसूस करता है, आदि। और यदि इस माध्यम की तत्कालिता इसका सबसे बड़ा फायदा रहा है तो इसने हमें अपनी जवाब देने के समय की धारणा को बदलने के लिए भी मजबूर किया है, ख़ासकर इस ई-एक्टिविज्म के युग में…..जब आप दिन के अंत में वापस आते हैं और अपने इनबॉक्स में 50 ईमेल पाते हैं जो पढ़े जाने का इंतज़ार कर रही हैं!"
@@ -728,7 +768,7 @@
       {
         "type": "subHeading",
         "content": {
-          "hi": "\"कोर ग्रुप होना चाहिए, 6 महीने केलिए। समीक्षा बाद वही ग्रुप जारी रह सकता हैं। इस तरह काम का रूटीन (नियमितता) बन जाएगा।,, जयश्री , मिनट्स बुक, 1996"
+          "hi": "\"कोर ग्रुप होना चाहिए, 6 महीने केलिए। समीक्षा बाद वही ग्रुप जारी रह सकता हैं। इस तरह काम का रूटीन (नियमितता) बन जाएगा।,, जयश्री, मिनट्स बुक, 1996"
         }
       },
       {
@@ -872,34 +912,6 @@
           "hi": "तो, सबसे ज़रूरी बात यह है कि समन्वयक को दुखी या उदास महसूस करने की इजाज़त नहीं है। उसे इस महीने चीयर लीडर के तौर पर काम करना है। कोई हैरानी नहीं कि हम महीने के अंत का इंतज़ार करते हैं और ख़ुशी ख़ुशी बैटन को आगे दे देते हैं!"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article109 — image 1",
-              "hi": "लेख 109 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article109 — image 2",
-              "hi": "लेख 109 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article325 — image 1",
+            "hi": "लेख 325 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Rajni was founder member of Rashtriya Dalit Mahila Andolan, National Confederation of Dalit Organisations (NACDOR), a Union of Anganwadi Workers, the theatre group 'Ahawan' and the Delhi chapter of the Bharatiya Dalit Panthers. She had been the Executive Director of the Center for Alternative Dalit Media, the President of Dalit Lekhak Sangh and member of the Ambedkarwadi Lekhak Sangh and BAMCEF."
@@ -55,10 +72,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article325 — image 2",
+            "hi": "लेख 325 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Yet we did move on together. Debating and discussing, agreeing and disagreeing as we also grew in our understanding of caste, patriarchy and the rights of women. And Rajni on her part began to engage more closely with issues of sexuality and gender, even drawing out the linkages as a speaker at the Delhi Queer Pride in 2009. Within the Women against Sexual Violence and State Repression (WSS) network we all worked closely together to organise a 2 day conference on Caste and Patriarchy in December 2015. And when after vigilante gaurakshaks flogged 4 Dalit men in Una in July 2016, Rajni, along with many other saathis, felt the need to mount a women's challenge against rising Brahmanism, fascism, Manuvaad and Hindutva. On the 120th birth anniversary of Savitri Bai Phule thousands of us gathered in a massive show of solidarity and strength against the forces of hatred, inequity and dominance at Chalo Nagpur. A programme that reflected her intense commitment to widening and deepening the Dalit women's movement, strengthening old alliances and making new ones. What could be more reflective of that than the moment when one speaker addressed the sex workers and their political articulations derisively, despite the fact that they had been part of the organising committee of Chalo Nagpur from the start, Rajni promptly took control of the stage, and affirmed their rights and dignity on behalf of us all! Ever since then, Rajni kept pushing and planning to further the discussions on the interconnections, contradictions and debates around caste, patriarchy and sex work. Planning trips to meet unions of sex workers to understanding things better. Wanting to organise deeper discussions on Hindutva efforts to mobilise Dalits and so on. 'If we don't do that, Chalo Nagpur will just remain an event, not a process', she kept reminding us."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article325 — image 3",
+            "hi": "लेख 325 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -83,51 +134,6 @@
       "content": {
         "en": "PAGE 9 IMAGE 2 : Rajini, at a protest against the CBI cover -up of teh double rape and murder of Asiya and Nilofer in Shopian, 13th Dec 2010"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article325 — image 1",
-            "hi": "लेख 325 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article325 — image 2",
-            "hi": "लेख 325 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article325 — image 3",
-            "hi": "लेख 325 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -135,7 +141,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "मैं एक नहीं, करोड़ों पदचाप हूँ, मैं मूक नहीं, आधी दुनिया का आक्रोश हूँ !"
+          "hi": "मैं एक नहीं, करोड़ों पदचाप हूँ, मैं मूक नहीं, आधी दुनिया का आक्रोश हूँ!"
         },
         "class": "fw-bold fs-italic"
       },
@@ -158,6 +164,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article325 — image 1",
+              "hi": "लेख 325 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "रजनी राष्ट्रीय दलित महिला आंदोलन, नेशनल कन्फेडरेशन ऑफ दलित आर्गेनाईजेशन, एक आँगनवाड़ी कार्यकर्त्ताओं की यूनियन, रंगमंच समूह आहवान और भारतीय दलित पैंथर्स के दिल्ली खंड की संस्थापक सदस्य थी। वे वैकल्पिक दलित मीडिया केंद्र की प्रबंधक निर्देशक रहीं, दलित लेखक संघ की अध्यक्ष रहीं और अंबेडकरवादी लेखक संघ और BAMCEF की सदस्य भी रहीं ।"
@@ -170,10 +193,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article325 — image 2",
+              "hi": "लेख 325 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "फिर भी हम एक साथ बढ़े। बहस करते हुए, चर्चा करते हुए, सहमत होते हुए और असहमत होते हुए, और जाति, पितृसत्ता और महिला अधिकारों की हमारी समझ भी बेहतर हुई है । रजनी ने लैंगिकता और जेन्डर से जुड़े मुद्दों के साथ ज्यादा नज़दीकी से जुड़ना शुरू किया, और तो और उन्होंने दिल्ली क्वीयर (समलैंगिक) प्राईड (गौरव) 2009 में इन मुद्दों की नई कड़ियों को निकाला । लैंगिक हिंसा और सरकारी दमन के खिलाफ महिलाओं के नेटवर्क में हम सबने एक साथ करीबी तौर पर काम किया और दिसंबर 2015 में जाति और पितृसत्ता पर 2 दिन का एक सम्मेलन आयोजित किया । और जब ‘निगरानी करने वाले’ गौरक्षकों ने जुलाई 2016 में 4 दलित पुरुषों पर डंडे बरसाए तो, रजनी ने अपने कई साथियों के साथ, इस बात की ज़रूरत महसूस की कि ब्राह्ममणवाद, फासीवाद, मनुवाद और हिंदुत्व के बढ़ते प्रभुत्व को महिला आंदोलन चुनौती दें । सावित्री बाई फुले की 120वीं सालगिरह पर हम नफ़रत, अन्याय और शासन की शक्तियों के खिलाफ़ एकता और ताकत का भारी प्रदर्शन करते हुए हज़ारों की संख्या में 'चलो नागपुर' में इकट्ठा हुए। यह एक ऐसा कार्यक्रम था जिसने उनकी दलित महिला आंदोलनों को बढ़ाने और गहन करने की, पुराने संबंधों को मजबूत बनाने की और नए संबंध बनाने की उनकी वचनबद्धता को दर्शाया। इससे बड़ा इस बात का सबूत और क्या हो सकता है कि जब एक वक्ता ने सेक्स वर्कर्स और उनकी राजनीतिक अभिव्यक्ति को उपहासपूर्ण तरीके से संबोधित किया, इस सब तथ्य के बावजूद कि वे शुरूआत से चलो नागपुर की आयोजन समिति का हिस्सा रहे हैं, रजनी ने फौरन स्टेज पर जाकर, हम सबकी तरफ से उनके अधिकारों और गरिमा को दृढ़तापूर्वक तरीके से प्रस्तुत किया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article325 — image 3",
+              "hi": "लेख 325 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -204,51 +261,6 @@
         "content": {
           "hi": "13 दिसंबर 2010 को आसिया और निलोफर के शोपियां में हुए ब्लात्त्कार और हत्या के खिलाफ़ प्रदर्शन में रजनी"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article325 — image 1",
-              "hi": "लेख 325 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article325 — image 2",
-              "hi": "लेख 325 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article325 — image 3",
-              "hi": "लेख 325 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

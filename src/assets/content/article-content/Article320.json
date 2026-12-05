@@ -88,6 +88,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article320 — image 1",
+            "hi": "लेख 320 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In our dialogue with the LCI we realised that there were significant gaps in the groups and representatives they had met. In particular, they required some urging to engage with women from tribal communities. They cited Schedule 6, ongoing conflicts and the so-called autonomy of tribal communities in many parts of the country as the reasons for their reluctance. Similarly, they had not met adequately with women's groups from minority communities with a feminist outlook on how gender justice could be constituted for them in these complex times. But gladly, our persuasions yielded some outcomes. But more on that later."
@@ -122,6 +139,23 @@
       "content": {
         "en": "The submission was set against the backdrop of 2014 NALSA vs. Union of India and Ors. judgment in which the Supreme Court upheld the right of \"transgender persons' right to self-identified gender.\" It directed \"the Centre and State governments to grant legal recognition of gender identity such as male, female, or third gender\" and to take measures to safeguard their fundamental rights."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article320 — image 2",
+            "hi": "लेख 320 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -172,6 +206,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article320 — image 3",
+            "hi": "लेख 320 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We understand that most family laws are religion-based and that there may be a problem in amending all of them to take into account these realities. Changes within the special marriage act to accommodate some of these concerns and also making of secular inheritance and adoption laws accessible to all citizens irrespective of the religion that they are assigned at birth, in our opinion seems to be the way in which many of these dilemmas can be addressed."
@@ -220,6 +271,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article320 — image 4",
+            "hi": "लेख 320 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We urge the Law Commission to seriously consider these lived realities and suggest changes in family laws to account for the same. We also wish to impress upon the commission the need for larger consultations with many others across the country so that all citizens can avail of just laws related to family."
@@ -254,6 +322,23 @@
       "content": {
         "en": "Since several of the issues under consideration such as polygamy, nikah halala, settlement of a Parsi wife's property for benefit of children, as well as the law on adultery are/were sub-judice before the Supreme Court, they have been discussed in the paper but comprehensive changes on some of these issues have not been suggested. But the Paper discusses several problems under different religious laws, for instance:"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article320 — image 5",
+            "hi": "लेख 320 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "list",
@@ -370,79 +455,6 @@
       "content": {
         "en": "Clearly, the matter of personal laws is a political battle, seemingly without end!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article320 — image 1",
-            "hi": "लेख 320 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article320 — image 2",
-            "hi": "लेख 320 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article320 — image 3",
-            "hi": "लेख 320 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article320 — image 4",
-            "hi": "लेख 320 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article320 — image 5",
-            "hi": "लेख 320 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -523,6 +535,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article320 — image 1",
+              "hi": "लेख 320 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हमने आयोग से सामाजिक सुरक्षा जैसे विधवाओं, वृद्ध महिलाओं आदि के लिए पेंशन, और विवाह संबंधित निजी कानूनों के दायरे में नहीं आने वाले लोगों के मामलों पर भी विचार करने का आग्रह किया।"
@@ -557,6 +586,23 @@
         "content": {
           "hi": "जैसा कि इस बैठक के निमंत्रण में कहा गया था, \"हममें से अधिकांश के पास विवाह की संस्था की आलोचना है और हमने कभी भी समलैंगिक विवाहों की स्पष्ट रूप से पैरवी नहीं की है। लेकिन साथ ही जब तक शादी की संस्था मौजूद है, यह अनुचित है कि यह केवल कुछ व्यक्तियों के लिए उपलब्ध हो और कई अन्य लोगों के लिए नहीं।” समलैंगिक विवाह और आत्महत्याओं का इतिहास इस बात की ओर इशारा करता है कि कैसे बड़ी संख्या में महिलाओं ने इसे सामाजिक और सांस्कृतिक स्वीकृति के लिए एक स्थान के रूप में देखा है। ट्रांस व्यक्तियों की चिंता बहुत लंबे समय से इन बहसों का हिस्सा नहीं है, लेकिन 'नालसा' फैसले के बाद इन मुद्दों को अधिक से अधिक उठाया जा रहा है। कई विवाहित ट्रांस जिन्होंने कानूनी तौर पर अपने निर्धारित लिंग को बदल दिया है, अपने विवाह की स्थिति के बारे में चिंतित हैं, जबकि अन्य सोच रहे हैं कि जब उनके पास अपने वांछित लिंग के अनुसार कागजात होंगे, क्या वे तब विवाह कर पाएंगे। और गैर-बाइनरी ट्रांस व्यक्तियों का क्या? हमें लगता है कि यह एक अच्छा समय हो सकता है कि, एलबीटी 'क्वियर’ नारीवादियों के रूप में, हम कुछ स्पष्ट सुझावों पर पहुँच सकें हैं जो हम इस समय कानून आयोग को दे सकें। यह हमें हमारी स्थिति अन्य लोगों से अलग करने में भी मदद कर सकता है जो “समलैंगिक” विवाह को 377 की अगली कानूनी लड़ाई के रूप में उठाना चाहते हैं।\" और इस तरह यह परामर्श स्त्री संगठनों और समलैंगिक, और उभयलिंगी महिलाओं और ट्रांस व्यक्तियों के साथ काम करने वाले और देश भर के महिला अधिकारों के आंदोलनों का हिस्सा, स्त्री संगठनों और व्यक्तियों द्वारा कानून आयोग के समक्ष प्रस्तुति में परिणत हुआ। जबकि पूरे विवरण को ऑनलाइन पढा जा सकता है. (https://bit.ly/2EG52gT) यहां उसका एक सारांश है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article320 — image 2",
+              "hi": "लेख 320 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -612,6 +658,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article320 — image 3",
+              "hi": "लेख 320 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हम समझते हैं कि वास्तव में सभी कानूनों से लैंगिक समानता का मुद्दा जुड़ा है। इस मांग को महिलाओं के समूहों और महिलाओं के अधिकारों के अधिवक्ताओं ने लंबे समय से उठाया है। एक धर्मनिरपेक्ष लोकतांत्रिक देश में जहां संविधान जेंडर पर आधारित किसी भी भेदभाव को नहीं मानता, इन भेदभाव आधारित कानूनों का कोई मतलब नहीं है। इससे पता चलता है कि कई कानूनों को बदलना या नए सिरे से तैयार किया जाना चाहिए और उन्हें समतुल्य बनाया जाना चाहिए, ताकि पहले से ही उपेक्षित और हाशिए के लोगों को देश में नागरिकों के रूप में अधिकारों तक पूरी पहुंच मिल जाए।"
@@ -665,6 +728,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article320 — image 4",
+              "hi": "लेख 320 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "कानून आयोग परामर्श पत्र में हमारी कई मांगों को जगह मिली"
@@ -693,6 +773,23 @@
         "content": {
           "hi": "चूंकि कई मुद्दे जैसे की बहुविवाह, निकाह हलाला, पारसी पत्नी की संपत्ति को बच्चों के लाभ के लिए, और व्यभिचार पर कानून सुप्रीम कोर्ट के समक्ष विचाराधीन थे, इसलिए उन कई मुद्दों पर पेपर में चर्चा की गई है। लेकिन उन पर व्यापक बदलाव के सुझाव नहीं दिये गए है। लेकिन पेपर विभिन्न धार्मिक कानूनों के तहत कई समस्याओं पर चर्चा करता है, उदाहरण के लिए:"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article320 — image 5",
+              "hi": "लेख 320 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -797,79 +894,6 @@
         "content": {
           "hi": "जाहिर है, निजी कानूनों की बात एक राजनीतिक लड़ाई है जिसका अंत कही दिखाई नहीं देता है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article320 — image 1",
-              "hi": "लेख 320 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article320 — image 2",
-              "hi": "लेख 320 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article320 — image 3",
-              "hi": "लेख 320 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article320 — image 4",
-              "hi": "लेख 320 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article320 — image 5",
-              "hi": "लेख 320 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

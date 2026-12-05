@@ -42,6 +42,34 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article112 — image 1",
+            "hi": "लेख 112 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article112 — image 2",
+            "hi": "लेख 112 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The issue of state laws and customary laws governing land and their position vis-a-vis central laws was discussed in detail thereafter. It was agreed that a suggestion will be sent to the government to provide a directive in the amended law that any law that contravenes the provisions of the Central Law on Succession will be declared ultra vires (i.e. it will not be recognised as law if it comes in conflict with the Central Law). This was done to ensure that any state or customary law that denies just rights to women of any region or community gets nullified after the amended provisions of the Hindu Succession act come in force."
@@ -52,6 +80,23 @@
       "content": {
         "en": "In the post lunch session Kirti Singh from AIDWA read out the memorandum that they had given to the law minister a day ahead of this meeting. The memo was more or less on the same lines as the one that was to be sent after this meeting except for one issue. This was in relation to restricting the right to will away property. AIDWA wanted the amendment to include a clause that any gender discriminatory will would be illegal. In contrast, the other participants wanted the restriction in the form of universal prohibition from willing away property, to ensure that the women in the family get something at least. While the argument was raised that the right to will away property should not be restricted, others pointed out that given the reality of Indian society, this clause has been most often used to disinherit daughters."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article112 — image 3",
+            "hi": "लेख 112 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -115,51 +160,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article112 — image 1",
-            "hi": "लेख 112 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article112 — image 2",
-            "hi": "लेख 112 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article112 — image 3",
-            "hi": "लेख 112 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -189,6 +189,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article112 — image 1",
+              "hi": "लेख 112 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इन पहलुओं पर गहरी चर्चा की जरूरत ने ही 19 जनवरी की मीटिंग के लिए तत्पर किया। पूरे देश के महिला संगठनों और सहेली ने भी इस गोष्ठी में भागीदारी की सुबह के सत्र में बीना अग्रवाल, मिहिर देसाई और मालविका कालेकर ने इस मीटिंग को बुलाने का तर्काधार प्रस्तुत किया। बीना अग्रवाल ने बिल के विभेद वाले प्रावधनों का विस्तृत ब्योरा दिया, खासतौर से काश्तकारी की जमीन संबंधी और विभिन्न श्रेणियों की महिला उत्तराधिकारियों में गैरबराबरी लाने सम्बंधी प्रावधानों का।"
@@ -201,6 +218,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article112 — image 2",
+              "hi": "लेख 112 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इसके बाद राज्य के कानूनों का मुद्दा और प्रथागत कानूनों की केन्द्रीय कानूनों से तुलना की स्थिति पर विस्तार में चर्चा हुई। यह तय हुआ कि सरकार को संशोधित कानून में एक निदेशक का प्रावधान करने का सुझाव दिया जाएगा जिसके अनुसार कोई भी कानून जो उत्तराधिकार पर केन्द्रीय कानून का उल्लंघन करता है उसे रद्द घोषित किया जाएगा (यानी यदि केन्द्रीय कानून और राज्य कानून के बीच द्वन्द है तो उसे कानून नही माना जाएगा)। ऐसा यह सुनिश्चित करने के लिए किया गया कि यदि कोई भी राज्य या प्रथागत (कस्टमरी) कानून किसी भी क्षेत्र या समुदाय की महिलाओं को न्यायोचित अधिकार नही देता है तो हिन्दु उत्तराधिकार कानून में संशोधित प्रावधानों से ही वह निष्प्रभावी हो जाएगा।"
@@ -211,6 +245,23 @@
         "content": {
           "hi": "दोपहर के भोजन के बाद के सत्र में अखिल भारतीय जनवादी महिला संघ की कीर्ति सिंह ने वह ज्ञापन पढ़कर सुनाया जो उन्होंने मीटिंग से एक दिन पहले कानून मंत्री को दिया था। बस एक मुद्दे को छोड़कर यह ज्ञापन भी लगभग वेसा ही था जैसा कि इस मीटिंग के बाद भेजा जाना था। यह मुद्दा जायदाद को वसीयत बनाकर दे देने के अधिकार को सीमित करने से संबधित था। संशोधन में एडवा यह धारा डलवाना चाहती थी कि वसीयत में किसी भी प्रकार का जेन्डर विभेद गैर कानूनी होगा। इसके विपरीत, अन्य भागीदार चाहते थे कि वसीयत से जायदाद देने पर रोक सार्वभौमिक निषेध के रूप में हो ताकि यह सुनिश्चित हो सके कि परिवार की महिला को कुछ तो मिलेगा। यह तर्क दिया गया कि जायदाद की वसीयत करने पर रोक नहीं लगनी चाहिए लेकिन क्योंकि भारतीय समाज की वास्तविकता यह है कि इस धारा का उपयोग अधिकतर पुत्रियों को उत्तराधिकार के अधिकार से वंचित करने के लिए किया जाता है, इसलिए सम्पत्ति के कुछ हिस्से की वसीयत करने का अधिकार दिया जाना चाहिए और बाकी समान रूप से उत्तराधिकारियों में बांटी जानी चाहिए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article112 — image 3",
+              "hi": "लेख 112 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -241,51 +292,6 @@
         "content": {
           "hi": "इस ज्ञापन पर 47 संस्थाओं ओर 121 व्यक्तियों ने जो पूरे देश से आये थे हस्ताक्षर किए। इन प्रयासों के उत्तर में भारत सरकार ने 2 मार्च 2005 को एक नोटिस निकाला जिसमें प्रस्तावित हिन्दु उत्तराधिकार कानून को बदलने के लिए सुझाव मांगे जिन्हें संसद की कार्मिक और जन शिकायत पर बनी स्टैन्डिंग कमेटी को भेजा जाएगा।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article112 — image 1",
-              "hi": "लेख 112 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article112 — image 2",
-              "hi": "लेख 112 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article112 — image 3",
-              "hi": "लेख 112 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

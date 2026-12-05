@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article29 — image 1",
+            "hi": "लेख 29 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "What is the Soni Sori Case all about? A brief recap"
@@ -53,6 +70,23 @@
       "content": {
         "en": "Soni Sori has been harassed by the Dantewada police for more than a year now. She has consistently refused to be an informer for the Chhattisgarh Police. She is also the aunt of Lingaram Kodopi, a young outspoken journalist who was being hounded by the Chhattisgarh Police since mid-2009 after he resisted their efforts to enrol him as a Special Police Officer of the Salwa Judum (which was declared unconstitutional by the Supreme Court in mid 2011). Lingaram was arrested on 9th September 2011 and has been charged under the dreaded Unlawful Activities Prevention Act (UAPA) among others. He is now accused of being a go-between for bribes being paid by Essar (corporate group) to the Maoists in return for protection. The police allege that Soni Sori is involved in the same case, and have charged her in this as well as in several other cases. Publicly available material clearly shows that the charges against both of them are false and politically motivated. As a journalist, Lingaram had acquired damning evidence of police atrocities which the Chhattisgarh police wished to suppress/discredit by filing false cases against him."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article29 — image 2",
+            "hi": "लेख 29 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -85,6 +119,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article29 — image 3",
+            "hi": "लेख 29 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "The Threat to Soni Sori’s Life: From the Chhattisgarh Police"
@@ -107,6 +158,23 @@
       "content": {
         "en": "However, her fears were to come true only too soon. In flagrant contempt of the directives of the court as well as various provisions of the law, the Chhattisgarh Police brutally tortured her for the two days she was in their custody before she was to be produced in front of the Dantewada Magistrate on 10 October 2011. Soni Sori, who had been in perfect health on 8 October 2011 when she was remanded to police custody, was in such a bad condition that she could not get down from the police van and go to the courtroom. Her statement was taken by a court clerk, and the Magistrate, in a clear travesty of justice, passed an order without even seeing her. The police claimed ‘she slipped in the bathroom and had hurt her head’. The examining doctor at the District Hospital said ‘she was brought in unconscious, the X-ray showed injuries on her head and back, and black marks were observed on her fingertips’ – indicating that she had received electric shocks. A video clipping of her appeared online on the same day, showing her writhing in pain in the hospital, confirming fears of custodial torture."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article29 — image 4",
+            "hi": "लेख 29 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -137,6 +205,23 @@
       "content": {
         "en": "Evidence in cases of custodial torture is extremely rare to come by, since torture is usually inflicted in circumstances fully controlled by the perpetrator, i.e. the police. However, this is one of those rare cases in which there is incontrovertible proof that the victim was subjected to the most brutal forms of torture."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article29 — image 5",
+            "hi": "लेख 29 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -171,8 +256,25 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "This denial extended to the highest levels of the Chhattisgarh government. At a meeting with Principal Secretary, N. Baijendra Kumar in Delhi on 14th October 2011, concerned women’s groups were assured that she was ‘safe in jail and that her wounds were not serious.’ He also said that the Health Secretary had ‘confirmed the fact’ so there was no need for concern about her safety; that he had been told by Dantewada Superintendent of Police Ankit Garg and state DGP Anil M Nawaney that Ms. Sori had not been ill-reated!"
+        "en": "This denial extended to the highest levels of the Chhattisgarh government. At a meeting with Principal Secretary, N. Baijendra Kumar in Delhi on 14th October 2011, concerned women’s groups were assured that she was ‘safe in jail and that her wounds were not serious.’ He also said that the Health Secretary had ‘confirmed the fact’ so there was no need for concern about her safety; that he had been told by Dantewada Superintendent of Police Ankit Garg and state DGP Anil M Nawaney that Ms. Sori had not been ill-treated!"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article29 — image 6",
+            "hi": "लेख 29 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -209,6 +311,23 @@
       "content": {
         "en": "Prompt and exemplary action against the SP Garg and other officials of the Dantewada police station involved in the custodial sexual violence and torture inflicted upon Soni Sori on the night of 8/9 October 2011."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article29 — image 7",
+            "hi": "लेख 29 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -522,107 +641,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article29 — image 1",
-            "hi": "लेख 29 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article29 — image 2",
-            "hi": "लेख 29 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article29 — image 3",
-            "hi": "लेख 29 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article29 — image 4",
-            "hi": "लेख 29 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article29 — image 5",
-            "hi": "लेख 29 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article29 — image 6",
-            "hi": "लेख 29 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article29 — image 7",
-            "hi": "लेख 29 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -658,6 +676,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article29 — image 1",
+              "hi": "लेख 29 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "सोनी सोरी का मामला आखिर है क्या? एक संक्षिप्त जानकारी"
@@ -674,6 +709,23 @@
         "content": {
           "hi": "दंतेवाड़ा पुलिस द्वारा एक साल से ज़्यादा समय से सोनी सोरी का उत्पीड़न किया जा रहा है। वह लगातार छत्तीसगढ़ पुलिस की ख़बरी बनने से इंकार करती रही है। वह लिंगरम कोडोपि की आंटी भी है, छत्तीसगढ़ पुलिस 2009 से उसके पीछे पड़ी है, सिर्फ इसलिए कि उसने उनके लिए सलवा जुडुम (जिसे 2011 के मध्य में सुप्रीम कोर्ट द्वारा असंवैधानिक घोषित कर दिया गया था) के विशिष्ट पुलिस अधिकारी के रूप में अपना नाम दर्ज कराने से इंकार कर दिया था। लिंगरम को 9 सितंबर 2011 को गिरफ़्तार किया गया और उस पर खतरनाक गैरकानूनी गतिविधि निरोधक अधिनियम (यू. ए. पी. ए.) के तहत आरोप लगाया गया है। अब उस पर माओवादियों के लिए एस्सार (सहकारी समूह) से सुरक्षा के बदले में फिरौती मांगने का आरोप लगाया गया है। पुलिस का आरोप है कि सोनी सोरी इस मामले में शामिल है और उसे अन्य मामलों के साथ-साथ इस मामले में भी आरोपित किया गया है। सार्वजनिक रूप से उपलब्ध सामग्रियों से साफ पता चलता है कि उन दोनों के खिलाफ लगाए गए आरोप झूठे हैं और राजनैतिक द्वेष का परिणाम हैं। अगर कुछ है, तो यह जाना माना सत्य कि इस पत्रकार, लिंगरम को पुलिस अत्याचारों के ठोस सबूत मिल गए थे, जिन्हें छत्तीसगढ़ पुलिस उसके खिलाफ झूठे केस बनाकर दबा देना चाहती है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article29 — image 2",
+              "hi": "लेख 29 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -700,6 +752,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article29 — image 3",
+              "hi": "लेख 29 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "उसके खिलाफ लगाए गए आरोप पत्रों पर सरसरी नज़र डालने से पता चल जाता है कि ये छत्तीसगढ़ पुलिस की झूठी जालसाजी है। विभिन्न अपराधों के आरोप पत्र अलग-अलग तारीखों पर तैयार किए गए हैं, जिन पर विभिन्न गवाहों की गवाहियां दी गई हैं। यह समझना और भी मुश्किल है कि अगर वह वाकई एक माओवादी है तो, उसके पिता और अंकल का घर माओवादियों ने क्यों लूटा और जलाया, तथा उन्होंने उसके पिता को गोली क्यों मारी, वह भी उस समय जब उस पर देश भर में माओवादी गतिविधियों में शामिल होने का आरोप लगाया जा रहा है।"
@@ -722,6 +791,23 @@
         "content": {
           "hi": "उसकी हर गुज़ारिश के बावजूद, अदालतों द्वारा सोनी सोरी को छत्तीसगढ़ पुलिस के हवाले कर दिया गया, हालांकि पुलिस को निर्देश दिए गए कि वह उसकी सुरक्षा सुनिश्चित करें और पुलिस को यह आदेश भी दिया गया कि वह उसकी सुरक्षा के बारे में उठाए गए कदमों की एक रिपोर्ट दिल्ली उच्च न्यायालय के समक्ष प्रस्तुत करें।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article29 — image 4",
+              "hi": "लेख 29 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -793,6 +879,23 @@
         "content": {
           "hi": "लेकिन सोनी सोरी कभी चुप रहने वालों में नहीं है। अपने रिश्तेदारों को दिए गए बयानों और सुप्रीम कोर्ट को भेजे एक पत्र में उसने साफ कहा है कि दंतेवाड़ा पुलिस थाने में उसे 8 / 9 अक्तूबर की रात, आधी रात को अपने सैल से बाहर खींचकर निकाला गया और पुलिस अधीक्षक अंकित गर्ग के कमरे में ले जाया गया। वहां उसे नंगा किया गया और बिजली के झटके दिए गए। अगली सुबह जब उसे होश आया उसके पूरे शरीर में बहुत दर्द हो रहा था, उसकी गर्दन और रीढ़ की हड्डी में चोटें लगी थीं और पेट के निचले हिस्से में उसे बहुत दर्द हो रहा था।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article29 — image 5",
+              "hi": "लेख 29 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -882,9 +985,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article29 — image 6",
+              "hi": "लेख 29 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "इस इंकार से छत्तीसगढ़ सरकार ने हर हद पार कर दी है। दिल्ली में 14 अक्तूबर 2011 को प्रमुख सचिव, एन बीजेंद्र कुकार के साथ एक मीटिंग में, चिंतित महिला समूहों को यह विश्वास दिलाया गया था कि वह जेल में 'सुरक्षित' थी और उसे गंभीर चोटें नहीं लगी थी। उन्होंने यह भी कहा कि स्वास्थ्य सचिव ने इस बारे में सुनिश्चित कर लिया है इसलिए उसकी सुरक्षा के बारे में चिंता करने की कोई ज़रुरत नहीं है क्योंकि उन्हें दंतेवाड़ा के पुलिस अधीक्षक अंकित गर्ग तथा डी.जी.पी. अनिल एन. नवाने ने बताया था कि सुश्री सोनी के साथ किसी प्रकार का दुर्व्यवहार नहीं किया गया था !"
+          "hi": "इस इंकार से छत्तीसगढ़ सरकार ने हर हद पार कर दी है। दिल्ली में 14 अक्तूबर 2011 को प्रमुख सचिव, एन बीजेंद्र कुकार के साथ एक मीटिंग में, चिंतित महिला समूहों को यह विश्वास दिलाया गया था कि वह जेल में 'सुरक्षित' थी और उसे गंभीर चोटें नहीं लगी थी। उन्होंने यह भी कहा कि स्वास्थ्य सचिव ने इस बारे में सुनिश्चित कर लिया है इसलिए उसकी सुरक्षा के बारे में चिंता करने की कोई ज़रुरत नहीं है क्योंकि उन्हें दंतेवाड़ा के पुलिस अधीक्षक अंकित गर्ग तथा डी.जी.पी. अनिल एन. नवाने ने बताया था कि सुश्री सोनी के साथ किसी प्रकार का दुर्व्यवहार नहीं किया गया था!"
         }
       },
       {
@@ -1029,8 +1149,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "सोनी सोरी की गिरफ़्तारी के बाद से, उसकी सुरक्षा और छत्तीसगढ़ सरकार से उसे मिलने वाली धमकियों के बारे में गहन चिंता का माहौल बना हुआ है। कुछ न भी हो तो भी, राज्य सरकारों द्वारा इतने सारे मानवाधिकार कार्यकर्ताओं की कैद और उत्पीड़न ने हमें बता दिया है कि अपनी बात उठाने के अलावा इसका और कोई विकल्प नहीं है। राज्य में जो कुछ हो रहा है उस पर रोशनी डालते रहना, राज्य द्वारा की जाने वाली झूठ की जालसाजी को व्यवस्थित रूप से बेनकाब करते रहना और सच को सामने लाते रहना ही होगा !"
+          "hi": "सोनी सोरी की गिरफ़्तारी के बाद से, उसकी सुरक्षा और छत्तीसगढ़ सरकार से उसे मिलने वाली धमकियों के बारे में गहन चिंता का माहौल बना हुआ है। कुछ न भी हो तो भी, राज्य सरकारों द्वारा इतने सारे मानवाधिकार कार्यकर्ताओं की कैद और उत्पीड़न ने हमें बता दिया है कि अपनी बात उठाने के अलावा इसका और कोई विकल्प नहीं है। राज्य में जो कुछ हो रहा है उस पर रोशनी डालते रहना, राज्य द्वारा की जाने वाली झूठ की जालसाजी को व्यवस्थित रूप से बेनकाब करते रहना और सच को सामने लाते रहना ही होगा!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article29 — image 7",
+              "hi": "लेख 29 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1126,107 +1263,6 @@
               "hi": "महिला दिवस के कार्यक्रमों के दौरान हमने हस्ताक्षर अभियान शुरू किया, जिसके माध्यम से राष्ट्रपति सुश्री प्रतिभा पाटिल, से मांग की गई कि एस.पी. अंकित गर्ग को दिया मेडल वापस लो। इन सब कोशिशों के बावजूद सोनी सोरी आज भी रायपुर जेल में है, और आज भी उच्च न्यायालय में सुनवाई का इन्तजार कर रही है।"
             },
             "class": "fs-italic"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article29 — image 1",
-              "hi": "लेख 29 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article29 — image 2",
-              "hi": "लेख 29 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article29 — image 3",
-              "hi": "लेख 29 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article29 — image 4",
-              "hi": "लेख 29 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article29 — image 5",
-              "hi": "लेख 29 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article29 — image 6",
-              "hi": "लेख 29 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article29 — image 7",
-              "hi": "लेख 29 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

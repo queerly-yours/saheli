@@ -143,6 +143,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/12.jpg",
+          "alt": {
+            "en": "Article299 — image 12",
+            "hi": "लेख 299 — चित्र 12"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "bannerImage",
       "layout": "center",
       "image": {
@@ -365,6 +382,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/15.jpg",
+          "alt": {
+            "en": "Article299 — image 15",
+            "hi": "लेख 299 — चित्र 15"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "content": {
         "en": [
@@ -489,6 +523,23 @@
         "en": "Not just in the ‘legally designated’ protest spaces like Jantar Mantar in Delhi, Azad Maidan in Bombay, Vidhan Soudha in Bangalore, but also in college campuses, residential areas, on streets and in marketplaces, across the country, voices against CAA-NRC-NPR started getting louder. Uff, what a nuisance the subjects are being! Time to crack down on, and stem the tide. And what better place to start than at a fairly routine protest within the campus of the Jamia Millia Islamia (JMI) University in Delhi.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/16.jpg",
+          "alt": {
+            "en": "Article299 — image 16",
+            "hi": "लेख 299 — चित्र 16"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -741,6 +792,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/17.jpg",
+          "alt": {
+            "en": "Article299 — image 17",
+            "hi": "लेख 299 — चित्र 17"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "As day became night, and nights blossomed into songs, slogans and chatter, these sites attracted to themselves many like us, battered and weary in our quest for ‘woh subah kabhi toh aayegi’. Spending whatever time we could with the women and students, soaking in the energy and doing our bit: talking to the women, volunteering at the medical counter, discovering new slogans, singing and performing, teaching and playing with the children at the Savitribai Phule and other libraries/ activity centres set up for the children at many of the sites, raising issues related to the CAA, religious and caste discrimination, the idea of the nation and much more.",
@@ -774,6 +842,23 @@
         "en": "An image, an idea, that we have not seen evoked in movements since possibly the independence struggle, was the use of the Tricolour. The Flag was everywhere, held high. The National Anthem was sung daily at many sit-ins. As reading the Preamble became the norm at protests across the country, we the people, who believe, that we don’t need to wear our patriotism on our sleeve pivoted between cringing at this overt show of nationalism, and the awe we felt for those who reclaimed these symbols from the clutches of the right wing. Putting an end to any questions about their ‘Indian-ness’, perhaps. Making us think about our politics and privileges in completely new ways.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/18.jpg",
+          "alt": {
+            "en": "Article299 — image 18",
+            "hi": "लेख 299 — चित्र 18"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -822,6 +907,23 @@
         "en": "But let’s face it, all the romance of the protests aside, things were getting a bit crazy. Take for example the trajectory of cases against these two 19 year olds: Ram Bhagat Gopal Sharma, shot at the protestors at JMI screaming ‘ye lo azaadi’, while the police stood around with folded arms and let a student get injured. Amulya Leona went onto the stage of an anti-CAA event in Bangalore organised by the All India Majlis-e-Ittehad-ul-Muslimeen (AIMIM ), and proclaimed ‘Long Live All Nations’... and among the nations she said ‘zindabad’ to was Pakistan. She was charged with sedition under the dreaded UAPA, while Sharma was out on bail within the week or so. Leona finally received bail only after spending 6 months in jail. Meanwhile, someone threw a petrol bomb at the protest site in Shaheen Bagh, the police did an unprovoked lathi charge at the Hauz Rani site, the story was turning...",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/19.jpg",
+          "alt": {
+            "en": "Article299 — image 19",
+            "hi": "लेख 299 — चित्र 19"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -1016,6 +1118,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/20.jpg",
+          "alt": {
+            "en": "Article299 — image 20",
+            "hi": "लेख 299 — चित्र 20"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In a letter to Delhi CM Kejriwal, the JSA elaborated, “We have also been made aware of instances where hospitals are denying admission to injured persons whose MLCs were done in a different hospital, without the MLC number and treatment records. Families and patients are thus being penalized and harassed for not producing documents which are being denied to them in the first place... Hospitals are not proactively supporting families of injured people... families are running from pillar to post to identify their missing relatives. Multiple individuals who have been victims of violence have reported instances of being subjected to discriminatory language by staff members at hospitals. A few people have even expressed fear of going to government hospitals, instead choosing to access critical care at local clinics.”",
@@ -1096,6 +1215,23 @@
         "en": "Several citizen initiatives sprang up in response to these terrible events: to offer rescue and refuge to victims; to offer medical aid and relief support; to remind government officials, agencies, bodies of their constitutional duty to protect all citizens; to reach out with food, clothing, sanitary products, rations and other essentials; to counsel and help the old and the young and the children in this time of trauma; to offer immediate aid to those disabled or paralyzed due to injuries. Peace committees were formed to reach out to at the neighbourhood level. Called ‘Aman ki Aawazein’, we went from one locality to another with messages of peace, justice, harmony and togetherness. A meal here, a song there, a poem read, a sharing of information of rights guaranteed by the courts... all sharing a moment in solidarity in times of duress.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/22.jpg",
+          "alt": {
+            "en": "Article299 — newsletter illustration 22",
+            "hi": "लेख 299 — पत्रिका का चित्र 22"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "customYellowBox",
@@ -1281,6 +1417,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/27.jpg",
+          "alt": {
+            "en": "Article299 — newsletter illustration 27",
+            "hi": "लेख 299 — पत्रिका का चित्र 27"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -1498,6 +1651,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/28.jpg",
+          "alt": {
+            "en": "Article299 — newsletter illustration 28",
+            "hi": "लेख 299 — पत्रिका का चित्र 28"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "GULFISHA, 25, is one such young muslim woman who emerged a leader in the Seelampur anti-CAA protest. An MBA student, Gulfisha has reportedly been arrested by the police on 9th April, but until this day, the details remain blurry. She has been languishing in judicial custody under false charges of sedition, without proper access to her family or lawyer. The Covid lockdown has brought jail mulakats to a standstill, and no alternative means of communication such as telephonic contact are available to be apprised of her state of health or well-being. The same holds for numerous men from Seelampur who were allegedly picked up by the police at about the same time as Gulfisha, although their exact whereabouts are not known. SAFOORA ZARGAR, 30, member of the Jamia Coordination Committee has been arrested despite being three months’ pregnant—at a time when overcrowding in prisons and have become a huge concern worldwide. Former Municipal Councillor, ISHRAT JAHAN, active in the Khureji protest has been in jail for over a month now, and been subjected to custodial torture. Her co-accused, Khalid Saifi emerged from police custody with both his legs as well as two fingers broken—indicating brutal torture. We have good reason to fear for the rights and safety of Gulfisha, Safoora, Ishrat and others like them: as women, as undertrial prisoners, and as those falsely charged under the draconian Unlawful Activities Prevention Act (UAPA).",
@@ -1512,6 +1682,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/29.jpg",
+          "alt": {
+            "en": "Article299 — newsletter illustration 29",
+            "hi": "लेख 299 — पत्रिका का चित्र 29"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The government, unwilling to dialogue with the women, chose the masculinist response of trying to crush them. Its message is clear—those who dare challenge its fascist, patriarchal, communal, classist and casteist nature will be meted the harshest State sanctions. Countless detentions, interrogation and intimidation of women and student activists from many anti-CAA protest sites and universities like Jamia, bear testimony to how brazenly the State is using everything, including the pandemic, to silence more than just one Gulfisha or Safoora; to warn all Muslim women who dare to speak out. For minority communities to exist in India today seems to be a provocation, for them to question and think seems to be a greater trouble, and of course, to protest and sing songs of azaadi is apparently just too much.",
@@ -1524,6 +1711,23 @@
         "en": "Not surprisingly, a malicious and false narrative that ‘the peaceful protests by women were the cause of the violence in Delhi’ has been propagated by the police, fanned by sections of the media and vested interests to camouflage the explicit political nature of the violence, carried out with the collusion and participation of security forces. Despite claims by the police of ‘finding the real culprits’, the organized and premeditated nature of the violence on the minority community and the great asymmetry in losses and deaths between affected communities is yet to be accounted for. Right-wing leaders of the BJP such as Kapil Mishra and Anurag Thakur who openly threatened violence have not even been named in FIRs. Those who fired at gatherings are out on bail. Reports of ‘out-of-towners’ brought in to perpetuate the violence have yet to be subjects of investigation.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/30.jpg",
+          "alt": {
+            "en": "Article299 — newsletter illustration 30",
+            "hi": "लेख 299 — पत्रिका का चित्र 30"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -1612,186 +1816,6 @@
           "आएंगी ज़ुल्म िमटाएंगी, वो तो नया ज़माना लाएंगी!"
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/12.jpg",
-          "alt": {
-            "en": "Article299 — image 12",
-            "hi": "लेख 299 — चित्र 12"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/15.jpg",
-          "alt": {
-            "en": "Article299 — image 15",
-            "hi": "लेख 299 — चित्र 15"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/16.jpg",
-          "alt": {
-            "en": "Article299 — image 16",
-            "hi": "लेख 299 — चित्र 16"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/17.jpg",
-          "alt": {
-            "en": "Article299 — image 17",
-            "hi": "लेख 299 — चित्र 17"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/18.jpg",
-          "alt": {
-            "en": "Article299 — image 18",
-            "hi": "लेख 299 — चित्र 18"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/19.jpg",
-          "alt": {
-            "en": "Article299 — image 19",
-            "hi": "लेख 299 — चित्र 19"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/20.jpg",
-          "alt": {
-            "en": "Article299 — image 20",
-            "hi": "लेख 299 — चित्र 20"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/22.jpg",
-          "alt": {
-            "en": "Article299 — newsletter illustration 22",
-            "hi": "लेख 299 — पत्रिका का चित्र 22"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/27.jpg",
-          "alt": {
-            "en": "Article299 — newsletter illustration 27",
-            "hi": "लेख 299 — पत्रिका का चित्र 27"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/28.jpg",
-          "alt": {
-            "en": "Article299 — newsletter illustration 28",
-            "hi": "लेख 299 — पत्रिका का चित्र 28"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/29.jpg",
-          "alt": {
-            "en": "Article299 — newsletter illustration 29",
-            "hi": "लेख 299 — पत्रिका का चित्र 29"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/30.jpg",
-          "alt": {
-            "en": "Article299 — newsletter illustration 30",
-            "hi": "लेख 299 — पत्रिका का चित्र 30"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1799,8 +1823,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "देश भर में अन-लॉकडाउन चल रहा है, और हमारे जैसे कुछ सम्पन्न लोग अपने घरों में बैठकर काम कर रहे हैं और हमारे चारों ओर बढ़ रही अंतहीन क्रूरता के बारे में दिन-प्रतिदिन पढ़ और देख रहे हैं। अपने घर लौटने की बेचैनी में मीलों पैदल चलने वाले प्रवासी मजदूरों, अनौपचारिक क्षेत्र के श्रमिक जिनके पास ठीक से खाने की व्यवस्था नहीं, जिनके पास अपना कहने के लिए कोई घर नहीं, आमदनी के साधन नहीं, उनकी स्थिति इन हालातों में और भी बदत्तर है। जब हम अपने दुख में और डूबते जाते हैं, तभी पिछले कुछ महीनों में घटने वाली घटनाओं के बारे में हमारे मन में विचार उठता है: डराए और धमकाए गए सभी सीएए-एनआरसी-एनपीआर विरोधी प्रदर्शनकारियों का क्या हुआ होगा? क्या उनके विरोध प्रदर्शनों की जगहों को ख़त्म कर दिया गया होगा ? उत्तर-पूर्वी दिल्ली में भड़की हिंसा के पीड़ितों के साथ क्या हुआ होगा, जिनमें बड़े पैमाने पर मुसलमान हैं, जिन लोगों को गिरफ़्तार किया गया और जेल भेजा गया उनमें से ज़्यादातर वे लोग ही थे जिनकी ज़िंदगी इस हिंसा की वजह से तबाह हो गई थी? आने वाले समय में सीएए- एनआरसी-एनपीआर जैसे अन्याय के ख़िलाफ़ शांतिपूर्ण प्रदर्शन करने का क्या तरीका होगा? बल्कि, क्या हम उन्हें फिर से सड़कों पर देख सकेंगे? क्या अब भी शाहीन बाग़ की सफ़ेदी वाली दीवारें हमारे सामूहिक क्रोध और हमारे लोकतांत्रिक राष्ट्र की कल्पना को अभिव्यक्त कर रही होंगी? ऐसे समय में, पीछे देखना और उन बातों को याद करना लगभग अभद्र विलासिता की तरह लगता है। फिर भी, कई शाहीन बाग़ से निकलने वाली रौशनी ने अनंत काल तक के लिए जो रास्ता दिखाया है उसके लिए हमें ज़रूर सोचना और लिखना होगा।"
+          "hi": "देश भर में अन-लॉकडाउन चल रहा है, और हमारे जैसे कुछ सम्पन्न लोग अपने घरों में बैठकर काम कर रहे हैं और हमारे चारों ओर बढ़ रही अंतहीन क्रूरता के बारे में दिन-प्रतिदिन पढ़ और देख रहे हैं। अपने घर लौटने की बेचैनी में मीलों पैदल चलने वाले प्रवासी मजदूरों, अनौपचारिक क्षेत्र के श्रमिक जिनके पास ठीक से खाने की व्यवस्था नहीं, जिनके पास अपना कहने के लिए कोई घर नहीं, आमदनी के साधन नहीं, उनकी स्थिति इन हालातों में और भी बदत्तर है। जब हम अपने दुख में और डूबते जाते हैं, तभी पिछले कुछ महीनों में घटने वाली घटनाओं के बारे में हमारे मन में विचार उठता है: डराए और धमकाए गए सभी सीएए-एनआरसी-एनपीआर विरोधी प्रदर्शनकारियों का क्या हुआ होगा? क्या उनके विरोध प्रदर्शनों की जगहों को ख़त्म कर दिया गया होगा? उत्तर-पूर्वी दिल्ली में भड़की हिंसा के पीड़ितों के साथ क्या हुआ होगा, जिनमें बड़े पैमाने पर मुसलमान हैं, जिन लोगों को गिरफ़्तार किया गया और जेल भेजा गया उनमें से ज़्यादातर वे लोग ही थे जिनकी ज़िंदगी इस हिंसा की वजह से तबाह हो गई थी? आने वाले समय में सीएए- एनआरसी-एनपीआर जैसे अन्याय के ख़िलाफ़ शांतिपूर्ण प्रदर्शन करने का क्या तरीका होगा? बल्कि, क्या हम उन्हें फिर से सड़कों पर देख सकेंगे? क्या अब भी शाहीन बाग़ की सफ़ेदी वाली दीवारें हमारे सामूहिक क्रोध और हमारे लोकतांत्रिक राष्ट्र की कल्पना को अभिव्यक्त कर रही होंगी? ऐसे समय में, पीछे देखना और उन बातों को याद करना लगभग अभद्र विलासिता की तरह लगता है। फिर भी, कई शाहीन बाग़ से निकलने वाली रौशनी ने अनंत काल तक के लिए जो रास्ता दिखाया है उसके लिए हमें ज़रूर सोचना और लिखना होगा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article299 — image 1",
+              "hi": "लेख 299 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -1915,6 +1956,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article299 — image 2",
+              "hi": "लेख 299 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हालाँकि NRC परियोजना की बात 2015 से की जा रही थी। असम में इसका एक प्रयोग किया गया है और चेक किया गया कि कितनी गर्मी बढ़ाने पर गुब्बारा फटता है, और कितनी गर्मी और बढ़ाई जा सकती है। कितना होने पर बहुत ज्यादा होगा? आख़िरकार, कश्मीर में अनुच्छेद 370 को भी समाप्त कर दिया गया, और यह काम कितने सुचारू रूप से हुआ इसका पता रमणीय स्थल डल झील के पास विदेशी राजनयिकों के लिए लगाए गए 'हाउडी, मोदी5!' के मंच से आ रही आवाज़ों से साफ़ पता चल सकता है। फिर, तीन तालक विधेयक के पारित होने के साथ मुस्लिम पुरुषों के अपराधीकरण के बारे में बहुत कुछ नहीं किया गया, ठीक है?! और बाबरी मस्जिद-रॉम जन्मभूमि विवाद पर फ़ैसला, राम मंदिर भूमिपूजन का भद्दा प्रकाशन, वैसे तो इसे भूल जाना ही सेहत के लिए बेहतर होगा। पर क्या आप जानते हैं कि अब यह क़ानूनी रूप से स्थापित है कि यह भूमि 'आपकी’ नहीं है, यह उन लोगों की है, जिनके बारे में अदालत के निर्णय में कहा गया है कि जिन्होंने इसे ग़लत तरीके से तोड़ा है। इस कार्यक्रम को बस देखते रहिए।"
@@ -1933,6 +1991,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article299 — image 3",
+              "hi": "लेख 299 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पाकिस्तान हिंदू परिषद ने कहा, “पाकिस्तान के हिंदू समुदाय ने सर्वसम्मति से इस बिल को अस्वीकार कर दिया है, जो भारत को सांप्रदायिक आधार पर विभाजित करता है।\""
@@ -1949,6 +2024,23 @@
         "content": {
           "hi": "बांग्लादेश की चिंताएँ और आशंकाएँ जायज़ हैं कि NRC और CAA द्वारा भारत में उत्पीड़न से बचने की कोशिश कर रहे बंगाली भाषी असम के लोगों और मुसलमानों को पलायन करने के लिए बाध्य कर सकती है। म्यांमार में उत्पीड़न के बाद वहाँ से पलायन कर चुके लगभग दस लाख रोहिंग्या शरणार्थियों को बांग्लादेश ने अपने यहाँ शरण दिया है, अब वह और अधिक लोगों को शरण नहीं दे सकता है|8"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.png",
+            "alt": {
+              "en": "Article299 — image 4",
+              "hi": "लेख 299 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2028,6 +2120,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.png",
+            "alt": {
+              "en": "Article299 — image 5",
+              "hi": "लेख 299 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जब लोगों ने जन्म प्रमाण पत्र और अन्य दस्तावेज़ों के लिए हाथ-पाँव मारना शुरू किया, तभी कई लोगों ने सरकार से सवाल करना भी शुरू किया और कहा कि सरकार दो तरह की बातें करना बंद करे। सरकार ने एक ज़बान से कहा कि 'NRC निश्चित रूप से पूरे देश में लागू किया जाएगा, इसमें 30,000 करोड़ रुपये खर्च होंगे, हमने इसकी पूरी तैयारी कर ली है।' जबकि दूसरे जबान से कहा, 'आपको डरने की बिलकुल ज़रूरत नहीं है, NRC लागू नहीं14 किया जा रहा है! मूर्खतापूर्ण विषय पर झुंझला देने वाले सवाल पूछने जाने पर गृह मंत्री ने आख़िरकार कहा, 'आप क्रोनोलोजी समझिए' और आप जानते हैं कि हम लोगों ने ठीक ऐसा ही किया है।"
@@ -2046,6 +2155,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.png",
+            "alt": {
+              "en": "Article299 — image 6",
+              "hi": "लेख 299 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "न केवल दिल्ली में जंतर मंतर, बंबई में आज़ाद मैदान, बैंगलोर में विधान सौध जैसे 'क़ानूनी रूप से निर्दिष्ट' प्रदर्शन स्थलों, बल्कि देश भर में कॉलेज परिसरों, आवासीय क्षेत्रों, सड़कों पर और बाज़ार में सीएए-एनआरसी-एनपीआर के ख़िलाफ़ आवाजें बुलंद होनी शुरू हुईं। उफ़्फ़, इस विषय ने उपद्रव मचा रखा है! इस विरोध को समाप्त करने का समय आ गया है। दिल्ली में जामिया मिलिया इस्लामिया के परिसर के भीतर चल रहे नियमित विरोध से बेहतर भला इसके लिए और कौन सी जगह हो सकती थी।"
@@ -2056,6 +2182,23 @@
         "content": {
           "hi": "बिन बुलाए जामिया विश्वविद्यालय कैंपस में आई दिल्ली पुलिस कैंपस के अंदर प्रदर्शनकारियों पर पत्थर फेंके और उसके बाद मुख्य गेट को तोड़ दिया, छात्रों पर लाठीचार्ज किया, लाइब्रेरी में घुसे और फ़र्नीचर तोड़ा, बल्ब और ट्यूबलाईट को तोड़ा। छात्रों पर हमले किए गए, महिला शौचालय में घुसकर छात्राओं के बाल पकड़कर उनको घसीटा गया। और हाँ ये भी नहीं भूलना चाहिए कि बसों में गोले फेंके गए और फिर दावा किया कि वे हिंसा को दबाने की कोशिश कर रहे थे। (ओह! ज़रा लम्बी साँस लीजिए)। यदि आपने अभी भी वीडियो नहीं देखा है, तो इसे देखें। शायद हमें इसे राष्ट्रीय मानवाधिकार आयोग को भेजना चाहिए जिसके हालिया 'निष्कर्षों' में केंद्र सरकार और दिल्ली पुलिस की प्रतिध्वनि सुनाई दे रही है कि 'छात्रों ने ऐसा किया!' उसी समय अलीगढ़ मुस्लिम विश्वविद्यालय के छात्र सीएए के ख़िलाफ़ शांतिपूर्ण विरोध प्रदर्शन कर रहे थे। 15 दिसंबर, 2019 को फिर सुरक्षा बलों ने बिना किसी वैध कारण के प्रदर्शनकारी छात्रों पर लाठीचार्ज किया, आँसू गैस के गोले दागे और रबर की गोलियां चलाईं। किसी को इसमें एक पैटर्न दिख रहा है?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.png",
+            "alt": {
+              "en": "Article299 — image 7",
+              "hi": "लेख 299 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -2213,6 +2356,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.png",
+            "alt": {
+              "en": "Article299 — image 8",
+              "hi": "लेख 299 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "6"
@@ -2237,6 +2397,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/12.jpg",
+            "alt": {
+              "en": "Article299 — image 12",
+              "hi": "लेख 299 — चित्र 12"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दिन धीरे-धीरे रात में बदलने लगते, और रातें गीतों, नारों और गपशप से गुलज़ार होतीं, ये जगहें हम जैसे बहुत से लोगों को अपनी ओर खींचने लगी, 'वो सुबह कभी तो आएगी' की तलाश में हम निढाल और थके हुए लोग वहाँ पहुँच जाते। जो भी समय हम महिलाओं और छात्रों के साथ बिता सकते थे: महिलाओं से बात करना, मैडिकल काउंटर पर वोलंटियर करना, नये नारों की खोज करना, गाना और प्रदर्शन करना, प्रदर्शन स्थलों पर बच्चों के लिए बनाए गए सावित्री बाई फुले और अन्य पुस्तकालयों/गतिविधि केंद्रों में बच्चों को पढ़ाना और उनके साथ खेलना, CAA, धार्मिक और जातिगत भेदभाव संबंधी मुद्दे को उठाना, राष्ट्र के विचार पर बात करना, और भी बहुत कुछ।"
@@ -2247,6 +2424,23 @@
         "content": {
           "hi": "शाहीन बाग़ का विचार एक चिरकालिक वसंत की तरह था एक ऐसे समुदाय के लिए जिसका पिछले कई वर्षों से लिंचिंग, उत्पीड़न और व्यवस्थित राजनीतिक बहिष्कार किया जाता रहा है, जो अपनी रक्षा के लिए सार्वजनिक जहगों पर गुमनाम बन जाना ही उचित समझता रहा हो उसके लिए यह असीम ऊर्जा की बौछार की तरह था। लेकिन आइए थोड़ा ईमानदार बनें, वे समुदाय की आवाज़ से बहुत ज़्यादा थे, ये वो आवाज़ें थीं जो हम सभी अपनी तथाकथित ‘इंटेरसेक्शनल राजनीति' में सुनना चाह रहे थे। युवा और बुजुर्ग महिलाएँ, जिनमें से कई अनपढ़ थीं, वो बहुत जल्द और सहज ढंग से संविधान, बाबा साहेब अम्बेडकर, फातिमा शेख, सावित्री बाई फुले, भगत सिंह, अशफाकुल्लाह खान, राम प्रसाद बिस्मिल, और गांधी से सबक सीख रही थीं और हमें भी उनके बारे में एक दो सबक सिखा रही थीं। घृणा, विभाजनकारी और विनाशकारी राजनीति के एक बहुत लंबे दौर के बाद, हमने लोकतंत्र की नयी कल्पना की एक झलक देखी, नागरिकता को अर्जित करने और उसका दावा करने के ऐसे रचनात्मक तरीके इस्तेमाल किए गए जो हमारे मन में हमेशा दर्ज रहेंगे। हम गणतंत्र दिवस पर राधिका वेमुला और सायरा बानो के साथ इंडिया गेट पर कई भाषाओं में"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/15.jpg",
+            "alt": {
+              "en": "Article299 — image 15",
+              "hi": "लेख 299 — चित्र 15"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -2273,10 +2467,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/16.jpg",
+            "alt": {
+              "en": "Article299 — image 16",
+              "hi": "लेख 299 — चित्र 16"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इसके साथ ही, देश भर में कई जगहों पर विरोध प्रदर्शन हो रहे थे। अगर मुंबई में आज़ाद मैदान में हज़ारों की संख्या में लोग आते हैं, तो पूरी भीड़ को देखने का एकमात्र तरीक़ा होता है किसी बहुमंज़िला इमारत के ऊपर से देखना। महिलाओं, ट्रांस* और क्वीर समुदायों, छात्रों आदि के नेततृव में राष्ट्रीय स्तर पर मार्च निकाले गए। बहुत से नाटक, स्किट, गीत, कविता और मीम ऑनलाइन माध्यमों के लिए लिखे गए... सभी में हमारे ऊपर थोपे गए CAANRC-NPR के पैके ज का विरोध किया गया। #Reject CAA #Reject NRC #Reject NPR जैसे-जैसे इन विरोधों की लोकप्रियता बढ़ती गई, अंतर्राष्ट्रीय समुदाय का ध्यान इस ओर जाने की वजह से राज्य और उसके सहयोगी अंगों को मुश्किलें होने लगी। प्रदर्शनकारियों के प्यार भरे पैग़ाम के बावजूद सरकार (दिल्ली और केंद्र दोनों) ने प्रदर्शनकारियों से मिलने और उनकी माँगों पर चर्चा करने से इनकार कर दिया। इसके बजाये, दक्षिणपंथी समूहों के बार-बार धरना स्थल ‘उखाड़ निकालो’ के प्रयास के बाद सरकार ने मनमाने ढंग से विरोध करने की अनुमति को वापस ले लिया, लोगों को रैली और विरोध स्थलों तक पहुँचने से रोकने के लिए मेट्रो स्टेशनों को बंद कर दिया, लोगों को प्रदर्शन करने से रोकने के लिए उनको प्रदर्शन स्थलों से उठाने के बाद घंटों दिल्ली दर्शन कराया गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/17.jpg",
+            "alt": {
+              "en": "Article299 — image 17",
+              "hi": "लेख 299 — चित्र 17"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2344,6 +2572,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/18.jpg",
+            "alt": {
+              "en": "Article299 — image 18",
+              "hi": "लेख 299 — चित्र 18"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "इस रात की सुबह नहीं"
@@ -2360,6 +2605,23 @@
         "content": {
           "hi": "अगले कुछ दिनों में इस घटना की तफ़सील आनी शुरू हई, उत्तर- पूर्वी दिल्ली की नालियों में सड़े हुए शव पाए गए, जो कुछ हुआ वो शर्मशार कर देने वाला था। जिन 53 लोगों की जान गईं उनमें से दो-तिहाई मुस्लिम समुदाय के थे। जब मस्जिदों को जलाए जाने की कहानियाँ (एक अनुमान के अनुसार 14 मस्जिदें17 जलाई गईं) और मुख्य रूप से मुस्लिम स्वामित्व वाले व्यवसायों और संपत्तियों को नष्ट करने की ख़बरें सामने आने लगीं, यह स्पष्ट हो गया कि यह सांप्रदायिक रूप से प्रेरित घटना थी। उत्तर-पूर्वी दिल्ली के कई क्षेत्र CAA विरोधी महिला प्रदर्शनों के स्थल थे, और कई लोगों का मानना था कि शांतिपूर्ण प्रदर्शनकारी तब तक नहीं हटेंगे जब तक उनकी एक और केवल एक माँग पूरी नहीं हो जाती। क्या यह योजनाबद्ध हमला उन्हें चुप कराने का एक तरीक़ा था? ‘देश के गद्दारों को, गोली मारो सालों को' का नारा लगाने वाले बीजेपी के कपिल मिश्रा शायद इस पर कुछ रौशनी18 डाल सकते हैं? यदि आप आशावादी हैं, तो आप यह भी पूछ सकते हैं कि पुलिस19 क्या कर रही थी? कई लोगों के बयान के अनुसार पुलिस वहाँ आसपास मौजूद थी और तमाशा देख रही थी। कई लोगों का ये भी दावा था कि पुलीस सक्रिय रूप से हिंसा करने में शामिल थी। वे कुछ दिनों बाद ही बड़ी संख्या में इस क्षेत्र में गए, और वह भी दिल्ली उच्च न्यायालय द्वारा आदेश दिए जाने के बाद कि वो घायलों को अस्पताल20 ले जाने में मदद करें। अस्पताल की हालत भी बेहतर नहीं थी।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/19.jpg",
+            "alt": {
+              "en": "Article299 — image 19",
+              "hi": "लेख 299 — चित्र 19"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2402,6 +2664,23 @@
         "content": {
           "hi": "किया जाता था, वह भी तब अगर भीड़ द्वारा एंबुलेंस को अस्पताल तक जाने से रोके जाने के बावजूद किसी तरह से अस्पताल पहुँचने में कामयाब हो जाते। ऐसे कई उदाहरण हैं कि अस्पतालों में रोगियों का ठीक से इलाज"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/20.jpg",
+            "alt": {
+              "en": "Article299 — image 20",
+              "hi": "लेख 299 — चित्र 20"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2464,6 +2743,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/22.jpg",
+            "alt": {
+              "en": "Article299 — newsletter illustration 22",
+              "hi": "लेख 299 — पत्रिका का चित्र 22"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इन भयानक घटनाओं के जवाब में कई नागरिक पहल हुई: पीड़ितों के बचाव और शरण की पेशकश करने के लिए;"
@@ -2508,7 +2804,7 @@
       {
         "type": "subHeading",
         "content": {
-          "hi": "सरोजि नी एन, नवशरण सि हं , नवीन चंदर द्वा रा जारी पहले नागरिक बयान का अंश"
+          "hi": "सरोजि नी एन, नवशरण सि हं, नवीन चंदर द्वा रा जारी पहले नागरिक बयान का अंश"
         }
       },
       {
@@ -2516,6 +2812,23 @@
         "content": {
           "hi": "‘उत्तर पूर्वी दिल्ली में मुसलमानों पर हमला 1984 में दिल्ली में सिखों पर और गुजरात 2002 में मुसलमानों पर हुए हमले की स्पष्ट रूप से याद दिलाता है। बिलकुल हाशिए पर रहने वाले लोगों की संपत्ति और आजीविका के साधनों को निशाना बनाना वास्तव में घणृत काम है। ठेला को जलाया गया, छोटी दुकाने जलाई गईं, ऑटोरिक्शा जलाया गया, ई-रिक्शा जला, एक कबाड़ मार्केट जलाया गया। ये भारत के कुछ सबसे ग़रीब लोगों की आजीविका के साधन हैं।’"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/27.jpg",
+            "alt": {
+              "en": "Article299 — newsletter illustration 27",
+              "hi": "लेख 299 — पत्रिका का चित्र 27"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2595,6 +2908,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/28.jpg",
+            "alt": {
+              "en": "Article299 — newsletter illustration 28",
+              "hi": "लेख 299 — पत्रिका का चित्र 28"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -2638,6 +2968,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/29.jpg",
+            "alt": {
+              "en": "Article299 — newsletter illustration 29",
+              "hi": "लेख 299 — पत्रिका का चित्र 29"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "शायद इस बार, रौशनी अँधेरे को चीर दे"
@@ -2648,6 +2995,23 @@
         "content": {
           "hi": "आगे क्या होगा? कौन जाने। लेकिन ऐसा लगता है कि जिन लोगों के पास सब कुछ है, जिनकी नागरिकता की गारंटी है, उनके और बाक़ी सभी लोगों के बीच गहरी खाई है, जो दर्दनाक और बदबूदार घाव की तरह हो गया है। लॉकडाउन के दौरान प्रवासी श्रमिकों की दुर्दशा के रूप में यह दर्द हम सभी ने महसूस किया था। रोज़गार खो चुके इन मजदूरों ने पैदल मीलों सफ़र तय कियाँ, भूख से मरे, अपने मामूली से सामान और अपने टूटे हुए दिलों को लेकर अपने गाँव व शहरो में वापस चले गए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/30.jpg",
+            "alt": {
+              "en": "Article299 — newsletter illustration 30",
+              "hi": "लेख 299 — पत्रिका का चित्र 30"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2805,292 +3169,6 @@
           "hi": "Page 13, Images 1–3\n सहेली द्वारा बनाये गए कुछ स्टिकर्स: नागरिक संशोधन विधेयक के खिलाफ, और राज्य द्वारा हमारे जीवन को नियंत्रित करने की बढ़ती कोशिशों के खिलाफ, उस राज्य के खिलाफ जो कुछ वर्गों को नागरिक होने के अधिकार से वंचित करता है।"
         },
         "class": "fw-bold"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article299 — image 1",
-              "hi": "लेख 299 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article299 — image 2",
-              "hi": "लेख 299 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.png",
-            "alt": {
-              "en": "Article299 — image 3",
-              "hi": "लेख 299 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.png",
-            "alt": {
-              "en": "Article299 — image 4",
-              "hi": "लेख 299 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.png",
-            "alt": {
-              "en": "Article299 — image 5",
-              "hi": "लेख 299 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.png",
-            "alt": {
-              "en": "Article299 — image 6",
-              "hi": "लेख 299 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.png",
-            "alt": {
-              "en": "Article299 — image 7",
-              "hi": "लेख 299 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.png",
-            "alt": {
-              "en": "Article299 — image 8",
-              "hi": "लेख 299 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/12.jpg",
-            "alt": {
-              "en": "Article299 — image 12",
-              "hi": "लेख 299 — चित्र 12"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/15.jpg",
-            "alt": {
-              "en": "Article299 — image 15",
-              "hi": "लेख 299 — चित्र 15"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/16.jpg",
-            "alt": {
-              "en": "Article299 — image 16",
-              "hi": "लेख 299 — चित्र 16"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/17.jpg",
-            "alt": {
-              "en": "Article299 — image 17",
-              "hi": "लेख 299 — चित्र 17"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/18.jpg",
-            "alt": {
-              "en": "Article299 — image 18",
-              "hi": "लेख 299 — चित्र 18"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/19.jpg",
-            "alt": {
-              "en": "Article299 — image 19",
-              "hi": "लेख 299 — चित्र 19"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/20.jpg",
-            "alt": {
-              "en": "Article299 — image 20",
-              "hi": "लेख 299 — चित्र 20"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/22.jpg",
-            "alt": {
-              "en": "Article299 — newsletter illustration 22",
-              "hi": "लेख 299 — पत्रिका का चित्र 22"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/27.jpg",
-            "alt": {
-              "en": "Article299 — newsletter illustration 27",
-              "hi": "लेख 299 — पत्रिका का चित्र 27"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/28.jpg",
-            "alt": {
-              "en": "Article299 — newsletter illustration 28",
-              "hi": "लेख 299 — पत्रिका का चित्र 28"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/29.jpg",
-            "alt": {
-              "en": "Article299 — newsletter illustration 29",
-              "hi": "लेख 299 — पत्रिका का चित्र 29"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/30.jpg",
-            "alt": {
-              "en": "Article299 — newsletter illustration 30",
-              "hi": "लेख 299 — पत्रिका का चित्र 30"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

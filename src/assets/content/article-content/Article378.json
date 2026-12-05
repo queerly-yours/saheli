@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article378 — image 1",
+            "hi": "लेख 378 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "This was an appalling response as it did not talk about the safety of women at all times of day and night as a matter of their right, but asked them instead to stay indoors after 8pm while the perpetrators of crime are allowed to move around freely at all times. We wonder why the administration did not issue a directive that all men will stay indoors after 8pm so that women can go"
@@ -119,6 +136,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article378 — image 2",
+            "hi": "लेख 378 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In between, Gurgaon also saw a newer form of protest called Girlcott. Taking its cue from the term 'boycott', meaning to shun or put embargoes as a form of protest, Girlcott Gurgaon was a call to women of Gurgaon to plan their shopping carefully so that 'no women spends on anything from Friday 13th - Sunday 15th April, whether it's groceries, a visit to your hairstylist or a new phone'. The weekend-long action might not have had a huge economic impact, although several people posted on Facebook that they held back spending on amounts ranging from 3000 to 8000 rupees (approximately $55 to $150). More important was the publicity the Girlcott generated around India and even internationally."
@@ -135,6 +169,23 @@
       "content": {
         "en": "The rally on 5th May was organized from Mandi House to ITO, Police Headquarters, in Delhi. A large number of women's groups (Action India, AIDWA, AIPWA, Jagori, Nirantar, PLD, Saheli, Sama, Stree Adhikar Sangathan), disability groups, youth groups like Must Bol and YP Foundation, representatives from other movements like NAPM, NTUI, students groups/unions, numerous activists, citi zen groups like Girlcott (from Gurgaon) and residents from across Delhi, Gurgaon and Noida joined the rally. This strong diverse group, together as one marched to protest against sexual assault of women in Delhi NCR, to protest against police inaction in this regard and to demand justice. 'Make Delhi NCR a Safer Place for Women' was one of our key messages. There was a lot of energy amongst the protesters who kept shouting slogans and singing songs to draw the attention of the people around the issue of women's safety in metros. Placards and slogans focused on: WOMEN HAVE A RIGHT TO BE SAFE - IN HOMES, ON STREETS, IN BUSES AND IN WORKPLACES - everywhere all the time! All of us were dressed in red in protest."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article378 — image 3",
+            "hi": "लेख 378 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -206,51 +257,6 @@
       "content": {
         "en": "The media was also there in full force. Almost all the major English and Hindi national dailies have covered the protest. It is a matter of concern that at the same time"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article378 — image 1",
-            "hi": "लेख 378 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article378 — image 2",
-            "hi": "लेख 378 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article378 — image 3",
-            "hi": "लेख 378 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -302,6 +308,23 @@
         "content": {
           "hi": "प्रशासन के इस रवैये को भयावह ही कहा जाएगा कि उसने अपने आदेश में इस बात को ही दरकिनार कर दिया गया कि महिलाओं का यह एक बुनियादी अधिकार है कि वे दिन या रात के किसी भी समय काम पर आएं जाएं। इस आदेश में महिलाओं को एक तरह से डपट दिया गया कि वे आठ बजे के बाद घर में बंद हो जाएं जबकि अपराधियों को पहले की तरह खुली छूट रही कि वे जहां चाहें आजादी से घूमे फिरें | क्या कोई प्रशासन से पूछ सकता है कि आखिर उसने यह पाबंदी पुरूषों पर क्यों नही लगाई कि वे रात आठ बजे के बाद घर से न निकलें ताकि महिलाएं काम, खरीदारी, और खाने-पीने के अलावा हॉस्पिटल जैसी जगहों पर बिना डर के जा सकें?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article378 — image 1",
+              "hi": "लेख 378 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "customYellowBox",
@@ -380,6 +403,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article378 — image 2",
+              "hi": "लेख 378 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस दौरान गुडगांव में जन-विरोध का एक नया रूप सामने आया जिसे बॉयकॉट की तर्ज पर गर्लकॉट का नाम दिया गया। इसके तहत महिलाओं ने यह फैसला किया कि वे 13 अप्रैल से 15 अप्रैल के बीच किसी भी मद - जैसे किराने के सामान, नए फोन और ब्यूटी पार्लर आदि पर खर्च नहीं करेंगी। यह ठीक है कि हफ्ते भर चलने वाले इस कार्यक्रम का आर्थिक प्रभाव बहुत व्यापक नहीं रहा लेकिन फेसबुक पर डाली गई पोस्टों से पता चलता है कि बहुत से लोगों ने इस बीच तीन से आठ हजार रूपये तक की खरीदारी नहीं की। वैसे भी इस कार्रवाई का मकसद मुद्दे का प्रचार करना था और इस लिहाज से वह भारत के अलावा अंतरराष्ट्रीय स्तर पर भी सफल रहा।"
@@ -394,7 +434,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "5 मई के मूल कार्यक्रम में मंडी हाउस से दिल्ली पुलिस के मुख्यालय यानी आईटीओ के बीच एक रैली प्रस्तावित थी। रैली में महिलाओं के अनेक समूह- एक्शन इंडिया, एआइडीडब्ल्यूए, एआइपीडब्ल्यूए जागोरी, निरंतर, पीएलडी, सहेली, समा, स्त्री अधिकार संगठन, शारीरिक गतिविधियों से बाधित समूह, व युवा संगठन जैसे मस्त बोल तथा वाईपी फाउंडेशन के अलावा एनएपीएम, एनटीयूआई, छात्र, यूनियन, कार्यकर्ता, गर्लकॉट से जुडे लोग तथा दिल्ली, गुडगांव व नोएडा के नागरिक भागेदारी कर रहे थे। अलग अलग पृष्ठभूमि से आने वाले ये बहुरंगी समूह दिल्ली एनसीआर में महिलाओं पर होने वाले यौन हमलों और उस पर पुलिस के नाकारापन का विरोध करते हुए न्याय की मांग कर रहे थे। रैली में शामिल प्रतिभागी ‘दिल्ली एनसीआर में महिलाओं को सुरक्षा दो' के नारे लगा रहे थे। रैली के प्रतिभागी महानगरों में महिलाओं की लगातार बिगड़ती सुरक्षा स्थिति की तरफ ध्यान आकर्षित करने के लिए जोशीले नारे लगाने के साथ गीत गाते हुए चल रहे थे । तख़्तियों पर लिखे नारों में यह बात हर कहीं देखी जा सकती थी- 'सुरक्षा महिलाओं का अधिकार! हर जगह हर वक्त, घर, सड़क, बस और दफ्तर !' रैली में भाग लेने आए लोगों ने विरोध स्वरूप लाल रंग के कपडे पहन रखे थे।"
+          "hi": "5 मई के मूल कार्यक्रम में मंडी हाउस से दिल्ली पुलिस के मुख्यालय यानी आईटीओ के बीच एक रैली प्रस्तावित थी। रैली में महिलाओं के अनेक समूह- एक्शन इंडिया, एआइडीडब्ल्यूए, एआइपीडब्ल्यूए जागोरी, निरंतर, पीएलडी, सहेली, समा, स्त्री अधिकार संगठन, शारीरिक गतिविधियों से बाधित समूह, व युवा संगठन जैसे मस्त बोल तथा वाईपी फाउंडेशन के अलावा एनएपीएम, एनटीयूआई, छात्र, यूनियन, कार्यकर्ता, गर्लकॉट से जुडे लोग तथा दिल्ली, गुडगांव व नोएडा के नागरिक भागेदारी कर रहे थे। अलग अलग पृष्ठभूमि से आने वाले ये बहुरंगी समूह दिल्ली एनसीआर में महिलाओं पर होने वाले यौन हमलों और उस पर पुलिस के नाकारापन का विरोध करते हुए न्याय की मांग कर रहे थे। रैली में शामिल प्रतिभागी ‘दिल्ली एनसीआर में महिलाओं को सुरक्षा दो' के नारे लगा रहे थे। रैली के प्रतिभागी महानगरों में महिलाओं की लगातार बिगड़ती सुरक्षा स्थिति की तरफ ध्यान आकर्षित करने के लिए जोशीले नारे लगाने के साथ गीत गाते हुए चल रहे थे । तख़्तियों पर लिखे नारों में यह बात हर कहीं देखी जा सकती थी- 'सुरक्षा महिलाओं का अधिकार! हर जगह हर वक्त, घर, सड़क, बस और दफ्तर!' रैली में भाग लेने आए लोगों ने विरोध स्वरूप लाल रंग के कपडे पहन रखे थे।"
         }
       },
       {
@@ -408,6 +448,23 @@
         "content": {
           "hi": "रैली के बाद प्रदर्शनकारियों का एक समूह दिल्ली के पुलिस आयुक्त को ज्ञापन सौंपने पहुंचा लेकिन उनकी अनुपस्थिति में यह ज्ञापन संयुक्त आयुक्त ताज हुसैन को सौंपा गया । जिन्होंने यह भरोसा दिलाया कि प्रदर्शनकारियों की मांग पर आवश्यक कार्रवाई की जाएगी। ज्ञापन सौंपते समय प्रदर्शनकारियों ने इस बात पर अलग से जोर दिया कि आपत्तिजनक बयान (सौजन्य: तहलका और एनडीटीवी) देने वाले अफसरों तथा अपने संदिग्ध रवैये के कारण कार्यवाही में हस्तक्षेप करने वाले पुलिस कर्मियों के खिलाफ विशेष कार्रवाई की जाए । संयुक्त उपायुक्त ने यह स्वीकार किया कि एफआइआर दर्ज करना तथा कार्यवाही के स्थापित दिशा-निर्देशों का पालन करना पुलिस की जिम्मेदारी बनती है। उन्होंने यह भी कहा कि पुलिस को ऐसे सवाल पूछने का हक नहीं है- ‘क्या तुम कॉल गर्ल हो, उस वक्त तुम पब या डिस्को में क्या कर रही थी', या 'क्या तुम उसके साथ भाग गई थी। उन्होंने सिद्धांततः यह भी कहा कि वे स्वयं या उनके वरिष्ठ अधिकारी इस मामले में एक बयान जारी करेंगे और न्याय की प्रक्रिया में दखल देने वाले कुंद दिमाग अधिकारियों के खिलाफ जांच गठित करेंगे। फिलहाल हम इस बात का इंतजार कर रहे हैं कि आगामी हफ्तों में पुलिस इस मामले में क्या कदम उठाती है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article378 — image 3",
+              "hi": "लेख 378 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -466,7 +523,7 @@
         "type": "pullQuote",
         "layout": "left",
         "content": {
-          "hi": "आवाज़ दो, हम एक हैं !"
+          "hi": "आवाज़ दो, हम एक हैं!"
         }
       },
       {
@@ -483,51 +540,6 @@
             "content": {
               "hi": "इस जघन्य घटना के अलावा यह खबर भी कम दुखद नहीं है कि देश में बलात्कार के मामलों में दिनोंदिन इजाफा होने के बावजूद पिछले वर्षो के दौरान बलात्कार की शिकार होने वाली महिलाओं के पुनर्वास और राहत पर खर्च होने वाली राशि में भारी कटौती की जाती रही है। | पिछले वित्तीय वर्ष के मुकाबले इस बार पीडित महिलाओं के राहत और पुनर्वास के लिए निर्धारित बजट में पचासी फीसद की कटौती की गई है। अगर पिछले वर्षों के दौरान बजट में इस मद के लिए निर्धारित राशि का तुलनात्मक अध्ययन किया जाए तो पता चलता है कि 2009-10 के केन्द्रीय बजट में राहत और पुनर्वास के लिए 53.30 करोड रूपये की राशि तय की गई थी जिसे 2010-11 के बजट में घटाकर 36.2 करोड कर दिया गया था। 2011-12 के बजट में अब वह राशि सिमटकर महज 7.5 करोड रह गई है।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article378 — image 1",
-              "hi": "लेख 378 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article378 — image 2",
-              "hi": "लेख 378 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article378 — image 3",
-              "hi": "लेख 378 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

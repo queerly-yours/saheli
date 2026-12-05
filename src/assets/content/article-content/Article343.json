@@ -25,6 +25,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article343 — image 1",
+            "hi": "लेख 343 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Dr. Satish, who was involved in drafting the recommendations of the Justice Verma Committee, pointed out that it was precisely to counter such claims that the JVC had recommended the inclusion of marital rape in Secti on 375 of the IPC on the grounds that it violates the Right to Life, Right to Freedom and Right to Equality of women as well as their bodily integrity and sexual autonomy. In stark contrast, the Parliament Standing Committee on Home Affairs (who considered the matter next) exhibited age-old fears and prejudices when its report to the Rajya Sabha said, 'In India, for ages, the family system has evolved and it is moving forward. Family is able to resolve the problems and there is also a provision under the law for cruelty against women. It was, therefore, felt that if the marital rape is brought under the law, the entire family system will be under great stress and the Committee may perhaps be doing more injustice.'* Before concluding, Dr. Satish also pointed out two other key issues: citing the work of data-journalist Rukmini S and others, he said that if anything, it is families who misuse rape laws by filing false cases against young men (especially of Dalit and minority communities) who their daughters/sisters/nieces may be involved in a consensual relationship with. Secondly, he pointed out that making an exception to marital rape in the law is unconstitutional because it creates inequality between married and unmarried women. An irony for women's rights perfectly captured by the fact that under Section 375 of the IPC, it is only if a man forces his wife to have sex while they're separated that she can file for rape against him."
@@ -41,6 +58,23 @@
       "content": {
         "en": "On behalf of Saheli, Vani began her talk by contextualising the history of the group, our work to visibilize and break the silence on different kinds of violence on women, breaking the binary between public and private violence, seeking recognition and redressal for both. Central to these struggles has been challenging the idea of such violence as 'legitimate', and working to shift the debate to issues of women's rights, consent, equality and justice."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article343 — image 2",
+            "hi": "लेख 343 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -120,6 +154,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article343 — newsletter illustration 3",
+            "hi": "लेख 343 — पत्रिका का चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Needless to say, this brings us to an inquiry into marriage as the institution itself, and the distinctive philosophical questions this raises. Political philosophers have asserted that the organisation of sex and reproduction is central to the health of the state. Moral philosophers have debated whether marriage has a special moral status and relation to the human good, triggering disputes on the underlying moral and legal rationales for the structure of marriage. As feminists, we argue that it is the structure through which patriarchy asserts control on women's sexuality, reproduction, labour and property, and hence centrally linked to the questions of power and justice. But it is important to remember that marriage is not just control and regulation of sexual activity and choices, reproduction, and abstract notions of family. It is much more than that - property, moveable and immovable, inherited and earned; blood children who maintain/provide pure lines of patriarchal descendency; women's labour in home making as well as the social reproduction of culture, custom and continuity - all form the material basis on which the structure of marriage stands. And that's what is at stake when patriarchal institutions such as marriage (and the state) consider providing for rights that might expose these structures for the inequality and injustice they are built upon. (The very same fears that are implicated when the opposition to same sex relationships is articulated, e.g. by the Supreme Court of India in its 11.12.13 judgement reinstating Sec. 377 of the IPC that criminalises same sex activity.)"
@@ -142,6 +193,23 @@
       "content": {
         "en": "Living as we are in the midst this dismal scenario, it is important to remember that the women's movement has been challenging such structures of power and hierarchy for decades, and the proof of that lies even within the new Criminal Law Amendment Act on rape. We have succeeded in changing the understanding of rape from a consequence of 'lust' to an issue of power, especially as enacted within institutions. Today the law does recognise the special context of power in rape by making special recognition of rapes by police officers, public servants, the management of jails/remand homes/other places of custody such as women or children's home, hospitals, etc. Yet it dithers at the prospect of recognising marriage and family as a similar institution of power for fear of what having such a law means: its potential to shake the structure/institution of the normative heterosexual family structure if all women were"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article343 — newsletter illustration 4",
+            "hi": "लेख 343 — पत्रिका का चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "customYellowBox",
@@ -189,62 +257,6 @@
       "content": {
         "en": "* Report of the Parliamentary Standing Committee on Home Affairs, having been authorized by the Committee to submit the Report on its behalf, do hereby present this One Hundred and Sixty Seventh Report on the Criminal Law (Amendment) Bill, 2012."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article343 — image 1",
-            "hi": "लेख 343 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article343 — image 2",
-            "hi": "लेख 343 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article343 — newsletter illustration 3",
-            "hi": "लेख 343 — पत्रिका का चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article343 — newsletter illustration 4",
-            "hi": "लेख 343 — पत्रिका का चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -272,6 +284,23 @@
         "content": {
           "hi": "डॉ. सतीश ने फिर इन पुराने सिद्धांतों को तुलनात्मक रूप से नए, सब ओर फैलाए जा रहे सैक्सिस्ट सिद्धांतों से जोड़ कर प्रस्तुत किया। उन्होंने खासकर लिंग (जेंडर) और जाति से जुड़े अपराधों के मामलों में 'झूठे आरोपों' के हव्वे के बारे में बात रखी। और ज़ाहिर है ऐसा हव्वा जम कर फैलाया जाता है जबकि यह साबित करने के लिए कोई आंकड़े नहीं हैं कि लिंग या जाति से संबंधित अपराध की रोकथाम के लिए बने कानूनों का गलत इस्तेमाल अन्य कानूनों के गलत इस्तेमाल से ज़्यादा होता है या कम। फिर भी महिलाओं का कार्यस्थल पर यौन उत्पीड़न (रोकथाम, निषेध और निवारण) कानून, 2013 की धारा 14 'झूठे और दुर्भावनापूर्ण मामलों के लिए सजा' जैसे प्रावधान केवल जेंडर संबंधित काननों में ही मौजूद हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article343 — image 1",
+              "hi": "लेख 343 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -306,6 +335,23 @@
         "content": {
           "hi": "इसके बाद डॉ. कुमार ने वैवाहिक बलात्कार से संबंधित दार्शनिक मुद्दों पर अपनी बात रखी। उन्होंने कहा कि बलात्कार जैसे अपराधों की हिंसा और दर्द महिलाओं के लिए कई कारणों से और बढ़ जाता है। इन कारणों में से प्रमुख है उन्हें विश्वसनीयता न मिलने का अन्याय - उनके अपने करीबी लोगों, उनके सहकर्मियों, पड़ोसियों, समाज, पुलिस और न्यायिक मशीनरी द्वारा हिंसा के उनके भुगते हुए अनुभव पर विश्वास न किए जाने का अन्याय। इसी तरह से उन्होंने कहा कि वैवाहिक बलात्कार जैसे अपराध को समाज और कानून द्वारा अपराध के रूप में मान्यता न दिए जाने से महिलाओं के लिए यौन शोषण के अपने इस अनुभव को समझना और भी मुश्किल हो जाता है। और यह प्रक्रिया कानून बनाने वालों, पतियों, सहकर्मियों, मालिकों (बॉसों) और परिवार के मुखियाओं के 'बहुत जानने के अंहकार' से और भी जटिल हो जाती है, जो कि अपनी सुविधाजनक स्थितियों के आराम में ऐसा मानते हैं कि जो ज्ञान उन्हें है केवल वही ज्ञान होना योग्य और ज़रूरी है और इसलिए उन्हें उनसे सुनने या सीखने की कोई ज़रूरत नहीं लगती जिन्हें समाज में अपनी अधिक कमज़ोर स्थिति के कारण हिंसा और दर्द भुगतना पड़ता है। अगर हमें कुछ बदलना है तो हमें समर्थन और सहायता के ऐसे तंत्र बनाने होंगे जिससे महिलाओं को अपनी विश्वसनियता दृढ़ता से रख पाने में और समाज द्वारा न्यायसंगत कर दी गई दमन और हिंसा की व्यवस्था को पहचाने में मदद मिले।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article343 — image 2",
+              "hi": "लेख 343 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -403,6 +449,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article343 — newsletter illustration 3",
+              "hi": "लेख 343 — पत्रिका का चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जाहिर है कि इन कारणों से हमें विवाह संस्था और जिस तरह के विशेष दार्शनिक सवाल यह उठाती है, उनके बारे में पड़ताल करने की ज़रूरत है। राजनीतिक दार्शनिकों ने कहा है कि यौन संबंध और प्रजनन की व्यवस्था किसी राज्य के स्वास्थ्य के लिए ज़रूरी है। नैतिक दार्शनिकों ने इस बात पर वाद विवाद किए हैं कि क्या मानवता की भलाई के लिए शादी का कोई खास नैतिक स्थान और संबंध है। इन बहसों ने विवाह संस्था की नैतिक और कानूनी तर्कसंगतता पर कई मतभेदों को जन्म दिया है। नारीवादियों के रूप में हमारा तर्क है कि यह वह ढांचा है जिसके माध्यम से पितृसत्ता महिलाओं की यौनिकता, प्रजनन, श्रम और संपत्ति पर नियंत्रण हासिल करती है और इस तरह से यह न्याय और शक्ति के सवालों से सीधे सीधे जुड़ी है। पर यह ध्यान रखा जाना भी जरूरी है कि शादी केवल यौन गतिविधि और विकल्पों, प्रजनन और परिवार की अमूर्त धारणा का नियंत्रण और नियमन ही नहीं करती, बल्कि उससे भी आगे जाती है। चल और अचल, विरासत में मिली और खुद बनाई संपत्ति, खुद के बच्चे जो कि पितृसत्तात्मक वंशपरंपरा का अनुरक्षण करते हैं, घर चलाने और संस्कृति, रीतिरिवाजों को सामाजिक रूप से चलाए रखने में महिलाओं के श्रम आदि वह आधार हैं जिन पर विवाह संस्था टिकी हुई है। और जब पितृसत्तात्मक संस्थाओं जैसे विवाह संस्था (और राज्य) के सामने ऐसे अधिकार देने का सवाल आता है जिनसे इन संस्थाओं में निहित गैरबराबरी और अन्याय का खुलासा होने का खतरा बन जाता है। (और इसी तरह के डर के कारण ही समलैगिक संबंधों के बारे में विरोध दर्ज किया जाता है, जैसे कि सर्वोच्च न्यायालय के 11-12-2013 के निर्णय में हुआ जिसमें जज ने समलैंगिक यौन संबंधों को आपराधिक करार देने वाली आईपीसी की धारा 377 को बहाल कर दिया।"
@@ -419,6 +482,23 @@
         "content": {
           "hi": "परिवार की व्यापकता कई तरह से प्रकट होती है, जैसा कि हमने इन संस्थाओं के भीतर ज्यादातर तरह की हिंसा के संबंध में देखा है वैवाहिक बलात्कार जैसे हिंसा के प्रकार को मान्यता मिल जाने पर भी किसी भी तरह के संस्थागत या अन्य सहायता ढांचे के अभाव में महिला के लिए परिवार छोड़ देना या विवाह और परिवार के दायरे को चुनौती देना बहुत मुश्किल होता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article343 — newsletter illustration 4",
+              "hi": "लेख 343 — पत्रिका का चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -476,62 +556,6 @@
         "content": {
           "hi": "तीनों प्रस्तुतियों के बाद बहुत तरह तरह के मुद्दों पर एक जीवंत विचार विमर्श हुआ। जैसे कि क्या पॉरनोग्राफी का हिंसा से कोई सीधा रिश्ता है (और कम से कम इस बात का सामूहिक और स्पष्ट जवाब था 'नहीं'), कानूनी प्रक्रियाओं के बारे में, और हिजड़ों और ट्रांसजेंडर लोगों के साथ बलात्कार को कानून और समाज में कैसे समझा जाता है। आखरी सवाल से हम यह बात कर पाए कि महिला समूह और अन्य कई प्रगतिशील संगठनों और जेवीसी ने क्यों यह मांग रखी है कि यौनिक अपराधों को' जेंडर निरपेक्ष' बनाया जाए परन्तु अपराध करने वाले हमेशा पुरुष माना जाए। और यही एक तरीका है जिससे इतनी टेढ़ी-मेढ़ी दुनिया में न्याय किया जा सकता है और बलात्कार जैसे यौन अपराध के संबंध में कोई उम्मीद बंध सकती है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article343 — image 1",
-              "hi": "लेख 343 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article343 — image 2",
-              "hi": "लेख 343 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article343 — newsletter illustration 3",
-              "hi": "लेख 343 — पत्रिका का चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article343 — newsletter illustration 4",
-              "hi": "लेख 343 — पत्रिका का चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

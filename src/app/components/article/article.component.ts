@@ -7,10 +7,11 @@ import { PopoverDirective } from '../../services/directives/popover/popover.dire
 import { LightboxComponent } from '../shared/lightbox/lightbox.component';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { ArticleLinksPipe } from '../../utils/article-links.pipe';
+import { CapitalizePipe } from '../../services/pipes/capitalize/capitalize.pipe';
 
 @Component({
   selector: 'app-article',
-  imports: [NgClass, NgTemplateOutlet, PopoverDirective, LightboxComponent, ArticleLinksPipe],
+  imports: [NgClass, NgTemplateOutlet, PopoverDirective, LightboxComponent, ArticleLinksPipe, CapitalizePipe],
   templateUrl: './article.component.html',
   styleUrl: './article.component.scss'
 })
@@ -36,6 +37,19 @@ export class ArticleComponent implements OnChanges {
     if (!path) return '';
     if (/^https?:\/\//i.test(path)) return path;
     return `${this.imageURL}${this.articleId}/${path.replace(/^\/+/, '')}`;
+  }
+
+  imageRows(images: any[]): any[][] {
+    const rows: any[][] = [];
+    for (let i = 0; i < images.length; i += 2) rows.push(images.slice(i, i + 2));
+    return rows;
+  }
+
+  setImageAspectRatio(item: any, event: Event): void {
+    const image = event.target as HTMLImageElement;
+    if (image.naturalHeight > 0) {
+      item.imageAspectRatio = image.naturalWidth / image.naturalHeight;
+    }
   }
 
   modalOpen: boolean = false;

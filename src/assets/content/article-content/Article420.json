@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article420 — image 1",
+            "hi": "लेख 420 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "There is open and increasing discrimination even in provision of civic amenities and even as the rich water their lawns, women in bastis stand in long queues to fill up drinking water."
@@ -59,6 +76,23 @@
       "content": {
         "en": "Our rulers are reduced to being pawns at the hands of imperialist powers who are ruthlessly imposing structural adjustment and \"liberalisation\" on our economy. Liberalisation which has proven to be beneficial only to a minuscule elite while the exploitation of the masses has intensified. The ensuing consumerist culture has turned women into commodities to be used for furthering the sale of every kind of good and service. Our leaders have robbed our country and not a day passes by without some new scandal, new scam or new crime coming to light. The perpetrators of the crime enjoy power and go unpunished. Women are at the mercy of these politicians who engage in blackmail, rape and even murder. Naina Sahni's case and the Jalgaon sex scandal are still fresh in our memories."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article420 — image 2",
+            "hi": "लेख 420 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -89,34 +123,6 @@
       "content": {
         "en": "Peace not communal violence. End to violence against women."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article420 — image 1",
-            "hi": "लेख 420 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article420 — image 2",
-            "hi": "लेख 420 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -154,7 +160,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "शिक्षा के निजीकरण का मतलब है शिक्षा पर बढ़ता खर्चा ! अब खर्चा बढ़ने से और अधिक लड़कियां शिक्षा से वंचित रहेंगी।"
+          "hi": "शिक्षा के निजीकरण का मतलब है शिक्षा पर बढ़ता खर्चा! अब खर्चा बढ़ने से और अधिक लड़कियां शिक्षा से वंचित रहेंगी।"
         }
       },
       {
@@ -162,6 +168,23 @@
         "content": {
           "hi": "न्यूनतम वेतन, क्रेश की सुविधा, श्रम कानून आदि औरतों के लिए बेमानी तो हैं ही, ऊपर से कारखाने बंदी व छंटनी की सबसे पहली शिकार महिला ही है। असंगठित क्षेत्र में महिला मजदूरों की संख्या बढ़ रही है। दिन में दो-चार रुपये कमाने के लिए औरतें, घर बैठे घंटों टोपियां सिलने, बटन टांकने और ज़रदोजी का काम करने पर मजबूर हो रही हैं। मालिकों का मुनाफा हज़ारों गुना बढ़ गया लेकिन औरतों की कानूनी सुरक्षा घट गई।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article420 — image 1",
+              "hi": "लेख 420 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -192,6 +215,23 @@
         "content": {
           "hi": "चुनाव की सरगर्मियां बढ़ रही हैं। ऐसे में महिलाओं के वोट बटोरने के लिए तरह तरह के हथकण्डे अपनाये जाते हैं। एक खतरनाक तरीका है मज़हब का राजनैतिक इस्तेमाल - औरतों की धार्मिक आस्था और श्रद्धा का दुरूपयोग। जब महिलाओं के अधिकारों का सवाल आता है तब सभी धर्मों की फिरकापरस्त ताकतें दकियानूसी कायदे और संस्कार औरतों पर थोपती हैं। कभी कभी तो धर्म और जाति की प्रतिष्ठा के नाम पर औरत को औरत के खिलाफ खड़ा कर दिया जाता है जैसे कि जयपुर में भंवरी बाई के विरोध में ग्रामीण महिलाओं का जाली संगठन बनाया गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article420 — image 2",
+              "hi": "लेख 420 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -240,34 +280,6 @@
         "content": {
           "hi": "हम औरतों के पक्ष में कानून बनवाएंगे।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article420 — image 1",
-              "hi": "लेख 420 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article420 — image 2",
-              "hi": "लेख 420 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

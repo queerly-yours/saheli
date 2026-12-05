@@ -44,6 +44,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article69 — image 1",
+            "hi": "लेख 69 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Hardly any woman spoke of the harassment that she or others had faced from male customers or owners or co-workers. The only harassment they clearly mentioned was from the police, especially when they raided the bars or when they accosted them on the roads. Besides this they mentioned some abusive comments made by people outside when they left or came to the bars."
@@ -79,23 +96,6 @@
       "content": {
         "en": "Although the strong vioces of protest by the dance bar unions and managements, as well as women’s groups did pressurise the Governor of Maharashtra to return the ordinance banning dance bars, the ordinance has since been passsed. The ban on dancing in the bars will have serious implcations for the lives and livelihoods of thousands of women. The struggle continues, with the ban being challenged in court by bar owners as well as the bar girls’ union."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article69 — image 1",
-            "hi": "लेख 69 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -150,6 +150,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article69 — image 1",
+              "hi": "लेख 69 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "वैकल्पिक रोजगार न होना, पारिवारिक जिम्मेदारी, और बैन की वजह से आजीविका के प्रति उपजी आशंकाएं मानसिक दबाव का कारण तो हैं ही। महिलाओं का कहना था कि तनाव के कारण वे सो भी नहीं पातीं। खास तौर पर जब काम भी न मिले।"
@@ -189,25 +206,8 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "डांस बार में काम करने वाली हजारों महिलाओं और उनके परिवारों पर इसका क्या असर होगा यह तो समय ही बताएगा !"
+          "hi": "डांस बार में काम करने वाली हजारों महिलाओं और उनके परिवारों पर इसका क्या असर होगा यह तो समय ही बताएगा!"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article69 — image 1",
-              "hi": "लेख 69 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

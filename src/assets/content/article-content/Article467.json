@@ -85,6 +85,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article467 — image 1",
+            "hi": "लेख 467 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The only thing we are sure of is that they will get clarified only through action, through the process of our work."
@@ -173,6 +190,23 @@
       "content": {
         "en": "There is Rukmibai from Chola. She had 5 children-four daughters and one small son. The son and one daughter died on the 3rd December. Rukmibai had already undergone tubectomy. Now they don't have a son. Rukmibai's husband wants to marry again. He wants a son. His parents keep pressurising him to marry again. Rukmibai panicked. She went and got her tubectomy reversed. Now, in addition to breathlessness, bodyache and weakness, she also suffers from acute abdominal pain. Though she loves her daughters very much, she desperately talks about their death being"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article467 — image 2",
+            "hi": "लेख 467 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -287,34 +321,6 @@
       "content": {
         "en": "Mira Sadgopal"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article467 — image 1",
-            "hi": "लेख 467 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article467 — image 2",
-            "hi": "लेख 467 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -387,6 +393,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article467 — image 1",
+              "hi": "लेख 467 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दिल्ली में लगभग 1200 औरतें विधवा और बेसहारा हो गईं। सरकार ने पतियों या बेटों की मौत पर 10,000 रुपये का मुआवज़ा दिया। अलग-अलग स्रोतों से 250 रुपये की पेंशन दी जा रही है। जैसे-जैसे समय बीता, फिर से बसना एक अहम मुद्दा बन गया। उनके लिए उस जगह वापस लौटना नामुमकिन था, जहाँ उनके अपनों का कत्लेआम हुआ था। महीनों तक रिफ्यूजी कैंपों में रहने के बाद, 500 से ज़्यादा विधवाओं को पश्चिमी दिल्ली में एक कॉलोनी में बसाया गया है, जहाँ उन्हें एक कमरा और किचन वाले घर दिए गए हैं।"
@@ -403,6 +426,23 @@
         "content": {
           "hi": "लेकिन ये परिवार — जिनमें से ज़्यादातर के 5 से 7 बच्चे हैं — हर महीने मिलने वाली 250 रुपये की पेंशन पर आखिर कब तक गुज़ारा कर सकते हैं? न तो सरकार और न ही कोई वॉलंटियर संस्था अब तक कोई ठीक-ठाक आमदनी का ज़रिया मुहैया करा पाई है। हम सब फिर से वही पुराने सिलाई और मसाला बनाने वाले ढर्रे पर लौट आए हैं, जो लगता है कि वॉलंटियर क्षेत्र की एकमात्र क्षमता रह गई है। इस त्रासदी के एक महीने बाद, उद्योगपतियों ने अपनी फैक्ट्रियों में नौकरियाँ देने की पेशकश की, लेकिन उन समस्याओं को समझने की कोई कोशिश किए बिना ही वे पीछे हट गए, जिनकी वजह से ये औरतें वे नौकरियाँ नहीं कर पा रही थीं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article467 — image 2",
+              "hi": "लेख 467 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -427,34 +467,6 @@
         "content": {
           "hi": "हमें केवल एक ही बात का पूरा यकीन है कि इन सभी बातों की स्पष्टता केवल काम करने से ही मिलेगी — हमारे काम की प्रक्रिया के माध्यम से।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article467 — image 1",
-              "hi": "लेख 467 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article467 — image 2",
-              "hi": "लेख 467 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

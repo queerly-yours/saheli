@@ -39,7 +39,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Yet according to some studies and research (see link ttp://www.isna.org/faq/frequency), at least 1 birth in 2000 is of a child with “ambiguous genitalia” – one of the first criteria for intersex variation."
+        "en": "Yet according to some studies and research (see link http://www.isna.org/faq/frequency), at least 1 birth in 2000 is of a child with “ambiguous genitalia” – one of the first criteria for intersex variation."
       }
     },
     {
@@ -81,6 +81,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article119 — image 1",
+            "hi": "लेख 119 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -161,6 +178,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article119 — image 2",
+            "hi": "लेख 119 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In the work that Labia has been doing, the group has met with persons with intersex variations and have had long conversations with them. All three persons interviewed were assigned gender female at birth and though in at least two cases the doctors and parents knew that there was something different about the child, the children themselves were not told anything. None of them had any medical intervention. Two of them came from poor rural backgrounds and did not have much access to health care in any case."
@@ -226,6 +260,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article119 — image 3",
+            "hi": "लेख 119 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Not surprisingly, much of the discussion centred around anxieties related to surgical intervention or so called ‘correction of sex’ in order to determine the gender of the infant. Are intersex activists saying not to do surgery but that they should be brought up as genderless? Is that possible? What about children who have had the surgery (with or without their consent) and are well adjusted? Is there not a value in ‘resolving’ this matter so that the child does not have to deal with these uncertainties when it is growing up? When can a child be considered old enough to consent to such an intervention? Or in fact, be informed that they have had a procedure done on them. In response, a clarification was offered that none of these interventions are one time surgeries. They are often a series of procedures followed by hormonal therapy (often lifelong), so one can’t really ‘grow up in innocence’ about these things. There are also many other things the person has to deal with like infections, etc, and there are concerns surrounding their success/failure. Another concern that arose was that in a world so determinedly male or female, how does a parent, even a liberal one, make a child comfortable being ‘different’ in such a fundamental way? Will it help? If so, how far?"
@@ -266,51 +317,6 @@
       "content": {
         "en": "Clearly there is much to understand, explore and challenge ourselves on, even more to do. But this conversation was a great way to start it."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article119 — image 1",
-            "hi": "लेख 119 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article119 — image 2",
-            "hi": "लेख 119 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article119 — image 3",
-            "hi": "लेख 119 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -368,6 +374,23 @@
         "content": {
           "hi": "इसी तरह क्रोमोजोम के 'कार्योटाइप' या नियोजन भी अलग हो सकते हैं। मिसाल के तौर पर मादा में (XX) होता है, नर में (XY) होता है मगर किसी व्यक्ति में XXY हो सकते हैं या XYY हो सकते हैं या अन्य कोई विविधता हो सकती है। जन्म के समय में बहुत सी विविधताएं साफ नहीं होतीं और बाद में अचानक प्रकट हो जाती हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article119 — image 1",
+              "hi": "लेख 119 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -444,6 +467,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article119 — image 2",
+              "hi": "लेख 119 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -527,6 +567,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article119 — image 3",
+              "hi": "लेख 119 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "आश्चर्य की बात नहीं कि चर्चा ऑपरेशन और तथाकथित 'सेक्स में सुधार' के इर्द-गिर्द घूमती रही, जो शिशुओ का लिंग निर्धारित करने के लिए किये जाते हैं। क्या अंतर्लिंगी कार्यकर्ताओं का यह कहना है कि ऑपरेशन न किया जाये और ऐसे बच्चों को जेंडरविहीन, लिंगविहीन व्यक्तियों के रूप में पाला जाये? क्या यह मुमकिन है? उन बच्चों के बारे में क्या कहना है उनका जिनका ऑपरेशन हुआ है, चाहे उनकी सहमति से हुआ हो या उसके बिना, और जो समाज में अपने परिवर्तित लिंग के साथ खुशी से रह रहे हैं। इन मामलों के जल्द 'समाधान' का भी तो कोई मतलब होगा, क्योंकि इससे बच्चे को अनिश्चित के माहौल में पलने बढ़ने की दिक्कत को झेलना नहीं पड़ता। बच्चे को कब इस तरह के ऑपरेशन के लिए सहमति देने योग्य बड़ा हो गया, माना जा सकता है? या कब उसे बताया जाना चाहिए कि इस तरह का ऑपरेशन किया गया था? इसके जवाब में बताया गया इस तरह का कोई भी ऑपरेशन सिर्फ एक बार नहीं किया जाता अक्सर ऐसे हस्तक्षेपों की एक श्रृंखला होती है और इनके बाद हॉर्मोन भी दिये जाते हैं (अक्सर आजीवन दिये जाते हैं ) इसलिए इनसे 'अनजान' रहकर पलना-बढ़ना संभव नहीं होता। इसके अलावा अन्य कई समस्याओं से भी जूझना पड़ सकता है जैसे संक्रमण आदि से। इन ऑपरेशन और प्रक्रियाओं की नाकामी और कामयाबी के सवाल और उनकी चिंताएं भी बनी रहती हैं। एक और सवाल जो उठा वह यह था कि जब यह दुनिया पुरजोर तरीके से नर या मादा के रूप में जीती और सोचती है तो कोई माता-पिता, उदारवादी ही क्यों न हों, कैसे एक बच्चे को इतने मूल भूत तरीके से 'अलग' होने की सच्चाई के प्रति सहज महसूस करा सकते हैं? क्या इससे कोई फायदा होगा? होगा तो कहां तक होगा?"
@@ -567,51 +624,6 @@
         "content": {
           "hi": "ज़ाहिर है कि अभी बहुत कुछ, खोजना, समझना बाकी है, अपनी समझ को चुनौती देना बाकी है। यह चर्चा इसकी अच्छी शुरूआत थी।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article119 — image 1",
-              "hi": "लेख 119 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article119 — image 2",
-              "hi": "लेख 119 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article119 — image 3",
-              "hi": "लेख 119 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -7,6 +7,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article491 — image 1",
+            "hi": "लेख 491 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The two central characters of the film are brilliantly portrayed by Aparna Sen and Debashree Roy. In fact, Debashree's performance has won her the award for the Best Actress."
@@ -29,23 +46,6 @@
       "content": {
         "en": "9th September, 1995"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article491 — image 1",
-            "hi": "लेख 491 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -56,6 +56,23 @@
           "hi": "हमें \"उन्नीशे एप्रिल\" को आपके समक्ष प्रदर्शित करते हुए खुशी हो रही है, जिसे इस साल सर्वोत्तम फीचर फिल्म के लिए 'स्वर्ण कमल' का राष्ट्रीय पुरस्कार मिला है। मूल बंगला में निर्मित यह फिल्म एक ऐसी मां और बेटी के जटिल संबंधों की मार्मिक कहानी है, जो आज एक-दूसरे के साथ औरतों के रूप में तादम्य बिठाने के लिए प्रयत्नशील हैं। इस क्रम में इसने बदलते पारिवारिक रिश्तों के अनछुए आयामों को उद्घाटित किया है। दूसरे स्तर पर यह फिल्म हर औरत की आकांक्षाओं की पूर्ति की जरूरत को स्वीकार करती है और उस पर जोर देती है।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article491 — image 1",
+              "hi": "लेख 491 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -83,23 +100,6 @@
         "content": {
           "hi": "9 सितंबर 1995"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article491 — image 1",
-              "hi": "लेख 491 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

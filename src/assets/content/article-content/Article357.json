@@ -13,20 +13,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "The import of these developments cannot be underestimated as an excerpt from a Voices Against 377 statement explains \"Curatives are a recent judicial form (from 2002) so there is a fair amount of uncertainty that surrounds them, even among lawyers. The simple story is that they give the Supreme Court one more chance to address a gross miscarriage of justice. Obviously, they can only be rare occasions - otherwise the legal process would be undone.\" So hurrah for now!!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "It was only a few days prior that the date of the hearing was announced but it was amazing to see the number of groups and individuals across Ahmedabad, Bangalore, Madras, Delhi, Bombay, Guwahati, Hyderabad, Imphal and Calcutta who got together to hold vigils on 31st January - to urge the Supreme Court to do the right thing because there is indeed No Going Back."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -38,7 +26,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The import of these developments cannot be underestimated as an excerpt from a Voices Against 377 statement explains \"Curatives are a recent judicial form (from 2002) so there is a fair amount of uncertainty that surrounds them, even among lawyers. The simple story is that they give the Supreme Court one more chance to address a gross miscarriage of justice. Obviously, they can only be rare occasions - otherwise the legal process would be undone.\" So hurrah for now!!"
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/2.jpg",
@@ -51,6 +51,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "It was only a few days prior that the date of the hearing was announced but it was amazing to see the number of groups and individuals across Ahmedabad, Bangalore, Madras, Delhi, Bombay, Guwahati, Hyderabad, Imphal and Calcutta who got together to hold vigils on 31st January - to urge the Supreme Court to do the right thing because there is indeed No Going Back."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -68,20 +74,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "इस घटनाक्रम के महत्त्व को कम करके आंका नहीं जा सकता जैसा कि 377 के खिलाफ आवाजों ने अपने एक बयान में बताया है। \"क्यूरेटिव याचिका, न्यायिक प्रक्रिया की एक हालिया (2002 से) विधि है इसलिए इनके सम्बन्ध में वकीलों तक में काफी कुछ अस्पष्ट है। साधारण सी बात यह है कि सर्वोच्च न्यायलय को घोर अन्याय पर पुनर्विचार का यह एक और मौका देता है। जाहिर है कि ऐसा दुर्लभ अवसरों पर ही होगा नहीं तो पूरी न्याय प्रक्रिया का ढांचा ही ढह जाएगा।\" इसलिए, अभी के लिए तो बल्ले बल्ले!"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इस सुनवाई के कुछ ही दिनों पहले सुनवाई की तिथि की घोषणा की गयी थी फिर भी यह देख कर सुखद आश्चर्य हुआ कि अहमदाबाद, बेंगलुरू, चेन्नई, मुंबई, गुवाहाटी, हैदराबाद, इम्फाल और कोलकात्ता से अनेक समूह 31 जनवरी को इस पर नज़र रखने आ पहुंचे कि सर्वोच्च न्यायलय से आग्रह कर सकें कि जो सही है वह करे। अब यहाँ से लौटा नहीं जा सकता।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -93,7 +87,19 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस घटनाक्रम के महत्त्व को कम करके आंका नहीं जा सकता जैसा कि 377 के खिलाफ आवाजों ने अपने एक बयान में बताया है। \"क्यूरेटिव याचिका, न्यायिक प्रक्रिया की एक हालिया (2002 से) विधि है इसलिए इनके सम्बन्ध में वकीलों तक में काफी कुछ अस्पष्ट है। साधारण सी बात यह है कि सर्वोच्च न्यायलय को घोर अन्याय पर पुनर्विचार का यह एक और मौका देता है। जाहिर है कि ऐसा दुर्लभ अवसरों पर ही होगा नहीं तो पूरी न्याय प्रक्रिया का ढांचा ही ढह जाएगा।\" इसलिए, अभी के लिए तो बल्ले बल्ले!"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
           {
             "type": "image",
             "url": "/2.jpg",
@@ -106,6 +112,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस सुनवाई के कुछ ही दिनों पहले सुनवाई की तिथि की घोषणा की गयी थी फिर भी यह देख कर सुखद आश्चर्य हुआ कि अहमदाबाद, बेंगलुरू, चेन्नई, मुंबई, गुवाहाटी, हैदराबाद, इम्फाल और कोलकात्ता से अनेक समूह 31 जनवरी को इस पर नज़र रखने आ पहुंचे कि सर्वोच्च न्यायलय से आग्रह कर सकें कि जो सही है वह करे। अब यहाँ से लौटा नहीं जा सकता।"
+        }
       }
     ]
   }

@@ -121,6 +121,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article147 — image 1",
+            "hi": "लेख 147 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "These three sessions will be followed by sub-theme workshops on issues like Health, Family and Other Support Structures, Communalism, Sexuality, Gender Just Laws, Women and Labour, Natural resources, and Perspectives from the women’s movements. There will also be special sessions for Adivasi women, Dalit women and Muslim women that will address issues that arise out of their particular situations."
@@ -354,23 +371,6 @@
       "content": {
         "en": "Rally and Public Meeting"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article147 — image 1",
-            "hi": "लेख 147 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -466,6 +466,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article147 — image 1",
+              "hi": "लेख 147 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -732,23 +749,6 @@
         "content": {
           "hi": "अत्याचार विस्थापन और राजसत्ता के दमन के खिलाफ एकजुट संघर्ष करें"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article147 — image 1",
-              "hi": "लेख 147 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

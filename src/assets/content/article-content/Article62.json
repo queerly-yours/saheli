@@ -130,6 +130,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article62 — image 1",
+            "hi": "लेख 62 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Not surprisingly, a malicious and false narrative that 'the peaceful protests by women were the cause of the violence in Delhi' has been propagated by the police, fanned by sections of the media and vested interests to camouflage the explicit political nature of the violence, carried out with the collusion and participation of security forces. Despite claims by the police of ‘finding the real culprits’, the organized and premeditated nature of the violence on the minority community and the great asymmetry in losses and deaths between affected communities is yet to be accounted for. Right-wing leaders of the BJP such as Kapil Mishra and Anurag Thakur who openly threatened violence have not even been named in FIRs. Those who fired at gatherings are out on bail. Reports of 'out-of-towners' brought in to perpetuate the violence have yet to be subjects of investigation."
@@ -138,7 +155,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "After all of this, the community which bore the brunt of the communal violence most, including the peaceful women protesters and men, is being projected as the ‘aggressor’ and demeaned in numerous ways through vicious propaganda. Hundreds of Muslims are being picked up and incarcerated. There is no clarity on the total number of FIRs, arrests and detentions. Muslim women and other activists who worked with them in solidarity towards a shared concept of citizenship and feminist sisterhood are also being systematically vilified. Media reports that in the last some days, the police has seized the phones of AISA activist Kawalpreet Kaur and few activists of Pinjra Tod. Worrying accounts of women students who were active in the peaceful protests, being targeted are also coming also to the fore. Taking cognizance of such ground realities, the Delhi High Court as recently as on 27th April, directed the Delhi Police to comply with the DK Basu guidelines regarding arrests and detentions."
+        "en": "After all of this, the community which bore the brunt of the communal violence most, including the peaceful women protesters and men, is being projected as the ‘aggressor’ and demeaned in numerous ways through vicious propaganda. Hundreds of Muslims are being picked up and incarcerated. There is no clarity on the total number of FIRs, arrests and detentions. Muslim women and other activists who worked with them in solidarity towards a shared concept of citizenship and feminist sisterhood are also being systematically vilified. Media reports that in the last some days, the police has seized the phones of AISA activist Kawalpreet Kaur and few activists of Pinjra Tod. Worrying accounts of women students who were active in the peaceful protests, being targeted are also coming to the fore. Taking cognizance of such ground realities, the Delhi High Court as recently as on 27th April, directed the Delhi Police to comply with the DK Basu guidelines regarding arrests and detentions."
       }
     },
     {
@@ -463,23 +480,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article62 — image 1",
-            "hi": "लेख 62 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -579,6 +579,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article62 — image 1",
+              "hi": "लेख 62 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इसमें आश्चर्य होकर भी आश्चर्य नहीं की तथ्यों से बिलकुल परे बयान आ रहे हैं कि 'महिलाओं द्वारा शांतिपूर्ण विरोध प्रदर्शन ही उत्तर पूर्वी दिल्ली में हुई हिंसा का कारण था! यह पुलिस द्वारा प्रचारित किया गया और मीडिया के कुछ वर्गों द्वारा फैलाया गया जिससे हिंसा के स्पष्ट राजनैतिक स्वरूप को जान बूझकर बदलने के लिए कुछ निहित स्वार्थी, सुरक्षा बलों की मिली भगत और भागीदारी के साथ किया गया। पुलिस के 'वास्तविक अपराधियों का पता लगाने वाले दावे के बावजूद अभी तक अल्पसंख्यक समुदाय पर हुयी इस हिंसा की संगठित और पूर्वनियोजित प्रकृति और प्रभावित समुदायों के बीच नुकसान और मौतों में बड़े फ़र्क और विषमता का अभी तक कोई हिसाब तो दूर उस पर एक भी बयान नहीं है। भाजपा के दक्षिणपंथी नेता जैसे कपिल मिश्रा और अनुराग ठाकुर जिन्होंने खलेआम हिंसा की धमकी दी, उनके नाम पर एक एफआईआर तक दर्ज नहीं की गयी है। जिन्होंने विरोध प्रदर्शन सभाओं के ऊपर गोली चलाई, वो जमानत पर बाहर हैं। हिंसा को भड़काने के लिए लाए गये 'शहर के बाहरी' लोगों पर जांच रिपोर्ट अभी तक एक सवाल का विषय है।"
@@ -651,23 +668,6 @@
         "content": {
           "hi": "Page 15, Image 1 न्याय प्रणाली की विडंबनाओं पर प्रकाश डालता हुआ एक मीम"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article62 — image 1",
-              "hi": "लेख 62 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

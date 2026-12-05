@@ -51,6 +51,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article510 — image 1",
+            "hi": "लेख 510 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "This year the venue, PVR Saket was packed with people celebrating the new year, and assuring us an audience. A few hours were spent singing songs, giving speeches and - most importantly - just standing around, listening and talking, claiming our right to be out in public, in safety."
@@ -79,6 +96,34 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article510 — image 2",
+            "hi": "लेख 510 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article510 — image 3",
+            "hi": "लेख 510 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Celebrating Dissenting Women:"
@@ -89,6 +134,23 @@
       "content": {
         "en": "On 15 March 2015, a seminar conceptualised by Uma Chakravarti and Saheli was organised by IAWRT, Jagori and the Goethe Institute which sought to engage with women who are involved in struggles for land and livelihood, for the right to redefine development, for the freedom to imagine another world. In an intense and passionate day of exchange, Dayamani Barla, Ilina Sen, Chittaroopa Palit, Soni Sori, Shamim Modi, Shalini Gera, Vrinda Grover, Sharmila Purkayastha took us on a journey of prison experiences and solidarities, of the work they are doing and the ways in which we can join them on their journeys to bring in a different dawn."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article510 — image 4",
+            "hi": "लेख 510 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -120,63 +182,7 @@
     },
     {
       "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article510 — image 1",
-            "hi": "लेख 510 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article510 — image 2",
-            "hi": "लेख 510 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article510 — image 3",
-            "hi": "लेख 510 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article510 — image 4",
-            "hi": "लेख 510 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -246,74 +252,8 @@
         }
       },
       {
-        "type": "paragraphCombo",
-        "class": "",
-        "content": {
-          "hi": [
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": "आठ मार्च, साथ मार्च !"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " मार्च 2015 के महिला दिवस पर बेशुमार महिलाएं और संगठन दिल्ली में एक बड़ी रैली में हिस्सा लेने के लिए एक साथ आए। जुलूस कनॉट प्लेस से जन्तर मन्तर पर आया जहां भाषण, गीतों, एक नुक्कड़ नाटक और कई अन्य प्रस्तुतियों के साथ दिन का कार्यक्रम समाप्त हुआ। मांगों की एक सूची जारी की गई जिसमें महिलाओं, लोक आंदोलनों, लोकतांत्रिक अधिकारों, श्रम अधिकारों, निशक्तजन के अधिकारों, और कई अन्यों से संबंधित मुद्दों पर कार्यरत समूहों और व्यक्तियों की विस्तृत मांगे और सुझाव शामिल थे। "
-              }
-            }
-          ]
-        }
-      },
-      {
-        "type": "paragraphCombo",
-        "class": "",
-        "content": {
-          "hi": [
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": "असहमत महिलाओं का अभिनंदन -"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " 15 मार्च 2015 को उमा चक्रवर्ती और सहेली द्वारा परिकल्पित एक सेमिनार आईएडब्ल्यूआरटी, जागोरी और गोथ संस्थान द्वारा आयोजित किया गया। यह सेमिनार भूमि और आजीविका के संघर्षों, विकास को फिर से परिभाषित करने का अधिकार, एक दूसरी दुनिया की कल्पना के लिए स्वतंत्रता के संघर्षों में शामिल महिलाओं के साथ काम करने के इरादे से आयोजित किया गया था। एक दिन के गहन और भावुक आदान-प्रदान में दयामणि बरला, इलिना सेन, चित्तरूपा पालित, सोनी सोरी, शमीम मोदी, शालिनी गेरा, वृंदा ग्रोवर, शर्मिला पुरकायस्थ हमें अपनी मुहिम में ले गईं, जहां उन्होंने जेल के अनुभवों और एकजुटता, वे क्या काम कर रही हैं और उनकी एक नई सुबह लाने की यात्राओं में हम किन तरीकों से उनके साथ जुड़ सकतें हैं के बारे में बताया। वो नई सुबह हमें सामूहिक रूप से कल या उसके अगले दिन लानी होगी... क्योंकि जैसे आहवान किया गया 'वो सुबह हमीं से आएगी' । "
-              }
-            }
-          ]
-        }
-      },
-      {
-        "type": "paragraphCombo",
-        "class": "",
-        "content": {
-          "hi": [
-            {
-              "type": "paragraph",
-              "class": "fw-bold",
-              "content": {
-                "hi": "नो मोर अभियान"
-              }
-            },
-            {
-              "type": "paragraph",
-              "class": "",
-              "content": {
-                "hi": " ने मई 2015 में मोदी और भाजपा के केंद्र में आने के बाद एक वर्ष को चिन्हित करने के लिए एक समारोह का आयोजन किया। सत्ता में आने के बाद चार अलग-अलग क्षेत्रों ... शिक्षा, अर्थव्यवस्था, लिंग व यौनिकता और लोकतंत्र में सरकार की गतिविधियों के मूल्यांकन का एक विस्तृत रिपोर्ट कार्ड जारी किया गया। वक्ताओं में जयती घोष, सिद्धार्थ वरदराजन, वृंदा ग्रोवर, जॉन दयाल, निवेदिता मेनन और अन्य लोग शामिल थे। कई प्रस्तुतियां - संगीत, नाटक, कविता और स्टैंड अप कॉमेडी। शाम को मुकुल सिन्हा को श्रद्धांजलि में पैश्विन फॉर जस्टिस' का मोचन भी किया गया। नो मोर रिपोर्ट कार्ड की प्रतियां सहेली में उपलब्ध हैं । "
-              }
-            }
-          ]
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images editorial-figure",
         "content": [
           {
             "type": "image",
@@ -340,8 +280,30 @@
         ]
       },
       {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "आठ मार्च, साथ मार्च!"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " मार्च 2015 के महिला दिवस पर बेशुमार महिलाएं और संगठन दिल्ली में एक बड़ी रैली में हिस्सा लेने के लिए एक साथ आए। जुलूस कनॉट प्लेस से जन्तर मन्तर पर आया जहां भाषण, गीतों, एक नुक्कड़ नाटक और कई अन्य प्रस्तुतियों के साथ दिन का कार्यक्रम समाप्त हुआ। मांगों की एक सूची जारी की गई जिसमें महिलाओं, लोक आंदोलनों, लोकतांत्रिक अधिकारों, श्रम अधिकारों, निशक्तजन के अधिकारों, और कई अन्यों से संबंधित मुद्दों पर कार्यरत समूहों और व्यक्तियों की विस्तृत मांगे और सुझाव शामिल थे। "
+              }
+            }
+          ]
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -353,7 +315,35 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "असहमत महिलाओं का अभिनंदन -"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " 15 मार्च 2015 को उमा चक्रवर्ती और सहेली द्वारा परिकल्पित एक सेमिनार आईएडब्ल्यूआरटी, जागोरी और गोथ संस्थान द्वारा आयोजित किया गया। यह सेमिनार भूमि और आजीविका के संघर्षों, विकास को फिर से परिभाषित करने का अधिकार, एक दूसरी दुनिया की कल्पना के लिए स्वतंत्रता के संघर्षों में शामिल महिलाओं के साथ काम करने के इरादे से आयोजित किया गया था। एक दिन के गहन और भावुक आदान-प्रदान में दयामणि बरला, इलिना सेन, चित्तरूपा पालित, सोनी सोरी, शमीम मोदी, शालिनी गेरा, वृंदा ग्रोवर, शर्मिला पुरकायस्थ हमें अपनी मुहिम में ले गईं, जहां उन्होंने जेल के अनुभवों और एकजुटता, वे क्या काम कर रही हैं और उनकी एक नई सुबह लाने की यात्राओं में हम किन तरीकों से उनके साथ जुड़ सकतें हैं के बारे में बताया। वो नई सुबह हमें सामूहिक रूप से कल या उसके अगले दिन लानी होगी... क्योंकि जैसे आहवान किया गया 'वो सुबह हमीं से आएगी' । "
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
           {
             "type": "image",
             "url": "/4.jpg",
@@ -368,8 +358,30 @@
         ]
       },
       {
+        "type": "paragraphCombo",
+        "class": "",
+        "content": {
+          "hi": [
+            {
+              "type": "paragraph",
+              "class": "fw-bold",
+              "content": {
+                "hi": "नो मोर अभियान"
+              }
+            },
+            {
+              "type": "paragraph",
+              "class": "",
+              "content": {
+                "hi": " ने मई 2015 में मोदी और भाजपा के केंद्र में आने के बाद एक वर्ष को चिन्हित करने के लिए एक समारोह का आयोजन किया। सत्ता में आने के बाद चार अलग-अलग क्षेत्रों ... शिक्षा, अर्थव्यवस्था, लिंग व यौनिकता और लोकतंत्र में सरकार की गतिविधियों के मूल्यांकन का एक विस्तृत रिपोर्ट कार्ड जारी किया गया। वक्ताओं में जयती घोष, सिद्धार्थ वरदराजन, वृंदा ग्रोवर, जॉन दयाल, निवेदिता मेनन और अन्य लोग शामिल थे। कई प्रस्तुतियां - संगीत, नाटक, कविता और स्टैंड अप कॉमेडी। शाम को मुकुल सिन्हा को श्रद्धांजलि में पैश्विन फॉर जस्टिस' का मोचन भी किया गया। नो मोर रिपोर्ट कार्ड की प्रतियां सहेली में उपलब्ध हैं । "
+              }
+            }
+          ]
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",

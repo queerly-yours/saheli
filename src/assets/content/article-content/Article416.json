@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article416 — image 1",
+            "hi": "लेख 416 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "As concerned citizens who continue to mourn Priyadarshini's death, today we mourn the death of justice and condemn the acquittal.\""
@@ -59,23 +76,6 @@
       "content": {
         "en": "These attacks and action of the college administration against women students must be strongly condemned. The demand of the DSU to take firm action against the harassers and withdrawal of false cases and suspension orders against the women students should be supported."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article416 — image 1",
-            "hi": "लेख 416 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -111,6 +111,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article416 — image 1",
+              "hi": "लेख 416 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "प्रियदर्शिनी की हत्या के साथ साथ न्याय की हत्या से शोकाकुल हम सब आज अपराधी को बरी किये जाने के फैसले को भर्त्सना करते हैं।"
@@ -139,23 +156,6 @@
         "content": {
           "hi": "छात्राओं पर इन हमलों और इस सम्बन्ध में कालेज प्रशासन की छात्राओं के खिलाफ कार्रवाई की तीव्र निंदा की जानी चाहिए। डी०एस०यू० द्वारा की गई मांगों, कि उत्पीड़िकों के खिलाफ कड़ी कार्रवाई हो, छात्राओं के खिलाफ किए गए झूठे मुकदमों और निलम्बन आदेशों को वापिस लिया जाये, का समर्थन किया जाना चाहिये।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article416 — image 1",
-              "hi": "लेख 416 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

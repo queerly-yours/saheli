@@ -26,6 +26,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article241 — image 1",
+            "hi": "लेख 241 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The governments of most of the countries have not taken any active stand against these bombing including the Indian government. The Indian government did condemn the attacks in the beginning but later it chose to remain silent even when the aggression and the devastations were on the rise. The only strong voice of protest came from the Russian government that had since the beginning condemned these attacks and had also presented resolutions in the UN to bring a stop to the bombing. Russia was also willing to be part of a peace process and bring the violence to a halt. The Chinese government had also condemned these attacks earlier, but since the bombing of the Chinese embassy in Belgrade they became more active and demanded an immediate halt to the attacks. People in various parts of the world against the attacks also carried out protests."
@@ -42,23 +59,6 @@
       "content": {
         "en": "We at Saheli strongly condemn the action of the NATO and US.We equally condemn Slobodan Milosevic for his campaign of ethnic cleansing in Kosovo. Our hearts go out to the thousands of ethnic Albanians and the Serbs living in Kosovo and Yugoslavia who have suffered major losses due to both, the external and internal conflicts."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article241 — image 1",
-            "hi": "लेख 241 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -82,6 +82,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article241 — image 1",
+              "hi": "लेख 241 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "भारत सरकार समेत अधिकांश देशों की सरकारों ने इस बमबारी के खिलाफ कोई सक्रिय रुख नहीं अपनाया है। भारत सरकार ने शुरू में हमलों की निंदा की, लेकिन बाद में आक्रमण और तबाही बढ़ने पर भी चुप्पी साध ली। विरोध की एकमात्र मज़बूत आवाज़ रूस की सरकार से आई। उसने शुरू से हमलों की निंदा की और बमबारी रोकने के लिए संयुक्त राष्ट्र में प्रस्ताव भी रखे। रूस शांति प्रक्रिया में भाग लेकर हिंसा रोकने को भी तैयार था। चीन की सरकार ने भी पहले हमलों की निंदा की थी, लेकिन बेलग्रेड में चीनी दूतावास पर बमबारी के बाद वह अधिक सक्रिय हुई और हमले तुरंत रोकने की माँग की। दुनिया के विभिन्न हिस्सों में लोगों ने भी इन हमलों के खिलाफ प्रदर्शन किए।"
@@ -98,23 +115,6 @@
         "content": {
           "hi": "सहेली में हम नाटो और अमेरिका की कार्रवाई की कड़ी निंदा करते हैं। हम कोसोवो में जातीय सफ़ाए के अभियान के लिए स्लोबोदान मिलोशेविच की भी उतनी ही निंदा करते हैं। कोसोवो और यूगोस्लाविया में रहने वाले उन हज़ारों जातीय अल्बानियाई और सर्ब लोगों के प्रति हमारी गहरी संवेदना है जिन्हें बाहरी और आंतरिक दोनों संघर्षों के कारण भारी नुकसान उठाना पड़ा है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article241 — image 1",
-              "hi": "लेख 241 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -50,6 +50,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article32 — image 1",
+            "hi": "लेख 32 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Surrogate Motherhood"
@@ -109,6 +126,23 @@
       "content": {
         "en": "The wide economic gap between seekers of surrogacy and the surrogate mother would put the latter at a disadvantaged position to negotiate the deal and there is every likelihood that the deal would be exploitative of the surrogate. A Chennai-based law firm called Indian Surrogacy Law Center offers services: it helps find surrogate mothers for prospective parents, helps draft and execute agreements and claims to be the first and the only expert reproductive law consultant In India. How partisan they are to the prospective parents and how concerned they are for the surrogate mother is not clear from the information available on their website, but it goes to show how new niches evolve for professionals to make money."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article32 — image 2",
+            "hi": "लेख 32 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -178,34 +212,6 @@
           "content": {
             "en": "In addition to these basic forms of ARTs there are further variations and combinations. As the years go by, newer techniques and modification of existing techniques are fast developing, including cloning and artificial wombs. All these techniques (ARTs) do help some infertile couples to bear their own biological child, but they may cause a change in our relationship to child bearing, both individually and as a society. There are also many other concerns about ARTs which we need to address."
           }
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article32 — image 1",
-            "hi": "लेख 32 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article32 — image 2",
-            "hi": "लेख 32 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
         }
       ]
     }
@@ -292,6 +298,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article32 — image 1",
+              "hi": "लेख 32 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "प्रतिनियुक्त मातृत्व"
@@ -336,7 +359,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "विधेयक के अनुसार अगर एक शादी-शुदा औरत प्रतिनियुक्ति के लिए पेशकश करती है तो उसके पति की लिखित सहमति आवश्यक है। क्या एक वयस्क औरत को पति की सहमति की आवश्यकता होनी चाहिए? एक त्वरित नारीवादी राय होगी नहीं ! पर इसका जवाब इतना आसान भी नहीं है। हालाँकि एक औरत के हाथ में यह फैसला होना चाहिए, पर उसे सामाजिक, आर्थिक व कानूनी स्तर पर कई मुश्किलें झेलनी पड़ेंगी। अगर उसके पति व परिवार की इसमें सहमति नहीं है, पति नाराज़ होकर उस पर व्याभिचार का आरोप लगा सकता है विशेष रूप से अगर उसके पास पितृत्व स्थापित करने वाले कानूनी कागजात नहीं हैं। शुक्राणु दान तो पत्नी व समाज से छिपकर पल भर में किया जा सकता है पर गर्भावस्था तो प्रत्यक्ष व लम्बी चलने वाली अवस्था है इसमें पति व परिवार की सहमति व उनकी मदद दोनों ही औरत के लिए आवश्यक होंगे। औरतें प्रायः कमाई भी परिवार के लिए ही करेंगी । अतः उन्हें भी मदद व सहयोग की अपेक्षा होगी । अर्थात औरत को वास्तविकता में पति के साथ-साथ परिवार के समर्थन की भी आवश्यकता होगी ।"
+          "hi": "विधेयक के अनुसार अगर एक शादी-शुदा औरत प्रतिनियुक्ति के लिए पेशकश करती है तो उसके पति की लिखित सहमति आवश्यक है। क्या एक वयस्क औरत को पति की सहमति की आवश्यकता होनी चाहिए? एक त्वरित नारीवादी राय होगी नहीं! पर इसका जवाब इतना आसान भी नहीं है। हालाँकि एक औरत के हाथ में यह फैसला होना चाहिए, पर उसे सामाजिक, आर्थिक व कानूनी स्तर पर कई मुश्किलें झेलनी पड़ेंगी। अगर उसके पति व परिवार की इसमें सहमति नहीं है, पति नाराज़ होकर उस पर व्याभिचार का आरोप लगा सकता है विशेष रूप से अगर उसके पास पितृत्व स्थापित करने वाले कानूनी कागजात नहीं हैं। शुक्राणु दान तो पत्नी व समाज से छिपकर पल भर में किया जा सकता है पर गर्भावस्था तो प्रत्यक्ष व लम्बी चलने वाली अवस्था है इसमें पति व परिवार की सहमति व उनकी मदद दोनों ही औरत के लिए आवश्यक होंगे। औरतें प्रायः कमाई भी परिवार के लिए ही करेंगी । अतः उन्हें भी मदद व सहयोग की अपेक्षा होगी । अर्थात औरत को वास्तविकता में पति के साथ-साथ परिवार के समर्थन की भी आवश्यकता होगी ।"
         }
       },
       {
@@ -353,9 +376,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article32 — image 2",
+              "hi": "लेख 32 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "विधेयक में लिखा है कि प्रतिनियुक्ति करार को कानूनी मान्यता होगी पर उसमें प्रतिनियुक्त माँ की सुरक्षा एवं हित का यथोचित उल्लेख होना आवश्यक नहीं बताया गया है। यह शामिल करना आवश्यक है। उदाहरण के लिए क्या औरत को गर्भावस्था पश्चात् भी स्वास्थ्य बीमा दिया जाएगा ? क्योंकि दवाओं के बुरे असर तो गर्भावस्था तक सीमित नहीं रहेंगे। अगर किसी कारण से गर्भपात हो जाता है तो औरत को क्या मिलेगा? क्या उसे कुछ भी नहीं मिलेगा? अगर बच्चा स्वस्थ या सामान्य नहीं होता है तो उसका दोष प्रतिनियुक्त माँ के ऊपर किस हद तक डाला जाएगा? अगर बीच गर्भावस्था में जैविक माँ बाप का मन बदल जाए तो प्रतिनियुक्त माँ के सामने क्या विकल्प होगा? इन सब बातों का ज़िक्र विधेयक में अवश्य है पर ठोस प्रारूप व सुझाव नहीं है ।"
+          "hi": "विधेयक में लिखा है कि प्रतिनियुक्ति करार को कानूनी मान्यता होगी पर उसमें प्रतिनियुक्त माँ की सुरक्षा एवं हित का यथोचित उल्लेख होना आवश्यक नहीं बताया गया है। यह शामिल करना आवश्यक है। उदाहरण के लिए क्या औरत को गर्भावस्था पश्चात् भी स्वास्थ्य बीमा दिया जाएगा? क्योंकि दवाओं के बुरे असर तो गर्भावस्था तक सीमित नहीं रहेंगे। अगर किसी कारण से गर्भपात हो जाता है तो औरत को क्या मिलेगा? क्या उसे कुछ भी नहीं मिलेगा? अगर बच्चा स्वस्थ या सामान्य नहीं होता है तो उसका दोष प्रतिनियुक्त माँ के ऊपर किस हद तक डाला जाएगा? अगर बीच गर्भावस्था में जैविक माँ बाप का मन बदल जाए तो प्रतिनियुक्त माँ के सामने क्या विकल्प होगा? इन सब बातों का ज़िक्र विधेयक में अवश्य है पर ठोस प्रारूप व सुझाव नहीं है ।"
         }
       },
       {
@@ -405,34 +445,6 @@
         "content": {
           "hi": "दोस्त, 1981 में स्थापित संस्था सहेली- आप जैसे सहयोगियों के समर्थन से आजतक काम कर रही है। इन 27 वर्षो की यात्रा में सहेती ने कई विषयों पर चुनौतीपूर्ण कार्य किया है। महिलाओं से जुड़े विषय, हिंता के विरुद्ध अभियान, जनसंख्या नियंत्रण नीतियों और हानिकारक गर्भनिरोधकों का विरोध और साम्प्रदायिकता का विरोध इस लम्बे संघर्ष का मुख्य हिस्सा रहे हैं। हम लोकतान्त्रिक अधिकार गुटो ट्रेड यूनियनों, अन्य महिला संगठनों के अतिरिक्त अन्य एल जी.बी.टी. दलित और आदिवासी आंदोलनों के साथ मिल कर काम करते रहे हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article32 — image 1",
-              "hi": "लेख 32 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article32 — image 2",
-              "hi": "लेख 32 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

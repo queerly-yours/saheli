@@ -48,6 +48,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article307 — image 1",
+            "hi": "लेख 307 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -130,6 +147,23 @@
       "content": {
         "en": "Cut to today. What the fleeing labourers have shown us is that they not only know that they are mere instruments of production, but that they are caught in an unusual combination of circumstances that have hit them. They have been hit by an induced, man-made, famine of sorts but also a deadly disease, a pestilence that has no borders, that nothing can stop, and that they have no homes where they can lock themselves. Their panic is entirely rational; their desire to return home, often with their wives and children, and even parents who were with them in the cities, is not only about being with their extended families and communities; it is about soil and water and air and a place where you were born, and had something of a right to be in."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article307 — image 2",
+            "hi": "लेख 307 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -220,6 +254,23 @@
       "content": {
         "en": "Ramabai never forgot this famine and the terrible distress that came in its wake. When the next great famine came around in central India in 1897, she went there from Poona on a rescue mission and brought back hundreds of children, especially girls who would be the first to be abandoned by their parents or be taken advantage of by men who would be on the lookout for girls to use in the brothels later."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article307 — image 3",
+            "hi": "लेख 307 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -357,6 +408,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article307 — image 4",
+            "hi": "लेख 307 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "page 48 image 1 and 2: As we are faced with tragic images of migrant workers fleeing the Coronavirus lockdown on foot, I'm reminded of artist Chittoprosad's haunting artworks of the Bengal famine in 1943. That was a human tragedy caused by the racist callousness of Winston Churchill and the British colonialm government. History seems to be repeating itself - except that the people behind the tragedy unfolding before us today are Narendra Modi and his elected Indian government. Instagram post by artist, Orijit Sen. 27 March 2020"
@@ -391,62 +459,6 @@
       "content": {
         "en": "Our heads must hang in collective shame at pictures of poor, migrant and marginalised people - women and men, young and old, children and people with disabilities, people from underprivileged communities - being inhumanly treated by state administrations, and the security forces. The anti-poor, anti-Dalit, anti-Muslim, regional and ethnic biases propagated by the powers that be are in blatant display during this, the greatest humanitarian crisis that we, and most other countries have ever faced. Since the last few days, extremely poor daily wagers have been leaving many major cities to try and reach their villages and home towns to escape the joblessness (and pennilessness) they are facing under the lockdown, the lack of any economic and social security, and total uncertainty about returning to work. Without money and resources, they have taken to the roads, with nothing to eat and no drinking water, leave aside water and soap to wash their hands! Yet they have been further traumatised by security forces beating them, making them sit with heads in between their legs as 'punishment' for breaking curfew, and most horrifying of all, being sprayed with pesticide chemicals to 'disinfect' them - with no concern for their health, safety or dignity! Was this done to those who were brought back by planes from other countries, who could actually have been the first carriers of deadly corona virus? The PM, CMs and many other government officials are issuing statements to create awareness about the virus, but unfortunately, their repeated messages on social media talk about 'giving a free hand to law enforcement'. On the ground this has meant a 'free hand' for security personnel to stop the poor from stepping out to buy vegetables, beating citizens in minority dominated areas at ration shops, ostracising and harassing those already at the margins of our society - Dalit, Muslim, Trans persons, sex workers, persons with disabilities etc who have, for the last several years, led amazing struggles for their rights as full citizens. Today, we reaffirm and invoke these very constitutional rights and assert that every person in India be treated with equality and dignity. We urge the authorities to put an immediate stop to the ruthless and inhuman display of power by the State agencies, and issue immediate orders to this effect.The government at both the Centre and at state levels, needs to prove that they are the government of all, not just the privileged few. After all, every society is judged by how it treats it's poorest, weakest and most vulnerable."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article307 — image 1",
-            "hi": "लेख 307 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article307 — image 2",
-            "hi": "लेख 307 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article307 — image 3",
-            "hi": "लेख 307 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article307 — image 4",
-            "hi": "लेख 307 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -485,6 +497,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article307 — image 1",
+              "hi": "लेख 307 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -544,6 +573,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article307 — image 2",
+              "hi": "लेख 307 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "आज के परिदृश्य को देखें। पलायन कर रहे मजदूरों ने दिखला दिया है कि वे ना सिर्फ जानते हैं कि वे सिर्फ औज़ार हैं बल्कि असाधारण परिस्थितियों की मार उनपर पड़ रही है। उनपर एक तरह की बनावटी, मानव रचित अकाल की ही नहीं, बल्कि एक जानलेवा बीमारी, एक महामारी की भी मार पड़ रही है जिसे कोई सरहद नहीं रोक सकती, कोई नहीं रोक सकता, और उनके पास तो घर भी नहीं हैं जिसमें वे खुद को बंद कर सकें। उनकी घबराहट स्वाभाविक है; अपनी पत्नियों और बच्चों, और माता पिता के साथ शहर से लौटने की उनकी इच्छा सिर्फ अपने कुनबे और समुदाय में लौटने की, उनके बीच रहने की इच्छा नहीं बल्कि उस ज़मीन और मिटटी की ओर, हवा और पानी की ओर लौटने की इच्छा है जिसमें वे जन्मे और पले।"
@@ -584,6 +630,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article307 — image 3",
+              "hi": "लेख 307 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -646,6 +709,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article307 — image 4",
+              "hi": "लेख 307 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -670,7 +750,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "करुणा पर बुद्ध ने जो बल दिया था, समय आ गया है कि उसे याद करें: राज्य में मानवता का, नैतिकता का कुछ पुट आये, उसमे कुछ करुणा जगे तो बेहतर हो। पर क्या हमें इसकी परवाह है ? रमाबाई की तरह हमको भी खड़े होकर मांग करनी होगी कि सरकार भी जनता के प्रति अपना फ़र्ज़ निभाये और आज के इस सबसे बड़े मानवीय संकट के प्रति उदासीन न रहे।"
+          "hi": "करुणा पर बुद्ध ने जो बल दिया था, समय आ गया है कि उसे याद करें: राज्य में मानवता का, नैतिकता का कुछ पुट आये, उसमे कुछ करुणा जगे तो बेहतर हो। पर क्या हमें इसकी परवाह है? रमाबाई की तरह हमको भी खड़े होकर मांग करनी होगी कि सरकार भी जनता के प्रति अपना फ़र्ज़ निभाये और आज के इस सबसे बड़े मानवीय संकट के प्रति उदासीन न रहे।"
         },
         "class": "fw-bold"
       },
@@ -715,62 +795,6 @@
         "content": {
           "hi": "Page 47, Image 1\n मुक्ति में अस्पताल - जहां अकाल से बीमार लोगों का इलाज किया जाता है। स्रोत: पंडिता रमाबाई ..."
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article307 — image 1",
-              "hi": "लेख 307 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article307 — image 2",
-              "hi": "लेख 307 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article307 — image 3",
-              "hi": "लेख 307 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article307 — image 4",
-              "hi": "लेख 307 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

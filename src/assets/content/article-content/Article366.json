@@ -13,10 +13,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article366 — image 1",
+            "hi": "लेख 366 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The protests had a spiraling effect, spilling all across and outside the country; there were candle light vigils, silent marches, symbolic late night bus rides, memorials set up, people in small groups singing songs of change, people in large cultural gatherings, night marches and take back the night events in several cities. There were rallies in the local markets, in gated colonies of the city organised by local residents, by shop keepers and Resident Welfare Associations."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article366 — image 2",
+            "hi": "लेख 366 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -29,6 +63,23 @@
       "content": {
         "en": "it's been more than two months since this incident and it's almost impossible to capture the enormity of what transpired and what still continues to simmer. This anger which came to a boil was against the 'system'; both at the societal and state level and was fueled by the insecurity that people felt ... 'It could have been me or someone I know' was a thought that could no longer be ignored."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article366 — image 3",
+            "hi": "लेख 366 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -49,6 +100,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article366 — image 4",
+            "hi": "लेख 366 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Unlike in an overwhelming majority of cases but only under public pressure, the police arrested the six men who had sexually assaulted the women. With this came promises from the governments and official agencies both at the state and central levels that the culprits would be given the harshest of punishments."
@@ -59,6 +127,23 @@
       "content": {
         "en": "Almost overnight, and much to our dismay, there was a shift in the tenor of the protests with 'hang the rapists' becoming the centrepiece of the protest. It was all we could hear around us. From newspaper articles, to politicians, to our neighborhoods and our families, everyone nodded in agreement with their own reasons for supporting this form of punishment. The brutality with which the girl was assaulted and her subsequent death became the raison d'etre for asking for severest of punishments to teach a lesson to the culprits and for a deterrent effect on such crimes. There were others who felt that even this was a 'mild' punishment and they asked for castration and then a public killing. in the middle of all this, we raised our hand in opposition to capital punishment for rape and intervened with our arguments in many ways by doing a press conference, by talking to media people, discussing this with people around us. In a joint effort, we also came up with a statement detailing our reasons as to why this would not help deliver justice. (See Box I)"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article366 — image 5",
+            "hi": "लेख 366 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -216,6 +301,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article366 — image 6",
+            "hi": "लेख 366 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The government was desperate and so badly wanted the protests to be 'contained' that it shifted the young woman to a hospital in Singapore against best medical advice lest her death in Delhi cause more public protest."
@@ -234,10 +336,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article366 — image 7",
+            "hi": "लेख 366 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Another area where there is total silence is sexual torture and violence on women in police custody and by armed forces in disturbed areas with impunity to these agencies of the state under the garb of special powers granted to them under various national and state level draconian laws."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article366 — image 8",
+            "hi": "लेख 366 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -250,6 +386,23 @@
       "content": {
         "en": "The 'protestors' demand of \"We Want Justice\" underscored this frustration with the system that does not offer any succour to the women. Women's groups in their demands clearly asked for the repeal of AFSPA which has even otherwise been a long standing demand of women's groups all over the country. Unless the custodians of law and order and safety of citizens are given the signal that they have to be accountable and will be held responsible for their acts of commission and omission, how can we send a message in the society that violence against women will not be tolerated?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article366 — image 9",
+            "hi": "लेख 366 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -276,10 +429,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article366 — image 10",
+            "hi": "लेख 366 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "However, this active socialisation is only part of the story of how these ideas are reproduced. The connection between creations of masculinity as a behavioural pattern has links with the way a society is socially structured that creates different roles, spaces and rights for men and women. After all, children learn from the role models around them, from the father who is established as the 'head of family', as much as from the State that reinforces the category of 'head of household'. Or from the image of the mother who is responsible (irrespective of whatever else she does) for the domestic life of the household and for ensuring that food appears at meal time. Amidst such vociferous protests against violence on women, patriarchal mindsets continue to pull women back to their stereotypical roles and place in society. Asking women to dress and behave in a certain manner implies that women are responsible for inviting assault and that they need to take precautions to stop that."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/11.jpg",
+          "alt": {
+            "en": "Article366 — image 11",
+            "hi": "लेख 366 — चित्र 11"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -306,6 +493,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/12.jpg",
+          "alt": {
+            "en": "Article366 — image 12",
+            "hi": "लेख 366 — चित्र 12"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Despite this time frame and limited agenda, submissions poured in from all over the country. Most of us were of the opinion that merely 'aggravated sexual assault' was a very narrow definition, and sexual violence and sexual assault at all levels, from everyday harassment to violence in homes, needed a strong response. Thus, recommendations on a wide range of topics were sent in. See this link for some submissions: http:// feministsindia.com/justice-verma-submissions/"
@@ -318,6 +522,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/13.jpg",
+          "alt": {
+            "en": "Article366 — newsletter illustration 13",
+            "hi": "लेख 366 — पत्रिका का चित्र 13"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "On 19-20 January 2013, the JVC heard, questioned, debated with people who had come to make their depositions. Day One was kick-started by indira Jaising speaking in her capacity as the Additional Solicitor General and she was followed by Ministries of Home, Women & Child Development, Health & Family Welfare as well as National Commission for Protection of Child Rights, National Commission for Women, Chief Election Commissioner, Commissioner of Police Delhi and the Central Bureau of investigation."
@@ -328,6 +549,23 @@
       "content": {
         "en": "Day One also saw Uma Chakravarti and Kalpana Kannabiran providing the JVC with a conceptual framework within which we need to understand violence against women. This was followed by presentations covering legal interventions, substantive laws, medical examination and evidence collection. Women groups from Bombay, Ahmedabad, Lucknow, Kerela, Banda, Jaipur, Bangalore, Kolkata, Delhi etc talked about their experiences in securing justice for women from sexual harassment to violence in communal situations, to issues around city planning and police accountability."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/14.jpg",
+          "alt": {
+            "en": "Article366 — newsletter illustration 14",
+            "hi": "लेख 366 — पत्रिका का चित्र 14"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -652,6 +890,34 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/15.jpg",
+          "alt": {
+            "en": "Article366 — newsletter illustration 15",
+            "hi": "लेख 366 — पत्रिका का चित्र 15"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/16.jpg",
+          "alt": {
+            "en": "Article366 — newsletter illustration 16",
+            "hi": "लेख 366 — पत्रिका का चित्र 16"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The JVC's progressive position on a number of issues obviously did not find favour in government circles as it struck many blows to the pillars of patriarchy and unbridled state power. There was a hope that the government will give serious consideration to the recommendations of a committee that it had set-up before introducing any new/revised Bill on sexual assault and sexual violence. But what came instead was a knee jerk response in the form of a Criminal Law (Amendment) Ordinance 2013 (Ordinance) just two weeks before the Parliament session was to start."
@@ -662,6 +928,23 @@
       "content": {
         "en": "The Ordinance, not only rejected recommendations of the JVC but gave us something worse than the highly protested CLA 2012. Continuing to make sexual assault a gender neutral crime, refusing to recognise marital rape as a crime, criminalising consensual sexual relations between young adults, not increasing the punishment for public servants guilty of dereliction of duty, not addressing the demand to include the reparation element in law and was highly selective about the other recommendations as well. Further the Verma Committee had not recommended the death penalty, though it suggested harsher punishment. Women's groups wrote to the President asking him not to sign the ordinance."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/17.jpg",
+          "alt": {
+            "en": "Article366 — newsletter illustration 17",
+            "hi": "लेख 366 — पत्रिका का चित्र 17"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -912,247 +1195,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article366 — image 1",
-            "hi": "लेख 366 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article366 — image 2",
-            "hi": "लेख 366 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article366 — image 3",
-            "hi": "लेख 366 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article366 — image 4",
-            "hi": "लेख 366 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article366 — image 5",
-            "hi": "लेख 366 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article366 — image 6",
-            "hi": "लेख 366 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article366 — image 7",
-            "hi": "लेख 366 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article366 — image 8",
-            "hi": "लेख 366 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article366 — image 9",
-            "hi": "लेख 366 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/10.jpg",
-          "alt": {
-            "en": "Article366 — image 10",
-            "hi": "लेख 366 — चित्र 10"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/11.jpg",
-          "alt": {
-            "en": "Article366 — image 11",
-            "hi": "लेख 366 — चित्र 11"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/12.jpg",
-          "alt": {
-            "en": "Article366 — image 12",
-            "hi": "लेख 366 — चित्र 12"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/13.jpg",
-          "alt": {
-            "en": "Article366 — newsletter illustration 13",
-            "hi": "लेख 366 — पत्रिका का चित्र 13"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/14.jpg",
-          "alt": {
-            "en": "Article366 — newsletter illustration 14",
-            "hi": "लेख 366 — पत्रिका का चित्र 14"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/15.jpg",
-          "alt": {
-            "en": "Article366 — newsletter illustration 15",
-            "hi": "लेख 366 — पत्रिका का चित्र 15"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/16.jpg",
-          "alt": {
-            "en": "Article366 — newsletter illustration 16",
-            "hi": "लेख 366 — पत्रिका का चित्र 16"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/17.jpg",
-          "alt": {
-            "en": "Article366 — newsletter illustration 17",
-            "hi": "लेख 366 — पत्रिका का चित्र 17"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1170,16 +1212,67 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article366 — image 1",
+              "hi": "लेख 366 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दिल्ली में हो रहे विरोध प्रदर्शनों का ऐसा असर हुआ कि तुरंत ही देश के विभिन्न भागों और विदेशों में भी विरोध शुरु हो गए। विरोध के लिए तरह-तरह के तरीके इस्तेमाल किए गए जैसे - मोमबत्तियाँ जला कर प्रदर्शन, शांति मार्च, प्रतीकात्मक रूप से रात में बसों में घूमना, स्मारक बनाना आदि। कई शहरों में रात-रात को छोटे-छोटे समूहों में, बड़े सांस्कृतिक समूहों में लोग बदलाव के गाने गाते हुए दिखाई देने लगे। स्थानीय बाज़ारों में, शहर की कॉलोनियों के निवासियों, दुकानदारों और रैजीडेंट वैलफेयर ऐसोसिएशनों द्वारा रैलियाँ निकाली गई। विभिन्न जगहों पर हो रहे विरोध प्रदर्शनों में अलग-अलग विचारधाराओं और आवाज़ों का घालमेल देखा जा सकता था - वहाँ वामपंथी से दक्षिण पंथी समूह से लेकर महिला संगठन और विद्यार्थी संगठन सभी देखे जा सकते थे। यह बहुत ही अच्छी बात थी कि समाज सभी तबकों के लोग चुप्पी तोड़ कर, घरों और सड़कों पर महिलाओं के साथ होने वाली हिंसा और इस हिंसा के लिए ज़िम्मेदार गुनहगारों के खिलाफ कार्यवाही न होने के प्रति अपना गुस्सा व्यक्त कर रहे थे। गुनहगारों के प्रति कार्यवाही न होने से इस तरह की हिंसा को और बढ़ावा मिलता है। एक आम भावना थी कि राज्य और समाज दोनों ही इन गुनहगारों को बचाने का काम करते हैं। प्रदर्शनों में महिलाओं के लिए सुरक्षा के बुनियादी अधिकार, दिन और रात को शहर के सभी हिस्सों तक महिलाओं की पहुँच के अधिकार को लेकर और पीड़ित महिला के लिए न्याय के लिए नारे लगाए गए। सभी ओर लोग हिंसा की बात कर रहे थे और माँग कर रहे थे कि महिला पर होने वाली यौन हिंसा बंद होनी चाहिए।"
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article366 — image 2",
+              "hi": "लेख 366 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "घटना के दो तीन महीनों बाद भी आंदोलन की विशालता का आंकलन कर पाना संभव नहीं है। यह गुस्सा, जिसमें अब उबाल आ गया था, समाज और राज्य की 'व्यवस्था' के प्रति था और इसे लोगों द्वारा असुरक्षित महसूस किए जाने से उर्जा मिल रही थी। यह विचार कि 'वह लड़की मैं या मेरी पहचान की कोई और भी हो सकती थी', अब नजरअंदाज नहीं किया जा सकता था।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article366 — image 3",
+              "hi": "लेख 366 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -1194,6 +1287,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article366 — image 4",
+              "hi": "लेख 366 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अधिकांश मामलों के विपरीत इस मामले में, मुख्यतः जनता के दबाव के कारण पुलिस ने उन छः लोगों का गिरफ्तार कर लिया जिन्होंने उस लड़की को प्रताड़ित किया था। इसके साथ ही राज्यों और केन्द्र की सरकार और अधिकारियों की तरफ से ये वादे किए जाने लगे कि गुनहगारों को सख्त से सख्त सजा दी जाएगी। हम बहुत ही बेचैनी से घिर गए जब लगभग रात भर में ही विरोधों के प्रतिरूप में बदलाव आ गया और आंदोलन 'बलात्कारियों को फाँसी दो' की माँग पर केन्द्रित हो गया। हमें अपने चारों तरफ यही और सिर्फ यही सुनाई देने लगा। अख़बारों के लेखों से लेकर राजनेताओं हमारे पड़ोसियों से हमारे परिवारों तक सभी सहमति में सिर हिला रहे थे और सबके पास सज़ा के इस रूप के समर्थन में अपने-अपने कारण थे। लड़की के प्रताड़ना की बर्बरता और बाद में उसकी मौत गुनहगारों को सबक सिखाने और आने वाले समय में ऐसे अपराध करने के प्रति डर पैदा करने के लिए सख्त सजा की माँग किया जाना पर्याप्त कारण बन गए।"
@@ -1204,6 +1314,23 @@
         "content": {
           "hi": "कुछ अन्य लोग भी थे जिनका मानना था कि फाँसी तो एक 'हल्की' सज़ा है और वे अपराधियों के बद्धिकरण और फिर सार्वजनिक रूप से मारे जाने की माँग कर रहे थे। इस सब के बीच हमें बलात्कार के लिए फाँसी की सजा के खिलाफ आवाज़ उठानी पड़ी और हमने इसके लिए विभिन्न माध्यमों जैसे पत्रकार सम्मेलन कर के, मीडिया के लोगों से बात करके और अपने आस-पास के लोगों से बातचीत द्वारा अपने तर्कों के ज़रिए हस्तक्षेप किया। हमने सम्मिलित रूप से एक विज्ञप्ति भी दी, जिसके माध्यम से हमने यह बताने की कोशिश की कि क्यों इस तरह की सज़ा न्याय नहीं दिलवा सकती ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article366 — image 5",
+              "hi": "लेख 366 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -1220,8 +1347,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "विरोध प्रदर्शनों को रोकने की बेचैनी में सरकार ने डॉक्टरों की सलाह को नकारते हुए, लड़की को सिंगापुर के अस्पताल में भेजने का निर्णय कर डाला। सरकार को डर था कि अगर उसकी मौत दिल्ली में होती है तो और भी ज़्यादा विरोध होगा। सब तरफ फैले हुए विद्रोह ने जो किसी भी तरह से थमने का नाम नहीं ले रहा था, सरकारी एजेंसियों और अधिकारियों को मजबूर किया कि वे युवा विरोधकर्ताओं और महिला संगठनों के साथ बातचीत करें। महिला और बाल विकास मंत्रालय की मंत्री, लैफ्टिनेंट गवर्नर और दिल्ली की मुख्यमंत्री, पुलिस कमिश्नर, और गृह मंत्रालय के अधिकारियों के साथ कई बैठकें हुई। यह तथ्य कि इस महत्वपूर्ण समय में भी हमें राष्ट्रीय महिला आयोग के साथ अपना कीमती समय लगाने की ज़रूरत महसूस नहीं हुई, आयोग की विश्वसनीयता के बारे में काफी गंभीर टिप्पणी है !"
+          "hi": "विरोध प्रदर्शनों को रोकने की बेचैनी में सरकार ने डॉक्टरों की सलाह को नकारते हुए, लड़की को सिंगापुर के अस्पताल में भेजने का निर्णय कर डाला। सरकार को डर था कि अगर उसकी मौत दिल्ली में होती है तो और भी ज़्यादा विरोध होगा। सब तरफ फैले हुए विद्रोह ने जो किसी भी तरह से थमने का नाम नहीं ले रहा था, सरकारी एजेंसियों और अधिकारियों को मजबूर किया कि वे युवा विरोधकर्ताओं और महिला संगठनों के साथ बातचीत करें। महिला और बाल विकास मंत्रालय की मंत्री, लैफ्टिनेंट गवर्नर और दिल्ली की मुख्यमंत्री, पुलिस कमिश्नर, और गृह मंत्रालय के अधिकारियों के साथ कई बैठकें हुई। यह तथ्य कि इस महत्वपूर्ण समय में भी हमें राष्ट्रीय महिला आयोग के साथ अपना कीमती समय लगाने की ज़रूरत महसूस नहीं हुई, आयोग की विश्वसनीयता के बारे में काफी गंभीर टिप्पणी है!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article366 — image 6",
+              "hi": "लेख 366 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1230,16 +1374,67 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article366 — image 7",
+              "hi": "लेख 366 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पुलिस हिरासत या गड़बड़ी वाले क्षेत्रों में तैनात सशस्त्र बलों की हिरासत वे अन्य क्षेत्र हैं जहाँ महिलाओं पर होने वाले यौन उत्पीड़न और हिंसा को लेकर पूरी तरह से चुप्पी हैं। इन सरकारी एजेंसियों को जिस तरह की दंड से मुक्ति मिली हुई है और जिस तरह से राष्ट्रीय और राजकीय दमनकारी कानूनों तहत इन्हें खास तरह के अधिकार मिले हुए हैं, उससे इनके द्वारा किये जा रहे इन यौन अपराधों पर पर्दा पड़ा रहता है। न केवल इन विभिन्न तरह की हिंसा को समझने की ज़रूरत है बल्कि इन्हें जनता के एजेंडा में शामिल करवाने की ज़रूरत है। सबसे महत्वपूर्ण पहलुओं में से एक पहलू जिसकी ओर ध्यान दिलवाने की कोशिश की गई है, वह हैं जवाबदेही। पुलिस स्टेशन में एफआईआर लिखवा पाना एक सबसे बड़ी बाधा है। अगर यह हो भी पाए तो पीड़ित महिला के लिए अपने ऊपर हुए हमले और हिंसा को साबित करने की मुसीबत आ खड़ी होती है। यह प्रक्रिया अकसर बहुत दर्दनाक और अपमानजनक होती है। यौन हमलों के मामलों में पुलिस की जाँच का रूख आमतौर पर बहुत अधिक पक्षपाती होता है, जिससे हमलावारों को अक्सर 'सबूतों' के अभाव में आसानी से छूट निकलने में मदद मिलती है।"
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article366 — image 8",
+              "hi": "लेख 366 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "आंदोलनकर्ताओं की माँग 'हमें न्याय चाहिए' व्यवस्था के प्रति इसी निराशा का परिचायक है। महिला संगठनों ने अपनी माँगो में साफ तौर पर आफ्सपा (AFSPA) हटाए जाने की माँग की, जो कि वैसे देश भर के महिला संगठनों की पुरानी माँग है। जब तक कि कानून और व्यवस्था के रखवालों और नागरिकों की सुरक्षा के लिए ज़िम्मेदार कर्मचारियों को यह संदेश नहीं दिया जाता कि उनकी कोई जवाबदेही है और वे अपने हर कर्म और चूक के लिए ज़िम्मेदार हैं, तब तक समाज को यह संदेश कैसे दिया जा सकता है कि महिलाओं के खिलाफ होने वाली हिंसा को सहन नहीं किया जाएगा? इन विरोध प्रदर्शनों और विरोधों के बारे में और विस्तार से आप और अधिक जानकारी (Kafila website: www.kafila.org) से ले सकते हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article366 — image 9",
+              "hi": "लेख 366 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1397,10 +1592,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/10.jpg",
+            "alt": {
+              "en": "Article366 — image 10",
+              "hi": "लेख 366 — चित्र 10"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "परन्तु यह सक्रिय समाजीकरण, यह विचार कैसे पैदा होते हैं उस कहानी का छोटा-सा ही हिस्सा है। एक व्यवहारिक प्रतिमान के रूप मेँ पुरुषत्व के निर्माण और जिस तरह से समाज में महिलाओं और पुरुषों के लिए अलग-अलग भूमिकाएं, अधिकार और स्थान तय किये जाते हैं दोनों के बीच गहरा संबंध है। आखिरकार बच्चे आस- पास फैले रोल मॉडलों से ही सीखते हैं, पिता से जो कि 'परिवार के मुखिया' के रूप में स्थापित रहता है और राज्य से जो कि परिवार के मुखिया' की श्रेणी को सुदृढ़ बनाता है। या फिर माँ की छवि चाहे बाहर कुछ भी हो, वह किसी भी भूमिका या पदवी पर हो, पर घर के अंदर की जिंदगी के लिए ज़िम्मेदार होती है और यह उसकी ही ज़िम्मेदारी होती है कि खाने के समय खाना तैयार रहे। महिलाओं के ऊपर हो रही हिंसा के खिलाफ हो रहे इस जोशीले विरोध के दौरान भी पितृसत्तात्मक मानसिकता महिलाओं को परिवार और समाज अंदर अपनी घिसी पिटी भूमिका की ओर खींचती दिखाई दी। महिलाओं को एक खास तरह से कपड़े पहनने और व्यवहार करने की नसीहतों में वही पितृसत्तात्मक सोच दिखाई दी कि अपने ऊपर हमला खुद महिला ही आमंत्रित करती है और इसलिए उसे ही इसे रोकने के लिए सावधानियाँ बरतनी चाहिए। पुरुषत्व की इसी अवधारणा और समाजीकरण जिस तरह से हमलावरों के लिए एक 'छूट' का माहौल पैदा कर देते हैं, के खिलाफ बार-बार आवाज़ उठाई गई और इन पर विचार विमर्श किए गए। खासतौर पर युवा लड़कियों ने ज़ोर-ज़ोर से यह चिल्ला कर कहा कि सभी सार्वजनिक जगहों पर उनका भी अधिकार है और वे इन जगहों पर जिस समय मर्जी और जो मर्जी पहन कर निकलेंगी, इतनी ज़ोर से कि सभी को सुनाई दे जाए !"
+          "hi": "परन्तु यह सक्रिय समाजीकरण, यह विचार कैसे पैदा होते हैं उस कहानी का छोटा-सा ही हिस्सा है। एक व्यवहारिक प्रतिमान के रूप मेँ पुरुषत्व के निर्माण और जिस तरह से समाज में महिलाओं और पुरुषों के लिए अलग-अलग भूमिकाएं, अधिकार और स्थान तय किये जाते हैं दोनों के बीच गहरा संबंध है। आखिरकार बच्चे आस- पास फैले रोल मॉडलों से ही सीखते हैं, पिता से जो कि 'परिवार के मुखिया' के रूप में स्थापित रहता है और राज्य से जो कि परिवार के मुखिया' की श्रेणी को सुदृढ़ बनाता है। या फिर माँ की छवि चाहे बाहर कुछ भी हो, वह किसी भी भूमिका या पदवी पर हो, पर घर के अंदर की जिंदगी के लिए ज़िम्मेदार होती है और यह उसकी ही ज़िम्मेदारी होती है कि खाने के समय खाना तैयार रहे। महिलाओं के ऊपर हो रही हिंसा के खिलाफ हो रहे इस जोशीले विरोध के दौरान भी पितृसत्तात्मक मानसिकता महिलाओं को परिवार और समाज अंदर अपनी घिसी पिटी भूमिका की ओर खींचती दिखाई दी। महिलाओं को एक खास तरह से कपड़े पहनने और व्यवहार करने की नसीहतों में वही पितृसत्तात्मक सोच दिखाई दी कि अपने ऊपर हमला खुद महिला ही आमंत्रित करती है और इसलिए उसे ही इसे रोकने के लिए सावधानियाँ बरतनी चाहिए। पुरुषत्व की इसी अवधारणा और समाजीकरण जिस तरह से हमलावरों के लिए एक 'छूट' का माहौल पैदा कर देते हैं, के खिलाफ बार-बार आवाज़ उठाई गई और इन पर विचार विमर्श किए गए। खासतौर पर युवा लड़कियों ने ज़ोर-ज़ोर से यह चिल्ला कर कहा कि सभी सार्वजनिक जगहों पर उनका भी अधिकार है और वे इन जगहों पर जिस समय मर्जी और जो मर्जी पहन कर निकलेंगी, इतनी ज़ोर से कि सभी को सुनाई दे जाए!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/11.jpg",
+            "alt": {
+              "en": "Article366 — image 11",
+              "hi": "लेख 366 — चित्र 11"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -1411,8 +1640,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "इस समय तक सरकार कई तरफ से कड़ी आलोचना का सामना कर रही थी - न केवल विरोधकर्ताओं, महिला संगठनों या विरोधी दलों से बल्कि अंतरराष्ट्रीय मंचों से भी और इसलिए वह एक समिति का गठन करने पर मजबूर हो गई जो कि तेज़ी से मुकदमा चलाने और महिलाओं के खिलाफ यौन हिंसा के दोषियों की सजा बढ़ाने के संबंध में क्रिमिनल लॉ में बदलाव के लिए ऐसे सुझाव दे सके। दिसम्बर के आखिरी हफ्ते में जस्टिस वर्मा समिति का गठन किया गया जिसमें जस्टिस लीला सेठ, डॉ. गोपाल सुब्रहमनियम और जस्टिस वर्मा शामिल थे। समिति को एक निर्देश दिया गया था कि उसे 'गंभीर यौन हमलों' के संबंध में दंड प्रक्रिया संहिता (क्रिमिनल प्रोसीजर कोड) में बदलाव के लिए सलाह देनी थी, जिससे देश में बलात्कार से संबंधित कानूनों को कड़ा बनाया जा सके। समिति ने एक सार्वजनिक घोषणा के माध्यम से सभी को अपने सुझाव देने के लिए दो हफ्तों का समय दिया !"
+          "hi": "इस समय तक सरकार कई तरफ से कड़ी आलोचना का सामना कर रही थी - न केवल विरोधकर्ताओं, महिला संगठनों या विरोधी दलों से बल्कि अंतरराष्ट्रीय मंचों से भी और इसलिए वह एक समिति का गठन करने पर मजबूर हो गई जो कि तेज़ी से मुकदमा चलाने और महिलाओं के खिलाफ यौन हिंसा के दोषियों की सजा बढ़ाने के संबंध में क्रिमिनल लॉ में बदलाव के लिए ऐसे सुझाव दे सके। दिसम्बर के आखिरी हफ्ते में जस्टिस वर्मा समिति का गठन किया गया जिसमें जस्टिस लीला सेठ, डॉ. गोपाल सुब्रहमनियम और जस्टिस वर्मा शामिल थे। समिति को एक निर्देश दिया गया था कि उसे 'गंभीर यौन हमलों' के संबंध में दंड प्रक्रिया संहिता (क्रिमिनल प्रोसीजर कोड) में बदलाव के लिए सलाह देनी थी, जिससे देश में बलात्कार से संबंधित कानूनों को कड़ा बनाया जा सके। समिति ने एक सार्वजनिक घोषणा के माध्यम से सभी को अपने सुझाव देने के लिए दो हफ्तों का समय दिया!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/12.jpg",
+            "alt": {
+              "en": "Article366 — image 12",
+              "hi": "लेख 366 — चित्र 12"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1425,6 +1671,23 @@
         "content": {
           "hi": "19 और 20 जनवरी 2013 को समिति ने उन लोगों को सुना, उनसे सवाल जवाब और बहस की जोकि अपने बयान और सुझाव उसे देने आए थेI"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/13.jpg",
+            "alt": {
+              "en": "Article366 — newsletter illustration 13",
+              "hi": "लेख 366 — पत्रिका का चित्र 13"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "customYellowBox",
@@ -1511,7 +1774,7 @@
                 {
                   "type": "text",
                   "class": "fs-italic",
-                  "text": "यौन आक्रमण कानून में खामियाँ: जिन यौन आक्रमणों में शरीर के किसी भाग में जबरन कोई चीज़ घुसाई नहीं जाती ,उनके वर्गीकरण में कई गंभीर कमियाँ बनी हुई हैं। विधेयक में यौन आक्रमण की संकुचित/संकीर्ण परिभाषा बनी हुई है जो अंग-प्रवेश पर केंद्रित है हालांकि इसमें केवल लिंग के प्रवेश से आगे ऊंगली, लकड़ी आदि के प्रवेश को भी बलात्कार मान लिया गया है। भा.द.स. की धारा 375 में महिलाओं की लज्जा भंग करने वाले जिन अपराधों की सूची और अंग प्रवेश वाले आक्रमण के बीच बड़ी खाई है। हम मानते हैं कि यौन अपराधों की एक अटूट श्रृंखला होती है एक निरंतरता होती है और विधेयक को ठेस, चोट, हानि, ज़ख्म, निरादर और अपमान की अवधारणाओं को आधार बना कर यौन आक्रमण के संरचनात्मक और स्तरीय प्रकृति को मान्यता देनी चाहिए। इसे यौन आक्रमण, गंभीर यौन आक्रमण और यौन अपराधों के स्थापित वर्गीकरणों का इस्तेमाल करना चाहिए।",
+                  "text": "यौन आक्रमण कानून में खामियाँ: जिन यौन आक्रमणों में शरीर के किसी भाग में जबरन कोई चीज़ घुसाई नहीं जाती,उनके वर्गीकरण में कई गंभीर कमियाँ बनी हुई हैं। विधेयक में यौन आक्रमण की संकुचित/संकीर्ण परिभाषा बनी हुई है जो अंग-प्रवेश पर केंद्रित है हालांकि इसमें केवल लिंग के प्रवेश से आगे ऊंगली, लकड़ी आदि के प्रवेश को भी बलात्कार मान लिया गया है। भा.द.स. की धारा 375 में महिलाओं की लज्जा भंग करने वाले जिन अपराधों की सूची और अंग प्रवेश वाले आक्रमण के बीच बड़ी खाई है। हम मानते हैं कि यौन अपराधों की एक अटूट श्रृंखला होती है एक निरंतरता होती है और विधेयक को ठेस, चोट, हानि, ज़ख्म, निरादर और अपमान की अवधारणाओं को आधार बना कर यौन आक्रमण के संरचनात्मक और स्तरीय प्रकृति को मान्यता देनी चाहिए। इसे यौन आक्रमण, गंभीर यौन आक्रमण और यौन अपराधों के स्थापित वर्गीकरणों का इस्तेमाल करना चाहिए।",
                   "value": 1
                 },
                 {
@@ -1600,7 +1863,7 @@
                 {
                   "type": "text",
                   "class": "fs-italic",
-                  "text": "पुलिस का आक्रमण और स्त्री-द्वेषी व्यवहार : जिन मामलों में पुलिस के खिलाफ गाली गलौज, बदज़बानी, यौन आक्रमण, अनावश्यक बल प्रयोग की शिकायतें हो उनमें पुलिसकर्मियों के खिलाफ कार्यवाही हो - यह निश्चित किया जाये। दिल्ली में और अन्य जगहों में विरोध प्रदर्शनों के दौरान जो स्त्री-विरोधी द्वेषपूर्ण भाषा इस्तेमाल की गयी, और जैसा आक्रामक व्यवहार उनके साथ किया गया उसके मद्देनज़र पुलिसकर्मियों को ऐसे आचरण के लिए जवाबदेह ठहराना होगा ,जो महिलाओं में भय और संकोच पैदा करते हैं जिसके कारण वे यौन हिंसा की शिकायत दर्ज नहीं करा सकती।",
+                  "text": "पुलिस का आक्रमण और स्त्री-द्वेषी व्यवहार : जिन मामलों में पुलिस के खिलाफ गाली गलौज, बदज़बानी, यौन आक्रमण, अनावश्यक बल प्रयोग की शिकायतें हो उनमें पुलिसकर्मियों के खिलाफ कार्यवाही हो - यह निश्चित किया जाये। दिल्ली में और अन्य जगहों में विरोध प्रदर्शनों के दौरान जो स्त्री-विरोधी द्वेषपूर्ण भाषा इस्तेमाल की गयी, और जैसा आक्रामक व्यवहार उनके साथ किया गया उसके मद्देनज़र पुलिसकर्मियों को ऐसे आचरण के लिए जवाबदेह ठहराना होगा,जो महिलाओं में भय और संकोच पैदा करते हैं जिसके कारण वे यौन हिंसा की शिकायत दर्ज नहीं करा सकती।",
                   "value": 2
                 },
                 {
@@ -1754,16 +2017,78 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/14.jpg",
+            "alt": {
+              "en": "Article366 — newsletter illustration 14",
+              "hi": "लेख 366 — पत्रिका का चित्र 14"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हमने समिति की बहुत सी सिफारिशों का स्वागत किया, क्योंकि समिति हमारे लगभग सभी सुझावों पर ध्यान दे पाई थी, फिर वे चाहे वैवाहिक बलात्कार को अपराध करार देने के संबंध में हो या फिर आफ्सपा (AFSPA) जैसे कानूनों के खिलाफ राय बनाने के संबंध में हो। समिति की रिपोर्ट कई तरह से असाधारण थी क्योंकि इसमें विषय को सभी पहलुओं से समझा गया था। रिपोर्ट का सार यही है कि महिलाओं के खिलाफं हिंसा या यौनिक हिंसा को केवल कानून और व्यवस्था के बचाव के रूप में या फिर महिलाओं के लिए शर्म या इज्ज़त के रूप में नहीं देखा जा सकता। रिपोर्ट में अपनी यौनिकता के कारण हाशियों में पड़े लोगों के अधिकारों संरक्षित न कर पाने के लिए राज्य को कठोरता से लथेड़ा गया है यह बहुत महत्वपूर्ण है कि रिपोर्ट 'शर्म' और 'इज्जत' के फंदे की जगह यौन हिंसा को महिलाओं की शारिरिक समग्रता और गरिमा के चश्मे से देखती है। सांस्कृतिक बदलाव की इस माँग से न केवल कानून की भाषा में बदलाव होना चाहिए बल्कि उस तरीके में भी जिसके तहत महिलाओं के साथ हो रही हिंसा को समझा जाता है और उस पर प्रतिक्रिया की जाती है। यह रिपोर्ट महिलाओं के साथ होने वाली हिंसा की एक परिपक्व समझ पर आधारित है कि कैसे यह रोज़ होने वाली हिंसा असल में पितृसत्ता और गैर-बराबरी की देन है और कैसे इस पितृसत्ता को बनाए रखने में राज्य की मिली भगत है। और रिपोर्ट में इसी समझ के आधार पर राज्य की शक्ति और पितृसत्ता की जड़ों पर हमला किया गया। रिपोर्ट में खाप पंचायतों की कड़ी आलोचना की गई है और इसमें सांप्रदायिक और जातिय दंगों के दौरान, उत्तर पूर्व और जम्मू और कश्मीर के 'गड़बड़ी' वाले क्षेत्रों और छत्तीसगढ़, उड़ीसा, आंध्र प्रदेश और पश्चिमी बंगाल जैसे संघर्ष वाले क्षेत्रों के संदर्भ में महिलाओं के साथ होने वाली हिंसा की भी पड़ताल की है।"
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/15.jpg",
+            "alt": {
+              "en": "Article366 — newsletter illustration 15",
+              "hi": "लेख 366 — पत्रिका का चित्र 15"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/16.jpg",
+            "alt": {
+              "en": "Article366 — newsletter illustration 16",
+              "hi": "लेख 366 — पत्रिका का चित्र 16"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "ज़ाहिर है कि कई मुद्दों पर समिति की प्रगतिशील सोच को सरकारी महकमों में नहीं स्वीकारा गया, क्योंकि इसमें पितृसत्ता के स्तंभों और राज्य की निरंकुश ताकत पर हमला किया गया था। ऐसी उम्मीद थी कि सरकार उस समिति की सिफारिशों को गंभीरता से लेगी जिसको उसने यौन उत्पीड़न और यौन हिंसा पर नया और संशोधित बिल बनाने से पहले सुझावों के लिए गठित किया था। पर जो सामने आया वह केवल तुरंत की जाने वाली प्रतिक्रिया थी, जिसके तहत संसद का सत्र शुरु होने से केवल दो हफ्तों पहले क्रिमिनल लॉ (अमेंडमेंट) अध्यादेश 2013 लाया गया। इस अध्यादेश में न केवल समिति की सिफारिशों को नकार दिया गया बल्कि जो लाया गया वह सीएलए 2012, जिसका भारी विरोध हुआ था, से भी खराब था। इसमें यौनिक हमले को लिंग निरपेक्ष अपराध बनाया गया है, वैवाहिक बलात्कार को अपराध नहीं माना गया है, युवा व्यस्क लोगों के बीच सहमति से होने वाले यौन संबंध को अपराध ठहराया गया है, अपनी ड्यूटी की अवहेलना करने वाले सरकारी कर्मचारियों की सज़ा नहीं बढ़ाई गई है, कानून भरपाई के मुद्दे की माँग को शामिल नहीं किया गया है। सरकार ने चुन-चुन कर समिति की सिफारिशों को माना या नहीं माना। वर्मा समिति ने फाँसी की सज़ा की सिफारिश नहीं की थी, हालांकि समिति ने अधिक कड़ी सज़ा की सिफारिश की थी। महिला संगठनों ने राष्ट्रपति को लिखा और उनसे यह माँग की कि वे अध्यादेश पर हस्ताक्षर नहीं करें। महिला संगठनों के विरोध के बावजूद और यह याद दिलाने के बावजूद कि यह अध्यादेश हमें कई कदम पीछे ले जाएगा, राष्ट्रपति प्रणव मुखर्जी ने 3 फरवरी 2013 को इस पर हस्ताक्षर कर दिए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/17.jpg",
+            "alt": {
+              "en": "Article366 — newsletter illustration 17",
+              "hi": "लेख 366 — पत्रिका का चित्र 17"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1774,13 +2099,13 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "हमें एक ही बात पक्की तरह से पता है वह यह है कि पितृसत्तावादी ताकतें महिलाओं की ज़िंदगियों पर अपनी पकड़ बनाए रखने के लिए षड़यंत्र रच रही हैं ! महिला जाति से द्वेष अब खुल कर बाहर आ गया है ! हमारे सड़कों पर उतरने के अलावा कोई और विकल्प नहीं है!"
+          "hi": "हमें एक ही बात पक्की तरह से पता है वह यह है कि पितृसत्तावादी ताकतें महिलाओं की ज़िंदगियों पर अपनी पकड़ बनाए रखने के लिए षड़यंत्र रच रही हैं! महिला जाति से द्वेष अब खुल कर बाहर आ गया है! हमारे सड़कों पर उतरने के अलावा कोई और विकल्प नहीं है!"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "पितृसत्ता पर हल्ला बोल ! यौनिक हिंसा पर हल्ला बोल !"
+          "hi": "पितृसत्ता पर हल्ला बोल! यौनिक हिंसा पर हल्ला बोल!"
         }
       },
       {
@@ -1815,247 +2140,6 @@
             "content": {
               "hi": "सरकार को महिला संगठनों से जो कि कई दशकों से इन मुद्दों से जुड़े हैं, परामर्श की प्रक्रिया शुरु करनी चाहिए और संसद में विधायी संशोधन पेश करने चाहिए, ऐसा करते हुए सरकार के वर्मा समिति की सिफारिशों को समग्रता से समझना चाहिए क्योंकि ये सभी सिफारिशों अधिकारों के पत्र में पहले से शामिल की गई हैं।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article366 — image 1",
-              "hi": "लेख 366 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article366 — image 2",
-              "hi": "लेख 366 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article366 — image 3",
-              "hi": "लेख 366 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article366 — image 4",
-              "hi": "लेख 366 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article366 — image 5",
-              "hi": "लेख 366 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article366 — image 6",
-              "hi": "लेख 366 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article366 — image 7",
-              "hi": "लेख 366 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article366 — image 8",
-              "hi": "लेख 366 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article366 — image 9",
-              "hi": "लेख 366 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/10.jpg",
-            "alt": {
-              "en": "Article366 — image 10",
-              "hi": "लेख 366 — चित्र 10"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/11.jpg",
-            "alt": {
-              "en": "Article366 — image 11",
-              "hi": "लेख 366 — चित्र 11"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/12.jpg",
-            "alt": {
-              "en": "Article366 — image 12",
-              "hi": "लेख 366 — चित्र 12"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/13.jpg",
-            "alt": {
-              "en": "Article366 — newsletter illustration 13",
-              "hi": "लेख 366 — पत्रिका का चित्र 13"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/14.jpg",
-            "alt": {
-              "en": "Article366 — newsletter illustration 14",
-              "hi": "लेख 366 — पत्रिका का चित्र 14"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/15.jpg",
-            "alt": {
-              "en": "Article366 — newsletter illustration 15",
-              "hi": "लेख 366 — पत्रिका का चित्र 15"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/16.jpg",
-            "alt": {
-              "en": "Article366 — newsletter illustration 16",
-              "hi": "लेख 366 — पत्रिका का चित्र 16"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/17.jpg",
-            "alt": {
-              "en": "Article366 — newsletter illustration 17",
-              "hi": "लेख 366 — पत्रिका का चित्र 17"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

@@ -25,6 +25,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article68 — image 1",
+            "hi": "लेख 68 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The proceedings of the court also make evident the sloppiness of the prosecution and its failure to build a case strong enough to help the court to punish the guilty, which indicate half-heartedness at best or even worse, their deliberate intent to aid the accused. Which, considering the stature and power of the accused, is hardly surprising!"
@@ -41,23 +58,6 @@
       "content": {
         "en": "To protest against this judgement, a nationwide demonstration of women’s groups was held in Jaipur, Rajasthan on 3rd March 2004. To express solidarity and strengthen the campaign, representatives of women’s groups, peoples’ organisations and concerned individuals in Delhi met the Resident Commissioner of Rajasthan in Delhi. We handed the Commissioner an appeal to challenge these four judgements in the Rajasthan High Court and also provided grounds for doing so. We also demanded that action be taken against all those official witnesses who turned hostile and that the rest of the 18 cases be conducted with a support group of legal experts and not just one public prosecutor. The appeal also emphasised that the only way the State of Rajasthan can demonstrate its concern for women, and its commitment to uphold the laws of the land is by challenging the practice and glorification of widow immolation, and a judgement as biased as this."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.png",
-          "alt": {
-            "en": "Article68 — image 1",
-            "hi": "लेख 68 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -87,6 +87,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article68 — image 1",
+              "hi": "लेख 68 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अदालत में चली सुनवाई की गति और सरकारी वकील के एक मज़बूत केस पेश करने में नाकामी से लगता है कि न केवल आधेमन से काम किया गया है बल्कि उन 11 आरोपियों के बरी होने के पीछे सामाजिक और राजनैतिक प्रभाव हो सकता है। आरोपी की सत्ता और राजनैतिक प्रभाव को देखते हुए यह हैरानी की बात नहीं है ।"
@@ -103,23 +120,6 @@
         "content": {
           "hi": "इस फैसले के विरोध में महिला संगठनों ने मार्च 2004 को राष्ट्रीय स्तर पर जयपुर में प्रदर्शन किया। इधर दिल्ली में भी महिला संगठनों और मिलती जुलती विचारधारा के लोगों ने राजस्थान के स्थानीय कमिश्नर से मुलाकात की और यह दबाव डाला की इन सभी फैसलों की सुनवाई अब राजस्थान के उच्च न्यायालय में हो। हमने उन सभी सरकारी गवाहों पर कार्रवाई की मांग की जो अपने बयान से पलट गए थे। हमने बाकि के 18 मुकदमों को एक सरकारी वकील की जगह कानूनी विशेषज्ञों की निगरानी में चलाए जाने की अपील की। अपील में यह भी जताया गया है की राजस्थान सरकार अपनी सकारात्मक सोच का प्रदर्शन तभी दे सकती है जब वह इस तरह के फैसलों को वापिस ले जो महिलाओं का दमन करते हैं और आत्मदाह का गुणगान करती, 'सती' प्रथा पर सवाल उठाए।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article68 — image 1",
-              "hi": "लेख 68 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

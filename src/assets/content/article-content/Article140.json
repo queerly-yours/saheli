@@ -26,6 +26,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article140 — image 1",
+            "hi": "लेख 140 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The nationalist movement, Gandhism and the optimism of the post-Independence period had a deep impact on Meera Velayudhan through her parents. Her mother, Dakshayani, the first Dalit woman graduate in India, became a member of the Constituent Assembly, standing shoulder to shoulder with the architect of the Indian Constitution, Babasaheb Ambedkar. Her parents, married in Wardha with Gandhiji and Kasturba as witnesses, were deeply engaged with politics and people’s movements, their house in Delhi being a haven for streams of refugees of the Partition."
@@ -42,6 +59,23 @@
       "content": {
         "en": "For Ritu Menon, doing her MA in the US, the exhilarating wave of activism in the 1960s – the civil rights movement, the protests against the Vietnam war, and the nascent women’s movement were turning points. And upon graduating, she was part of publishing history at Doubleday in New York, when Kate Millet’s momentous work Sexual Politics came out in 1971. Coming back to India, the tumultuous 80s, and the setting up of the first publishing house, Kali for Women, saw the confluence of the personal and political for her."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article140 — image 2",
+            "hi": "लेख 140 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -74,6 +108,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article140 — image 3",
+            "hi": "लेख 140 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Describing the 1980 conference in Bombay, a watershed moment, Vasanth Kannabiran, then a mother of three in her 40s, and a teacher of English for two decades, attended as a member of the Stree Shakti Sanghatana. “About three hundred of us lived in a single hall where we slept, rolled up our beds, queued for the toilets and began meeting at the dot of ten, with those who hadn’t managed their baths participating in their nighties.” Many would agree vigorously with Vasanth Kannabiran’s description of those “eureka moments” of connections: “I could describe my lessons learnt in the women’s movement as a series of open-mouthed gapes rather than the clenched-jaw communist lessons I had observed as a child among comrades in the family.”"
@@ -92,6 +143,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article140 — image 4",
+            "hi": "लेख 140 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "This being a collection of memoirs of activists who flourished in the 1970s, the Emergency played a significant role in their radicalisation. The repression, clampdown, censorship and authoritarianism of Indira Gandhi from 1975-77, as well as the political ferment during and after this period, find mention in most of the chapters, either directly or as an important backdrop. Historian Uma Chakravarti, born in 1941 calls the Emergency “the end of innocence” representing the first direct experience of suspension of civil rights for middle-class India. This watershed had a deep impact on all progressive movements of the time, leaving no activist untouched, then or since."
@@ -108,6 +176,23 @@
       "content": {
         "en": "The diversity of voices in the book is impressive, ranging from lawyers, academicians and artists to development workers, journalists, activists and those working in donor agencies. Interestingly, few from the list would identify as full time activists. Instead, much of their writing revolves around their profession and the manner in which they attempted to infuse it with feminist ideals. Yet, in a book of personal memoirs, the lack of focus on the personal is striking. The oft-repeated feminist slogan “The Personal is Political” notwithstanding, the women remarkably focus more on their professions, their work, and their standing among other professionals. Reading about a time when “gender” was not ubiquitous, and the “women’s question” was making a grand but uneven entry into several professions -be it law, economics or literature -we get a sense of the energy of street demonstrations and public protest being taken into the classroom, the law courts and on to the writer’s desk. After all, as economist Nirmala Bannerji (who contributed to the report of the Committee on the Status of Women in India) says, “In contemporary India, undervaluing women’s labour is perhaps patriarchy’s most powerful weapon.”"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article140 — image 5",
+            "hi": "लेख 140 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -132,6 +217,23 @@
       "content": {
         "en": "Economist Bina Agarwal, attempting to “bridge the worlds of academic rigour and grassroots relevance”, was most gratified when her book A Field of One’s Own was described thus “Bina has written a book for all of us, for the women’s movement.” “Academically, critiquing mainstream economics while engaging with it, writing on gender while working in mainstream academic institutions, has not been easy.” Her decision to concentrate on academics and somewhat withdraw from activism was the difficulty in keeping up with meetings and activities organised at times to suit full-time activists."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article140 — image 6",
+            "hi": "लेख 140 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -164,6 +266,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article140 — image 7",
+            "hi": "लेख 140 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "While Vasanth Kannabiran talks of the solidarity and intellectual companionship with her daughter Kalpana, with whom she has co-authored important feminist works; Vibhuti Patel is honest about her fraught relationship with her daughter, who was raised in the 1980s. “My friends called me Ba Ba Black Sheep, as I always had three bags on my shoulder – one for the baby, one for carrying feminist literature and one for my daily chores.” Horrendous communal riots in Gujarat had played a huge role in Vibhuti’s politicisation in 1969, while the riots in Bombay following the demolition of the Babri Masjid were to drive a rift in the family - when Vibhuti was overseas doing her post-doctoral work, her husband Amar and daughter Lara experienced the horrors of the riots."
@@ -180,6 +299,23 @@
       "content": {
         "en": "While the oppression of institutionalised religion and the violence of extremism has been extensively analysed and protested about in activist writing, spirituality and the role of religion in activists’ lives is a subject around which there is a resounding silence. The memoirists throw little light on this area, except for Ruth Vanita, who describes her return to Hinduism, from Christianity, as going against the grain of what she describes as “the largely anti-religion and specifically anti-Hindu movement”. Nalini Nayak admits, “neither the women’s movement nor the fish workers’ movement have been able to grapple successfully with the caste question.” She also acknowledges the failure of the movement to engage sufficiently with religious practice, and notes that “some Muslim and Christian women have stood their ground, challenging patriarchy within the institution of organised religion and reinterpreting theology from a feminist perspective.” She further notes that it was Gabriele Dietrich who first challenged the Indian women’s movement on its avoidance of the religion question way back in the early 1980s."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article140 — image 8",
+            "hi": "लेख 140 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -218,6 +354,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article140 — image 9",
+            "hi": "लेख 140 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Nalini Nayak talks about an important systemic shift that caused many a schism between women’s groups and between individual activists who chose to align with the mainstream. “Subsequently, it was “gender” and not “patriarchy” that gained mileage and became a funding buzzword. …all this was happening at the same time that the World Trade Organization was being created and the expansion of capitalism was the global agenda. NGOs were co-opted into providing the “gender-sensitive human face”. Governments too were made to toe the line as mainstreaming/malestreaming gender was a requirement with all funders in all government programmes, opening up a huge space for gender consultants, gender trainers, gender specialists etc. Kamla Bhasin critiques the term “gender” in her inimitable style, “This was academically correct but politically blunt. We preferred patriarchy as a concept because it described the reality much better.”"
@@ -246,135 +399,6 @@
       "content": {
         "en": "Edited by Ritu Menon, Women Unlimited, 2011, www.womenunlimited.net "
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article140 — image 1",
-            "hi": "लेख 140 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article140 — image 2",
-            "hi": "लेख 140 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article140 — image 3",
-            "hi": "लेख 140 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article140 — image 4",
-            "hi": "लेख 140 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article140 — image 5",
-            "hi": "लेख 140 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article140 — image 6",
-            "hi": "लेख 140 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article140 — image 7",
-            "hi": "लेख 140 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article140 — image 8",
-            "hi": "लेख 140 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article140 — image 9",
-            "hi": "लेख 140 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -398,6 +422,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article140 — image 1",
+              "hi": "लेख 140 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "राष्ट्रवादी आंदोलन गांधीवादी और स्वतंत्रता के बाद के आशावाद ने मीरा बेलायुधन को प्रभावित किया। उनकी मां दक्ष्यानी जो कि भारत की पहली दलित महिला ग्रेजुएट थी और बाद में विधान सभा की सदस्य बनी और भारत के संविधान के निर्माता बाबा साहेब अम्बेडकर के साथ कंधे से कंधा मिलाकर खड़ी हुई। उनके माता-पिता वर्धा में गांधी जी और उनकी पत्नी कस्तूरबा गांधी की उपस्थिति में विवाह के बंधन में बंधे थे। वे राजनीति और जनांदोलनों से जुड़े हुए थे और उनका दिल्ली स्थित निवास विभाजन के बाद के शरणार्थियों के लिए स्वर्ग था।"
@@ -414,6 +455,23 @@
         "content": {
           "hi": "ऋतु मेनन के लिए अपनी एम.ए की पढ़ाई अमरीका में करने से लेकर जोश से भर देने वाली 1960 में नगारिक अधिकार आंदोलन द्वारा लाई गई बदलाव की लहर, वियतनाम युद्ध के खिलाफ प्रदर्शन और आकार लेता हुआ महिलाओं का आंदोलन, जीवन की दिशा तय करने में निर्णायक सिद्ध हुए। पढ़ाई पूरी करने के बाद वे न्यूयॉर्क में डबलडे में इतिहास प्रकाशित करने से जुड़ीं। उसी समय सन् 1970 में केट मिलेट की 'सेक्सशुअल पॉलिटिक्स' आई। भारत वापस आने पर उथल-पुथल से भरे अस्सी के दशक में जब उन्होंने अपना खुद का प्रकाशन (काली फॉर विमेन) शुरू किया तब उन्होंने वैयक्तिक और राजनैतिक के बीच के मिलन को देखा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article140 — image 2",
+              "hi": "लेख 140 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -446,6 +504,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article140 — image 3",
+              "hi": "लेख 140 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "1980 में मुंबई में हुई कॉन्फ्रेंस का वर्णन करते हुए वसंत कन्नाबिरन जो उस समय तीन बच्चों की मां थीं और दो दशकों से स्कूल में अंग्रेज़ी की शिक्षक थीं, वे कॉन्फ्रेंस में स्त्री शक्ति संगठन की सदस्य के रूप में शामिल हुईं। \"हम लगभग तीन सौ लोग एक हॉल सोते थे। जहां सुबह अपने-अपने बिस्तर समेटकर शौचालय के लिए लाइन लगाकर ठीक दस बजे तक मीटिंग शुरू कर दिया करते थे। जो नहा नहीं पाते थे, नाइटी में ही मीटिंग में आ जाते थे।\" कई लोग वसंत कन्नाबिरन के उन ‘पा लिया क्षणों' के इस वर्णन से सहमत होंगे, \"मैं महिलाओं के आंदोलन में सीखी चीज़ों को दुस्साहसी और मुंहफट क्षणों की एक श्रंखला के रूप में बताना चाहूंगी ना कि परिवार में मिले मुंह भींचे हुए मिली साम्यवादी शिक्षा की तरह।\""
@@ -462,6 +537,23 @@
         "content": {
           "hi": "शीबा छाछी जिनके सचित्र लेख ने इस पुस्तक को वह दृश्य पहलू दिया है जो बहुत जरूरी था। शीबा 1981 में एक दहेज के खिलाफ प्रदर्शन के बारे में बताती हैं जिसमें उनके कैमरे में रील खत्म हो गई। नज़दीक खड़े प्रेस फोटोग्राफर ने मुझे धीरे से दो मंहगे हाइ-स्पीड ट्राई-एक्स थमा दिए। यह एक बेहद असामान्य पेशेवर एकता का उदाहरण था। जितने धीरे से मुझे रोल्स मिले मैंने उतने ही धीरे से उन्हें कैमरे में किया और अपना काम कर जारी रखा। जल्दी ही उस पत्रकार को चौंकाते हुए मैं वहां लगे बैरिकेड को टापकर प्रदर्शन में शामिल हो गई और नारे लगाने लगी।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article140 — image 4",
+              "hi": "लेख 140 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -488,6 +580,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article140 — image 5",
+              "hi": "लेख 140 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "रूथ वनिता बताती हैं, \"आंदोलन में मेरा काम मेरे पढ़ाने से सीधा जुड़ा हुआ था। मेरी ज़्यादातर छात्र महिलाएं थीं तथा मेरा ज़्यादा ध्यान उन्हें जेंडर और यौनिकता पढ़ाने पर होता था। कुछ मूल्य ग्रंथों की व्याख्या जिनके बारे में मैंने बाद में लिखा, वे क्लास में होने वाली चर्चा से ही निकली थीं और आने वाले कुछ सालों के दौरान मेरे कई छात्र मेरे माध्यम से मानुषी से जुड़ गए।\" इतिहासकार उमा चक्रवर्ती जिनके मिरांडा हाऊस में पढ़ाना पेशे और सक्रियवाद दोनों का आधार था, वे बताती हैं कि किस प्रकार सन 1971 में बंगलादेश की समस्या के दौरान उनके छात्र उन्हें प्रदर्शनों और रक्तदान शिविरों में ले गए।"
@@ -510,6 +619,23 @@
         "content": {
           "hi": "अर्थशास्त्री बीना अग्रवाल जिन्होंने “शिक्षा से जुड़ी सख्ती और ज़मीनी ज़रूरतों को मिलाने का काम किया\" वे तब बेहद संतुष्ट हुईं जब उनकी पुस्तक 'ए फील्ड ऑफ़ वंस ओन' का वर्णन कुछ इस प्रकार किया गया कि बीना ने यह किताब सबके लिए यानि आंदोलन के लिए लिखी है। अकादमिक संस्थाओं में रहकर मुख्यधारा अर्थशास्त्र से जुड़े रहते हुए उसकी आलोचना करना, जेंडर से जुड़े मुद्दों पर लिखना आसान नहीं है। उनका पढ़ाने पर ज़्यादा ध्यान देने का निर्णय और सक्रियतावाद से अपने आपको दूर कर लेने की वजह आंदोलन की बैठकों और अन्य गतिविधियों का कुछ इस प्रकार होना था, जो केवल फुल टाइम कार्यकर्त्ता के लिए सुविधाजनक हो सकता था और इस समस्या की वजह से उन्हें ऐसा करना पड़ा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article140 — image 6",
+              "hi": "लेख 140 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -542,6 +668,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article140 — image 7",
+              "hi": "लेख 140 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जहां वसंत कन्नाबिरन अपनी बेटी के साथ वैचारिक साझेदारी की बात बताती हैं। उन्होंने अपनी बेटी के साथ मिलकर कुछ महत्वपूर्ण नारीवादी लेखन किया है, वहीं विभूति पटेल अपनी बेटी (जो अस्सी के दशक में पली-बढ़ी) के साथ बीते भरे-पूरे दिनों की बात बताती है, \"मेरे मित्र मुझे बाबा ब्लैक शिप बुलाते थे क्योंकि मेरे कंधे पर तीन थैले रहा करते थे। जिनमें से एक में बच्चे का सामान होता था, एक में नारीवादी साहित्य, एक में मेरे रोज़मर्रा के काम-काज से जुड़ा सामान हुआ करता था।\" 1961 में गुजरात में हुए भंयकर सांप्रदायिक दंगों ने विभूति का रूख राजनीति की ओर करने में एक महत्वपुर्ण भूमिका निभाई। वहीं बाबरी मस्जिद ढहने के बाद मुम्बई में जो सांप्रदायिक दंगे हुए उन्होंने परिवार को हिलाकर रख दिया। ये तब हुआ जब विभूति अपने पोस्ट - डोक्टोरल सम्बंधित कार्य के लिए विदेश में थी और उनके पति अमर और बेटी लारा ने देगों की भयावहता को अनुभव किया।"
@@ -558,6 +701,23 @@
         "content": {
           "hi": "जहाँ संस्थागत धर्म में होने वाला दमन और अतिवाद पर आधारित हिंसा का विरोध और विश्लेषण हमें सक्रियवादी लेखन में देखने को मिलता है, वहीं कार्यकर्ताओं / सक्रियवादियों के जीवन में आध्यात्मिकता और धर्म का महत्व एक ऐसा विषय है जिस पर गुंजायमान मौन दिखता है। रूथ विनिता के अलावा अन्य सभी हस्तियां जीवन के इस पहलू पर प्रकाश डालती हैं। रूथ अपने ईसाई धर्म से हिन्दू धर्म में वापस जाने को \"धर्मविरोधी और मुख्य रूप से हिन्दू धर्म विरोधी\" मिजाज़ के खिलाफ जाने के कदम के रूप में देखती हैं। नलिनी नायक स्वीकार करती हैं कि \"न तो नारी आंदोलन न ही मछुआरों का आंदोलन जाति के मुद्दे से भिड़ा है\"। वे आंदोलन की इस असफलता को भी स्वीकार करती हैं कि किस प्रकार आंदोलन अपने आपको धार्मिक प्रथाओं से ठीक प्रकार से जोड़ नहीं पाया है। वे बताती हैं, \"कुछ मुस्लिम व ईसाई महिलाओं ने धर्म के अंदर रहते हुए धर्मशास्त्रों की नारीवादी दृष्टिकोण से व्याख्या करके पितृसत्ता को चुनौती दी है\"। वे यह भी बताती है कि गाब्रिएल डिएट्रिच वो पहली व्यक्ति थी जिसने अस्सी के दशक की शुरूआत में ही भारत में नारी आंदोलन द्वारा धर्म के पक्ष को पूरी तरह नज़रंदाज़ करने पर सवाल उठाया था।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article140 — image 8",
+              "hi": "लेख 140 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -596,6 +756,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article140 — image 9",
+              "hi": "लेख 140 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "नलिनी नायक उस बड़े और महत्वपूर्ण बदलाव के बारे में बात करती हैं जिसकी वजह से कई महिला संगठनों के बीच और कार्यकर्ताओं (जिन्होंने मुख्यधारा से जुड़ने का फैसला लिया) के बीच फूट पड़ी। वे कहती है, “परिणामस्वरूप \"पितृसत्ता\" बजाय अब \" जेन्डर \" का शब्द था, जिसको महत्व मिलने लगा और यह फंडिग (अनुदान) के लिए एक जादुई शब्द बन गया। यह सब तब हुआ जब विश्व व्यापार संगठन अस्तित्व में आ रहा था जिससे उद्देश्य पूंजीवाद का विश्व भर में विस्तार करना था। इसके साथ-साथ एनजीओ क्षेत्र को भी \"जेन्डर संवेदनशील चेहरा\" देने के लिए चुना गया। सरकार द्वारा जेन्डर को मुख्यधारा में लाने के लिए सभी फंडिग एजेंसियों ने सरकारी परियोजनाओं के लिए फंडिग की आवश्यक शर्त और 'जेन्डर' को शामिल करना रखी। जिसकी वजह से जेन्डर परामर्शदाता, जेन्डर प्रशिक्षक और जेन्डर विशेषज्ञ जैसे देशों में ढेरों अवसर पैदा हो गए। कमला भसीन अपने खास अंदाज़ से 'जेन्डर' शब्द की आलोचना करती है। वे कहती हैं, \"अकादामिक रूप से यह शब्द बिलकुल सही था परन्तु राजनैतिक रूप से इसमें बिलकुल भी धार नहीं थी। हमने पितृसत्ता की अवधारणा को इसलिए वरीयता दी क्योंकि यह ज़मीनी हकीकत को बखूबी बयां करती थी।\""
@@ -624,135 +801,6 @@
         "content": {
           "hi": "Edited by Ritu Menon, Women Unlimited, 2011, www.womenunlimited.net"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article140 — image 1",
-              "hi": "लेख 140 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article140 — image 2",
-              "hi": "लेख 140 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article140 — image 3",
-              "hi": "लेख 140 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article140 — image 4",
-              "hi": "लेख 140 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article140 — image 5",
-              "hi": "लेख 140 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article140 — image 6",
-              "hi": "लेख 140 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article140 — image 7",
-              "hi": "लेख 140 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article140 — image 8",
-              "hi": "लेख 140 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article140 — image 9",
-              "hi": "लेख 140 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

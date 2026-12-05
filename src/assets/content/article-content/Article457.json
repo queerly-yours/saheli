@@ -13,12 +13,6 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Free legal aid is a myth. The Legal Aid Committee set up by the Government has a list of lawyers available, mainly those who do not have enough clients. No one wants lawyers who are ineffective. For busy lawyers, free cases come low in their list of priorities, except those cases which become representative of an issue and come into the public limelight. The fact is lawyers cost money. In 1982, Ms. A. charged Rs. 1100/- for each case of divorce, maintenance or custody. A few women develop some basic knowledge of family law, and a first hand understanding of how the courts function, which no Law faculty can impart. Court procedures are long and exhausting. Legal battles are expensive. Hence legal solutions are out of reach to more than two thirds of the women who come to Saheli from the poorer strata of society. The need for community-based work becomes crucial as we need to substitute the judges with a \"people's committee\". or \"panchayat” a group of five or more respected members of the family and community acceptable to both parties. Usually, they are all male or elderly women. The important achievement here is that they accept intervention from Saheli, and we attempt to bring in the woman's point of view in the dispensation of justice in a male defined world."
-      }
-    },
-    {
       "type": "imageCombo",
       "class": "newsletter-images newsletter-single",
       "content": [
@@ -34,6 +28,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Free legal aid is a myth. The Legal Aid Committee set up by the Government has a list of lawyers available, mainly those who do not have enough clients. No one wants lawyers who are ineffective. For busy lawyers, free cases come low in their list of priorities, except those cases which become representative of an issue and come into the public limelight. The fact is lawyers cost money. In 1982, Ms. A. charged Rs. 1100/- for each case of divorce, maintenance or custody. A few women develop some basic knowledge of family law, and a first hand understanding of how the courts function, which no Law faculty can impart. Court procedures are long and exhausting. Legal battles are expensive. Hence legal solutions are out of reach to more than two thirds of the women who come to Saheli from the poorer strata of society. The need for community-based work becomes crucial as we need to substitute the judges with a \"people's committee\". or \"panchayat” a group of five or more respected members of the family and community acceptable to both parties. Usually, they are all male or elderly women. The important achievement here is that they accept intervention from Saheli, and we attempt to bring in the woman's point of view in the dispensation of justice in a male defined world."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -55,6 +55,23 @@
         "content": {
           "hi": "मुफ़्त कानूनी सहायता एक भ्रम है। सरकार द्वारा बनाई गई कानूनी सहायता समिति के पास उपलब्ध वकीलों की जो सूची है, उसमें ज़्यादातर ऐसे वकील शामिल हैं जिनके पास पर्याप्त मुवक्किल नहीं हैं। किसी को भी ऐसा वकील नहीं चाहिए, जो असरदार न हो। व्यस्त वकीलों के लिए, मुफ़्त मामले उनकी प्राथमिकताओं की सूची में काफ़ी नीचे आते हैं - सिवाय उन मामलों के जो किसी बड़े मुद्दे पर हों और जनता की नज़र में आ जाते हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article457 — image 1",
+              "hi": "लेख 457 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -84,23 +101,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article457 — image 1",
-              "hi": "लेख 457 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

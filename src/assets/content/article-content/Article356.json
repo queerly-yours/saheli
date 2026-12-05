@@ -7,12 +7,6 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "We want to celebrate our differences and be proud of what our brethren have gone through and continue to go through. We want to remind everyone that caste is alive and festering. It is in our lives, in this city and country - not just as bloody massacres but also in erasure of history, identity, culture. It exists in the humiliation of Dalit children across rural India and the throttling of voices. We want to remind everyone that a common oppressor subjugates us all - that LGBT individuals can be lower caste too - that queer and caste aren't so isolated from each other. So, let's join together to challenge our surroundings, not just to smash hetero norms but caste shackles too. Happy Pride."
-      }
-    },
-    {
       "type": "imageCombo",
       "class": "newsletter-images newsletter-single",
       "content": [
@@ -28,22 +22,16 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "We want to celebrate our differences and be proud of what our brethren have gone through and continue to go through. We want to remind everyone that caste is alive and festering. It is in our lives, in this city and country - not just as bloody massacres but also in erasure of history, identity, culture. It exists in the humiliation of Dalit children across rural India and the throttling of voices. We want to remind everyone that a common oppressor subjugates us all - that LGBT individuals can be lower caste too - that queer and caste aren't so isolated from each other. So, let's join together to challenge our surroundings, not just to smash hetero norms but caste shackles too. Happy Pride."
+      }
     }
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "हम अति लघु अल्पसंख्यक नहीं हैं !"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अनैतिक, अप्राकृतिक और गलत का बट्टा लगाए जाने के दौर में आज हम सब साथ आए हैं अपनी एकता का जश्न मनाने के लिए। हमें गर्व है कि हम अलग हैं और किसी के लिए नहीं बदलेंगे। हम अपनी विभिन्नता का जश्न मनाएंगे। वो विभिन्नता जो आपस में है, हम सब के बीच में है और हमारे अंदर भी। पर हम दलित 'क्वीयर' व्यक्ति हैं और हमारी 'प्राइड' हमारी इस जातिगत पहचान को समझे और इसका उल्लास किए बगैर अधूरी है। हमारे लिए अपनी पहचान जाहिर करना लैंगिकता के बारे में ही नहीं है बल्कि जाति के बारे में भी है। हम ना सिर्फ उन कायदों से आजाद होना चाहते हैं जो ये तय करते हैं कि हम किसका साथ चाहें, बल्कि सामाजिक वर्गीकरण से भी आजादी। हम अपनी विभिन्नता का जश्न मनाना चाहते हैं और हमारे साथियों ने जो कुछ सहा है व अब भी सह रहे हैं, उसपर गर्व महसूस करना चाहते है। हम सबको याद दिलाना चाहते हैं कि जाति अब भी जिन्दा है और पनप रही है। वो हमारे जीवन में है, इस शहर, इस देश में है। वो सिर्फ खूनी नरसंहार में नहीं, इतिहास, पहचान और संस्कृति को मिटाने में भी है। वो ग्रामीण भारत में दलित बच्चों के अपमान और उनकी आवाजों का दम घोंटने में है। हम सबको याद दिलाना चाहते हैं कि हम सबका दमन एक ही अत्याचारी करता है-'एलजीबीटी' व्यक्ति भी निचली जाति के हो सकते हैं-और 'क्वीयर' पहचान और जाति एक दूसरे से इतने अलग-थलग भी नहीं है। तो, आओ एक दूसरे का साथ देकर अपने परिवेश को चुनौती दें, लैंगिकता के कायदों को तोड़ने के लिए ही नहीं, जाति की बेड़ियों को भी। 'हैपी प्राइड'"
-        }
-      },
       {
         "type": "imageCombo",
         "class": "newsletter-images newsletter-single",
@@ -60,6 +48,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "हम अति लघु अल्पसंख्यक नहीं हैं!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अनैतिक, अप्राकृतिक और गलत का बट्टा लगाए जाने के दौर में आज हम सब साथ आए हैं अपनी एकता का जश्न मनाने के लिए। हमें गर्व है कि हम अलग हैं और किसी के लिए नहीं बदलेंगे। हम अपनी विभिन्नता का जश्न मनाएंगे। वो विभिन्नता जो आपस में है, हम सब के बीच में है और हमारे अंदर भी। पर हम दलित 'क्वीयर' व्यक्ति हैं और हमारी 'प्राइड' हमारी इस जातिगत पहचान को समझे और इसका उल्लास किए बगैर अधूरी है। हमारे लिए अपनी पहचान जाहिर करना लैंगिकता के बारे में ही नहीं है बल्कि जाति के बारे में भी है। हम ना सिर्फ उन कायदों से आजाद होना चाहते हैं जो ये तय करते हैं कि हम किसका साथ चाहें, बल्कि सामाजिक वर्गीकरण से भी आजादी। हम अपनी विभिन्नता का जश्न मनाना चाहते हैं और हमारे साथियों ने जो कुछ सहा है व अब भी सह रहे हैं, उसपर गर्व महसूस करना चाहते है। हम सबको याद दिलाना चाहते हैं कि जाति अब भी जिन्दा है और पनप रही है। वो हमारे जीवन में है, इस शहर, इस देश में है। वो सिर्फ खूनी नरसंहार में नहीं, इतिहास, पहचान और संस्कृति को मिटाने में भी है। वो ग्रामीण भारत में दलित बच्चों के अपमान और उनकी आवाजों का दम घोंटने में है। हम सबको याद दिलाना चाहते हैं कि हम सबका दमन एक ही अत्याचारी करता है-'एलजीबीटी' व्यक्ति भी निचली जाति के हो सकते हैं-और 'क्वीयर' पहचान और जाति एक दूसरे से इतने अलग-थलग भी नहीं है। तो, आओ एक दूसरे का साथ देकर अपने परिवेश को चुनौती दें, लैंगिकता के कायदों को तोड़ने के लिए ही नहीं, जाति की बेड़ियों को भी। 'हैपी प्राइड'"
+        }
       }
     ]
   }

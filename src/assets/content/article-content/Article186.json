@@ -3,7 +3,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "For weeks now, Shopian, Kashmir has been in the news following the kidnap, rape and murder of two young women - Neelofar Jan (22) and Asiya Jan (17), on 29 May 2009, allegedly by security forces. Following this incident and the shocking reaction of the state, the valley has been burning. Instead of speaking out against the violence and taking speedy and firm steps to bring the perpetrators to book, the State and the new administration, ﬁrst denied rape of women and then attempted to justify it by saying that women went there on their own and their murder was an accident or suicide."
+        "en": "For weeks now, Shopian, Kashmir has been in the news following the kidnap, rape and murder of two young women - Neelofar Jan (22) and Asiya Jan (17), on 29 May 2009, allegedly by security forces. Following this incident and the shocking reaction of the state, the valley has been burning. Instead of speaking out against the violence and taking speedy and firm steps to bring the perpetrators to book, the State and the new administration, first denied rape of women and then attempted to justify it by saying that women went there on their own and their murder was an accident or suicide."
       }
     },
     {
@@ -25,14 +25,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "On 4 July 2009, the J&K High Court directed exhumation of the bodies of these women. Since no proper post-mortem of the women was conducted nor DNA report made available, four police officials were suspended on the recommendations of an inquiry commission for destruction of evidence. An FIR was registered too. Interestingly, the court also directed to carry out narco-analysis tests of the suspended police officials, a test that has been widely criticised by democratic groups in the country as a form of torture and a violation of human rights. However, the police officials managed to get a Supreme Court Stay on this. The situation in J&K is completely unacceptable to anyone even with the smallest tinge of a conscience; democracy is not a matter of elections or election rhetoric. Its substance is the rule of law and justice for all. Widespread militarization and the Armed Forces Special Powers Act (AFSPA) in the Kashmir valley have provided immunity to security personnel in countless cases of rape, murder, disappearances and fake encounters. A few transfers, a camp removed, a few heads rolling, will not end the intolerable situation in J&K. The signals are clear: AFSPA must go for people to live normal lives; else the case of Shopian will not be the last. We register our strong protest on the incidents at Shopian and extend solidarity to the women of Kashmir in their struggle for justice, the rule of law, and for an end to all forms of immunity that obstructs the prosecution of the guilty. But the Shopian case also calls for some self reflection on the part of women’s groups, democratic rights groups and other progressive forces - when it comes to state abuse of power in regions like Kashmir, are we involved or active or responsive enough? It is evident that we need to make our protests stronger and more broad based if we expect to change anything."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -46,6 +40,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "On 4 July 2009, the J&K High Court directed exhumation of the bodies of these women. Since no proper post-mortem of the women was conducted nor DNA report made available, four police officials were suspended on the recommendations of an inquiry commission for destruction of evidence. An FIR was registered too. Interestingly, the court also directed to carry out narco-analysis tests of the suspended police officials, a test that has been widely criticised by democratic groups in the country as a form of torture and a violation of human rights. However, the police officials managed to get a Supreme Court Stay on this. The situation in J&K is completely unacceptable to anyone even with the smallest tinge of a conscience; democracy is not a matter of elections or election rhetoric. Its substance is the rule of law and justice for all. Widespread militarization and the Armed Forces Special Powers Act (AFSPA) in the Kashmir valley have provided immunity to security personnel in countless cases of rape, murder, disappearances and fake encounters. A few transfers, a camp removed, a few heads rolling, will not end the intolerable situation in J&K. The signals are clear: AFSPA must go for people to live normal lives; else the case of Shopian will not be the last. We register our strong protest on the incidents at Shopian and extend solidarity to the women of Kashmir in their struggle for justice, the rule of law, and for an end to all forms of immunity that obstructs the prosecution of the guilty. But the Shopian case also calls for some self reflection on the part of women’s groups, democratic rights groups and other progressive forces - when it comes to state abuse of power in regions like Kashmir, are we involved or active or responsive enough? It is evident that we need to make our protests stronger and more broad based if we expect to change anything."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -59,7 +59,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "इस हादसे को लेकर शहर के अन्य समूहों व व्यक्तियों के साथ हमने अपना विरोध जाहिर किया - “दोषी को बचाने के लिए राजसत्ता किस हद तक अपराध पर पर्दा डाल सकती यह देखकर हम हैरान हैं। कई हफ्तों के हिंसक विरोध के बाद ही प्रथम सूचना रिपोर्ट दर्ज की गई। क्या प्राथमिकी दर्ज करने के पहले बलात्कार व हत्या का निर्णायक सबूत मिलना आवश्यक है ?\""
+          "hi": "इस हादसे को लेकर शहर के अन्य समूहों व व्यक्तियों के साथ हमने अपना विरोध जाहिर किया - “दोषी को बचाने के लिए राजसत्ता किस हद तक अपराध पर पर्दा डाल सकती यह देखकर हम हैरान हैं। कई हफ्तों के हिंसक विरोध के बाद ही प्रथम सूचना रिपोर्ट दर्ज की गई। क्या प्राथमिकी दर्ज करने के पहले बलात्कार व हत्या का निर्णायक सबूत मिलना आवश्यक है?\""
         }
       },
       {
@@ -67,6 +67,23 @@
         "content": {
           "hi": "3 जून को राज्य सरकार ने जस्टिस मुजफ्फर अहमंद जान के एक व्यक्तीय जाँच आयोग का गठन कर दिया ताकि “जनता के पुलिस में अविश्वास\" के कारण हो रहे आंदोलन को शांत करके जाँच हो सके। आश्चर्य की बात यह है कि इस आयोग ने 400 पन्ने की रिपोर्ट सरकार को दी जिसमें एक ओर तो सुरक्षा एजेंसियों के मामले से संबंध की जाँच की बात थी पर दूसरी ओर यह भी लिखा हुआ था कि हत्याएँ पारिवारिक कलह के कारण होने की सम्भावना भी थी। साथ ही नए तथ्य जोड़ते हुए मृत लड़की के भाईयों पर दोष डाला गया कि वे भी संदेह से परे नहीं हैं क्योंकि उनकी आय साधनों से ज्यादा थी और वे बदनाम थे। यही नहीं आयोग की रपट ने मृत औरतों के चरित्र पर भी लांछन लगाए। इस बात पर गौर करना चाहिए कि सरकार ने किसी औरत को आयोग में शामिल करने की नहीं सोची।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article186 — image 1",
+              "hi": "लेख 186 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -97,23 +114,6 @@
         "content": {
           "hi": "पर कश्मीर जैसे अन्य राज्यों में चल रही सेना की मनमानी के खिलाफ शायद हमारी आवाज ही दबे सुर में निकलती है। अगर हमें कुछ बदलना है तो अपने स्वर को तेज करना होगा व दूसरों को साथ जोड़ना भी होगा।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article186 — image 1",
-              "hi": "लेख 186 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

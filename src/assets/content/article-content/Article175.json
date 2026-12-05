@@ -44,6 +44,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article175 — image 1",
+            "hi": "लेख 175 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Ehrlich belongs to one stream of thinkers who at least show concern for the poor, the other neo- Malthusians were not so generous. But even in his generosity Ehrlich’s zeal for population control made him recommend coercive programmes. The others, did not reserve any hope for the poor at the end of the exercise. Eugine Black, former President of the World Bank and Lewis Strauss, founder member of the Population Council brought out ads warning against communism. “A world with mass starvation in under-developed countries will be a world of chaos, riots and war. And a perfect ground for communism.”"
@@ -86,6 +103,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article175 — image 2",
+            "hi": "लेख 175 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Unfortunately, the concern of nation states of “population for the sake of development” had to be soon abandoned when the neo-colonial linkages were again strengthened. For most LACAAP (Latin American, Carribean, African, Asian and Pacific) countries, development had to be given a back seat to provide raw materials to the North for debt servicing, debts which were an inheritance from the colonial past or taken by the ruling elite to be siphoned off from the country, debts which were not put to productive use. In the seventies, the LACAAP countries were more united and in the World Population Conference held in Bucharest in 1974, refused to put the blame on the impoverished masses, but on unequal trade terms, when bullied by the North into pressing for population stabilization. China reminded every body that of all things in the world, people are the most precious, while India heavily criticized the high consumption of resources in the North."
@@ -110,6 +144,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article175 — image 3",
+            "hi": "लेख 175 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In the LACAAP countries, by and large, population is increasingly being projected as a big threat and coercive policies are in place which largely aim to reduce birth rates. Most of the countries which gained independence after the second World War have failed to meet the aspirations of their people. By and large they have been ruled by a small elite which has only paid a lip service to people’s needs while controlling a large part of the nation’s wealth. Under the circumstances of growing miseries of vast sections of the population, the ruling classes have found a convenient excuse in the bogey of overpopulation. The elite of LACAAP countries has thus actively played into the hands of the population control establishment which has been increasingly using population control as conditionality for giving loans. As such the interests of the elite of LACAAP countries are more in tune with the interests of the North as compared to their own people."
@@ -132,6 +183,23 @@
       "content": {
         "en": "For a long time it has been recognized that improvement in the status of women leads to a smaller family size. High status of women as reflected in education, mobility, employment etc. meant lower infant mortality, higher acceptance of contraception and resulted in averting births. This understanding was used to complete this illogical circle:"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article175 — image 4",
+            "hi": "लेख 175 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -194,6 +262,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article175 — image 5",
+            "hi": "लेख 175 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Unholy Alliances:"
@@ -228,6 +313,23 @@
       "content": {
         "en": "But it was in the nineties that things really changed when the Indian government undertook the structural Adjustment Programme. The World Bank openly claims that at this juncture countries are more open to influence in matters relating to population control and India showed its willingness for it in no uncertain terms."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article175 — image 6",
+            "hi": "लेख 175 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -278,6 +380,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article175 — image 7",
+            "hi": "लेख 175 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "While the Committee has made a categorical statement about no problem being solved unless the population problem has been tackled it has ignored the fact that the government for the past decade has made no attempts at solving the problems of the country and has in fact made the poor pay the price for the growing affluence of a miniscule minority. The Expert Committee has forgotten that the government has legalized smuggling, reduced the excise duty on consumer durables, given endless scope to launder black money, sold off public assets for a pittance and economized by raising the PDS prices for the poor. It has allowed capital intensive technology to enter the country, it has given industries so much freedom to close that employment in the private sector has been shrinking in absolute terms but the government has been allowed to go scot free while the poor are being told to curtail their fertility without which the Expert Committee stresses they can not even hope to improve their lot."
@@ -306,6 +425,23 @@
       "content": {
         "en": "In another place, having more than two children has been turned into a disqualification against holding a job in the organized sector. As if jobs are favours and fertility is a consideration above having skills and qualifications. It recommends that victims of child marriage be held responsible and not allowed to gain employment – strange indeed because the perpetrators of this crime are only punished with a maximum sentence of three months."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article175 — image 8",
+            "hi": "लेख 175 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -342,6 +478,23 @@
       "content": {
         "en": "The proposal of pooling together all funds from bi-lateral and multi-lateral really stinks. This will mean that funds are spent along the dictates of IMF and World Bank resulting in an even greater tilt towards population control as compared to social development. With the Commission making actual allocations, these agencies will continue with their control but no one would be able to point a finger at them."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article175 — image 9",
+            "hi": "लेख 175 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -384,135 +537,6 @@
       "content": {
         "en": "In fact the population will balance itself out any way as per expert opinion and that too far short of what can be sustained. The FAO for instance estimates that India can support up to 2.3 billion human beings with intensive agriculture, and 1.7 billion with some improvements in agriculture."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article175 — image 1",
-            "hi": "लेख 175 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article175 — image 2",
-            "hi": "लेख 175 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article175 — image 3",
-            "hi": "लेख 175 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article175 — image 4",
-            "hi": "लेख 175 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article175 — image 5",
-            "hi": "लेख 175 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article175 — image 6",
-            "hi": "लेख 175 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article175 — image 7",
-            "hi": "लेख 175 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article175 — image 8",
-            "hi": "लेख 175 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article175 — image 9",
-            "hi": "लेख 175 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -534,6 +558,23 @@
         "content": {
           "hi": "\"अगर एक इंसान आज की लोगों के बीच बंटी हुई दुनिया में पैदा होता है और अगर उसके मां बाप उसे भोजन उपलब्ध कराने में असफल रहते हैं, वे मां बाप, जिनसे उसे कुछ मांगने का हक बनता है, और अगर समाज को उसके श्रम की जरूरत नहीं है, तो वह भोजन के एक छोटे टुकड़े का भी पात्र नहीं है, बल्कि उसे जीने का ही कोई हक नहीं है। प्रकृति के महाभोज में उसके लिए कोई जगह खाली नहीं है। वह उसे धरती से चले जाने को कहेगी और जल्दी ही अपने आदेश को लागू भी कर देगी, अगर वह भोज पर आए अन्य अतिथियों से कृपा की मांग नहीं करता। इस पर कृपालु अतिथि अगर उसके लिए स्थान बनाएंगे तो अन्य अनबुलाए लोग भी ऐसी कृपा की मांग करेंगे..... बहुत देर बाद अतिथियों को अपनी कृपा में गलती नजर आएगी, कि उन्होंने क्यों प्रकृति के आदेशों का उल्लंघन किया, क्योंकि प्रकृति, इस भोज की मेज़बान यह चाहती थी कि उसके हर मेहमान को भरपूर भोजन मिले, और वह यह भी जानती थी कि वह असीमित लोगों के लिए भोजन नहीं जुटा सकती थी, अतः उसने टेबल की सब जगह भर जाने के बाद मानवीयता से नए लोगों को भीतर आने से रोक दिया।“"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article175 — image 1",
+              "hi": "लेख 175 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -568,6 +609,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article175 — image 2",
+              "hi": "लेख 175 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -606,6 +664,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article175 — image 3",
+              "hi": "लेख 175 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "यह दुर्भाग्य की बात है कि जल्दी ही गरीब देशों को विकास के दायरे में जनसंख्या के सवाल को देखना ही बंद कर देना पड़ा, जब नव उपनिवेशवाद की जंजीरों ने इन्हें फिर जकड़ लिया। अविकसित देशों में विकास की प्राथमिकता फिर एक बार अमीर देशों को कच्चा माल दिलाने व उनसे लिए हुए उधार का ब्याज चुकाने के प्रोग्रामों की बलि चढ़ गई, यह उधार भी या तो उपनिवेशवाद का देन था या राजनेताओं ने इसे लेकर अपने विदेशी खातों में पहुंचा दिया था, यह वह उधार था जिसे कभी उत्पादन के काम में नहीं लगाया गया था। फिर भी सत्तर की दशक मे विकासशील देशों में काफी एका था। सन् 74 में बुकारेस्ट में हुए अंतर्राष्ट्रीय जनसंख्या सम्मेलन में जब अमीर देशों ने उन्हें जनसंख्या नियंत्रण करने को कहा, उन्होंने मिलकर अपनी गरीब जनता को दोष देने के बजाय गैर-बराबरी के व्यापार पर दोष डाला। चीन ने सब को याद दिलाया कि विश्व की सभी वस्तुओं में मानव ही ज्यादा मूल्यवान है व भारत ने पश्चिमी उपभोक्तावाद की जमकर आलोचना की।"
@@ -618,6 +693,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article175 — image 4",
+              "hi": "लेख 175 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जहां संयुक्त राष्ट्र संघ के लिए प्रत्यक्ष रूप से भेदभाव करना मुश्किल था वहां विश्व बैंक व अंतर्राष्ट्रीय मुद्रा कोष स्पष्ट रूप से बाजार व अमीर देशों के हित को प्रोत्साहित करते रहे हैं। संयुक्त राष्ट्र संघ की अपेक्षा इनका जोर भी अधिक था क्योंकि ये उधार देते थे। इस उधार के साथ शर्तें रखी जातीं, ऐसी शर्तें जिनमें उधार लेनेवाले देश की प्रभुसत्ता नजर अंदाज कर दी जाती। शर्तों की सीमा की हद हो गई ढांचागत समायोजन के प्रोग्राम के साथ - और इन प्रोग्रामों के जरिए विकासशील देशों की जनता का खून चूस लिया गया। शर्तों मे शमिल थे जनसंख्या नीति व जनसंख्या नियंत्रण के लक्ष्य हासिल करना, साथ ही शर्तों में निहित थे सामाजिक हित में हो रहे सरकारी खर्च में कटौती व निर्यात को बढ़ावा, जिससे देश की प्राकृतिक सम्पदा नष्ट होती है। इन ढांचागत बदलावों का कदापि यह लक्ष्य नहीं था कि उधार ब्याज समेत लौटा दिया जाए, बल्कि ये अमीर देशों के लिए व्यापार की सुलभ क्षमता बढ़ाने का एक जरिया थे। इस बदलाव के साथ जनसंख्या नियंत्रण का विकास से सम्पूर्ण रूप से सम्बंध-विच्छेद हो गया।"
@@ -628,6 +720,23 @@
         "content": {
           "hi": "इस लूट-पाट से प्राकृतिक संपदा का नाश, जिसे उपभोक्तावादी संस्कृति बढ़ावा दे रही थी, व गरीब संसाधनों से वंचित हो जाने के कारण अपनी भागीदारी देने पर मज़बूर थे, बढ़ती हुई चिंता का विषय बना। इस विनाश को भी जनसंख्या वृद्धि के मत्थे थोपने की कोशिश की गई। अतः 90 के दशक में तोते की तरह रट लगाई गई कि जनसंख्या के बढ़ने से बढ़ी गरीबी ही पर्यावरण के गिरते स्तर के लिए जिम्मेदार है। और इसी कुतर्क के साथ ऐश्वर्य भरा जीवन जीने वाले अमीर देश अपने जीवनयापन के तरीके से उपजी समस्या का दोष गरीबों पर डालने में लगे हुए हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article175 — image 5",
+              "hi": "लेख 175 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -652,6 +761,23 @@
         "content": {
           "hi": "समाजवादी देशों (पूर्व समाजवादी देशों) एवं चीन में भी जनसंख्या नीति उतने ही उत्साह के साथ व्याप्त हो गई व साथ ही इनमें भी कई बार जबरदस्ती की गई। समाजवादी रूस ने जनसंख्या बढ़ाने के लिए ज्यादा बच्चे पैदा करने वाली औरतों को पुरस्कृत किया व गर्भनिरोधकों की आपूर्ति को सीमित रखा। जहां कई सरकारों ने रूस का रवैया अपनाया, चीन ने जनसंख्या कम करने की नीति अपनाई। पर पूंजीवादी अर्थव्यवस्थाओं के विपरीत कम से कम इन सरकारों ने सामाजिक तौर पर बालवाड़ियां, स्वास्थ्य सेवाएं व अन्य सामाजिक सेवाओं को उपलब्ध कराने की पूरी कोशिश की। उन्होंने समाज के विभिन्न वर्गों के लोगों के बीच अंतर भी कम किया और अधिकांश नागरिकों के जीवन को बेहतर बनाने का बीड़ा भी उठाया। फिर भी हम यह सवाल उठा सकते हैं कि क्या किसी सरकार को यह तय करने का हक है कि कौन कितने बच्चे पैदा करे। उस हालात में जहां सरकार हरेक को न्यूनतम सुविधाएं दिलाने की कोशिश में हो, व सुनियोजित विकास के रास्ते पर चल रही हो, शायद राजसत्ता का इस मामले में हस्तक्षेप तर्कसंगत हो सकता है क्योंकि वह जिम्मेदारी व निर्णय लेने की क्षमता दोनों ही हाथ में ले रही है। पर जब राजसत्ता बाकी हर मुद्दे को बाजार के हाल पर छोड़ देने पर आमादा है तो उसका जन्म दर पर नियंत्रण चाहने का कोई औचित्य नहीं है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article175 — image 6",
+              "hi": "लेख 175 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -740,6 +866,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article175 — image 7",
+              "hi": "लेख 175 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "चोर-चोर मौसेरे भाई"
@@ -756,6 +899,23 @@
         "content": {
           "hi": "दूसरी तरफ विश्व बैंक व अंतर्राष्ट्रीय मुद्रा कोष का महत्व बहुत बढ़ गया है। वे औरतों के हित में बात करना तक पसंद नहीं करते। अब वे दिन बीत गए जब गर्भ निरोधकों को औरतों के सामर्थ्य, स्वास्थ्य व स्वतंत्रता के जरिए के रूप में देखा जाता था। विश्व बैंक अपने प्रॉजेक्टों को “जनसंख्या” प्रोजेक्ट कहती है - नारी विकास अथवा परिवार नियोजन प्रोजेक्ट नहीं और वह नुस्खा ढूंढ़ रही है जिससे सस्ते से सस्ते में जनसंख्या को बढ़ने से रोका जा सके। परिवार को सीमित करना आज हर दूसरी जरूरत को पूरी करने से ज्यादा महत्वपूर्ण बन गया है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article175 — image 8",
+              "hi": "लेख 175 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -824,6 +984,23 @@
         "content": {
           "hi": "विशेषज्ञ दल के कार्यकलाप को नारी संगठनों ने प्रभावित करने की कोशिश की। इस प्रभाव के चलते विशेषज्ञ दल ने जुबान तो मुलायम बना ली, पर उसके सुझाए उपायों का स्वरूप नहीं बदला व उसने ज्यादा बच्चे होने पर लोगों को नौकरी पाने व चुनाव लड़ने से वंचित करने की सलाह दी और सेना को जनसंख्या न बढ़ने देने के काम में लगाने का उपाय सुझाया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article175 — image 9",
+              "hi": "लेख 175 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -958,135 +1135,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article175 — image 1",
-              "hi": "लेख 175 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article175 — image 2",
-              "hi": "लेख 175 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article175 — image 3",
-              "hi": "लेख 175 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article175 — image 4",
-              "hi": "लेख 175 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article175 — image 5",
-              "hi": "लेख 175 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article175 — image 6",
-              "hi": "लेख 175 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article175 — image 7",
-              "hi": "लेख 175 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article175 — image 8",
-              "hi": "लेख 175 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article175 — image 9",
-              "hi": "लेख 175 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

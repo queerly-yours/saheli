@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article291 — image 1",
+            "hi": "लेख 291 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The government was forced to finally back down and withdraw the land acquisition plan. For the moment the farmers of Nandigram have won their battle. Sadly though, peace and return to a normal life eludes them."
@@ -101,23 +118,6 @@
         "en": "AMAAR GRAM! TUMAR GRAM! NANDIGRAM"
       },
       "class": "fs-italic"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article291 — image 1",
-            "hi": "लेख 291 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -141,6 +141,23 @@
           "hi": "14 मार्च की घटनाओं ने हमारे सबसे बुरे डर को सच कर दिया। नंदीग्राम के लोगों के ऊपर इतनी क्रूरता से हमला किया गया, जिसकी कोई पूर्व मिसाल मिलना मुश्किल है। इस हिंसक हमले में कई लोग - महिलाएं, पुरुष और बच्चे मारे गए और बहुत से बुरी तरह ज़ख्मी हुए। जैसे जैसे हत्याओं, मारपीट, बलात्कारों और लूटपाट की खबरें बाहर आईं, पूरा देश घृणा और गुस्से से भर गया।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article291 — image 1",
+              "hi": "लेख 291 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -222,23 +239,6 @@
         "content": {
           "hi": "नंदीग्राम पर कई एक जांच रिपोर्ट आई हैं। आप इन्हें यहाँ देख सकते हैं nandigramlalsalam.blogspot.com"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article291 — image 1",
-              "hi": "लेख 291 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

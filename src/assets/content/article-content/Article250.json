@@ -26,6 +26,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article250 — image 1",
+            "hi": "लेख 250 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "For each of the panellists, the events of Gujarat 2002 marked a definitive moment in their own relationship with their past and present. Each panellist had her own history of resistance - a history that was at the same time both specific and universal, a history that resonated deeply with events in Gujarat and made participation in the panel imperative. These histories ranged from memories of Nazi terror; to strife torn Israel and Palestine; the consequences of a civil society in Algeria terrorised by Muslim fundamentalists; war crimes in Bosnia; ethnic chauvinism and a protracted war in Sri Lanka; the trauma of India’s partition with the loss of homes, millions of refugees and abductions of women; to the public killing and burning of Sikhs during the anti-Sikh pogrom of 1984; the rise of right-wing parties in the early 90s and repeated rioting upon the emergence of the right-wing State in India that openly appeals to the religious identity of the Hindu majority. Gujarat was a moment in the individual histories of nine women in the panel and many others who provided invaluable support without which the panel could not have been assembled."
@@ -50,6 +67,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article250 — image 2",
+            "hi": "लेख 250 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "- Sexual violence is central to the Hindutva project in Gujarat. It is clear that all events including the use of rape and sexual assault occurred with the knowledge of highly placed State actors and in many instances were carried out with the full participation and support of the police. Moreover, these were not random, impulsive or isolated incidents. They were widespread and pre-planned. In many cases - Gujarat, Rwanda, the former Yugoslavia - such large scale violence could not have taken place without complicity, if not participation, by the State. Behind the many forms of sexual violence - rapes, verbal abuses, molestation, and taunts, that continue till today - lies a crucial pattern central to the Hindutva agenda."
@@ -66,6 +100,23 @@
       "content": {
         "en": "The Hindutva project has not only prescribed gendered and sexualized norms of behavior for Hindu men, it has also constructed an ideal Hindu woman - dependant on the authority of her father/husband, subordinate, dutiful, reproducer of families and the nation. Indeed she embodies \"Mother India\" - a powerful image in the Hindutva imagination and in the perception/construction of nationhood. As such it is also her duty to preserve, protect and defend the nation/community against the Enemy Other. Hindu women have been recruited in the thousands to provide strategic support (cooking food, handling equipment) for their men who unleashed the violence in Gujarat."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article250 — image 3",
+            "hi": "लेख 250 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -98,6 +149,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article250 — image 4",
+            "hi": "लेख 250 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "It is not enough merely to reject the notion that violent retaliation or collective punishment could be commensurate with our understanding of justice. Given the complexity of the Gujarat massacres, even the more legitimate principles of punishing perpetrators and compensating the victims are cast into doubt. And yet, the difficulty of locating named perpetrators and establishing their guilt, in a majority of the cases, must not result in the denial of something called justice. At the most general level, then, we must assert that the State bears fundamental responsibility for its failure to prevent the massacres, and that a fundamental duty arises from this responsibility: a duty to recognize and atone for the wrong, and to compensate and rehabilitate the victims. This duty is owed not just to the particular individuals who have come forward with testimonies of their victimization, but to an entire community that was terrorized. In particular, we must be attentive to the cases of sexual violence, where not only are the perpetrators and victims are unnamed, and where forces within the community (concerned with issues of collective honour and shame) conspire with forces outside to keep the crime unnamed. Justice for women from the Muslim community has to be dealt with separately, over and above the generalized strategy that addresses the community as a whole."
@@ -114,6 +182,23 @@
       "content": {
         "en": "At the release function of the report held in New Delhi on December 24th, 2003, organised by the Delhi groups of the initiative, feminist publisher and activist, Urvashi Butalia, spoke at length about the centrality of sexual violence on women in the Hindutva agenda. Drawing from the experience of Partition and the anti-sikh pogrom of 1984 in Delhi, she illustrated the complex relations between community identity and the role of women within it, and thus focussed on the specific impact of growing communalism on women. The gathering was also addressed by two Indian members of the international panel, Farah Naqvi and Uma Chakravarti. They recounted both, the testimonies of those affected by the violence, the nature of the continuing violence on the Muslim community, especially the women, and how the 'failure of the state’ to protect the rights of citizens translates into hopelessness and fear in the everyday lives of the Muslims of Gujarat."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.png",
+          "alt": {
+            "en": "Article250 — image 5",
+            "hi": "लेख 250 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -148,79 +233,6 @@
       "content": {
         "en": "Citizen’s initiative (Ahmedabad), People's Union for Civil Liberties (PUCL)-Shanti Abhiyan (Baroda), Communalism Combat, Aawaaz-e-Niswaan, Forum Against Oppression of Women (FAOW) and Stree Sangam (Bombay), Saheli, Jagori, Sama, and Nirantar (Delhi), Organised Lesbian Alliance for Visibility and Action (OLAVA, Pune)."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article250 — image 1",
-            "hi": "लेख 250 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article250 — image 2",
-            "hi": "लेख 250 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article250 — image 3",
-            "hi": "लेख 250 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article250 — image 4",
-            "hi": "लेख 250 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.png",
-          "alt": {
-            "en": "Article250 — image 5",
-            "hi": "लेख 250 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -257,6 +269,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article250 — image 1",
+              "hi": "लेख 250 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पैनल के हर एक सदस्य के लिए गुजरात 2002 की घटनाएं उनके अतीत और वर्तमान से अपने संबंधों में महत्वपूर्ण क्षण की तरह था। हर एक सदस्य का अपना संघर्ष और विरोध का इतिहास जो कि एक ही समय में विशिष्ट और सार्वभौमिक है, ऐसा इतिहास जो कि गुजरात की घटनाओं से गहरे रूप से मेल खाता है और जिसने उनके लिए इस पैनल में शामिल होना जरूरी कर दिया। यह इतिहास अनेकों खौफनाक आतंकों की यादों से निकल कर आया है चाहे वह नाजी आतंक हो, या युद्ध में लिप्त इजराईल और फिलीस्तान, या बोसनिया के युद्ध अपराध या श्री लंका में नृजातिय शवनवाद और एक लम्बा युद्ध, या भारत के विभाजन का सदमा, जिसमे लोग बेघरबार हुए, महिलाओं के अपहरण हुए और लाखों शरणार्थी बन गए या फिर 1984 में भारत में हुए सिक्ख विरोधी दंगों में सिक्खों की सार्वजनिक हत्याऐं और ज़िन्दा जला दिया जाना, या फिर नब्बे के दशक के शुरुआती वर्षों में दक्षिणपन्थी राजनैतिक दलों की उत्पत्ति और भारत में दक्षिणपन्थी राज्य का आर्विभाव,जो कि खुले रूप से हिन्दू बहुसंख्यकों की धार्मिक पहचान को आकर्षित करता है। इन नौ सदस्यों के पैनल और कई अन्य व्यक्तियों, जिनके बहुमुल्य योगदान के बिना पैनल को एकत्रित नहीं किया जा सकता था, के जीवन में गुजरात एक महत्वपूर्ण पल था"
@@ -287,6 +316,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article250 — image 2",
+              "hi": "लेख 250 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "★ लैंगिक हिंसा गुजरात के हिन्दुत्व प्रोजक्ट के केन्द्र में है। यह साफ है कि गुजरात में वह सब, जिसमें औरतों के साथ बलात्कार और लैंगिक हिंसा भी शामिल है, राज्य कर्मचारियों की जानकारी में हुआ और कई मामलों में तो पुलिस के पूरे समर्थन और भागीदारी से भी हुआ।यह सब पूर्व नियोजित और व्यापक था। इतने बड़े पैमाने पर हुई हिंसा राज्य की भागीदारी से न सही, पर उसकी मिलीभगत के बिना नहीं हो सकती। बलात्कार, मौखिक गालियों, लैंगिक उत्पीड़न और तानों जैसी विभिन्न प्रकार की लैंगिक हिंसा का एक स्वरूप है जो कि हिन्दुत्व एजेन्डा के केन्द्र में है।"
@@ -303,6 +349,23 @@
         "content": {
           "hi": "हिन्दुत्व प्रोजेक्ट ने इस प्रकार न केवल हिन्दू पुरुषों के रोज़मर्रा के व्यवहार के लिए लैंगिकृत मानक तैयार किए हैं बल्कि इसने एक आदर्श हिन्दू औरत को भी तैयार किया है जो कि अपने पिता/पति के आधीन हो, कर्तव्य परायण हो और परिवार और राष्ट्र की पुनरुत्पादक हो। वास्तव में वह 'भारत माता' की सजीव मूरत हो, राष्ट्र की रचना और हिन्दुत्व परिकल्पना की शक्तिशाली प्रतिमा। इसलिए दुश्मन से अपने समुदाय/राष्ट्र की प्रतिरक्षा, सुरक्षा और बचाव उसका कर्तव्य है। इस उद्देश्य से औरतों को अपने आदमियों, जिन्होने गुजरात में खुलेआम हिंसा की, को जरूरी मदद देने (जैसे खाना, हिंसा का समान प्रदान करना इत्यादि) के लिए शामिल किया गया। कईयों ने हिंसा में खुलेआम भी हिस्सा लिया। बोसनिया और रवाण्डा की तरह गुजरात में अल्पसंख्यक समुदाय की औरतों पर हिंसा को बहुसंख्यक समुदाय की औरतों द्वारा सही ठहराया गया। गुजरात में दी गई गवाहियों में बताया गया कि हिन्दु औरतों ने बलात्कारियों को उकसाया और अपना सक्रीय समर्थन दिया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article250 — image 3",
+              "hi": "लेख 250 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -329,6 +392,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article250 — image 4",
+              "hi": "लेख 250 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस संदर्भ में राज्य की औरतों के प्रति जिम्मेवारी एक जटिल रूप लेती हैं जिसमें औरतों को न केवल विशेष प्रकार के हरजाने देने की जरूरत है, बल्कि ऐसे तन्त्र स्थापित करने की जरूरत है जिससे भविष्य में इस प्रकार की हिंसा न हो। राज्य को पुर्नवास से जुड़े ऐसे कदम उठाने की भी जरुरत है जो कि औरतों की आर्थिक, सामाजिक और भावनात्मक जरूरतों पर ध्यान दें जिसमें शिक्षा के अवसर बढ़ाने के साथ-साथ उनमें आत्मविश्वास लाने के लिए काउन्सलिंग जैसे प्रावधान भी हों।"
@@ -345,6 +425,23 @@
         "content": {
           "hi": "24 दिसम्बर 2003 को, नई दिल्ली में रिपोर्ट जारी करने के लिए पहल में शामिल दिल्ली के समूहों द्वारा आयोजित एक कार्यक्रम में नारीवादी पब्लिशर और एक्टिविस्ट, उर्वशी बुटालिया ने हिन्दुत्व एजेन्डे में औरतों पर लैंगिक हिंसा की केन्द्रीयता पर विस्तार से बात रखी। भारत के विभाजन और 1984 में हुए सिक्ख विरोधी दंगों के अनुभवों के आधार पर उन्होनें सामुदायिक पहचान और इसमें महिलाओं की भूमिका के जटिल संबंधों पर प्रकाश डाला और बढ़ते साम्प्रदायवाद के औरतों पर प्रभाव पर ध्यान दिलाया। इस कार्यक्रम में पैनल के दो भारतीय सदस्यों, उमा चक्रवर्ती और फरहा नकवी द्वारा भी अपने विचार रखे गए। उन्होंने हिंसा से प्रभावित लोगों की गवाहियों को उद्धत करते हुए, विशेष रूप से दो चीजों पर ध्यान दिलाया एक तो मुस्लिम समुदाय पर, विशेष रूप से औरतों पर, हिंसा अभी भी जारी है, और दूसरे, नागरिकों के अधिकारों को सुरक्षित करने में राज्य की असफलता, गुजरात में मुस्लिम समुदाय के रोजमर्रा के जीवन में डर और बेचारगी भरती जा रही है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.png",
+            "alt": {
+              "en": "Article250 — image 5",
+              "hi": "लेख 250 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -736,79 +833,6 @@
         "content": {
           "hi": "लेखिका"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article250 — image 1",
-              "hi": "लेख 250 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article250 — image 2",
-              "hi": "लेख 250 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article250 — image 3",
-              "hi": "लेख 250 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article250 — image 4",
-              "hi": "लेख 250 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.png",
-            "alt": {
-              "en": "Article250 — image 5",
-              "hi": "लेख 250 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

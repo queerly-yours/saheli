@@ -7,10 +7,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article319 — image 1",
+            "hi": "लेख 319 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In order to bring these horrendous facts to light and to hold the stakeholders responsible, a public protest was organized on the 25th of September 2018 by the Safai Karmachari Andolan1 in Delhi. With the buck being passed from the Prime Minister to the contractors, the protest sought to challenge the lack of political will to address the problem. Taking the public to task for our silence and apathy against such inhuman practices and terrifyingly unsafe working conditions. Calling for mechanisation and safety in the safai sector. And for once, there was a huge turnout of Dalit rights' groups, democratic and civil rights' activists, and women's rights groups standing in solidarity to assert that:"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article319 — image 2",
+            "hi": "लेख 319 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -59,34 +93,6 @@
       "content": {
         "en": "1 Safai Karmachari Andolan is a movement that aims to completely eradicate manual scavenging from India. More on them and the movement at https://www.safaikarmachariandolan.org"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article319 — image 1",
-            "hi": "लेख 319 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article319 — image 2",
-            "hi": "लेख 319 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -142,7 +148,7 @@
       {
         "type": "subHeading",
         "content": {
-          "hi": "जैसे कि हैशटैग चला, मांग ज़ोर से हुई #STOPKILLINGUS !"
+          "hi": "जैसे कि हैशटैग चला, मांग ज़ोर से हुई #STOPKILLINGUS!"
         }
       },
       {

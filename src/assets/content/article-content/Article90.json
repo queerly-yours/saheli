@@ -67,6 +67,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article90 — image 1",
+            "hi": "लेख 90 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Deepti Sharma felt that family is too much of a burden. Women’s role is largely limited to maintaining and following rules and regulations set by the family unit to ensure that tradition gets imposed through religion, rituals, food, clothes, etc., and that property goes to the ‘right’ person i.e. the male descendent. How does one maintain individuality within this and claim one’s rights without ‘disrupting’ the status quo or being labelled ‘selfish’? She also felt that the primary purpose of having children was for them to look after their parents in their old age, whether they like it or not – they just have to do it! She pointed out that nowadays, she sees this responsibility invariably falling on single women, queer women or women in not-so traditional marriages. Unfortunately, given the lack of a support structure in many people’s lives, single people also bank on the family in times of crisis."
@@ -121,6 +138,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article90 — image 2",
+            "hi": "लेख 90 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Vani Subramanian carried the discussion forward by saying that even for those of us who try to bring change within the notion of marriage, you may be transgressing but you are not actually shaking up the structure, you are not really breaking the rules. Also, as feminists, we need to be concerned about what the social anxiety for women to ‘settle down’ in marriage, i.e. what compulsory marriage is doing to women, as well as all those who don’t fit into the fixed and normalized roles that men and women are meant to play. There is also an emotional element to the whole thing, isolation and almost compulsory, or rather, inevitable interdependencies which don’t necessarily create healthy equations. And as we’ve seen in countless instances of women in bad marriages and violent/oppressive households, many of these isolations are exaggerated by the notion of preserving the privacy and social reputation of the family. And none of that is healthy for anyone."
@@ -163,6 +197,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article90 — image 3",
+            "hi": "लेख 90 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Radha said that the famed Mary Roy case (entitling Syrian Christian women to ancestral property) did change some things for some women, but we were not able to carry the campaign further to include other women."
@@ -191,51 +242,6 @@
       "content": {
         "en": "But as feminists we have tried to address these dualities of family and fought against these contradictions in our personal lives and relationships. We also strive to break the silence that has shrouded non-heteronormative relationships and ‘family’ forms. This is not to say that the notion of being part of a ‘queer family’ is necessarily liberating, . And yet, hetero or homo-sexual, queer or straight, square or round, as feminists, we are destined to remain the black sheep of some family or the other. Rebelliously, if not happily so!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article90 — image 1",
-            "hi": "लेख 90 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article90 — image 2",
-            "hi": "लेख 90 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article90 — image 3",
-            "hi": "लेख 90 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -301,9 +307,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article90 — image 1",
+              "hi": "लेख 90 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "दीप्ति शर्मा को लगा कि परिवार एक बहुत बड़ा बोझ होता है। महिलाओं की भूमिका परिवार की ओर से धर्म, रिवाजों, खाने, कपड़े वगैरह के बारे में तय किए गए नियम और कायदों को बनाए रखने और अनुगमन करने तक सीमित रहती हैं और यह मानने में कि जायदाद हमेशा 'सही' व्यक्ति यानि पुरुष को दी जाएं। ऐसे दायरे में कोई अपने व्यक्तित्व को कैसे उभरने दे पाए, और स्वार्थी का बट्टा स्वीकार कर या स्थिति को बदले बगैर अपने अधिकार कैसे मांगे? उन्हें ये भी लगा कि बच्चे पैदा करने का मूल मकसद, मां-बाप के बुढ़ापे में उनका ख्याल रखना है - बच्चे ऐसा चाहें या ना चाहें ! दीप्ति ने कहा कि इन दिनों उन्होंने ये ज़िम्मेदारी ज्यादातर अकेली महिलाओं, क्वीयर महिलाओं और पारंपरिक शादी के तौर-तरीकों में ना रहने वाली महिलाओं पर पड़ते देखा है। दुर्भाग्यवश कई लोगों के जीवन में सहारे की कोई वैकल्पिक व्यवस्था ना होने की वजह से, अकेले लोग भी परेशानी के समय में परिवार पर ही निर्भर करते हैं।"
+          "hi": "दीप्ति शर्मा को लगा कि परिवार एक बहुत बड़ा बोझ होता है। महिलाओं की भूमिका परिवार की ओर से धर्म, रिवाजों, खाने, कपड़े वगैरह के बारे में तय किए गए नियम और कायदों को बनाए रखने और अनुगमन करने तक सीमित रहती हैं और यह मानने में कि जायदाद हमेशा 'सही' व्यक्ति यानि पुरुष को दी जाएं। ऐसे दायरे में कोई अपने व्यक्तित्व को कैसे उभरने दे पाए, और स्वार्थी का बट्टा स्वीकार कर या स्थिति को बदले बगैर अपने अधिकार कैसे मांगे? उन्हें ये भी लगा कि बच्चे पैदा करने का मूल मकसद, मां-बाप के बुढ़ापे में उनका ख्याल रखना है - बच्चे ऐसा चाहें या ना चाहें! दीप्ति ने कहा कि इन दिनों उन्होंने ये ज़िम्मेदारी ज्यादातर अकेली महिलाओं, क्वीयर महिलाओं और पारंपरिक शादी के तौर-तरीकों में ना रहने वाली महिलाओं पर पड़ते देखा है। दुर्भाग्यवश कई लोगों के जीवन में सहारे की कोई वैकल्पिक व्यवस्था ना होने की वजह से, अकेले लोग भी परेशानी के समय में परिवार पर ही निर्भर करते हैं।"
         }
       },
       {
@@ -347,6 +370,23 @@
         "content": {
           "hi": "विनीता बाल ने हिन्दू अविभाजित परिवार के उदाहरण से अपनी बात शुरू की। परिवार के वरिष्ठ सदस्य, कर्ता के पास सबसे ज़्यादा ताकत और नियंत्रण होता है। हालांकि परिवार की अच्छाई की ज़िम्मेदारी को भी वो अपना मानता है। ज्यादातर पारंपरिक परिवारों में कर्ता का होना सही होता है क्योंकि वहां कठिनाई के समय में दोस्तों से ज़्यादा खून के रिश्तों पर निर्भर किया जाता है। विकल्पों के बारे में कैसे सोचा जाए? हम लोगों के लिए जो बाकी समाज के मुकाबले परंपराओं में कम जकड़े हुए हैं, क्या दोस्त परिवार की जगह ले सकतें है? इंसान दोस्त चुन सकता है, लेकिन परिवार नहीं और ये एक फायदा है। लेकिन दोस्तों के बीच भी, कई अस्वाभाविक उम्मीदें उस रिश्ते को परिवार का स्वरूप देने लगती है इसलिए विकल्पों में भी कई सवाल उठते हैं। आखिरकार सबको अपने अनुभव से अपनी समझ बनानी होती है ताकि जीने का सही तरीका चुन सके।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article90 — image 2",
+              "hi": "लेख 90 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -397,6 +437,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article90 — image 3",
+              "hi": "लेख 90 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "राधा ने कहा कि मेरी राय के चर्चित मामले ने (सीरियाई ईसाई महिलाओं को पैतृक जायदाद हक दिलाया), महिलाओं लिए कुछ चीजें तो बदलीं लेकिन हम उन आंदोलन को अन्य महिलाओं से जोड़ने के लिए और आगे नहीं ले जा पाए। परिवार के विकल्पों के संदर्भ में उमा ने 'एन्ड ऑफ लाइफ केयर' यानि जिन्दगी के अंत में ख्याल रखे जाने के बारे में चिंता जताई। इस शब्दावली का इस्तेमाल रोहिणी हेन्समैन ने उन लोगों के संदर्भ में किया था जिनके बच्चे नहीं हैं। इसके बाद चर्चा में जायदाद से संबंधित कानून, जायदाद के हक से महिलाओं को महरूम रखा जाना, वसीयतों का मुद्दा, जायदाद में हक जताने वाली महिलाओं के खिलाफ होते परिवार, सहायता की वैकल्पिक व्यवस्थाओं अभाव और इन व्यवस्थाओं की मांग करने वाले प्रगतिशील आंदोलनो की कमी पर केन्द्रित रही।"
@@ -419,51 +476,6 @@
         "content": {
           "hi": "साथ ही नारीवादी आंदोलनकारियों के तौर पर हमने अपने परिवारों में इस दोगलेपन से निपटने की और अपनी निजी जिन्दगियों और रिश्तों में इन विरोधाभासों के खिलाफ आवाज़ उठाने की कोशिश की हैं। अब हम विपरीत लिंगो के बीच शादी और परिवार के अलग ढांचों के प्रति हमारी चुप्पी को तोड़ने की कोशिश भी करेंगे। हालांकि इसका कतई ये मतलब नहीं कि समलैंगिक परिवार में रहना बहुत आज़ादी देता है। ये ज़रूर है कि चाहे समलैंगिक रिश्ते हों या विषमलैंगिक, हम नारीवादी आंदोलनकारी किसी भी तरह के परिवार में अलग ही खड़े नज़र आएंगे। बागियों के रूप में या अपनी खुशी से ही सही।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article90 — image 1",
-              "hi": "लेख 90 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article90 — image 2",
-              "hi": "लेख 90 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article90 — image 3",
-              "hi": "लेख 90 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

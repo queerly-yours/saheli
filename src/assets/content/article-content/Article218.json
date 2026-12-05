@@ -25,6 +25,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article218 — image 1",
+            "hi": "लेख 218 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The Law Commission states that it has received more than 40,000 submissions to its appeal. These, according to many articles in the press, include widespread mobilisation by the likes of the All India Muslim Personal Law Board that is believed to have mobilised the insecurity felt by the Muslim community to assert that they want ‘absolutely no intervention in Shariat Law’. Several other statements and positions emerged. Initiated by women’s groups in Mumbai and endorsed by about a hundred women’s groups (including Saheli) and many individual feminists across the country, this open letter urged the Law Commission to withdraw the study arguing that the ‘drafting of the Constitution on 29 August 1947, the Constituent Assembly set up a Drafting Committee under the Chairmanship of Dr. B.R. Ambedkar to prepare a draft Constitution for India. The assembly met in sessions open to the public, for 166 days, spread over a period of 2 years, 11 months and 18 days before adopting the Constitution, the 308 members of the Assembly signed the document on 24 January 1950. Not only that, but from 1930 women’s organisations have put out the demand for a comprehensive code. In response to that, under the chairmanship of Law Minister Dr Ambedkar, a committee was formed which further modified the first draft of Hindu Code Bill formulated in 1941. But many Hindu fundamentalist voices from the assembly did not allow passage of this bill and in protest Dr Ambedkar resigned as Law Minister. Thereafter, between 1952-1956, Jawaharlal Nehru managed to get the Hindu Code Bill passed in four separate segments. We state all this to emphasise that no far reaching effective, just legal reform can be carried out without putting in similar sustained and intense efforts."
@@ -47,6 +64,23 @@
       "content": {
         "en": "Another submission that we co-signed emerged from a meeting initiated by the National Law School in Bangalore, in which we collectively argued that, ‘The entire process of consultation does not seem to have the sincerity or seriousness it deserves. What is required is a committed process of wide-ranging and sincere consultations, aimed at upholding the Constitutional values of equality, diversity and plurality. The questionnaire and the process of consultation as it stands, does not do justice to the complexity of the problem. What is urgently required at this point of time is law reform and institutional reform that will lead to gender justice. One way possible is that the chapter on personal law reform in the report of the latest High Level Committee on Status of Women (http://wcd.nic.in/documents/hlc-status-women) be used as a basis for wider structured discussions on how to achieve gender justice through reform of personal law and through institutional reform. The Law Commission can circulate this report and seek wide-ranging inputs on the same. We need to look at reforms which will make justice and institutions of law more accessible to the marginalised. The consultative process needs to be held in a manner that involves all communities and holds the possibility for the common people to engage with the Commission…’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article218 — image 2",
+            "hi": "लेख 218 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -221,6 +255,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article218 — image 3",
+            "hi": "लेख 218 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Hence, we reiterate that many complexities need to be understood and efforts be made before the Law Commission recommends reform in the law. Codification does not always translate into reform. The Law Commission must use this opportunity to build a better and more nuanced understanding of the issues involved. The first step towards doing so is to withdraw its current questionnaire and initiate a wider, and deeper consultative process, especially among women’s groups that have been long debating and working on this issue."
@@ -249,51 +300,6 @@
       "content": {
         "en": "In May 2017, the Supreme Court heard seven petitions challenging the Constitutional validity of the Triple Talaq but reserved its judgement. Initially along with Triple Talaq, Nikaah Halala and polygamy were to be heared as well, but the court decided only to hear arguments regarding Triple Talaq, citing paucity of time as the reason. Counsels appearing on behalf of individual women and women’s groups such as Indira Jaising, Anand Grover and Amit Singh Chadha argued for an end to these practices because they are unconstitutional  and anti-women. At the heart of the arguments is the submission that all laws, including religious personal laws, should guarantee the fundamental rights of every citizen, women and men alike. Contrarily Kapil Sibal, arguing for the All India Muslim Personal Law Board, upheld the validity of these practices by saying that all societies are patriarchal, and divine law cannot be tweaked by secular law, for it is beyond human intervention! We hope that the Supreme Court in its final judgement will uphold women’s Constitutional rights, and not religious values."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article218 — image 1",
-            "hi": "लेख 218 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article218 — image 2",
-            "hi": "लेख 218 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article218 — image 3",
-            "hi": "लेख 218 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -323,6 +329,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article218 — image 1",
+              "hi": "लेख 218 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "विधि आयोग का यह कहना है कि उसने अपनी अपील पर 40,000 जवाब पाए हैं। इतनी बड़ी संख्या में जवाब आने का एक कारण ऑल इंडिया मुस्लिम पर्सनल लॉ बोर्ड के  द्वारा मुस्लिम समुदाय के लोगों को उनमें व्याप्त असुरक्षा भावना के आधार पर संगठित करना है, जहाँ वे ये कहें कि उन्हें अपने निजी शरिया कानून में किसी का दखल नहीं चाहिए। कई और दृष्टिकोण और वक्तव्य भी सामने आए। मुम्बई के महिला संगठनों के द्वारा विधि आयोग को एक खुला पत्र लिखा गया जिसमें उन्होंने आयोग के इस अध्ययन को रोके जाने की अपील की। इस खुले पत्र में कहा गया कि, \"29 अगस्त 1947 को संविधान निर्माण की प्रक्रिया में, संविधान का ड्राफ्ट बनाने के लिए एक ड्राफ्टिंग समिति का गठन किया गया था। संविधान को अपनाने से पहले इस सभा ने 2 साल 11 महीने और 18 दिन के अपने कार्यकाल में 166 दिन की बैठकें की जो कि जनता के लिए खुली थी। सभा के 308 सदस्यों ने 24 जनवरी 1950 को इस दस्तावेज़ पर हस्ताक्षर किए। इसके अलावा 1930 के बाद से महिला संगठनों ने एक व्यापक कोड की मांग भी की। इस बिल का पहला ड्राफ्ट तैयार किया। इसके जवाब में कानून मंत्री डॉ. अम्बेडकर की अध्यक्षता में समिति का गठन किया गया जिसनें 1941 में तैयार किये गए हिन्दू कोड बिल के पहले ड्राफ्ट में संशोधन किये। लेकिन कई हिन्दू मूलभूतवादियों ने इस बिल को पास नहीं होने दिया। इसके विरोध में डॉ. अम्बेडकर ने कानून मंत्री के रूप में अपना इस्तीफा दिया। उसके बाद 1952-1956 के बीच जवाहर लाल नेहरू ने हिन्दू कोड बिल को चार भागों में विभाजित कर पास करवाया। हम सब यह जानते हैं कि हर कानूनी सुधार की तीन अवस्थाएँ होती हैं, कानून निर्माण से पहले की अवस्था, कानून निर्माण की अवस्था और कानून निर्माण के बाद की अवस्था। विधि आयोग का यह कदम कानून निर्माण से पहले की अवस्था में आता है। 5 फरवरी 2014 को भारत सरकार के कानून व न्याय मन्त्रालय ने एक \"कानून निर्माण से पूर्व मशवरे की नीति\" जारी की थी। इस नीति ने कानून निर्माण के पूर्व की प्रक्रिया के दिशा निर्देश जारी किए। अगर हम 21वें विधि आयोग की इस 'अपील' को ध्यान से पढ़ें तो पता चलता है कि इस नीति में दिए गए दिशा निर्देशों को कतई ध्यान में नहीं रखा गया है। वर्तमान में अत्यधिक साम्प्रदायिक माहौल में इस मुद्दे पर बहुत ही संवेदनशीलता से काम करना जरूरी है। कई जनजातीय संगठनों ने अभी से ही समान नागरिक संहिता की अवधारणा को सर्वोच्च न्यायालय में चुनौती दे दी है। बिना किसी ड्राफ्ट कानून के यह \"अपील\" समुदायों के ध्रुवीकरण और माहौल को बिगाड़ने के औज़ार के रूप में काम करेगी, खासतौर से जब कई राज्यों के चुनाव नज़दीक आ रहे हैं।"
@@ -333,6 +356,23 @@
         "content": {
           "hi": "हमने एक और निवेदन पर भी हस्ताक्षर किए जो कि बंगलुरू के नेशनल लॉ स्कूल में आयोजित एक मीटिंग से निकल कर आया था। इसमें हमने सामूहिक रूप से यह तर्क दिया था कि \"परामर्श की पूरी प्रक्रिया में जो गम्भीरता और ईमानदारी होनी चाहिए वह नजर नहीं आती। ज़रूरत इस बात की है कि बड़े पैमाने पर चर्चाओं और परामर्श की ईमानदार और प्रतिबद्ध प्रक्रिया हो, इस मकसद के साथ की समानता, विविधता और बहुलवाद के संवैधानिक मूल्यों को सुरक्षित रखा जा सके। प्रश्नावली और परामर्श की प्रक्रिया समस्या की जटिलता के साथ न्याय नहीं करती। इस समय की फौरी ज़रूरत है कानून में सुधार और संस्थागत सुधार जो जेन्डर न्याय की तरफ लेकर जाएं। एक संभावित तरीका यह हो सकता है कि महिलाओं की स्थिति पर बनाई गई उच्च स्तरीय समिति की रिपोर्ट (http://wcd.nic.in/documents/nic-status-women) में निजी कानूनों में सुधार पर दिए गए अध्याय को निजी कानून और संस्थागत कानून में सुधार से जेन्डर न्याय हासिल करने के लिए होने वाली चर्चाओं में इस्तेमाल किया जाए। विधि आयोग ने इस रिपोर्ट को बड़े पैमाने पर प्रचारित किया और उस पर सुझाव मांगे। हमें उन सुधारों पर ध्यान देना होगा जो कि न्याय और कानून की संस्थाओं को हाशिए पर पड़े लोगों तक पहुचाएँ। परामर्श की प्रक्रिया इस प्रकार की होनी चाहिए जो सभी समुदायों को शामिल करे और जो आम व्यक्तियों का आयोग के साथ काम करना संभव बनाए।\" लेकिन जब विधि आयोग के द्वारा ऐसे कोई संकेत नहीं मिले कि वह इस प्रकार के 'जनमत', जिसका कोई उद्देश्य और स्पष्टता नहीं था, को वापस लेने वाले हैं, तो हमने भी अपना एक निवेदन भेज दिया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article218 — image 2",
+              "hi": "लेख 218 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -509,6 +549,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article218 — image 3",
+              "hi": "लेख 218 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इसलिए हम यह फिर से दोहराते हैं कि इससे पहले कि विधि आयोग कानूनों में सुधार के लिए सिफारिशें दे, बहुत सारी जटिलताओं को समझना होगा। कानूनों को संहिताबद्ध करना अपने आप सुधार में नहीं तब्दील होता। विधि आयोग को इस मौके का इस्तेमाल सम्बन्धित मुद्दों पर और बेहतर और बारीक समझ बनाने के लिए करना चाहिए। इसके लिए पहला कदम होगा कि इस प्रश्नावली को वापस लिया जाए और एक व्यापक और गहरी परामर्श की प्रक्रिया को शुरू किया जाए, खास तौर से उन महिला संगठनों के साथ, जो कि इन मुद्दों पर काम और चर्चाएँ करते रहे हैं।"
@@ -568,51 +625,6 @@
         "content": {
           "hi": "मई 2017 में सर्वोच्च न्यायालय ने तीन तलाक के संवैधानिक औचित्य को चुनौती देती हुई सात याचिकाओं को सुना पर इन मामलों पर फैसले को आरक्षित रखा। शुरुआत में तीन तलाक के साथ, निकाह हलाला और बहुविवाह के मामलों को भी सुना जाना था, लेकिन समय की कमी बताते हुए न्यायालय ने केवल तीन तलाक पर बहस सुनने का तय किया। याचिकाकर्त्ता महिलाओं और महिलाओं की तरफ से इन्दिरा जयसिंह, आनन्द ग्रोवर और अमित सिंह चड्डा ने इन रीतियों को अंसवैधानिक और महिला विरोधी ठहराते हुए इन्हें खत्म करने की मांग की, इन सब तर्कों के मूल में यह था कि सभी कानूनों, जिसमें निजी कानून भी शामिल हैं, को समान रुप से सभी नागरिकों, जिसमें महिला और पुरुष दोनों शामिल हैं, सब के मौलिक अधिकारों को सुरक्षित करना चाहिए। इसके विरूद्ध कपिल सिब्बल ने ऑल इंडिया पर्सनल लॉ बोर्ड का पक्ष रखते हुए इन सभी रीतियों को सही ठहराया और कहा कि सभी समाज पित्तृसत्तात्मक हैं और अल्लाह के कानून को एक धर्मनिरपेक्ष कानून द्वारा बदला नहीं जा सकता, क्योंकि यह मानवीय दख़ल से परे हैं। सर्वोच्च न्यायालय ने अपने निर्णय में तीन तलाक को असंवैधानिक करार दिया है और यह भी कहा है कि यह कुरान के भी खिलाफ़ है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article218 — image 1",
-              "hi": "लेख 218 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article218 — image 2",
-              "hi": "लेख 218 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article218 — image 3",
-              "hi": "लेख 218 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

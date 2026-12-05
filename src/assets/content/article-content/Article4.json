@@ -135,8 +135,14 @@
       }
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "That evening, wearing black bands and waving rainbow flags, this ‘miniscule minority’ of LGBTQ people, and hundreds of allies and comrades gathered at Jantar Mantar to loudly proclaim through songs and speeches and slogans that ‘we are ALL queer’. Many other cities across the country also held protests that day."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images editorial-figure",
       "content": [
         {
           "type": "image",
@@ -148,19 +154,7 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "That evening, wearing black bands and waving rainbow flags, this ‘miniscule minority’ of LGBTQ people, and hundreds of allies and comrades gathered at Jantar Mantar to loudly proclaim through songs and speeches and slogans that ‘we are ALL queer’. Many other cities across the country also held protests that day."
-      }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-triptych",
-      "content": [
+        },
         {
           "type": "image",
           "url": "/3.jpg",
@@ -177,7 +171,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "As we combed through the judgment, we saw how the arguments, hidden under the façade of legalese, were riddled with Constitutional inconsistencies, as well asmisconceptions and biases of the judges regarding the community, and a deep sense of homophobia. (For a more detailed critique see http://tinyurl.com/n3jwobq)."
+        "en": "As we combed through the judgment, we saw how the arguments, hidden under the façade of legalese, were riddled with Constitutional inconsistencies, as well as misconceptions and biases of the judges regarding the community, and a deep sense of homophobia. (For a more detailed critique see http://tinyurl.com/n3jwobq)."
       }
     },
     {
@@ -280,6 +274,23 @@
       "content": {
         "en": "While seeking a review of the judgment and open court hearings for the proceedings, as well as a stay of the Supreme Court judgment, the VA377 review petition broadly made the following two arguments: (i) that this is about dignity and equality before anything else and should be decided on those grounds alone and that it must be the Court’s role to do so; and (ii) the fact that a number of affidavits showing the active use of 377 for torture, harassment and blackmail that were filed by VA377 in the Delhi HC were erroneously ignored by the SC who claimed that no such evidence had been provided. We also reinforced other parties’ arguments on misrepresenting the position of the State, not considering arguments under Articles 14, 15, 19 and 21 of the Constitution as was done by the High Court, arguments for the rights of ‘minuscule minorities’ and so on."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article4 — image 8",
+            "hi": "लेख 4 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -542,7 +553,7 @@
         {
           "type": "subHeading",
           "content": {
-            "en": "We the People , Reclaim the Republic"
+            "en": "We the People, Reclaim the Republic"
           },
           "class": "fw-bold manifesto-title"
         },
@@ -871,23 +882,6 @@
         }
       ],
       "variant": "manifesto"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article4 — image 8",
-            "hi": "लेख 4 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1012,8 +1006,14 @@
         "class": "fs-italic"
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "उसी दिन शाम को काले बैंड पहने और इंद्रधनुषी झंडे लहराते, एलजीबीटी लोगों के यह 'न्यूनतम अल्पसंख्यक' और सैंकड़ों सहयोगी एवं साथी जन्तर मन्तर पर इकट्ठा हुए और गीतों, भाषणों और नारों के ज़रिये ज़ोर से घोषणा की कि 'हम सब क्वियर हैं'। देशभर में कई दूसरे शहरों में भी ऐसे प्रदर्शन हुए।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images editorial-figure",
         "content": [
           {
             "type": "image",
@@ -1025,25 +1025,7 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "उसी दिन शाम को काले बैंड पहने और इंद्रधनुषी झंडे लहराते, एलजीबीटी लोगों के यह 'न्यूनतम अल्पसंख्यक' और सैंकड़ों सहयोगी एवं साथी जन्तर मन्तर पर इकट्ठा हुए और गीतों, भाषणों और नारों के ज़रिये ज़ोर से घोषणा की कि 'हम सब क्वियर हैं'। देशभर में कई दूसरे शहरों में भी ऐसे प्रदर्शन हुए।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "जब हमने फैसले को बारीकी से पढ़ा तो हमने पाया कि कानूनी बारीकियों के मुखौटे के पीछे छिपे तर्क संवैधानिक विसंगतियों के साथ समुदाय के बारे में न्यायाधीशों की गलत धारणाओं एवं पूर्वाग्रह और हामोफोबिया की एक गहरी भावना से भरे थे। (अधिक विस्तृत आलोचना के लिए देखें: http://tinyurl.com/n3jwobq)।"
-        }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
+          },
           {
             "type": "image",
             "url": "/3.jpg",
@@ -1056,6 +1038,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब हमने फैसले को बारीकी से पढ़ा तो हमने पाया कि कानूनी बारीकियों के मुखौटे के पीछे छिपे तर्क संवैधानिक विसंगतियों के साथ समुदाय के बारे में न्यायाधीशों की गलत धारणाओं एवं पूर्वाग्रह और हामोफोबिया की एक गहरी भावना से भरे थे। (अधिक विस्तृत आलोचना के लिए देखें: http://tinyurl.com/n3jwobq)।"
+        }
       },
       {
         "type": "paragraph",
@@ -1156,6 +1144,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article4 — image 8",
+              "hi": "लेख 4 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस के साथ ही हम अपने-अपने शहरों की सड़कों पर काबिज थे; पर्चे बांटते हुए, मोमबत्तियां जलाते हुए और ज़ोर से ऐलान करते हुए कि 'हम यहां हैं। हम क्वियर हैं'।"
@@ -1164,7 +1169,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "दिन-रात काम करके, सैंकड़ों क्वियर लोगों ने 15 दिसम्बर 2013 को दुनिया के 24 शहरों में 'विश्व रोष दिवस' (ग्लोबल डे ऑफ रेज) का आयोजन किया: अहमदाबाद, एन आर्बर, बर्लिन, बॉस्टन, केम्ब्रिज, चेन्नई, दिल्ली, गोरखपुर, हैमबर्ग, जोहानसबर्ग, कोलकाता, लंदन, लखनऊ, मंगलौर, मुंबई, मैसूर, न्यूयार्क, पुणे, रिचमंड, सांगली, सिडनी, टोरंटो, वैंकूवर और वाशिंगटन डी सी। पूरे विश्व में संदेश ज़ोरदार और स्पष्ट था - अब वापसी नहीं !"
+          "hi": "दिन-रात काम करके, सैंकड़ों क्वियर लोगों ने 15 दिसम्बर 2013 को दुनिया के 24 शहरों में 'विश्व रोष दिवस' (ग्लोबल डे ऑफ रेज) का आयोजन किया: अहमदाबाद, एन आर्बर, बर्लिन, बॉस्टन, केम्ब्रिज, चेन्नई, दिल्ली, गोरखपुर, हैमबर्ग, जोहानसबर्ग, कोलकाता, लंदन, लखनऊ, मंगलौर, मुंबई, मैसूर, न्यूयार्क, पुणे, रिचमंड, सांगली, सिडनी, टोरंटो, वैंकूवर और वाशिंगटन डी सी। पूरे विश्व में संदेश ज़ोरदार और स्पष्ट था - अब वापसी नहीं!"
         }
       },
       {
@@ -1180,7 +1185,7 @@
           {
             "type": "paragraph",
             "content": {
-              "hi": "ज़रा परे हट, हवा आने दे !"
+              "hi": "ज़रा परे हट, हवा आने दे!"
             }
           },
           {
@@ -1291,7 +1296,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "दिल्ली में, यह कार्यक्रम जिसमें हज़ारों क्वियर लोगों, हमारे परिवारों, दोस्तों, व आंदोलनों के पार सहयोगियों ने भाग लिया, वो रोष, हास्य, नृत्य, कविताओं और जोशीले भाषणों से भरपूर रहा। 'अनपकड़े अपराधी' खामोश नहीं होंगे !"
+          "hi": "दिल्ली में, यह कार्यक्रम जिसमें हज़ारों क्वियर लोगों, हमारे परिवारों, दोस्तों, व आंदोलनों के पार सहयोगियों ने भाग लिया, वो रोष, हास्य, नृत्य, कविताओं और जोशीले भाषणों से भरपूर रहा। 'अनपकड़े अपराधी' खामोश नहीं होंगे!"
         }
       },
       {
@@ -1748,23 +1753,6 @@
           }
         ],
         "variant": "manifesto"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article4 — image 8",
-              "hi": "लेख 4 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

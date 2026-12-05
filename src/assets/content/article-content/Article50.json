@@ -79,6 +79,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article50 — image 1",
+            "hi": "लेख 50 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -287,6 +304,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article50 — image 2",
+            "hi": "लेख 50 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Apart from the lacunae in the rape law (Section 376 IPC), the Indian Evidence Act is also highly objectionable. According to Section 155(4), ‘When a man is prosecuted for rape or an attempt to ravish, it may be shown that the prosecutrix was of generally immoral character.’ On the other hand, Section 54 gives the accused the benefit of doubt, ‘In criminal proceedings (including rape) the fact that the accused person has a bad character is irrelevant, unless evidence has been given that he is a good character.’ In other words, the character of the rapist does not come under scrutiny while that of the rape survivor is open to questioning and examination. It is therefore not surprising that women hesitate to admit to being raped. It is imperative that the outdated Indian Evidence Act, formulated as far back as 1872 needs drastic revisions. That rape has nothing to do with the morality or character of the woman, and is an extreme act of violence against women, needs to become part of the mindset of law-makers and judges alike."
@@ -334,6 +368,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article50 — image 3",
+            "hi": "लेख 50 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Capital punishment is cold blooded execution by the State, legitimised by law. It is a deliberate taking away of the ‘right to life’ in accordance with ‘due procedure of the law.’ When the State abrogates to itself the right to commit violent acts and take away an individual’s life, several contentious issues are involved."
@@ -364,6 +415,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article50 — image 4",
+            "hi": "लेख 50 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Progressive legal changes for women’s rights cannot exist in isolation. We have seen that the ‘shifting of the burden of proof’ to the accused (as introduced in the rape law by the 1983 amendment) has not helped to convict more rapists. If at all women do speak in support of awarding capital punishment for rape, it is out of frustration at the lack of punishment for this horrendous crime. It is out of the horror at child rape, and rape even of infants. It is out of the anguish, the trauma and despair that women who are subjected to rape go through. It is out of the depressing knowledge that most rapists get away with it, often repeatedly. However, quick trial and the certainty of punishment, is more likely to satisfy women that justice will be done."
@@ -380,62 +448,6 @@
       "content": {
         "en": "Arguing against capital punishment for rape in no way implies that the sentence for rapists should be reduced. Opposing death penalty in no way implies leniency towards rapists. Rape is a heinous crime which must be severely punished. For that, legal processes must be streamlined in order to bring the culprits to book. Swift and effective action by the legal system is more likely to act as a deterrent. The reasons for increasing violence against women have to be addressed, and preventive measures put into place. However, arming the State with the power to kill, and legitimising that power in the form of capital punishment has far-reaching ramifications. A powerful State conversely means weaker citizens, including women. Weaker the women, the more vulnerable they will be to male violence. Social and cultural transformation, and changes in attitudes to women are essential in order to change equations in society, so that men can no longer assert power over women."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article50 — image 1",
-            "hi": "लेख 50 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article50 — image 2",
-            "hi": "लेख 50 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article50 — image 3",
-            "hi": "लेख 50 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article50 — image 4",
-            "hi": "लेख 50 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -457,6 +469,23 @@
         "content": {
           "hi": "सबसे महत्वपूर्ण बात जिससे अपराधियों को वास्तव में अपराध करने से रोका जा सकता है वह है कि निश्चित और अनिवार्य रूप से दण्ड का मिलना, न कि दण्ड का सख्त और भयावह होना। भारत में बलात्कार के मामलों में सजा पाने वाले केवल 4 प्रतिशत रहे हैं, जैसा कि स्वयं गृह मंत्री, एल० के० आडवानी ने लोकसभा में बताया। वास्तव में यह संख्या और भी कम है। भंवरी देवी के बहुचर्चित मामले में, गूजर समूह ने सरकार द्वारा चलाए जा रहे महिला विकास कार्यक्रम की एक साधिन भंवरी देवी के साथ बलात्कार किया क्योंकि वह गूजर जाति में प्रचलित बाल विवाह प्रथा का विरोध कर रही थी।  किन्तु जयपुर न्यायालय में बलात्कारियों को इस आधार पर रिहा कर दिया गया कि पूरे सबूत नहीं थे।  इसी तरह हाल ही में जलगांव यौन शोषण मामले में मुख्य अभियुक्त ओंकार संकपाले को मुम्बई न्यायालय ने बरी कर दिया, जबकि एक विशेष न्यायालय द्वारा उसे ७ साल की सजा दी गई थी। इस मामले में भी न्यायालय ने वही घिसे पिटे कारण दिये है: जैसे ठोस सबूत न मिलना, महिला का अन्य पुरुषों के साथ शारीरिक सम्बन्ध होना और प्रथम सूचना रिपोर्ट देरी से दर्ज कराना। इस प्रकार के निर्णयों से अनेकों बलात्कारियों और युवा औरतों को आतंकित और ब्लैकमैल करने वालों को स्पष्ट रूप से यह संकेत दिए गए हैं कि इस प्रकार के घिनौने अपराध करने के बाद भी उनका कोई कुछ भी बिगाड़ नहीं सकता।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article50 — image 1",
+              "hi": "लेख 50 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -666,6 +695,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article50 — image 2",
+              "hi": "लेख 50 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "बलात्कार कानून में कमियों के अलावा भारतीय प्रमाण कानून (Indian Evidence Act) में भी अनेक आपत्तिजनक प्रावधान हैं।  जैसे कि सेक्शन 155 (4) के अनुसार, जब एक आदमी पर बलात्कार के लिए मुकदमा दायर किया जाता है तो मुकदमा दायर करने वाली औरत के चरित्र पर सवाल उठाए जा सकते हैं।  दूसरी तरफ सेक्शन 54 अपराधी को संदेह का लाभ देता है।  यानि कि आपराधिक मामलों में यह तथ्य कि दोषी व्यक्ति चरित्रहीन है कोई मायने नहीं रखता। इसलिए आश्चर्य नहीं कि औरतें अपने साथ हुए बलात्कार को मानने में संकोच करती हैं।  यह बहुत ज़रूरी है कि 1872 में बनाए गए इस कानून में ज़बरदस्त बदलाव लाए जाऐं।  कानून निर्माताओं और न्यायधीशों की सोच में परिवर्तन लाने की भी सख़्त ज़रूरत हैं ताकि वे समझें कि बलात्कार औरत के विरुद्ध हिंसा का घृणित रूप है जिसका उसके चरित्र और नैतिकता से कोई सम्बन्ध नहीं है।"
@@ -688,6 +734,23 @@
         "content": {
           "hi": "मृत्युदण्ड की अनिवार्य सज़ा न्याय के भी विरूद्ध जाता है। भारत का उच्चतम न्यायालय मृत्युदण्ड को ऐसे चुने हुए अपराधों के लिए सुरक्षित रखता है, जहाँ अपराध हर शक और सन्देह से ऊपर सिद्ध हो चुका हो।  अतः न्यायाधीश भी बलात्कार के लिए दोषी को मृत्युदण्ड देने में हिचकिचाएंगें क्योंकि यह दण्ड अपरिवर्तनीय है।  इस का परिणाम यह होगा कि बलात्कार के मामलों में जुर्म साबित होना और दण्ड मिलना और भी कम हो जाएगा। महिला आन्दोलन की सक्रिय कार्यकर्ता और वकील फ्लेविया एगनेस ने बलात्कार के मामलों का गहन अध्ययन कर के यह बात बताई की सजा सख्त कर देने से अपराध सिद्ध करने के मामले कम हो गए।  फिर इस बात पर भी ध्यान देना चाहिए कि अधिकतर बलात्कार जाने पहचाने लोगों या रिश्तेदारों द्वारा किए जाते हैं। छोटी बच्चियों के मामलों में अधिकतर अपराधी चाचा, ताऊ, रिश्ते के भाई, पिता और परिवार के मित्रों में से होते हैं। अत: ऐसे मामलों में जहाँ निकट सम्बन्धी या मित्र या परिवार का कोई सदस्य अपराध में शामिल हो, मृत्युदण्ड के खौफ से मामला ही दर्ज नहीं कराया जाएगा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article50 — image 3",
+              "hi": "लेख 50 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -721,60 +784,9 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "यदि कुछ औरतें बलात्कार के लिए मृत्युदण्ड की सज़ा का समर्थन करती है तो वह इस घोर निराशा की वजह से है, जो इस कुकृत्य के लिए बलात्कारियों को सजा ना मिलने से उत्पन्न होती है। यह निराशा बच्चियों और शिशुओं के बलात्कारों की वीभत्सता से और बढ़ जाती है। यह प्रतिक्रिया उन औरतों के गुस्से, मानसिक आघात और निराशा से भी उत्पन्न होती है, जिनका बलात्कार होता है। यह निराशाजनक तथ्य कि अधिकतर बलात्कारी सजा पाए बिना छूट जाते हैं, भी औरतों के लिए घोर निराशा की स्थिति उत्पन्न करते हैं। इसलिए मुकदमों में फ़ौरन कार्यवाही और दण्ड मिलने का आश्वासन उन्हें यह सन्तोष देगा, कि उनके साथ न्याय होगा।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "ज़्यादा महत्व की बात यह है कि छानबीन के तौर तरीकों में सुधार किया जाए, जिससे बलात्कार की शिकार महिला से पूछताछ के दौरान संवेदनशीलता से पेश आया जाए। बलात्कार की शिकार औरतों के लिए राहत केन्द्र, समय पर डाक्टरी सहायता और दूसरे समर्थन ढांचे, बलात्कार की शिकार औरतों को राहत देने में महत्वपूर्ण हो सकते हैं। मुआवज़ा और मुआवज़ा देने के लिए प्रस्तावित बोर्ड की स्थापना भी मदद दे सकती है। बलात्कार के विरूद्ध अपनी बात रखने का मतलब यह नहीं है कि बलात्कारियों के लिए दण्ड कम किया जाए। ना हीं मृत्युदण्ड का विरोध करने का अर्थ है कि बलात्कार करने वालों से नरमी से पेश आया जाए। बलात्कार एक वीभत्स और जघन्य अपराध है और इसके लिए कड़ी सज़ा दी जानी चाहिए। इसके लिए कानूनी प्रक्रियाओं में इस प्रकार सुधार किया जाना चाहिए कि अपराधी को सजा मिले। शीघ्र और प्रभावशाली कार्य प्रणाली अपनाने से ही यह अपराध कम हो सकता है। महिलाओं के विरूद्ध हिंसात्मक घटनाओं को प्रकाश में ला कर उन्हें रोकने के प्रयास आवश्यक हैं। फिर भी राज्य को मृत्युदण्ड के रूप में मारने का अधिकार देने के दूरगामी परिणाम हो सकते हैं। शक्तिशाली सरकार का अर्थ है कमज़ोर नागरिक, जिनमें महिलाएं भी शामिल हैं। महिलाऐं जितनी कमज़ोर होगीं उतना ही पुरुषों द्वारा हिंसात्मक उत्पीड़न का शिकार होगीं। सामाजिक और सांस्कृतिक परिवर्तन और महिलाओं के प्रति व्यवहार में बदलाव आवश्यक है जिससे शक्ति सम्बन्धों को बदला जा सके ताकि पुरुष औरतों पर अपनी ताकत का इस्तेमाल न कर सकें।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article50 — image 1",
-              "hi": "लेख 50 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article50 — image 2",
-              "hi": "लेख 50 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article50 — image 3",
-              "hi": "लेख 50 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/4.jpg",
@@ -787,6 +799,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यदि कुछ औरतें बलात्कार के लिए मृत्युदण्ड की सज़ा का समर्थन करती है तो वह इस घोर निराशा की वजह से है, जो इस कुकृत्य के लिए बलात्कारियों को सजा ना मिलने से उत्पन्न होती है। यह निराशा बच्चियों और शिशुओं के बलात्कारों की वीभत्सता से और बढ़ जाती है। यह प्रतिक्रिया उन औरतों के गुस्से, मानसिक आघात और निराशा से भी उत्पन्न होती है, जिनका बलात्कार होता है। यह निराशाजनक तथ्य कि अधिकतर बलात्कारी सजा पाए बिना छूट जाते हैं, भी औरतों के लिए घोर निराशा की स्थिति उत्पन्न करते हैं। इसलिए मुकदमों में फ़ौरन कार्यवाही और दण्ड मिलने का आश्वासन उन्हें यह सन्तोष देगा, कि उनके साथ न्याय होगा।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "ज़्यादा महत्व की बात यह है कि छानबीन के तौर तरीकों में सुधार किया जाए, जिससे बलात्कार की शिकार महिला से पूछताछ के दौरान संवेदनशीलता से पेश आया जाए। बलात्कार की शिकार औरतों के लिए राहत केन्द्र, समय पर डाक्टरी सहायता और दूसरे समर्थन ढांचे, बलात्कार की शिकार औरतों को राहत देने में महत्वपूर्ण हो सकते हैं। मुआवज़ा और मुआवज़ा देने के लिए प्रस्तावित बोर्ड की स्थापना भी मदद दे सकती है। बलात्कार के विरूद्ध अपनी बात रखने का मतलब यह नहीं है कि बलात्कारियों के लिए दण्ड कम किया जाए। ना हीं मृत्युदण्ड का विरोध करने का अर्थ है कि बलात्कार करने वालों से नरमी से पेश आया जाए। बलात्कार एक वीभत्स और जघन्य अपराध है और इसके लिए कड़ी सज़ा दी जानी चाहिए। इसके लिए कानूनी प्रक्रियाओं में इस प्रकार सुधार किया जाना चाहिए कि अपराधी को सजा मिले। शीघ्र और प्रभावशाली कार्य प्रणाली अपनाने से ही यह अपराध कम हो सकता है। महिलाओं के विरूद्ध हिंसात्मक घटनाओं को प्रकाश में ला कर उन्हें रोकने के प्रयास आवश्यक हैं। फिर भी राज्य को मृत्युदण्ड के रूप में मारने का अधिकार देने के दूरगामी परिणाम हो सकते हैं। शक्तिशाली सरकार का अर्थ है कमज़ोर नागरिक, जिनमें महिलाएं भी शामिल हैं। महिलाऐं जितनी कमज़ोर होगीं उतना ही पुरुषों द्वारा हिंसात्मक उत्पीड़न का शिकार होगीं। सामाजिक और सांस्कृतिक परिवर्तन और महिलाओं के प्रति व्यवहार में बदलाव आवश्यक है जिससे शक्ति सम्बन्धों को बदला जा सके ताकि पुरुष औरतों पर अपनी ताकत का इस्तेमाल न कर सकें।"
+        }
       }
     ]
   }

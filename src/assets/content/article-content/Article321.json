@@ -7,18 +7,6 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Example 1: The Muslim Women (Protection of Rights on Marriage) Ordinance, (known as the Triple Talaq Bill) was rushed through the Lok Sabha, but got stuck in the Rajya Sabha because of many objections to it! So the government promulgated an ordinance in Sept 2018, and repromulgated it in Jan 2019!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Example 2: The Aadhaar and Other Laws (Amendment) Bill was rushed through the Lok Sabha in Jan 2019. Criticised for prioritising the demands of companies over the needs and privacy of citizens, it was not even tabled in the Rajya Sabha. And instead, disingenuously pushed through as an ordinance in Feb 2019!"
-      }
-    },
-    {
       "type": "imageCombo",
       "class": "newsletter-images newsletter-single",
       "content": [
@@ -34,6 +22,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Example 1: The Muslim Women (Protection of Rights on Marriage) Ordinance, (known as the Triple Talaq Bill) was rushed through the Lok Sabha, but got stuck in the Rajya Sabha because of many objections to it! So the government promulgated an ordinance in Sept 2018, and repromulgated it in Jan 2019!"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Example 2: The Aadhaar and Other Laws (Amendment) Bill was rushed through the Lok Sabha in Jan 2019. Criticised for prioritising the demands of companies over the needs and privacy of citizens, it was not even tabled in the Rajya Sabha. And instead, disingenuously pushed through as an ordinance in Feb 2019!"
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -44,6 +44,23 @@
           "hi": "यह विचार वास्तव में दिलचस्प है कि किस तरह रोज़मर्रा की ज़िन्दगी और उससे जुड़े मुद्दों के सम्बन्ध में केन्द्रीय सरकार बार-बार लोकतान्त्रिक और परामर्श पर आधारित प्रक्रियाओं को दरकिनार कर अध्यादेशों माध्यम से एकतरफा शासन चला रही है। इसका सीधा मतलब यही है कि जो समूह इस अध्यादेश से प्रभावित हो रहे हैं, वह प्रकिया का हिस्सा नहीं थे और उनकी आवाज़ सरकार द्वारा नहीं सुनी गयी। भले ही मुद्दों पर कितना ही हंगामा क्यूँ न हुआ हो। अध्यादेश केंद्रीय मंत्रिमंडल की सिफारिश पर भारत के राष्ट्रपति द्वारा जारी अस्थायी कानून हैं और यह तभी जारी किया जा सकता है जब संसद सत्र में न हो। लेकिन एक के बाद एक अध्यादेश आने से ऐसा लगता है कि यह सरकार संसद सत्रों के पूरा होने का इंतज़ार करती है ताकि वह चुपके से अध्यादेशों को बिना विचार विमर्श कर पारित कर दे। तो हमे सरकार की इन गतिविधियों को किस प्रकार से देखना समझना चाहिए? कानूनी विकल्प के दुरुपयोग के रूप में? विवादित विधेयकों को राज्य सभा के सदन में, जहां सरकार का बहुमत नहीं है, वहाँ परीक्षण से बचाव के रास्ते के रूप में? या फिर अपनी एक तरफ़ा सोच लोगों पर थोपने के साधन के रूप में?"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article321 — image 1",
+              "hi": "लेख 321 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -88,23 +105,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article321 — image 1",
-              "hi": "लेख 321 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

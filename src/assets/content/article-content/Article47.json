@@ -3,7 +3,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "The gang rape of a student of Delhi University in July this year sent shock waves through the campus and highlighted the high prevalence of violence faced by women students. A campaign for violence against women emerged, and a broad forum, Coalition for Safe University (CSU) was formed, comprising the Forum Against Sexual Harassment, Progressive Students Union, Democratic Students Union, All India Students Association,-Saheli and Stree Adhikar Sangathan. For the ﬁrst time, Women's Development Centres (WDCs) of K.M. College, Satyawati College (E) and Miranda House also joined the campaign, which has been highlighting issues raised by FASH and other students groups over the last several years."
+        "en": "The gang rape of a student of Delhi University in July this year sent shock waves through the campus and highlighted the high prevalence of violence faced by women students. A campaign for violence against women emerged, and a broad forum, Coalition for Safe University (CSU) was formed, comprising the Forum Against Sexual Harassment, Progressive Students Union, Democratic Students Union, All India Students Association,-Saheli and Stree Adhikar Sangathan. For the first time, Women's Development Centres (WDCs) of K.M. College, Satyawati College (E) and Miranda House also joined the campaign, which has been highlighting issues raised by FASH and other students groups over the last several years."
       }
     },
     {
@@ -13,26 +13,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "While the Proctor‘s office did convene a few meetings with the WDC co-ordinators, members of the Coalition, University and police officials, and barricades to slow down the traffic outside the Women's hostels on Chhatra Marg were provided, sustained mechanisms to ensure safety for women in Delhi University still remain wanting. After pressure by the Coalition, an Interim Apex Committee was set up in September 2002. Yet, no meeting of the Apex Committee has taken place till date. The Committees in the colleges and departments have been constituted in an ad hoc manner, most of them having no presence of a women's group. A delegation of CSU met the VC Prof Deepak Nayyar on 29th November and submitted a memorandum reiterating the demands of adequate lighting and more women's hostels, and requested a time-frame within which the Policy would be adopted. Disappointingly, the VC did not give any assurances about considering even a single demand."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "But it is clear that the adoption of the Policy and creation of complaints mechanisms by themselves will not be sufficient to deal with the problem. It is crucial to reach out to people and stress that it is vital to break the silence, recognise the problem and extend help to the affected women. A neighbourhood campaign was started in the areas around the University and plays on the theme of sexual harassment were performed, leaflets distributed and discussions held, with the central message that it is the responsibility of every resident to ensure that violence against women would not be tolerated in their locality."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The experience of the coalition has been a mix of some positive and many negative experiences. The response of the city administration and the University administration has shown that despite repeated incidences of sexual harassment and rape of women on the campus and in the city in general, women's safety remains a low priority issue. While many women students joined the Coalition and took on leadership of the different activities, we hope that in the future more students will join the coalition, especially from colleges spread across the city so that issues of safety of women in non—north campus colleges can also be addressed."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -44,7 +26,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "While the Proctor‘s office did convene a few meetings with the WDC co-ordinators, members of the Coalition, University and police officials, and barricades to slow down the traffic outside the Women's hostels on Chhatra Marg were provided, sustained mechanisms to ensure safety for women in Delhi University still remain wanting. After pressure by the Coalition, an Interim Apex Committee was set up in September 2002. Yet, no meeting of the Apex Committee has taken place till date. The Committees in the colleges and departments have been constituted in an ad hoc manner, most of them having no presence of a women's group. A delegation of CSU met the VC Prof Deepak Nayyar on 29th November and submitted a memorandum reiterating the demands of adequate lighting and more women's hostels, and requested a time-frame within which the Policy would be adopted. Disappointingly, the VC did not give any assurances about considering even a single demand."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/2.png",
@@ -57,6 +51,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "But it is clear that the adoption of the Policy and creation of complaints mechanisms by themselves will not be sufficient to deal with the problem. It is crucial to reach out to people and stress that it is vital to break the silence, recognise the problem and extend help to the affected women. A neighbourhood campaign was started in the areas around the University and plays on the theme of sexual harassment were performed, leaflets distributed and discussions held, with the central message that it is the responsibility of every resident to ensure that violence against women would not be tolerated in their locality."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The experience of the coalition has been a mix of some positive and many negative experiences. The response of the city administration and the University administration has shown that despite repeated incidences of sexual harassment and rape of women on the campus and in the city in general, women's safety remains a low priority issue. While many women students joined the Coalition and took on leadership of the different activities, we hope that in the future more students will join the coalition, especially from colleges spread across the city so that issues of safety of women in non—north campus colleges can also be addressed."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -74,10 +80,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article47 — image 1",
+              "hi": "लेख 47 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "ज्ञापन के बाद हालांकि अनुशासन अधिकारियों ने महिला विकास केंद्रों और कोलिशन के सदस्यों के साथ तथा विश्वविद्यालय और पुलिस के अधिकारियों के साथ कुछ सभाएं की और छात्र मार्ग पर स्थित महिला आवास-गृहों के बाहर यातायात को कम करने के लिए अवरोधकों का भी प्रबंध किया, लेकिन दिल्ली विश्वविद्यालय परिसर में महिलाओं की सुरक्षा हेतु दूरगामी और नियमित प्रणालियां विकसित करने में अभी भी बहुत कुछ बाकी है। कोलिशन द्वारा दबाव डालने के कारण, सितंबर 2002 में एक अंतरिम एपेक्स कमेटी का गठन किया गया लेकिन इस कमेटी की अभी तक एक भी मीटिंग नहीं हुई। कालिजों और विभागों में भी कमेटियों का गठन बहुत ही सरसरी तौर पर किया गया और उनमें से कईयों में किसी महिला संगठन को शामिल भी नहीं किया गया। 29 नवंबर को कोलिशन का एक प्रतिनिधि-मंडल कुलपति प्रोफेसर दीपक नय्यर से मिला और उन्हें एक ज्ञापन दिया जिसमें परिसर में उचित प्रकाश व्यवस्था और महिलाओं के लिए अधिक आवास गृहों का प्रबंध करने की मांगों को दुहराया गया और एक समय-सीमा के अंदर यौनिक उत्पीड़न के मामलों के लिए नीति बनाने का निवेदन किया। लेकिन प्रतिनिधि मंडल को निराश हो कर लौटना पड़ा क्योंकि उन्होंने एक भी मांग को पूरा करने का कोई आश्वासन नहीं दिया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article47 — image 2",
+              "hi": "लेख 47 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -160,34 +200,6 @@
           "hi": "वो लौट आई...."
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article47 — image 1",
-              "hi": "लेख 47 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article47 — image 2",
-              "hi": "लेख 47 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

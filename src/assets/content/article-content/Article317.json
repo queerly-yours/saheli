@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article317 — image 2",
+            "hi": "लेख 317 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Before we could raise our fist in protest, the flawed Bill was passed by the Lok Sabha. Shockingly, but not really, given the colour of the Lok Sabha these days, the Bill did not take into considerations the critiques of the community or the recommendations of the Standing Committee, to which it had been previously referred to."
@@ -43,6 +60,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article317 — image 3",
+            "hi": "लेख 317 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Another damaging provision of the Bill is that it demands transpersons to submit to a certification process before a panel of doctors and psychiatrists to determine their gender, which, if at all, will only be recognised after a mandatory Sex Reassignment Surgery!"
@@ -61,6 +95,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article317 — newsletter illustration 4",
+            "hi": "लेख 317 — पत्रिका का चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "A whole new set of petitions were filed by well known people such as dancer Navtej Johar, journalist Sunil Mehra, chef Ritu Dalmia, hoteliers Aman Nath and Keshav Suri and business executive Ayesha Kapur. Strangely enough, the Court gave this petition priority over the much-pending curative petitions. In wake of this, what came to be known as celebrity petitions, fresh interventions were filed by mental health professionals, academics, parents of LGBTQ folks, as well as by Voices Against 377."
@@ -71,6 +122,23 @@
       "content": {
         "en": "In July, Saheli also participated in a national level meeting organised in Delhi by the Lawyers Collective  (LC), to collectively strategize and get inputs from the community and lawyers about the case. The meeting was well attended by activists and lawyers who have been associated with the case since early 2000s but, unfortunately, neither the celebrity petitioners, nor the lawyers representing them were present at this meeting. The only reason to record this today would be to acknowledge that when Naz Foundation filed its original petition challenging Sec 377, on the grounds that criminalisation of homosexual activity was impairing their health awareness work, the community challenged their making such a unilateral move, without any consultations with the community. Ever since then, it is to their (and everyone else's credit) that the legal struggle against Sec 377 has been a consultative one, that weighed in all pros and cons before taking action."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article317 — newsletter illustration 5",
+            "hi": "लेख 317 — पत्रिका का चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -89,6 +157,23 @@
       "content": {
         "en": "Justice D. Y. Chandrachud said, \"what is the 'order of nature'?\" The state cannot decide the boundaries between what is permissible or not. Sec 377 is based on deep rooted gender stereotypes. It persecutes people. It is a majoritarian impulse to subjugate a sexual minority to live in silence.\""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article317 — newsletter illustration 6",
+            "hi": "लेख 317 — पत्रिका का चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -119,6 +204,23 @@
       "content": {
         "en": "In the last few months, there have been several pride marches across the country. One thing they have all had in common (not 377 anymore! yipee), was the sense of euphoria, unreserved celebration, and the sheer numbers! Yes, more numbers than we have had at marches before. Saheli attended the Delhi Queer Pride march, and how could we not, given that the 11th Delhi Queer Pride was inviting all 'to dance, flirt, love, and share all your rainbow feelings on the streets of Delhi'. On that last Sunday of November, in that sea of rainbow flags, it was heartening to see posters challenging everyone to 'Smash Brahminical Patriarchy'. And that we will, one at a time."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article317 — newsletter illustration 7",
+            "hi": "लेख 317 — पत्रिका का चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -613,96 +715,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article317 — image 2",
-            "hi": "लेख 317 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article317 — image 3",
-            "hi": "लेख 317 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article317 — newsletter illustration 4",
-            "hi": "लेख 317 — पत्रिका का चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article317 — newsletter illustration 5",
-            "hi": "लेख 317 — पत्रिका का चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article317 — newsletter illustration 6",
-            "hi": "लेख 317 — पत्रिका का चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article317 — newsletter illustration 7",
-            "hi": "लेख 317 — पत्रिका का चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -724,6 +736,23 @@
         "content": {
           "hi": "जब कानून बनते हैं, तो मुख्य धारा उससे पीछे नहीं रह सकती है? लेस्बियन फिल्म 'एक लड़की को देखा तो ऐसा लगा' को अच्छी प्रतिक्रिया मिली, उद्योग घरों द्वारा पैसे कमाने के लिए इंद्रधनुषी 'लोगो' बनाना, दक्षिणी दिल्ली के बड़े रेस्टोरेंट्स में इंद्रधनुषी झंडे लगाना, और हमारे सहयोगी और रिश्तेदारों का हमें अश्स्वासन दिलाना कि हम 'नार्मल' हैं, जहाँ एक तरफ यह सब सही लग रहा था, वहां दूसरी तरफ एक अलग ही क्रांति शुरू हो रही है, (शुरू नहीं, भड़क रही है), जब हम ट्रांसजेंडर व्यक्तियों (अधिकारों का संरक्षण) विधेयक 2018 के रूप में, नालसा फैसले की रूह के साथ विश्वासघात देख रहे हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article317 — image 2",
+              "hi": "लेख 317 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -750,6 +779,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article317 — image 3",
+              "hi": "लेख 317 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस विधेयक का एक और हानिकारक प्रावधान है कि ट्रांस व्यक्तियों को एक प्रमाणीकरण प्रक्रिया से गुज़रना अनिवार्य कर दिया गया है, जिसमे चिकित्सकों और मनोविज्ञानिक का पैनल तय करेंगे कि उनका जेंडर क्या है जिसे केवल अनिवार्य लिंग रीआसिनमेंट सर्जरी के बाद ही जाना जा सकता है, और फिर भी पूर्णतया नहीं।"
@@ -774,6 +820,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article317 — newsletter illustration 4",
+              "hi": "लेख 317 — पत्रिका का चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जाने-माने व्यक्तियों द्वारा कई याचिकाएं दायर की गईं, जैसे कि नृत्यक - नवतेज जोहर, पत्रकार - सुनील महरा, शेफ - ऋतू डालमिआ, होटेलिएर - अमन नाथ और केशव सूरी, और उद्योग प्रबंधक - आयेशा कपूर। अजीब बात है कि कोर्ट ने इस याचिका को अन्य पहले से चल रही याचिकाओं के मुकाबले प्राथमिकता दी। इन सेलिब्रिटी याचिकाओं के चलते मानसिक स्वास्थय व्यवसायी, शिक्षक, LGBTQ लोगों के माता पिता और Voices Against 377 ने नए हस्तक्षेप डाले।"
@@ -786,9 +849,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article317 — newsletter illustration 5",
+              "hi": "लेख 317 — पत्रिका का चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "जुलाई 2018 के बाद कोर्ट में कार्यवाही गरमा गई, जब पांच 5 न्यायाधीश वाला संवैधानिक पीठ बनाया गया जिसके सदस्य थे - मुख्य न्यायाधीश दीपक मिश्रा, न्यायाधीश डी. व्हाई. चंद्रचूड़, इंदु मल्होत्रा, रोहिंटन ए. फ. नरीमन और ए. म. खनविलकर - और उन्होंने याचिकाओं पर सुनवाई शुरू कर दी। बहरहाल, सितम्बर 2018 में, निर्णय के दिन, सुप्रीम कोर्ट का कोर्ट नंबर 1, उम्मीद, आशा, और क्वियर व्यक्तियों से उमड़ रहा था। कमरे के बाहर अनेक लोग खड़े हुए थे, फैसला सुनने के लिए। जैसे ही निर्णय पढ़ा जाना शुरू हुआ तो हर्ष से सब चिल्लाने लगे, आंसू उमड़ आये, दोहराने योग्य नारे सुनाई दिए और '69' की ओर गुस्ताख़ इशारे भी (आखिर यह सितम्बर का छठा दिन था !) जैसे आजकल की चलन है, हम सब अपने फोन और व्हाट्सप्प पर यह खबर फैलाने लगे। फैसले में लैंगिकता को गरिमा, पारस्परिक सम्मान और समानता कहा गया। भारतीय संविधान की धारा 14, 15, 19 और 21 का आह्वान किया गया और हमारी बराबरी, जीविका, स्वतंत्रता और बिना भेदभाव की जीवन जीने की अधिकार की पुष्टि की गई।"
+          "hi": "जुलाई 2018 के बाद कोर्ट में कार्यवाही गरमा गई, जब पांच 5 न्यायाधीश वाला संवैधानिक पीठ बनाया गया जिसके सदस्य थे - मुख्य न्यायाधीश दीपक मिश्रा, न्यायाधीश डी. व्हाई. चंद्रचूड़, इंदु मल्होत्रा, रोहिंटन ए. फ. नरीमन और ए. म. खनविलकर - और उन्होंने याचिकाओं पर सुनवाई शुरू कर दी। बहरहाल, सितम्बर 2018 में, निर्णय के दिन, सुप्रीम कोर्ट का कोर्ट नंबर 1, उम्मीद, आशा, और क्वियर व्यक्तियों से उमड़ रहा था। कमरे के बाहर अनेक लोग खड़े हुए थे, फैसला सुनने के लिए। जैसे ही निर्णय पढ़ा जाना शुरू हुआ तो हर्ष से सब चिल्लाने लगे, आंसू उमड़ आये, दोहराने योग्य नारे सुनाई दिए और '69' की ओर गुस्ताख़ इशारे भी (आखिर यह सितम्बर का छठा दिन था!) जैसे आजकल की चलन है, हम सब अपने फोन और व्हाट्सप्प पर यह खबर फैलाने लगे। फैसले में लैंगिकता को गरिमा, पारस्परिक सम्मान और समानता कहा गया। भारतीय संविधान की धारा 14, 15, 19 और 21 का आह्वान किया गया और हमारी बराबरी, जीविका, स्वतंत्रता और बिना भेदभाव की जीवन जीने की अधिकार की पुष्टि की गई।"
         }
       },
       {
@@ -804,6 +884,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article317 — newsletter illustration 6",
+              "hi": "लेख 317 — पत्रिका का चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "मुख्य न्यायाधीश दीपक मिश्रा ने कहा, \"मैं जो हूँ सो हूँ, मुझे ऐसे ही स्वीकार करो। \""
@@ -816,6 +913,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article317 — newsletter illustration 7",
+              "hi": "लेख 317 — पत्रिका का चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "जगह जगह में प्राइड मार्च"
@@ -824,7 +938,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "पिछले कुछ महीनों में देश में कई गौरव प्रदर्शन निकाले गए। उन सब में एक बात सामान्य थी (शुक्र है 377 नहीं), और वह था उत्साह का बोध, अबाध खुशी का जशन और निरि संख्या ! हाँ, पहले प्रदर्शनों से ज़्यादा  तादाद में लोग। सहेली ने भी दिल्ली क्वियर प्राइड परेड में हिस्सा लिया, और लेते कैसे नहीं, ग्यारवीं दिल्ली क्वियर प्राइड ने सब को नाचने, मस्ती करने, प्यार करने और अपने सतरंगी भावनाओं को बाँटने के लिए आमंत्रित किया था। उस नवंबर के आखरी रविवार में उन सतरंगी झंडों के समुद्र में, \"ब्राह्मण पितृसत्ता को तोड़ो\" के पोस्टर देखकर दिल खुश हो गया। और हम उसे तोड़ के ही रहेंगे - एक के बाद एक।"
+          "hi": "पिछले कुछ महीनों में देश में कई गौरव प्रदर्शन निकाले गए। उन सब में एक बात सामान्य थी (शुक्र है 377 नहीं), और वह था उत्साह का बोध, अबाध खुशी का जशन और निरि संख्या! हाँ, पहले प्रदर्शनों से ज़्यादा  तादाद में लोग। सहेली ने भी दिल्ली क्वियर प्राइड परेड में हिस्सा लिया, और लेते कैसे नहीं, ग्यारवीं दिल्ली क्वियर प्राइड ने सब को नाचने, मस्ती करने, प्यार करने और अपने सतरंगी भावनाओं को बाँटने के लिए आमंत्रित किया था। उस नवंबर के आखरी रविवार में उन सतरंगी झंडों के समुद्र में, \"ब्राह्मण पितृसत्ता को तोड़ो\" के पोस्टर देखकर दिल खुश हो गया। और हम उसे तोड़ के ही रहेंगे - एक के बाद एक।"
         }
       },
       {
@@ -933,7 +1047,7 @@
       {
         "type": "subHeading",
         "content": {
-          "hi": "उस विजय की ओर, सदैव !"
+          "hi": "उस विजय की ओर, सदैव!"
         }
       },
       {
@@ -1098,96 +1212,6 @@
             "content": {
               "hi": "कानून की दृष्टि से हमें अपराधी होने के लेबल से छुटकारा पाने में 25 साल लगे, परन्तु हमारे जीवन के सम्बन्ध में यह एक जीवनकाल की तरह था और रहेगा। इस केस का घटनाक्रमः"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article317 — image 2",
-              "hi": "लेख 317 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article317 — image 3",
-              "hi": "लेख 317 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article317 — newsletter illustration 4",
-              "hi": "लेख 317 — पत्रिका का चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article317 — newsletter illustration 5",
-              "hi": "लेख 317 — पत्रिका का चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article317 — newsletter illustration 6",
-              "hi": "लेख 317 — पत्रिका का चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article317 — newsletter illustration 7",
-              "hi": "लेख 317 — पत्रिका का चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

@@ -13,26 +13,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Although Davi eventually slowed down her political activism, she remained politically active in somewhat more invisible ways - with Saheli as well as with other activists and movements. She was an avid reader, always keen to deepen her political understanding. Her house remained a place abuzz with various kinds of political meetings and discussions, and at the same time also a refuge for all who needed space, whenever they needed it. Despite her differences on many issues and her unhappiness over the shrinking of spaces to express ideas and debate, she remained a friend and comrade that activists from Delhi and elsewhere (in the country and the world) could always rely on. For a drink, a smile, a home, and a good, old fashioned political debate."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Davi loved to travel, try different world cuisines, and do 'addebaazi' - sing, dance, smoke and drink with friends. And yet, she had the ability to build deep, long lasting, meaningful relationships. Her life was a reflection of her politics. Breaking away from familial spaces (and even challenging those who made her feel guilty for leaving her children behind when she first left her marital home), she personified the feminist slogan that 'personal is political' and lived her life in the spirit of sisterhood, non-competitiveness, and great sensitivity towards the underprivileged."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "At the meeting held in Delhi in Davi's memory on 18 June 2016, the packed room of women and men remembered her vividly, even those who hadn't met her in recent times. The anecdotes flowed, fond and easy. From friends who spoke about how she taught them the art of making chapatis to those who recalled invaluable lessons on how to sustain friendships. Those who remembered her warmth and others her commitment to perfection, both as an activist and as a professional. Old and young ones who spoke about how she inspired us by example to create feminist worlds in which political and personal solidarities are inseparable. As Davi will always be from our hearts, and our politics."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images editorial-figure",
       "content": [
         {
           "type": "image",
@@ -59,8 +41,20 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "Although Davi eventually slowed down her political activism, she remained politically active in somewhat more invisible ways - with Saheli as well as with other activists and movements. She was an avid reader, always keen to deepen her political understanding. Her house remained a place abuzz with various kinds of political meetings and discussions, and at the same time also a refuge for all who needed space, whenever they needed it. Despite her differences on many issues and her unhappiness over the shrinking of spaces to express ideas and debate, she remained a friend and comrade that activists from Delhi and elsewhere (in the country and the world) could always rely on. For a drink, a smile, a home, and a good, old fashioned political debate."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Davi loved to travel, try different world cuisines, and do 'addebaazi' - sing, dance, smoke and drink with friends. And yet, she had the ability to build deep, long lasting, meaningful relationships. Her life was a reflection of her politics. Breaking away from familial spaces (and even challenging those who made her feel guilty for leaving her children behind when she first left her marital home), she personified the feminist slogan that 'personal is political' and lived her life in the spirit of sisterhood, non-competitiveness, and great sensitivity towards the underprivileged."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -74,6 +68,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "At the meeting held in Delhi in Davi's memory on 18 June 2016, the packed room of women and men remembered her vividly, even those who hadn't met her in recent times. The anecdotes flowed, fond and easy. From friends who spoke about how she taught them the art of making chapatis to those who recalled invaluable lessons on how to sustain friendships. Those who remembered her warmth and others her commitment to perfection, both as an activist and as a professional. Old and young ones who spoke about how she inspired us by example to create feminist worlds in which political and personal solidarities are inseparable. As Davi will always be from our hearts, and our politics."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -91,32 +91,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "हालांकि जैसे-जैसे समय बीतता गया दवि की राजनीतिक सक्रियता कम होती गयी, लेकिन वह कई अदृश्य तरीके से राजनैतिक काम करती रही- सहेली के साथ भी और दूसरे एक्टिविस्ट और आंदोलनों के साथ भी। दवि पढ़ने की शौकीन थी और हमेशा अपनी मुद्दो पर समझ को गहरा करने की इच्छुक रहती थी। उसके घर में अक्सर राजनैतिक बैठकें और चर्चाएं होती रहती थी।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "उसका घर हमेशा खुला रहता था जहाँ कोई भी जरूरत के समय आ के रह सकता था। हालांकि पिछले कुछ समय से वह इस बात से नाखुश थी कि बहसों और विचारों को अभिव्यक्त करने की जगह सीमित होती जा रही हैं, फिर भी दिल्ली और देश के बाहर के दोस्तो और कॉमरेडों के लिए वो हमेशा एक भरोसेमंद साथी रही- एक मुस्कान के साथ, एक ठहरने और चर्चा करने की जगह, पुरानी राजनैतिक बहसों के लिए हमेशा उपलब्ध थी।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "दवि को घूमना-फिरना ओर अलग-अलग तरह के खाने बहुत पसंद थे। वह अड्डेबाजी, नाचने, गाने और सिगरेट पीने की शौकीन थी। उसमे लंबी, गहरी दोस्तियां बनाने की भी अद्भुत क्षमता थी। उसकी ज़िंदगी उसकी राजनीति का प्रतिबिंब थी। अपने परिवार और घर से निकल कर उसने अपनी जिंदगी बनाई और नारीवादी नारे 'निजी राजनैतिक है' को सदृश्य जीया। उसने अपनी जिंदगी को बहनापे के जज्बे और समाज के कमज़ोर वर्गों के प्रति अतीव संवेदनशीलता से जिया।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "18 जून 2016 को दिल्ली में दवि को याद करते हुए हम मिले। पूरा कमरा उसके दोस्तों से भरा था और उन सब की यादों मे दवि थी, चाहे पिछले कई सालों से वे उससे नही मिले थे। सबने अपनी यादों को साझा किया। कई दोस्तो ने उससे चपाती बनाने की कला सीखी थी और कइयों ने दोस्ती बनाने की कला। कइयों ने उसके स्नेह की गर्माहट की बात की ओर कइयों ने उसके काम में दक्षता पर विश्वास - चाहे वह उसके दफ़्तर की बात हो या राजनीतिक काम की—की चर्चा थी। युवा और बड़ी उम्र वाले सबने कहा कि उसने अपने जीवन मे निजी और राजनीतिक एकजुटता को अलग नही किया और इसके लिये वह एक प्रेरणा स्रोत रही। दवि हमारी जिंदगियों में हमेशा जिंदा रहेगी।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images editorial-figure",
         "content": [
           {
             "type": "image",
@@ -143,8 +119,26 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "हालांकि जैसे-जैसे समय बीतता गया दवि की राजनीतिक सक्रियता कम होती गयी, लेकिन वह कई अदृश्य तरीके से राजनैतिक काम करती रही- सहेली के साथ भी और दूसरे एक्टिविस्ट और आंदोलनों के साथ भी। दवि पढ़ने की शौकीन थी और हमेशा अपनी मुद्दो पर समझ को गहरा करने की इच्छुक रहती थी। उसके घर में अक्सर राजनैतिक बैठकें और चर्चाएं होती रहती थी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उसका घर हमेशा खुला रहता था जहाँ कोई भी जरूरत के समय आ के रह सकता था। हालांकि पिछले कुछ समय से वह इस बात से नाखुश थी कि बहसों और विचारों को अभिव्यक्त करने की जगह सीमित होती जा रही हैं, फिर भी दिल्ली और देश के बाहर के दोस्तो और कॉमरेडों के लिए वो हमेशा एक भरोसेमंद साथी रही- एक मुस्कान के साथ, एक ठहरने और चर्चा करने की जगह, पुरानी राजनैतिक बहसों के लिए हमेशा उपलब्ध थी।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दवि को घूमना-फिरना ओर अलग-अलग तरह के खाने बहुत पसंद थे। वह अड्डेबाजी, नाचने, गाने और सिगरेट पीने की शौकीन थी। उसमे लंबी, गहरी दोस्तियां बनाने की भी अद्भुत क्षमता थी। उसकी ज़िंदगी उसकी राजनीति का प्रतिबिंब थी। अपने परिवार और घर से निकल कर उसने अपनी जिंदगी बनाई और नारीवादी नारे 'निजी राजनैतिक है' को सदृश्य जीया। उसने अपनी जिंदगी को बहनापे के जज्बे और समाज के कमज़ोर वर्गों के प्रति अतीव संवेदनशीलता से जिया।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -158,6 +152,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "18 जून 2016 को दिल्ली में दवि को याद करते हुए हम मिले। पूरा कमरा उसके दोस्तों से भरा था और उन सब की यादों मे दवि थी, चाहे पिछले कई सालों से वे उससे नही मिले थे। सबने अपनी यादों को साझा किया। कई दोस्तो ने उससे चपाती बनाने की कला सीखी थी और कइयों ने दोस्ती बनाने की कला। कइयों ने उसके स्नेह की गर्माहट की बात की ओर कइयों ने उसके काम में दक्षता पर विश्वास - चाहे वह उसके दफ़्तर की बात हो या राजनीतिक काम की—की चर्चा थी। युवा और बड़ी उम्र वाले सबने कहा कि उसने अपने जीवन मे निजी और राजनीतिक एकजुटता को अलग नही किया और इसके लिये वह एक प्रेरणा स्रोत रही। दवि हमारी जिंदगियों में हमेशा जिंदा रहेगी।"
+        }
       }
     ]
   }

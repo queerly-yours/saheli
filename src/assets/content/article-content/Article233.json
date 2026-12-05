@@ -78,6 +78,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article233 — image 1",
+            "hi": "लेख 233 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We are worried about women being targeted for quinacrine sterilisation without being given adequate and appropriate information. Doctors, midwives and health workers in dispensaries, hospitals and private clinics may offer this as a cheap or even a free method of sterilisation. The distinction between a temporary, reversible method like copper–T (Cu-T) and an irreversible, permanent method like the use of quinacrine may not be made clear to women. Hence, we thought of providing an easy guide to identify quinacrine sterilisation."
@@ -219,7 +236,7 @@
             "type": "paragraph",
             "class": "",
             "content": {
-              "en": "Please talk to your friends in the neighbourhood to ﬁnd out more about it. There may be more of your friends who might have been unknowingly sterilised. To conﬁrm your suspicion, approach an auxiliary nurse midwife (ANM) or a doctor, other than the one who carried out this procedure. The Drug Controller's office in every state capital should be informed about the illegal use of quinacrine. "
+              "en": "Please talk to your friends in the neighbourhood to find out more about it. There may be more of your friends who might have been unknowingly sterilised. To confirm your suspicion, approach an auxiliary nurse midwife (ANM) or a doctor, other than the one who carried out this procedure. The Drug Controller's office in every state capital should be informed about the illegal use of quinacrine. "
             }
           },
           {
@@ -245,23 +262,6 @@
         "en": "Stop yourself, your friends and neighbours from being victims to this illegal method of sterilisation!"
       },
       "class": "fw-bold"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article233 — image 1",
-            "hi": "लेख 233 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -309,6 +309,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article233 — image 1",
+              "hi": "लेख 233 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हमें चिंता इस बात की है कि औरतों को पर्याप्त व उचित जानकारी दिए बिना क्विनाक्रिन नसबंदी के लिए निशाना बनाया जा सकता है। सरकारी अस्पताल या प्राइवेट क्लिनिक या औषधालय के डाक्टर, दाई या स्वास्थ्यकर्मी क्विनाक्रिन नसबंदी को सस्ता उपाय बताकर या उसे निःशुल्क देकर प्रोत्साहित कर सकते हैं। यह भी संभावना है कि वे औरतों को कापर-टी और क्विनाक्रिन  नसबंदी के तरीकों का फर्क भी न बताए कि जहां कापर-टी एक अस्थायी व प्रत्यावर्ती (reversible )तरीका है वहीं क्विनाक्रिन एक स्थायी और अप्रत्यावर्ती (irreversible ) तरीका है। इसको मद्देनजर रखते हुए हमने सोचा कि क्विनाक्रिन निवेश/ नसबन्दी का पता लगाने के लिए कुछ जानकारी अपनी बहनों के साथ बाँटी जाये।"
@@ -331,55 +348,55 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "1- क्या आप किसी डाक्टर / नर्स / दाई / स्वास्थ्यकर्मी के पास पारम्परिक या लैपरोस्कोपिक ट्यूबेक्टॉमी या परिवार नियोजन के 'आपरेशन' के लिए गई थी ? -------  हां/नही"
+          "hi": "1- क्या आप किसी डाक्टर / नर्स / दाई / स्वास्थ्यकर्मी के पास पारम्परिक या लैपरोस्कोपिक ट्यूबेक्टॉमी या परिवार नियोजन के 'आपरेशन' के लिए गई थी? -------  हां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "2- क्या आपकी नसबन्दी बिना आपरेशन के की गई थी ? \t-------------------\tहां/नही"
+          "hi": "2- क्या आपकी नसबन्दी बिना आपरेशन के की गई थी? \t-------------------\tहां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "3- क्या नसबन्दी बेहोश किये बिना की गई थी ? \t----------------------------\tहां/नही"
+          "hi": "3- क्या नसबन्दी बेहोश किये बिना की गई थी? \t----------------------------\tहां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "4- क्या नसबन्दी चीरा दिये बिना की गई था ? \t----------------------------\tहां/नही"
+          "hi": "4- क्या नसबन्दी चीरा दिये बिना की गई था? \t----------------------------\tहां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "5- क्या नसबन्दी बाहरी रोगी प्रक्रिया में की गई थी ? -----------------------------\tहां/नही"
+          "hi": "5- क्या नसबन्दी बाहरी रोगी प्रक्रिया में की गई थी? -----------------------------\tहां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "6- क्या योनि में कुछ निवेश किया गया था ? \t------------------------------\tहां/नही"
+          "hi": "6- क्या योनि में कुछ निवेश किया गया था? \t------------------------------\tहां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "और क्या यह निवेश 6-8 सप्ताह बाद दोहराया गया था ? \t----------------------\tहां/नही"
+          "hi": "और क्या यह निवेश 6-8 सप्ताह बाद दोहराया गया था? \t----------------------\tहां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "7- निवेशन के तुरन्त बाद क्या आपको पीले स्त्राव या दर्द की शिकायत हुई थी ?--------हां/नही"
+          "hi": "7- निवेशन के तुरन्त बाद क्या आपको पीले स्त्राव या दर्द की शिकायत हुई थी?--------हां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "8- क्या यह उपचार आपको निःशुल्क दिया गया था ? --------------------------------------हां/नही"
+          "hi": "8- क्या यह उपचार आपको निःशुल्क दिया गया था? --------------------------------------हां/नही"
         }
       },
       {
@@ -391,37 +408,37 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "1- क्या आप किसी डाक्टर/नर्स/दाई/स्वास्थ्यकर्मी के पास पारम्परिक या लैपरोस्कोपिक ट्यूबेक्टॉमी या परिवार नियोजन के 'आपरेशन' के लिए गई थीं ? ----------------------------------------------------------------- हां/नही"
+          "hi": "1- क्या आप किसी डाक्टर/नर्स/दाई/स्वास्थ्यकर्मी के पास पारम्परिक या लैपरोस्कोपिक ट्यूबेक्टॉमी या परिवार नियोजन के 'आपरेशन' के लिए गई थीं? ----------------------------------------------------------------- हां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "२- निवेशन से पहले क्या आपको कापर-टी उसके निवेशक सहित दिखाई गई थी ?------- हां/नही"
+          "hi": "२- निवेशन से पहले क्या आपको कापर-टी उसके निवेशक सहित दिखाई गई थी?------- हां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "३- क्या आप योनि के अन्दर नायलॉन के धागे को छू सकती है ? ------------------------ हां/नही"
+          "hi": "३- क्या आप योनि के अन्दर नायलॉन के धागे को छू सकती है? ------------------------ हां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "४- क्या आपको बताया गया कि कापर-टी बदलवाने के लिए ३-५ वर्षो के बाद आना ? ----हां/नही"
+          "hi": "४- क्या आपको बताया गया कि कापर-टी बदलवाने के लिए ३-५ वर्षो के बाद आना? ----हां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "५- क्या आपको नसबन्दी के लिए नई औषधि के बारे में बताया गया ? ------------------- हां/नही"
+          "hi": "५- क्या आपको नसबन्दी के लिए नई औषधि के बारे में बताया गया? ------------------- हां/नही"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "६- क्या इस उपाय के लिए आप से कुछ पैसे लिए गए ? \t-------------------------- हां/नही"
+          "hi": "६- क्या इस उपाय के लिए आप से कुछ पैसे लिए गए? \t-------------------------- हां/नही"
         }
       },
       {
@@ -441,23 +458,6 @@
         "content": {
           "hi": "स्वयं को, अपनी सहेलियों को और पड़ोसिनों को नसबंदी के इस अवैध उपाय का शिकार बनने से रोकिये।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article233 — image 1",
-              "hi": "लेख 233 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

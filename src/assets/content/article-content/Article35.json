@@ -48,6 +48,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article35 — image 1",
+            "hi": "लेख 35 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The hostel authorities were also quiet on the matter. The warden, Prof. K K Sharma was asked to intervene, but instead of defusing the situation and punishing the guilty he supported the GC students. The entire teaching faculty was also quiet and acted as if the incident was very trivial. The Dalit students complained to the Principal, whereafter a committee of three members was set up wherein Sharma was one of the members. This committee suspended six students from the hostel out of which four were dalits."
@@ -64,23 +81,6 @@
       "content": {
         "en": "Saheli expressed its solidarity with the striking students and participated in the demonstrations along with other democratic organisations."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article35 — image 1",
-            "hi": "लेख 35 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -110,6 +110,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article35 — image 1",
+              "hi": "लेख 35 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "छात्रावास के अधिकारी भी चुप रहे। वार्डन, प्रोफ़ेसर के. के. शर्मा से हस्तक्षेप करने को कहा गया, लेकिन स्थिति शांत करने और दोषियों को दंडित करने के बजाय उन्होंने सामान्य श्रेणी के छात्रों का समर्थन किया। पूरा शिक्षक समुदाय भी चुप रहा और ऐसा व्यवहार करता रहा मानो घटना मामूली हो। दलित छात्रों ने प्राचार्य से शिकायत की। इसके बाद तीन सदस्यों की एक समिति बनाई गई, जिसमें शर्मा भी शामिल थे। समिति ने छह छात्रों को छात्रावास से निलंबित किया, जिनमें चार दलित थे।"
@@ -126,23 +143,6 @@
         "content": {
           "hi": "सहेली ने हड़ताली छात्रों के साथ एकजुटता व्यक्त की और अन्य लोकतांत्रिक संगठनों के साथ प्रदर्शनों में भाग लिया।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article35 — image 1",
-              "hi": "लेख 35 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

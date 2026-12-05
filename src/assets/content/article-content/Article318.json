@@ -49,6 +49,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article318 — image 1",
+            "hi": "लेख 318 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "With exceptions, disability groups are ill-equipped in dealing with sexual abuse cases. Mainstream women's organisations have also not intervened adequately..."
@@ -71,6 +88,23 @@
       "content": {
         "en": "On our part, we at Saheli, traced some of the initial debates and trajectories of the last few decades. Starting with early debates during the 1990s' within the movement on ability/disability, especially in the context of selective abortions which were articulated primarily from the perspective of childcare. And how we started to shift, grow, learn from our saathis in the disability movement about how limited that perspective was. Then in 2008, we were publicly confronted with this question when a Bombay based couple, Nikita and Harsh Mehta moved to court for medical termination of pregnancy after physicians diagnosed their unborn child with a congenital disorder. The case pitched the rights of the disabled to be born against the choice of the parents to not have such a child for social, economic and care reasons. Today, the debate is even more complex in the context of the 'choices' offered by Assisted Reproductive Technologies (ARTS)!"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article318 — image 2",
+            "hi": "लेख 318 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -101,6 +135,23 @@
       "content": {
         "en": "Speaking of our work within Saheli, we shared our own limited engagements with the issue in the past, and our current efforts to engage more deeply with issues of both, physical disability and mental health. Engaging with visually and aurally impaired women on issues of safety and rights, we have in turn, learnt richly from their notions and lived realities on what constitutes bodily integrity, barriers to touch, etc. At the same time, we are keenly aware of the intersections of disability with class, caste, community identity, etc., as well as the question of resources. While we at Saheli are a vociferously non-funded autonomous group, we recognise that not all movements and activism can, or may want to, go that route. So at the inter-movement dialogue at Saheli's 35 years' celebration, our discussion on disability was located in the session titled, \"Possibilities/lmpossibilities of Autonomous Organising.\" A session driven by the understanding that many struggles rise from the margins, against the odds of resource-less-ness, social stigma and purposeful invisibilisation. These are the struggles of those historically, socially, economically and politically marginalised for generations."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article318 — image 3",
+            "hi": "लेख 318 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -199,51 +250,6 @@
       "content": {
         "en": "29 August 2018. Under umbrellas and braving the rain, we were at a gathering of disability and women's rights activists, protesting against increasing sexual attacks on girls and women with disabilities, especially within institutions of care. We sat on wheelchairs, stood holding each other's hands and of course, placards which screamed for JUSTICE! INVESTIGATIONS! And an END TO THE CALLOUS INDIFFERENCE OF THE STATE to its most vulnerable citizens! Singing our (by now somewhat trademark song), Mashaalein le karchalna, ki ab tak raat baaki hai, garaj kar har kadam rakhna ki abtakraat baaki hai..."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article318 — image 1",
-            "hi": "लेख 318 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article318 — image 2",
-            "hi": "लेख 318 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article318 — image 3",
-            "hi": "लेख 318 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -269,7 +275,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "हाँ ! हमें और अधिक बात करने की जरुरत है और वो भी लगातार, क्योंकि हाल ही में बड़ी संख्या में विकलांग महिलाओं और लड़कियों पर यौनिक हिंसा के मामले सामने आए हैं। मुज्जफरपुर, भोपाल, देओरीया, चेन्नई और देहरादून के मामले तो मीडिया में रिपोर्ट हुए, लेकिन अनेक ऐसे मामले संस्थाओं के अंदर और बाहर हो रहे हैं, जो रिपोर्ट नहीं होते। विकलांग लड़कियां और महिलाएं आसान निशाना बन जाती हैं और लैंगिक दुर्व्यवहार और शोषण का शिकार हो जातीं हैं।"
+          "hi": "हाँ! हमें और अधिक बात करने की जरुरत है और वो भी लगातार, क्योंकि हाल ही में बड़ी संख्या में विकलांग महिलाओं और लड़कियों पर यौनिक हिंसा के मामले सामने आए हैं। मुज्जफरपुर, भोपाल, देओरीया, चेन्नई और देहरादून के मामले तो मीडिया में रिपोर्ट हुए, लेकिन अनेक ऐसे मामले संस्थाओं के अंदर और बाहर हो रहे हैं, जो रिपोर्ट नहीं होते। विकलांग लड़कियां और महिलाएं आसान निशाना बन जाती हैं और लैंगिक दुर्व्यवहार और शोषण का शिकार हो जातीं हैं।"
         }
       },
       {
@@ -283,6 +289,23 @@
         "content": {
           "hi": "परन्तु इन प्रावधानों को ठीक से लागू नहीं किया गया है। पुलिस और प्रशासन की असंवेदनशीलता चिंता का विषय है। नियमों का पूरी तरह से पालन नहीं होता, और जहाँ होता है, यह दोषपूर्ण है, जिसकी वजह से न्याय वितरण प्रणाली नाकाम हो जाती है। जस्टिस वर्मा समिति के सामने यह मुद्दा उठाया गया था कि अगर उन संस्थाओं में, जहाँ विकलांग लड़कियां और महिलाएं रहती हैं, निगरानी तंत्र का परिपालन सही ढंग से हो, तो इस जुर्म की रोकथाम हो सकती है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article318 — image 1",
+              "hi": "लेख 318 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -309,6 +332,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article318 — image 2",
+              "hi": "लेख 318 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "1994 में बड़ी संख्या में मानसिक रूप से कमज़ोर महिलाओं की बच्चादानी निकालने का मामला सार्वजनिक हुआ जब यह पता चला कि सस्सून जनरल अस्पताल, पुणे में 18 से 35 साल की महिलाओं पर यह ऑपरेशन किया जा रहा था। 2008 में महाराष्ट्र सरकार ने पांच सरकारी अस्पतालों में 300 औरतों की बच्चादानी निकलने की कोशिश की। महिला समूहों के विरोध के बावजूद हम उन्हें रोक न सके और दुर्भाग्यवश, इसके बाद भी आंदोलन में मानसिक विकलांगता से जूझती महिलाओं की ज़िन्दगी के अन्य पहलुओं पर कोई बातचीत नहीं हुई।"
@@ -331,6 +371,23 @@
         "content": {
           "hi": "आज हम खुश हैं कि दिल्ली के कई महिला विकलांग अधिकार संगठन अंतर्राष्ट्रीय महिला दिवस \"8 मार्च साथ मार्च\" के प्रोग्राम के संचालन समिति में हैं और अंतर्राष्ट्रीय महिला दिवस के एजेंडा में अपनी चुनौतियाँ और मुद्दे रखने में हमारी मदद कर रहे हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article318 — image 3",
+              "hi": "लेख 318 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -460,51 +517,6 @@
             "content": {
               "hi": "COURTESY NPRD"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article318 — image 1",
-              "hi": "लेख 318 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article318 — image 2",
-              "hi": "लेख 318 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article318 — image 3",
-              "hi": "लेख 318 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

@@ -82,6 +82,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article165 — image 1",
+            "hi": "लेख 165 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "There is need to tackle these issues by prioritizing the protection of women from sexual violence and exploitation, particularly in the camps and including a gender dimension to all efforts at relief and rehabilitation, especially the rebuilding of sustainable livelihoods. There is also need to recognize women's work. For instance, the majority of women in the fishing community were involved in the marketing of fish, processing the surplus catch and collection activities on the shore. According to a report prepared by Sneha, an NGO working with women in the area, the work of women is not recognized by the state and community. One of their recommendations to the state government is to extend worker status to women. Unless women's needs are looked into and incorporated into the rehabilitation policies, women trying to rebuild their lives have a long struggle ahead."
@@ -106,10 +123,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article165 — image 2",
+            "hi": "लेख 165 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The focus of schemes promoted by the Math is also problematic. For instance, for women who have lost both children, Amrutha, super-speciality hospital run by the Math, at Edapally performs reversal of tubectomies. The desperate mothers are full of hope, but doctors are sceptical. The reduction of women into mere tools for reproduction and make them guinea pigs by subjecting their bodies to reversal of tubectomies has also been questioned by local women activists, who point out that this is hardly the ideal way of healing for a woman who has lost her children in the disaster. This medicinal response to bereavement is more out of place in a situation where so many children have also lost their families. A community response of encouraging and providing a supportive atmosphere and adequate infrastructure for adoption would perhaps better help those coping with the grief of losing their children. Another disturbing aspect of the rehabilitation is the Hinduisation of a population that is not all Hindu. Women in the relief camps run by the Math have to attend mandatory bhajan sessions with sindoor on their foreheads. There is a clear refusal to allow worship or prayer of any other faith. Sewa Bharati, the cultural outfit of RSS has also magnanimously joined in the rehabilitation efforts and has set up camps in various places. They are facilitating classes for women beginning with recitation of shlokas. The Hindu Aikyavedi has come forward as saviours and all other organizations, especially Christian and Muslim have been kept out. Not only that, posters have sprung up at various places threatening dire consequences against any Christian charity organizations, and activists opposing this communal fervor were beaten up badly. What is heartening is that the youth of the fisher community are not willing to stand by as mute spectators. The youth reiterated the fact that they are a community of many faiths, and have always lived amicably. They buried their dead in the same place and cannot distinguish who lies where on the basis of caste or religion, since the tsunami took their loved ones irrespective of caste or religion."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article165 — image 3",
+            "hi": "लेख 165 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -134,51 +185,6 @@
       "content": {
         "en": "“Outside Mercy” is a short film on “discrimination of dalits post tsunami” made by a group of people actively involved in the relief and rehabilitation processes in the tsunami affected villages of Tamil Nadu and Pondicherry. While the mainstream media has been covering the success of the relief efforts, there are several issues that are being suppressed and need to be brought to the notice of the general public. These include issues of exclusion in the relief process and discrimination of Dalits. The 30 minute film (English and Tamil versions available) documents the losses and struggle of those thousands of people who have been severely affected by the tsunami yet have received little or no relief. Further, there is no plan to rehabilitate them as is being done for the fisher-people. The film is a non-funded effort, and the film-makers would like to recover costs through contributions, of Rs 100 for the VCD and Rs 300 for the DVD. Larger amounts are welcome.  For copies, please contact: Revathi: r_revs@yahoo.com/ 09444030032."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article165 — image 1",
-            "hi": "लेख 165 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article165 — image 2",
-            "hi": "लेख 165 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article165 — image 3",
-            "hi": "लेख 165 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -260,6 +266,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article165 — image 1",
+              "hi": "लेख 165 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जब तक महिलाओं की जरूरतों को पुनर्वास व राहत नीतियों में शामिल नहीं किया जाता, तब तक जिंदगी के पुनः निर्माण में लगी महिलाओं को एक लंबे संघर्ष का सामना करना पड़ेगा।"
@@ -290,6 +313,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article165 — image 2",
+              "hi": "लेख 165 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "राहत शिविरों में जबरन हिन्दू रिवाजों का पालन करवाना भी एक समस्या है। मठ द्वारा चलाए गए शिविरों में महिलाओं का मंदिरों के भजन, कीर्तन में भाग लेना अनिवार्य है और वह भी माथे पर सिंदूर लगा कर चाहें वे हिंदू हों या न हों। किसी अन्य धर्म की पूजा अर्चना करने पर साफ मनाही है। इन राहत कार्यों में राष्ट्रीय स्वयं सेवक संघ का सांस्कृतिक अंग, सेवा भारती भी बढ़ चढ़ कर भाग ले रह हैं और अनेक शिविरों का आयोजन किया गया है। उन्होंने महिलाओं के लिए कक्षाओं / शालाओं का आयोजन किया है जिनकी शुरूआत श्लोकोच्चारण से की जाती है। हिन्दू एक्यवेदी संस्था भी लोगों के उद्धार के लिए आगे आई है और अन्य सभी संस्थाओं, खासकर ईसाई व इस्लामिक संस्थाओं को इस सब से बाहर रखा गया है। इतना ही नहीं, जगह-जगह पर ईसाई संस्थाओं के खिलाफ पोस्टर लगाए गए हैं और जहां लोगों ने इस मामले पर सवाल उठाए, वहां उनके साथ बुरी तरह मार-पीट की गई है।"
@@ -318,6 +358,23 @@
         "content": {
           "hi": "एक भयंकर सूनामी - जो लाखों लोगों को मृत्यु के घाट व हजारों को बेघर छोड़ जाता है भी हमारे अंतर्मन में बसे जातिवाद की नींव को हिलाने में नाकाबिल है। यह तथ्य सूनामी के बाद हो रहे अनेक वाक्यों से और भी स्पष्ट होता जा रहा है। तमिलनाडू के राहत शिविरों में भेदभाव, भीषण बरसात में दलितों का आश्रमों से निकाला जाना, अंधेरे खचाखच भरे स्कूलों में रहने की व्यवस्था जहां उच्च जाति के लोगों के रहने की व्यवस्था बड़े हाल में की गई, सांझी रसोई में खाना खाने से दलितो का बहिष्कार, ऐसे दिल दहलाने वाले किस्से राहत कार्यों के शुरू होते ही सुनने में आने लगे थें। यह भी पता चला है कि तमिलनाडू में गैर- मछुआरे समाज के लोगों को राहत नहीं दी जा रही है। इससे पहले से ही तमिलनाडू व पान्डेचरी में राहत व पुनर्वास के कार्य से जुड़े कुछ सक्रिय लोगों ने सुनामी के बाद दलितों के साथ भेदभाव विषय पर \"आउट साइड मस्सी\" नामक एक छोटी अंग्रेजी व तमिल फिल्म बनाई है। जहां मुख्यधारा खबरों में केवल राहत कार्यो की सफलताओ के बारे में बात की जा रही है, वहीं इससे जुड़े हुए कई ऐसे दबे हुए मुद्दे है जिन से आम जनता को वाकिफ कराना जरूरी है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article165 — image 3",
+              "hi": "लेख 165 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -372,51 +429,6 @@
         "content": {
           "hi": "सहयोग राशि कैश, मनि ऑडर या डिमांड ड्राफ्ट से भेजें। मनि ऑडर तथा ड्राफ्ट सहेली विमेन्स रिसोर्स सेन्टर, नई दिल्ली के नाम पर होना चाहिए।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article165 — image 1",
-              "hi": "लेख 165 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article165 — image 2",
-              "hi": "लेख 165 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article165 — image 3",
-              "hi": "लेख 165 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

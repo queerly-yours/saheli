@@ -19,20 +19,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Just one of the many mind-twisters of the evening. The tone of the evening had already gotten deeper. The perfect time to hear individual articulations of Labia members on the word RIGHT. Challenging mainstream ideas of right and wrong, asserting and widening definitions of rights, and yes, taking on the Right (wing, body, et al.) head-on. The evening ended with a narrative about how Labia sees itself like an earthworm... constantly turning set notions over, and preparing the soil for change. The perfect moment for them to release the final issue of their zine, SCRIPTS."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "This was followed by two days of introspection on our journeys with gender, reflections on family and support structures, and our political choices as individuals, groups and platforms such as Voices Against 377. Sharing snippets, talking freely about issues visited and revisited, sharing anecdotes, reflecting on strategies, and the promise of the NALSA judgement. Together we tried to make feminist sense of our collective queer experiences and lived realities. The perfect way to celebrate our autonomous politics together."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -46,6 +34,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Just one of the many mind-twisters of the evening. The tone of the evening had already gotten deeper. The perfect time to hear individual articulations of Labia members on the word RIGHT. Challenging mainstream ideas of right and wrong, asserting and widening definitions of rights, and yes, taking on the Right (wing, body, et al.) head-on. The evening ended with a narrative about how Labia sees itself like an earthworm... constantly turning set notions over, and preparing the soil for change. The perfect moment for them to release the final issue of their zine, SCRIPTS."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "This was followed by two days of introspection on our journeys with gender, reflections on family and support structures, and our political choices as individuals, groups and platforms such as Voices Against 377. Sharing snippets, talking freely about issues visited and revisited, sharing anecdotes, reflecting on strategies, and the promise of the NALSA judgement. Together we tried to make feminist sense of our collective queer experiences and lived realities. The perfect way to celebrate our autonomous politics together."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -69,20 +69,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "शाम ढलने के साथ बातचीत अधिक जटिल होती दिख रही थी। मीटिंग का स्वर अधिक गहरा हो ही चुका था। यही उपयुक्त समय था, सही क्या है के प्रश्न पर लेबिया सदस्यों की व्यक्तिगत प्रस्तुतियों को सुनने का सही और गलत के बारे में मुख्यधारा के विचारों को चुनौती देते हुए, अधिकारों/हकों की परिभाषाओं पर दावा ठोंकते और उन्हें व्यापक बनाते हुए और दक्षिणपंथ से सीधे टकराते हुए बात आगे बढ़ रही थी। इस शाम का अन्त उस आख्यान के साथ हुआ कि लेबिया किस तरह अपने आपको केंचुए की तरह देखती है। जो निरन्तर स्थापित धारणाओं में उथल पुथल करती रहती है और जमीन को बदलाव के लिए तैयार करती रहती है। यही इस सत्र के समापन का समय था जब लेबिया ने 'स्क्रिप्टस' के अंक का विमोचन किया।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "उसके बाद दो दिन तक आत्ममंथन का दौर चला जिसमें जेंडर की अवधारणा के साथ अपनी यात्रा; परिवार तथा समर्थक ढांचों पर और व्यक्ति, समूह और 'वाइसेस अगेन्स्ट 377' जैसे मंचों के बारे में हमारे राजनीतिक फैसलों पर चिन्तनमनन चला। इस गुफ्तगू में खुलकर तमाम मुद्दों पर बातें हुई और पुनर्विचार हुआ, अनुभवों को सांझा किया गया, रणनीतियों पर मंथन चला और 'नाल्सा' (NALSA) के फैसले की संभावना पर बात हुई। हम लोगों ने मिल कर हमारे सांझे क्विअर अनुभवों और भोगे हुए यथार्थ के नारीवादी आंकलन का प्रयास किया। हमारी स्वायत्त राजनीति का मिल कर जश्न मनाने का वही सबसे बढ़िया तरीका था।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -96,6 +84,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "शाम ढलने के साथ बातचीत अधिक जटिल होती दिख रही थी। मीटिंग का स्वर अधिक गहरा हो ही चुका था। यही उपयुक्त समय था, सही क्या है के प्रश्न पर लेबिया सदस्यों की व्यक्तिगत प्रस्तुतियों को सुनने का सही और गलत के बारे में मुख्यधारा के विचारों को चुनौती देते हुए, अधिकारों/हकों की परिभाषाओं पर दावा ठोंकते और उन्हें व्यापक बनाते हुए और दक्षिणपंथ से सीधे टकराते हुए बात आगे बढ़ रही थी। इस शाम का अन्त उस आख्यान के साथ हुआ कि लेबिया किस तरह अपने आपको केंचुए की तरह देखती है। जो निरन्तर स्थापित धारणाओं में उथल पुथल करती रहती है और जमीन को बदलाव के लिए तैयार करती रहती है। यही इस सत्र के समापन का समय था जब लेबिया ने 'स्क्रिप्टस' के अंक का विमोचन किया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "उसके बाद दो दिन तक आत्ममंथन का दौर चला जिसमें जेंडर की अवधारणा के साथ अपनी यात्रा; परिवार तथा समर्थक ढांचों पर और व्यक्ति, समूह और 'वाइसेस अगेन्स्ट 377' जैसे मंचों के बारे में हमारे राजनीतिक फैसलों पर चिन्तनमनन चला। इस गुफ्तगू में खुलकर तमाम मुद्दों पर बातें हुई और पुनर्विचार हुआ, अनुभवों को सांझा किया गया, रणनीतियों पर मंथन चला और 'नाल्सा' (NALSA) के फैसले की संभावना पर बात हुई। हम लोगों ने मिल कर हमारे सांझे क्विअर अनुभवों और भोगे हुए यथार्थ के नारीवादी आंकलन का प्रयास किया। हमारी स्वायत्त राजनीति का मिल कर जश्न मनाने का वही सबसे बढ़िया तरीका था।"
+        }
       }
     ]
   }

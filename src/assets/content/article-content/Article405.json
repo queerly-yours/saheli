@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article405 — image 1",
+            "hi": "लेख 405 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Reading in newspapers or magazines about a case here and a case there, about laws against sex determination etc. had never affected me in the way this live encounter did. Never had it dawned before that it could be so near me and this visit totally shook me out of my complacency."
@@ -47,6 +64,23 @@
       "content": {
         "en": "I discussed my experience with a friend at Saheli who encouraged me to produce this piece and I started reading reports and cases on internet. According to a recent report by The United Nations Children's Emergency Fund (UNICEF), 50 million girls and women are missing from India’s population as a result of systematic gender discrimination in India. In most countries in the world, there are approximately 105 female births for every 100 males. In India there are less than 93 women for every 100 men in the population. In India the status of women is low and a preference for sons is built into the cultural ideology. The practice involves a wild range of location specific and culturally motivated causes. In rural and poverty-stricken areas, lack of education, economic resources and access to healthcare are factors that lead to the murder of infant girls. In urban areas, sex selective abortion is commonly employed by individuals with access to modern medical technology that allows for early detection of sex. Unfortunately, although government programmes, laws and human rights organisations strive to put an end to this practice with education, financial incentive and threat of punishment, this practice continues. When doctors who are considered only second to God have made a business out of this evil practice then what are Acts passed by the government alone going to achieve?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article405 — image 2",
+            "hi": "लेख 405 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -91,34 +125,6 @@
         "en": "While in 58% districts in Panjab, for every 1000 men there are less than 800 women, and in 42% districts less than 850 women, Haryana is not particularly better either. Chandigarh, Uttar Pradesh, Gujarat, and Himachal Pradesh are other parts of the country where there are proportionately much fewer women. In the developed countries about 1020 women are found per 1000 men. Data derived from Census of India 2001.  Rajasthan,  Delhi"
       },
       "class": "fw-bold fs-italic"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article405 — image 1",
-            "hi": "लेख 405 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article405 — image 2",
-            "hi": "लेख 405 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -152,6 +158,23 @@
         "content": {
           "hi": "मैंने आस पास के लोगो से पूछना शुरू किया और उनके जवाब उतने ही हिला देने वाले थे। एक जोडे ने जिनका बच्चा होने वाला था, स्पष्ट कर दिया कि उन दोनों का ही मानना है कि एक बेटा आज के समाज में परिवार के लिए एक सामाजिक और आर्थिक जरूरत है। \"अपना एक बेटा होना उतना ही जरूरी है जितना कि दिन में कम से कम एक बार खाना खाना\" एक महिला ने कहा। एक ओर पुरुष ने कहा \"लड़की का होना और लडके का न होना बुरा लगता है\"। मुझे याद आया कि मैने पढ़ा था कि चिकित्सा कर्मियों ने लिंग निर्धारण को सार्वजनिक रूप से अस्वीकार किया है, इसलिए मैं एक अस्पताल गई। मैं चाहे कितने ही हल्के फूल के ढंग से इस मुद्दे को उठाती, अंबाला के डॉक्टर और अन्य चिकित्सा अधिकारी टालमटोल करना शुरू कर देते,  सवालो से कन्नी काट लेते, कुछ भी जानकारी देने से मना कर देते - जिससे मेरे सबसे बुरे शक सही साबित हुए। स्वास्थ्य सेवा एक व्यापार बन चुकी है। भारतीय समाज पितृसत्तात्मक है और महिलाओं के साथ भेदभाव इसमें गहरा घुसा हुआ है। सदियों पुराना यह भेदभाव आज चिकित्सा जगत में हुई खोजों अल्ट्रासाउंड, प्रजनन, परखनली शिशु ओर ऐसी अन्य तकनीकों के जरिए और दृढ हुआ है, जिनकी मदद से मादा शिशु को जन्म से पहले ही खत्म किया जा सकता है। इस तरह से चिकित्सा विज्ञान पुरूषों को अपने विचार और दृढ़ता से लागू करने में मदद कर रहा है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article405 — image 1",
+              "hi": "लेख 405 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "customYellowBox",
@@ -189,6 +212,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article405 — image 2",
+              "hi": "लेख 405 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अर्थव वेद में कहा गया है, 'लडकी का जन्म कहीं और करो यहां लड़का दे दो\"। मादा शिशु हत्या का इतिहास वैदिक काल तक में ढूंढा जा सकता है| मनु के लिखे हुए में भी लिंग आधारित भेदभाव व्याप्त है। विचारधारा और दर्शन यह है कि गर्भ से लेकर किले तक औरत आदमी के नीचे है। पुरानी परम्परा और साथ में दहेज की ऊंची मांग के परिणाम स्वरूप सदियों से चले आ रहे मादा शिशु हत्या के चलन ओर लिंग चयनित गर्भपात को बढ़ावा मिला है। पहले से ही बिगड़े हुए लिंग अनुपात को इस तकनीकी लैंगिक भेदभाव ने और भी गडबडा दिया है, जिसके महिलाओं के लिए गंभीर परिणाम होंगे। महिला संगठनों का कहना है (और चीन जैसे देशों में यह साबित भी हो चुका है) कि घटते हुए लिंग अनुपात से औरतों के खिलाफ हिंसा और अपराधों में बढोतरी होती है। अमर्त्य सेन ने लैंगिक भेदभाव के अपने निबन्ध में कहा है कि जन्मदर में गैरबराबरी के रूप में लैंगिक भेदभाव को खत्म करने के लिए जरूरी है कि स्वीकार्य मान्यताओं को आलोचनात्मक ढंग से समझना जरूरी है। महिलाओं के खिलाफ भेदभाव की कार्यवाहियां (जैसे लिंग चयनित गर्भपात) पारंपरिक पौरूषी मूल्यों की सूचक है जिनसे माएं भी अछूती नहीं है। औरतों द्वारा ग्राही मूल्यों पर सवाल उठाने के लिए कुछ कर पाने की स्वतन्त्रता के साथ - साथ सोचने की स्वतन्त्रता की भी जरूरत है।"
@@ -223,34 +263,6 @@
         "content": {
           "hi": "यद्यपि पंजाब की 58% जिलों में प्रत्येक 1000 पुरुषों पर 800 से कम स्त्रियां और 42% जिलों में 850 से कम स्त्रियां है, तथापि हरियाणा की स्थिति भी इससे बेहतर नहीं है। चंडीगढ़, उत्तर प्रदेश, गुजरात, राजस्थान, दिल्ली एवं हिमाचल प्रदेश देश के अन्य भाग है जहां पर आनुपातिक तौर पर स्त्रियाँ काफी कम है। अन्य विकसित देशों में प्रत्येक 1000 पुरुषों पर लगभग 1020 स्त्रियां पाई जाती हैं। ये आंकड़े भारत की वर्ष 2001 की जनगणना पर आधारित हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article405 — image 1",
-              "hi": "लेख 405 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article405 — image 2",
-              "hi": "लेख 405 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

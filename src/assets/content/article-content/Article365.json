@@ -49,6 +49,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article365 — image 1",
+            "hi": "लेख 365 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Skit 2: narration: we Delhiites are really large hearted people and now we will enact a scene most of us witness every day."
@@ -85,6 +102,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article365 — image 2",
+            "hi": "लेख 365 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Skit 3: issues and Discrimination faced by Transpeople"
@@ -119,34 +153,6 @@
       "content": {
         "en": "We are constantly told how to dress, when to step out, not to party, not to drink, not to go to work and not even to school- imprisoning us for 'our own good'. Sometimes in anger we think that since it is men who engage in predatory behaviour they ought to be locked up and not allowed to roam the streets after dark, asked to go straight home from work or be prepared to pay a fine or spend a night in a lock up. Then we women can move without fear, and work and play and live a full life without the sword of sexual assault hanging over our heads all the time."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article365 — image 1",
-            "hi": "लेख 365 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article365 — image 2",
-            "hi": "लेख 365 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -202,6 +208,23 @@
         "content": {
           "hi": "दृश्य बदला और हम देखते हैं, दो महिलाओं को जो उत्तर पूर्व से थी, वो बाजार से खरीदारी करने आई। एक आदमी उनके पीछे आता है ओर ध्यान से देखता हैं और फिर सीटी बजाता है। दो आदमी उनको घूरते हैं। महिलायें अपना काम खत्म करके निकलने लगती है तब एक आदमी बोलता हैं 'देखो मोमो जा रही है, खाना है क्या? दूसरा आदमी बोला 'क्या खरीदने आई थी? 'चीनी?' फिर तीसरा कहता है 'चाइनिस हक्का नूडलस, थोड़ा यहाँ पर भी खिलाकर जाओ'। महिलाओं ने पलटकर गुस्से से घूरकर देखा उन आदमियों की तरफ जो, उनको चिढ़ा रहे थे। वे आदमी वहाँ सरक लिए। जब हम झलकी प्रस्तुत कर रहे थे तब बीच-बीच में से लोगों के हँसने की आवाज़ें आने लगी। चर्चा की शुरुआत करने के लिए सूत्रधार ने कुछ सवालों की बौछार की जैसे - ये लोग यहाँ क्यों आएं हैं, अपने शहर में क्यों नहीं रहते हैं? क्या ये शहर उनके लिए भी हैं? क्या ये लोग भारतीय नहीं हैं? इस शहर में रहने का हक किसे है? और उसे कौन तय करेगा? या सिर्फ हम जैसे लोगों के लिए ही यहाँ जगह हैं? इन सवालों के बारे में कुछ कर सकते हैं क्या? हालांकि दर्शकों में से कोई भी हमसे असहमत नहीं था, लेकिन फिर भी सबको हँसी आ रही थी जब कि हम एक गंभीर मुद्दे पर चर्चा कर रहे थे। उत्तर पूर्व की औरतों पर हमलों कोई हँसी का मुद्दा नहीं था।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article365 — image 1",
+              "hi": "लेख 365 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -266,6 +289,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article365 — image 2",
+              "hi": "लेख 365 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "झलकी 3:"
@@ -300,34 +340,6 @@
         "content": {
           "hi": "हमें लगातार यह बताया जाता हैं कि ऐसे कपड़े मत पहनो, देर तक बाहर मत रहो, पार्टी में मत जाओ, शराब मत पियो, काम पर मत जाओ तो ये सब नहीं होगा। कभी-कभी गुस्से में आकर हम सोचते है कि ये छेड़छाड़ और बलात्कार कौन करता है। ये आदमी जो यह सब करते हैं उन्हें अन्धेरे के बाद बन्द कर देना चाहिए और सड़को पर नहीं घूमने देना चाहिए। उन्हें आदेश देना चाहिए कि वे काम के बाद सीधा घर जाऐं। उनके बाहर निकलने का फाइन या सजा होनी चाहिए। तब हम सब औरतें बिना डर के घूम सकेंगी, काम पर जा सकेगी और एक पूरी जिन्दगी जी सकेंगी जिसमें यौन हिंसा का खतरा हर वक्त हम पर नहीं मंडराऐगा।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article365 — image 1",
-              "hi": "लेख 365 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article365 — image 2",
-              "hi": "लेख 365 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

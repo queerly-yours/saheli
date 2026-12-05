@@ -112,6 +112,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article36 — image 1",
+            "hi": "लेख 36 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "poetry",
       "content": {
         "en": [
@@ -206,23 +223,6 @@
         "en": "However, the long journey of autonomy has been our strength in remaining focused on joint work and with different ideological stances. More strongly than ever, we realise the relevance of autonomous politics. For instance, we are always the first to object vociferously against the assertion that majority fundamentalism is held to be worse than minority fundamentalism – as feminists we are deeply critical of fundamentalisms of any kind, as well as the politics of opportunism. Whether it is displacement caused by development projects or religious fundamentalism, we attempt to highlight the impact of such terrible events on women, and articulate how it makes the position of women even more vulnerable; how the patriarchal stronghold tightens in all events from war and caste violence to factory closures and basti demolitions. The basis of our informed interventions comes from skilled feminist political practice over the years.In a historical sense, we women have always fought for the visibility of women’s oppression, rights and desires. The struggle will always be ongoing.",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article36 — image 1",
-            "hi": "लेख 36 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -370,7 +370,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "इसका फ़ैसला ! इसका फ़ैसला करेंगे नहीं आप"
+          "hi": "इसका फ़ैसला! इसका फ़ैसला करेंगे नहीं आप"
         },
         "class": "fs-italic"
       },
@@ -397,6 +397,23 @@
         "content": {
           "hi": "कहने की ज़रूरत नहीं है कि आज के समय में संस्थागत नारीवाद की चुनौतियाँ बहुत बड़ी हैं। किसी के भी पूछने के लिए यह एक अच्छा सवाल है: आज महिलाओं का आंदोलन कितना स्वायत्त है? पारंपरिक रूप से, 'स्वायत्त' की परिभाषा हमेशा आज़ादी और 'सरकार, पुरुष प्रधान ढांचों, फंडिंग, राजनीतिक दलों से स्वायत्ता ...' और शायद कुछ और आज़ादियाँ भी बताई जाती हैं। यह अपने आप हमें नहीं बताता कि – फिर क्या? सहेली में सालों से नारीवादी व्यवहार में, इसका मतलब यह रहा है कि इस बात पर नज़र रखी जाए कि हमारी कोशिशें बड़ी पार्टियों, सरकार और डोनर एजेंसियों द्वारा तय किए गए बड़े एजेंडों के तहत कैसे दब जाती हैं। जैसे-जैसे अकादमिक और शोध में महिला अध्ययन फायदेमंद होते गए, हम औरतें भी आँकड़ों और आवाज़ के तौर पर एक कीमती चीज़ बन गईं! जैसे-जैसे एन.जी.ऑज़ फले-फूले, हमने कई युवा ईमानदार लोगों को नौकरी के लिए रिज्यूमे लेकर हमारे पास आते देखा। हम इस मेनस्ट्रीमिंग के बीच कब तक स्वायत्त रह सकते थे, जिसे बिना किसी सवाल के 'सफलता' के तौर पर सराहा जाए?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article36 — image 1",
+              "hi": "लेख 36 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -481,23 +498,6 @@
         "content": {
           "hi": "लेकिन, स्वायत्ता का लंबा सफ़र हमारी ताकत रहा है, जिसमें हम अलग-अलग सोच रखने के बावजूद मिलकर काम करने पर ध्यान देते रहे हैं। पहले से कहीं ज़्यादा, हम स्वायत्त राजनीति की अहमियत को समझते हैं। उदाहरण के लिए, हम हमेशा इस बात का पुरज़ोर विरोध करते हैं कि बहुसंख्यक कट्टरवाद कों अल्पसंख्यक कट्टरवाद से बुरा माना जाता है - फेमिनिस्ट होने के नाते हम किसी भी तरह के कट्टरवाद और मौकापरस्ती की राजनीति की भी अथाह निंदा करते हैं। चाहे वह विकास की परियोजनाओं की वजह से विस्थापन हो या धार्मिक कट्टरवाद, हम महिलाओं पर ऐसी भयानक घटनाओं के असर को दिखाने की कोशिश करते हैं, और बताते हैं कि यह महिलाओं की स्थिति को और भी कमज़ोर कैसे बनाता है; युद्ध और जातिगत हिंसा से लेकर फैक्ट्री बंद होने और बस्तियों को गिराने तक, सभी घटनाओं में पितृसत्तात्मक कब्ज़ा कैसे मज़बूत होता जाता है। हमारे सोचे-समझे दखल का आधार सालों से चला आ रही नारीवादी राजनीति द्वारा बनाई गई समझ है। ऐतिहासिक रूप से, हम महिलाओं ने हमेशा महिलाओं पर होने वाले ज़ुल्म, उनके अधिकारों और उनकी इच्छाओं को सामने लाने के लिए लड़ाई लड़ी है। यह लड़ाई हमेशा जारी रहेगी।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article36 — image 1",
-              "hi": "लेख 36 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article367 — image 1",
+            "hi": "लेख 367 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "He also spoke of Ranjana's passion for her work, which showed clearly in her book which was far from a clinical, detached treatment of the painful subject of suicides and its aftermath. At the same time, the vibrancy of the struggles in Punjab to live, at both an individual level of farmers and survivors, as well as through the farmers' unions, is vividly brought out."
@@ -47,6 +64,23 @@
       "content": {
         "en": "Interestingly, the critique of patriarchy in Ranjana's work is brought out very sharply through a critique of masculinity as well, wherein men feel a loss of self esteem due to their inability to carry out their responsibility towards the family. Thus, as uma pointed out, there is a larger question of self involvement."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article367 — image 2",
+            "hi": "लेख 367 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -67,6 +101,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article367 — image 3",
+            "hi": "लेख 367 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Ranjana spoke of a 'robust feminist vision' that is required for an analysis of this kind, which keeps in mind the many contradictions found in reality, and how poverty expresses itself differently in Punjab as compared to Orissa."
@@ -83,51 +134,6 @@
       "content": {
         "en": "The book release saw a large turnout, much bigger than we anticipated, and the publishers kindly agreed to lower the price of the book for the event. In typical Ranjana style, she talked about the process of writing the book in one long stream of talk, hardly pausing for breath. With complete candour, she admitted she could hardly answer all the questions posed to her after the book; that perhaps there were the kernels of another book hidden in this one. We eagerly look forward to it!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article367 — image 1",
-            "hi": "लेख 367 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article367 — image 2",
-            "hi": "लेख 367 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article367 — image 3",
-            "hi": "लेख 367 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -151,6 +157,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article367 — image 1",
+              "hi": "लेख 367 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "सुभाष ने काम के प्रति रंजना के जुनून की भी चर्चा की, जो उनके काम में साफ झलकता है। ऐसा बिलकुल नहीं कि उन्होने आत्महत्या और उसके असर के कष्टप्रद मुद्दे को समझने के लिए भावनाओं को किनारे रख, या अपने आप को अलग-थलग कर स्थितप्रज्ञ रुख अपनाया हो। बल्कि उन के काम में पंजाब में जिन्दगी जीने के अलग-अलग संघर्ष, चाहे वो किसानों के निजी स्तर पर हो, उनके पीछे छूटे परिवारों में या फिर किसान यूनियनों द्वारा इन सभी का सजीव चित्रण भी मिलता है। निधि ने कहा कि रंजना का काम दर्शाता है कि सिर्फ कर्जा ही नहीं बल्कि कई अन्य वजह हैं जो किसानों को आत्महत्या करने पर मजबूर करती है। शिक्षा, दहेज और अब सबसे ज्यादा स्वास्थ्य के व्यवसायीकरण जैसे दबाव आत्महत्या की दर को बढ़ा रहे है। निधि ने रंजना की"
@@ -161,6 +184,23 @@
         "content": {
           "hi": "किताब में उठाई गई दुविधा को बखूबी उभारा क्या आत्महत्या को इन परिस्थितियों से उभरने के आसान रास्ते के तौर पर देखा जा सकता है? क्या आत्महत्या विद्रोह का एक तरीका है या हार मानकर उठाया गया कदम? निधि ने किसानों की परेशानियाँ बढ़ाने वाली कुछ और बातों की और भी इशारा किया - जन विरतण प्रणाली का विफल होना ओर परिवार के पांरपरिक ढाँचे का टूटना। रंजना की किताब में पितृसत्ता की आलोचना के बहुत सटीक ढ़ंग से उभरने की वजह उसमें की गई मर्दानगी की भूमिका की समीक्षा हैं - जहाँ आदमी परिवार की तरफ अपनी ज़िम्मेदारी ना निभा पाने की वजह से आत्मसम्मान खोता हैं। जैसे उमा ने भी कहा कि इस स्थिति में किसान का अपना अहम् एक बड़ा सवाल हैI"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article367 — image 2",
+              "hi": "लेख 367 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -181,48 +221,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "सभी वक्ताओं के अपनी बात रखने के बाद रंजना से जोशपूर्ण चर्चा भी हुई। इस दौरान साधना ने दोस्ताना अंदाज में शिकायत भी कर डाली कि इस किताब को लिखने के दौरान रंजना संपर्क से बिल्कुल बाहर चली गई थी। चर्चा के इस भाग में रंजना ने पंजाब में यूनियनों के काम करने के तरीकों और उनके प्रभाव के बारे में अपनी समझ को साझा किया। साथ ही अहम् फैसलों में महिलाओं की भूमिका को लेकर लोकतांत्रिक किसान आंदोलन के समक्ष उठते सवाल, खेती की बदलती परंपराएँ, यहाँ तक की सर्वे की कार्य-प्रणाली और सैम्पलिंग की तकनीक के बारे में भी अपने अनुभव बाँटे।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "विमोचन के लिए हमारी उम्मीद से कहीं ज्यादा लोग आए और प्रकाशकों ने हमारे निवेदन का मान रखते हुए किताब की कीमत भी कम की। किताब लिखने के बारे में रंजना बोली तो एकदम अपने अंदाज में, लगातार, साँस भी तब ली जब पूरी बात खत्म हो गई । बड़ी साफगोई से उन्होंने माना कि किताब से जुड़े सवालों में से कई के जवाब वो ठीक से नही दे पाई हैं और शायद इन्हीं में एक और किताब के बीज छुपे हैं। हम आतुरता से उसका इंतजार करेंगें।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article367 — image 1",
-              "hi": "लेख 367 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article367 — image 2",
-              "hi": "लेख 367 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -236,6 +236,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "सभी वक्ताओं के अपनी बात रखने के बाद रंजना से जोशपूर्ण चर्चा भी हुई। इस दौरान साधना ने दोस्ताना अंदाज में शिकायत भी कर डाली कि इस किताब को लिखने के दौरान रंजना संपर्क से बिल्कुल बाहर चली गई थी। चर्चा के इस भाग में रंजना ने पंजाब में यूनियनों के काम करने के तरीकों और उनके प्रभाव के बारे में अपनी समझ को साझा किया। साथ ही अहम् फैसलों में महिलाओं की भूमिका को लेकर लोकतांत्रिक किसान आंदोलन के समक्ष उठते सवाल, खेती की बदलती परंपराएँ, यहाँ तक की सर्वे की कार्य-प्रणाली और सैम्पलिंग की तकनीक के बारे में भी अपने अनुभव बाँटे।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "विमोचन के लिए हमारी उम्मीद से कहीं ज्यादा लोग आए और प्रकाशकों ने हमारे निवेदन का मान रखते हुए किताब की कीमत भी कम की। किताब लिखने के बारे में रंजना बोली तो एकदम अपने अंदाज में, लगातार, साँस भी तब ली जब पूरी बात खत्म हो गई । बड़ी साफगोई से उन्होंने माना कि किताब से जुड़े सवालों में से कई के जवाब वो ठीक से नही दे पाई हैं और शायद इन्हीं में एक और किताब के बीज छुपे हैं। हम आतुरता से उसका इंतजार करेंगें।"
+        }
       }
     ]
   }

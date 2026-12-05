@@ -77,6 +77,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article164 — image 1",
+            "hi": "लेख 164 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The Mahar folk embraced Buddhism and made quick progress under Dr. Ambedkar’s leadership. We didn’t have such a great leader in the Matang caste and as a result haven’t done so well, a state that has saddened me greatly over the years.”"
@@ -203,23 +220,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article164 — image 1",
-            "hi": "लेख 164 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -284,6 +284,23 @@
         "content": {
           "hi": "1932 में मैने दो सहेलियों के साथ महिलाओं की एक मंडली शुरू की। पुणे में और उसके आस-पास की अछूत बस्तियों में हमने डा. अम्बेडकर के विचारों के बारे में चर्चा शुरू की; सरल साधारण विचारों पर - ‘चलो हम अपने बच्चों कों पढ़ायें, हम अपने घरों को साफ रखें’। आखिर लगभग हर बस्ती में हमारी एक महिला मंडली बनी, जिसके कार्यकर्ताओं कों पुरुषों का भी समर्थन था। मुझे सभा और भाषण बहुत अच्छे लगते थे। एक बार भूतपूर्व सुधारक विट्ठल रामजी शिंदे हमारे स्कूल की एक वार्षिक सभा की अध्यक्षता करने आये। कुछ लड़कों ने भाषण दिये। शिंदे चाहते थे कि लड़कियां भी बोलें। मगर किसी की हिम्मत नहीं पड़ रही थी। अंततः उन्होंने कहा कि जो भी लड़की बोलेगी उसे एक रूपया इनाम देंगे। एक पारसी औरत जो मेरे बाजू में बैठी थी, अलुबाई ड्राइवर, ने कहा, 'जाओ वहां ऊपर जाकर भाषण दो। हम औरतों का सर ऊंचा करो।' मैं दौड़ कर मंच पर चढ़ गयी और बोलती रही, बोलती रही। मुझे लगता है घर की शोभा के बारे में बोली थी, लेकिन मुझे पता नहीं मैं क्या बोल रही थी। बहुत तालियां बजीं, और शिंदे ने मेरी तारीफ की और एक रूपया दिया। वे काफी खेल और सहभोज आयोजित किया करते थे, और मैं अपने परिवार के साथ उनमें जाने लगी। मैं जो खाना ले जाती थी उसे सभी खाते थे, हालांकि मैं अछूत थी। इस तरह की चीज़ों और डा. अम्बेडकर के भाषणों ने मुझे बेहद प्रभावित किया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article164 — image 1",
+              "hi": "लेख 164 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -374,7 +391,7 @@
         "type": "pullQuote",
         "layout": "left",
         "content": {
-          "hi": "शांतिबाई , गीताबाई, विमल, लक्ष्मीबाई, रमाबा।।।  उन अनगिनत औरतों में से हैं जिन्होंने जाती और पितृसत्ता को चुनौती दी"
+          "hi": "शांतिबाई, गीताबाई, विमल, लक्ष्मीबाई, रमाबा।।।  उन अनगिनत औरतों में से हैं जिन्होंने जाती और पितृसत्ता को चुनौती दी"
         }
       },
       {
@@ -427,23 +444,6 @@
             "content": {
               "hi": "ज्यादा प्रतियां लेने पर छूट मिलेगी।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article164 — image 1",
-              "hi": "लेख 164 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

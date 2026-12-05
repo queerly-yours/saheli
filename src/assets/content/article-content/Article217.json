@@ -13,38 +13,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Other landmark protests dot the historic journey of peoples’ protest against AFSPA. On 15th July 2004, about a dozen middle aged women protested nude in front of 17, Assam Rifles, Kangla Fort, Imphal. Though their immediate objective was to bring public attention to the illegal capturing of Thangjam Manorama by Assam Rifles followed by her rape, sexual torture and brutal murder, it was also a way to bring to public notice the cold blooded killings and sexual abuse of women under militarized situations prevailing in Manipur. The women who played a historical role in this protest later came to Delhi under the banner of Apunba Lup to pressurise the central government that they repeal the draconian AFSPA. As in the case of Irom Sharmila who had also come to Delhi in 2002 to further her campaign, this time many organizations, students from colleges and other individuals came forward in their support and openly spoke against the violation of democratic rights under laws like AFSPA. On 2 December 2006, PM Manmohan Singh promised the speedy removal of AFSPA, a promise that has not been fulfilled so far."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "In November 2009, an independent Citizens’ Fact Finding came together to examine allegations of fake killings and illegal detentions in the State by looking at few cases and the response of state machinery to these allegations. According to media reports and human rights activists, Imphal and other hill districts have had about 300 extra judicial killings since January 2010. The team comprised of Dr. K.S. Subramanian, I.P.S. (retd.) formerly of Manipur Tripura Cadre, Sumit Chakravarty, Editor, Mainstream, Kavita Srivastva, human rights activist and National Secretary of PUCL and Vasundhara"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Jairath of Delhi Solidarity group. In its report, titled, ‘Democracy Encountered: Rights Violations in Manipur’, the team unequivocally recommended the repeal of AFSPA, a thorough probe into each encounter, strict enforcement of NHRC guidelines with regard to encounters, and transparency in public reports of all magisterial enquiries. It also recommended revocation of NSA and false charges on democratic rights activists and demanded a meaningful dialogue to address their grievances and demands and provide rehabilitation for affected families and last but not the least, end Irom Sharmila’s custody and restore her civil liberties."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Last year too, when Irom Sharmila completed 10 years of her fast against AFSPA, the Just Peace Foundation (Imphal) organized a two day seminar attended by activists from various parts of the North East and the rest of the country, who spoke out against the AFSPA. At the Seminar and in public fora that ranged from theatre performances to cycle rallies to large public meetings, thousands of men and women from all over the country pledged themselves to stand strong in support of Irom Sharmila and continue to fight against AFSPA. A public letter was personally handed over to Ms. Sonia Gandhi during her visit to Imphal during the same time, signed by about hundred activists, academicians, students, researchers, National Advisory Council members and others, to acknowledge the struggle of Irom Sharmila and keep up the promise of her government. Though the appeal was well covered by the local media in Imphal, it received no response from either Ms. Gandhi or her government."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "But the struggle must go on. Against undemocratic laws like AFSPA. Against an insensitive and adamant state that refuses to respond to peaceful struggle, the recommendations of eminent persons as well its own committees that have recommended the repeal of AFSPA. We also stand in solidarity with other voices that speak out against repressive laws. We salute Irom Sharmila for the longest peaceful and non-violent Satyagraha in the history of world."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -56,7 +26,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Other landmark protests dot the historic journey of peoples’ protest against AFSPA. On 15th July 2004, about a dozen middle aged women protested nude in front of 17, Assam Rifles, Kangla Fort, Imphal. Though their immediate objective was to bring public attention to the illegal capturing of Thangjam Manorama by Assam Rifles followed by her rape, sexual torture and brutal murder, it was also a way to bring to public notice the cold blooded killings and sexual abuse of women under militarized situations prevailing in Manipur. The women who played a historical role in this protest later came to Delhi under the banner of Apunba Lup to pressurise the central government that they repeal the draconian AFSPA. As in the case of Irom Sharmila who had also come to Delhi in 2002 to further her campaign, this time many organizations, students from colleges and other individuals came forward in their support and openly spoke against the violation of democratic rights under laws like AFSPA. On 2 December 2006, PM Manmohan Singh promised the speedy removal of AFSPA, a promise that has not been fulfilled so far."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/2.jpg",
@@ -71,8 +53,14 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "In November 2009, an independent Citizens’ Fact Finding came together to examine allegations of fake killings and illegal detentions in the State by looking at few cases and the response of state machinery to these allegations. According to media reports and human rights activists, Imphal and other hill districts have had about 300 extra judicial killings since January 2010. The team comprised of Dr. K.S. Subramanian, I.P.S. (retd.) formerly of Manipur Tripura Cadre, Sumit Chakravarty, Editor, Mainstream, Kavita Srivastva, human rights activist and National Secretary of PUCL and Vasundhara"
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -84,7 +72,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Jairath of Delhi Solidarity group. In its report, titled, ‘Democracy Encountered: Rights Violations in Manipur’, the team unequivocally recommended the repeal of AFSPA, a thorough probe into each encounter, strict enforcement of NHRC guidelines with regard to encounters, and transparency in public reports of all magisterial enquiries. It also recommended revocation of NSA and false charges on democratic rights activists and demanded a meaningful dialogue to address their grievances and demands and provide rehabilitation for affected families and last but not the least, end Irom Sharmila’s custody and restore her civil liberties."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/4.jpg",
@@ -99,8 +99,14 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "Last year too, when Irom Sharmila completed 10 years of her fast against AFSPA, the Just Peace Foundation (Imphal) organized a two day seminar attended by activists from various parts of the North East and the rest of the country, who spoke out against the AFSPA. At the Seminar and in public fora that ranged from theatre performances to cycle rallies to large public meetings, thousands of men and women from all over the country pledged themselves to stand strong in support of Irom Sharmila and continue to fight against AFSPA. A public letter was personally handed over to Ms. Sonia Gandhi during her visit to Imphal during the same time, signed by about hundred activists, academicians, students, researchers, National Advisory Council members and others, to acknowledge the struggle of Irom Sharmila and keep up the promise of her government. Though the appeal was well covered by the local media in Imphal, it received no response from either Ms. Gandhi or her government."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -114,6 +120,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "But the struggle must go on. Against undemocratic laws like AFSPA. Against an insensitive and adamant state that refuses to respond to peaceful struggle, the recommendations of eminent persons as well its own committees that have recommended the repeal of AFSPA. We also stand in solidarity with other voices that speak out against repressive laws. We salute Irom Sharmila for the longest peaceful and non-violent Satyagraha in the history of world."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -131,44 +143,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "15 जुलाई 2004 को कुछ एक दर्जन औरतों ने 17 असाम राईफल के कांगला कार्ट, इम्फाल में स्थित मुख्यालय के सामने कपड़े उतार कर प्रदर्शन किया। उनका मकसद था सशस्त्र बल (विशेषाधिकार) अधिनियम (अफस्पा 1958) के खिलाफ आवाज़ उठाना, जिसके अन्तर्गत सेना ने तंगजम मनोरमा कों गैरकानूनी रूप से पकड़ा व उसे यातना दी, उसका बलात्कार व क़त्ल किया। इस प्रदर्शन के माध्यम से मणिपुर की सैन्यीकृत स्थिति में महिलाओं पर यौनिक हिंसा और हत्याओं की तरफ ध्यान भी आकर्षित कराया गया।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इस ऐतिहासिक प्रदर्शन में मुख्य भूमिका निभाने वाली माएं, ‘अपुनबा लुप’ के बनैर तले दिल्ली आयी। भारत सरकार को नींद से जगाने के लिए, और इस अधिनियम को रदद् कराने के लिए, दिल्ली की कई संस्थानों, कालेजों के गुटों और अन्य व्यक्तियों ने इस प्रदर्शन में भाग लिया और अफस्पा जैसे कठोर कानूनों द्वारा बड़े पैमाने पर किए गए जनाधिकारों के हनन की बात की। 2 दिसम्बर 2006 को प्रधानमंत्री मनमोहन सिंह ने अफस्पा के जल्दी ही खत्म किए जाने का वादा किया, जो आज तक पूरा नहीं हुआ है।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "नवम्बर 2009 को एक स्वतंत्र नागरिकों की जांच समिति ने फर्जी हत्याओ और गैरकानूनी हिरासतों के कुछ मामलों और राज्य की इन पर कार्रवाइयों को जांचने का काम शुरू किया। मीडिया रिपोटों और मानव अधिकार कार्यकर्त्ताओं के अनुसार जनवरी 2010 के बाद से इम्फाल और पास के पहाड़ी इलाको में करीब 300 गैर न्यायिक हत्याएं हुई। इस टीम में और मणिपुर त्रिपुरा कैडर के पूर्व डॉ. के. एस. सुब्रमण्यम, 'मैनस्ट्रीम' के सम्पादक सुमित चक्रवर्ती, पी. यू. सी. एल. की राष्ट्रीय सचिव कविता श्री वास्तव और दिल्ली की सोलिडेरिटी ग्रुप की वसुन्धरा जयरथ शामिल थी। टीम ने अपनी रिपोर्ट में अफस्पा को पूर्णतः निरस्त करने, हर मुठभेड़ की पूरी जानकारी, राष्ट्रीय मानवाधिकार आयोग के मुठभेड़ों से जुड़े दिशा निर्देशों और सभी प्रमाणिक जांचों की रिर्पोटों की पारदर्शिता की मांग की। राष्ट्रीय सुरक्षा अधिनियम को वापिस लिए जाने, और मानवाधिकार कार्यकर्त्ताओं के खिलाफ झूठे आरोपों को खारिज़ किए जाने की भी मांग की गई। प्रभावित परिवारों की मदद और पुर्ननिवास की सिफारिश की गई। इरोम शर्मीला की हिरासत खत्म करने और उसके नागरिक अधिकारों की बहाली की पुरजोर मांग की गई।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "नवम्बर 2010 को इरोम शर्मीला ने अफस्पा के खिलाफ 10 साल समाप्त किये। इस अवसर पर 'जस्ट पीस फाउन्डेशन' ने दो दिन का एक सेमीनार आयोजित किया। जिसमें उत्तर पूर्व और देश के जगह-जगह से आये हुए कार्यकर्ताओं ने अन्य कई सार्वजनिक मंचो पर जैसे की थियेटर, प्रर्दशनियां, साईकिल रैलियों से लेकर कई बड़े स्टेडियम में हुई सार्वजनिक बैठकों तक हजारों भारतीयों और खास कर मणिपुरी महिलाओं और पुरुषों ने मिलकर इरोम शर्मीला को अपना समर्थन देने की और ए.एफ.एस.पी.ए. के विरुद्ध संघर्ष जारी रखने की शपथ ली। इस दौरान सैकड़ों शिक्षाविदों, कार्यकर्त्ताओं, छात्रों और राष्ट्रीय सलाहकार समिति के सदस्यों के द्वारा एक पत्र सोनिया गांधी को दिया गया जो उस समय मणिपुर के दौरे पर थी, जिसमें इरोम शर्मीला संघर्ष पर और प्रधानमंत्री के वादे की ओर ध्यान आकर्षित कराया गया। इस अपील को स्थानीय अखबारों में छापा गया, लेकिन सोनिया गांधी और सरकार की तरफ से कोई प्रतिक्रिया नहीं आई।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इस खबर को आप तक पहुंचाने के बीच में देश के नागरिक अधिकार समूहों द्वारा भरसक प्रयत्न किये जा रहे कि सशस्त्र बल विशेषाधिकार अधिनियम (अफस्पा) को निरस्त करे। दुनियां के सबसे लंबे सत्याग्रह को अपनी शक्ति और हिम्मत से पूरी तरह से शान्तिपूर्व और अहिसंक तरीके से चलाने के लिए इरोम को सलाम।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इन 12 वर्षो में सुरक्षा बलों की ज्यादतियों और निर्दोष लोगों के खिलाफ मनमाने तरीके से इस कानून के प्रयोग के खिलाफ अनेकों प्रदर्शन और विरोध हुए। \"सहेली\" इन विरोधों का लगातार हिस्सा रही हैं और अपनी न्यूज़लैटर में नियमित रूप से इनकी जानकारी देती रही हैं।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -180,7 +156,19 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "15 जुलाई 2004 को कुछ एक दर्जन औरतों ने 17 असाम राईफल के कांगला कार्ट, इम्फाल में स्थित मुख्यालय के सामने कपड़े उतार कर प्रदर्शन किया। उनका मकसद था सशस्त्र बल (विशेषाधिकार) अधिनियम (अफस्पा 1958) के खिलाफ आवाज़ उठाना, जिसके अन्तर्गत सेना ने तंगजम मनोरमा कों गैरकानूनी रूप से पकड़ा व उसे यातना दी, उसका बलात्कार व क़त्ल किया। इस प्रदर्शन के माध्यम से मणिपुर की सैन्यीकृत स्थिति में महिलाओं पर यौनिक हिंसा और हत्याओं की तरफ ध्यान भी आकर्षित कराया गया।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
           {
             "type": "image",
             "url": "/2.jpg",
@@ -195,8 +183,20 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस ऐतिहासिक प्रदर्शन में मुख्य भूमिका निभाने वाली माएं, ‘अपुनबा लुप’ के बनैर तले दिल्ली आयी। भारत सरकार को नींद से जगाने के लिए, और इस अधिनियम को रदद् कराने के लिए, दिल्ली की कई संस्थानों, कालेजों के गुटों और अन्य व्यक्तियों ने इस प्रदर्शन में भाग लिया और अफस्पा जैसे कठोर कानूनों द्वारा बड़े पैमाने पर किए गए जनाधिकारों के हनन की बात की। 2 दिसम्बर 2006 को प्रधानमंत्री मनमोहन सिंह ने अफस्पा के जल्दी ही खत्म किए जाने का वादा किया, जो आज तक पूरा नहीं हुआ है।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "नवम्बर 2009 को एक स्वतंत्र नागरिकों की जांच समिति ने फर्जी हत्याओ और गैरकानूनी हिरासतों के कुछ मामलों और राज्य की इन पर कार्रवाइयों को जांचने का काम शुरू किया। मीडिया रिपोटों और मानव अधिकार कार्यकर्त्ताओं के अनुसार जनवरी 2010 के बाद से इम्फाल और पास के पहाड़ी इलाको में करीब 300 गैर न्यायिक हत्याएं हुई। इस टीम में और मणिपुर त्रिपुरा कैडर के पूर्व डॉ. के. एस. सुब्रमण्यम, 'मैनस्ट्रीम' के सम्पादक सुमित चक्रवर्ती, पी. यू. सी. एल. की राष्ट्रीय सचिव कविता श्री वास्तव और दिल्ली की सोलिडेरिटी ग्रुप की वसुन्धरा जयरथ शामिल थी। टीम ने अपनी रिपोर्ट में अफस्पा को पूर्णतः निरस्त करने, हर मुठभेड़ की पूरी जानकारी, राष्ट्रीय मानवाधिकार आयोग के मुठभेड़ों से जुड़े दिशा निर्देशों और सभी प्रमाणिक जांचों की रिर्पोटों की पारदर्शिता की मांग की। राष्ट्रीय सुरक्षा अधिनियम को वापिस लिए जाने, और मानवाधिकार कार्यकर्त्ताओं के खिलाफ झूठे आरोपों को खारिज़ किए जाने की भी मांग की गई। प्रभावित परिवारों की मदद और पुर्ननिवास की सिफारिश की गई। इरोम शर्मीला की हिरासत खत्म करने और उसके नागरिक अधिकारों की बहाली की पुरजोर मांग की गई।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images editorial-figure",
         "content": [
           {
             "type": "image",
@@ -223,8 +223,14 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "नवम्बर 2010 को इरोम शर्मीला ने अफस्पा के खिलाफ 10 साल समाप्त किये। इस अवसर पर 'जस्ट पीस फाउन्डेशन' ने दो दिन का एक सेमीनार आयोजित किया। जिसमें उत्तर पूर्व और देश के जगह-जगह से आये हुए कार्यकर्ताओं ने अन्य कई सार्वजनिक मंचो पर जैसे की थियेटर, प्रर्दशनियां, साईकिल रैलियों से लेकर कई बड़े स्टेडियम में हुई सार्वजनिक बैठकों तक हजारों भारतीयों और खास कर मणिपुरी महिलाओं और पुरुषों ने मिलकर इरोम शर्मीला को अपना समर्थन देने की और ए.एफ.एस.पी.ए. के विरुद्ध संघर्ष जारी रखने की शपथ ली। इस दौरान सैकड़ों शिक्षाविदों, कार्यकर्त्ताओं, छात्रों और राष्ट्रीय सलाहकार समिति के सदस्यों के द्वारा एक पत्र सोनिया गांधी को दिया गया जो उस समय मणिपुर के दौरे पर थी, जिसमें इरोम शर्मीला संघर्ष पर और प्रधानमंत्री के वादे की ओर ध्यान आकर्षित कराया गया। इस अपील को स्थानीय अखबारों में छापा गया, लेकिन सोनिया गांधी और सरकार की तरफ से कोई प्रतिक्रिया नहीं आई।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -238,6 +244,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस खबर को आप तक पहुंचाने के बीच में देश के नागरिक अधिकार समूहों द्वारा भरसक प्रयत्न किये जा रहे कि सशस्त्र बल विशेषाधिकार अधिनियम (अफस्पा) को निरस्त करे। दुनियां के सबसे लंबे सत्याग्रह को अपनी शक्ति और हिम्मत से पूरी तरह से शान्तिपूर्व और अहिसंक तरीके से चलाने के लिए इरोम को सलाम।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इन 12 वर्षो में सुरक्षा बलों की ज्यादतियों और निर्दोष लोगों के खिलाफ मनमाने तरीके से इस कानून के प्रयोग के खिलाफ अनेकों प्रदर्शन और विरोध हुए। \"सहेली\" इन विरोधों का लगातार हिस्सा रही हैं और अपनी न्यूज़लैटर में नियमित रूप से इनकी जानकारी देती रही हैं।"
+        }
       }
     ]
   }

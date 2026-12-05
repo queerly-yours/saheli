@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article203 — image 1",
+            "hi": "लेख 203 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In March 1992, the Single Bench gave an order for reinstatement on grounds of violation of the principles of natural justice. Technical questions related to the violation of Constitutional rights or the application of the Industrial Disputes Act were not gone into. The Department of Women and Child Development, Govern­ment of Rajasthan filed a special appeal petition in the High Court challenging the order."
@@ -35,23 +52,6 @@
       "content": {
         "en": "This verdict is a major challenge to the struggle of the Sathins, who are determined to continue their struggle for recognition of their work and to demand the status of ‘workers’ rather than ‘volunteers’. The Sathins have decided to take the case up to the Supreme Court."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article203 — image 1",
-            "hi": "लेख 203 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -75,20 +75,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "मार्च 1992 में, न्यायालय के एक पीठ ने इस आधार पर कि प्राकृतिक न्याय के सिद्धांतों के विरूद्ध दिए गए साथिनों के मुअत्तली के आदेश को वापस लेने तथा इन साथिनों को नौकरी पर फिर से बहाल करने का आदेश दिया। इस आदेश में औद्योगिक विवाद कानून को लागू किए जाने और संवैधानिक अधिकारों के उल्लंघन सम्बन्धी मुद्दों पर विचार नहीं किया गया | राजस्थान सरकार के महिला व बाल विकास विभाग ने इस आदेश के विरोध में उच्च न्यायालय में याचिका दायर की है। इस याचिका के उत्तर में 29 मई, 1997 को न्यायालय के खण्ड पीठ ने एक फैसला दिया, जिसमें महिला विकास कार्यक्रम के प्रोजेक्ट दस्तावेजों का खूब हवाला दिया। यह कहा गया कि, \"जब नियुक्ति का स्वरूप केवल किसी विकास कार्यक्रम को आगे बढाने के लिए हो और उसके लिए ग्रामीण महिलाओं में से एक महिला, चाहे वह पढ़ी लिखी न हो, को प्रेरक या प्रोजेक्ट आयोजकों के बीच कड़ी के रूप में नियुक्त किया जाए, तब ऐसी नियुक्ति मुअत्तली से पहले सुने जाने का कोई अधिकार प्रदान नहीं करतीं \" ।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "यह फैसला साथिनों के संघर्ष के लिए एक बड़ी चुनौती है। साथिनें 'श्रमिक' का दर्जा प्राप्त करने और अपने काम के लिए मान्यता प्राप्त करने के संघर्ष को जारी रखने के लिए दृढसंकल्प हैं । साथिनों ने इस निर्णय के खिलाफ सर्वोच्च न्यायालय में अपील दायर की है।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -102,6 +90,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "मार्च 1992 में, न्यायालय के एक पीठ ने इस आधार पर कि प्राकृतिक न्याय के सिद्धांतों के विरूद्ध दिए गए साथिनों के मुअत्तली के आदेश को वापस लेने तथा इन साथिनों को नौकरी पर फिर से बहाल करने का आदेश दिया। इस आदेश में औद्योगिक विवाद कानून को लागू किए जाने और संवैधानिक अधिकारों के उल्लंघन सम्बन्धी मुद्दों पर विचार नहीं किया गया | राजस्थान सरकार के महिला व बाल विकास विभाग ने इस आदेश के विरोध में उच्च न्यायालय में याचिका दायर की है। इस याचिका के उत्तर में 29 मई, 1997 को न्यायालय के खण्ड पीठ ने एक फैसला दिया, जिसमें महिला विकास कार्यक्रम के प्रोजेक्ट दस्तावेजों का खूब हवाला दिया। यह कहा गया कि, \"जब नियुक्ति का स्वरूप केवल किसी विकास कार्यक्रम को आगे बढाने के लिए हो और उसके लिए ग्रामीण महिलाओं में से एक महिला, चाहे वह पढ़ी लिखी न हो, को प्रेरक या प्रोजेक्ट आयोजकों के बीच कड़ी के रूप में नियुक्त किया जाए, तब ऐसी नियुक्ति मुअत्तली से पहले सुने जाने का कोई अधिकार प्रदान नहीं करतीं \" ।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह फैसला साथिनों के संघर्ष के लिए एक बड़ी चुनौती है। साथिनें 'श्रमिक' का दर्जा प्राप्त करने और अपने काम के लिए मान्यता प्राप्त करने के संघर्ष को जारी रखने के लिए दृढसंकल्प हैं । साथिनों ने इस निर्णय के खिलाफ सर्वोच्च न्यायालय में अपील दायर की है।"
+        }
       }
     ]
   }

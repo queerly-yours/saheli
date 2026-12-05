@@ -57,6 +57,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article98 — image 1",
+            "hi": "लेख 98 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "It was as though several political volcanoes had erupted simultaneously. On one side, was excitement among many Nagas at the homecoming after 40 years.  There was a sense of validation, of recognition of their struggles and their leader. Immediately calls went out to form reception committees to welcome Th Muivah, traditional welcome gates were constructed and put up all the way from Dimapur in Nagaland to Ukhrul, Senapati and Mao Gate, the border post between Manipur and Nagaland."
@@ -105,10 +122,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article98 — image 2",
+            "hi": "लेख 98 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "By 6th May 2010, the situation was getting tenser by the moment. Th. Muivah had made his way to the last Naga village on the edge of the state, candlelight vigils and protest and public meetings all over the hill areas were building up pressure. In the valley, there was a tense and silent waiting as Central and State Governments negotiated to no avail. And in the hills, in Mao Gate village a skirmish between the security personnel and the protesters ended up with indiscriminate tear gas, lathi charge and firing of both, rubber and live bullets by Manipur Police Commandoes and Manipur IRBs. Two young students, Loshuo and Chakho, were killed, 95 others injured and hospitalised and more than two thousand Mao villagers displaced from their homes overnight."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article98 — image 3",
+            "hi": "लेख 98 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -150,6 +201,23 @@
       "content": {
         "en": "Several weeks passed, with a fast-waning public interest in the events in the region. The state government it seemed had decided that it did not need to engage any more with the issue. After several attempts to negotiate with the State Government, the Centre too distanced itself from the Naga concern and the question of Muivah’s visit or withdrawal from his plan to visit Manipur. Even the Declaration of the Naga people of the Hill areas of Manipur issued on 15th May, rejecting the state government and resulting in the destruction of many government offices and property, failed to evoke a response. And in the midst of it all, what totally fell by the wayside was any serious concern about the future of the peace talks and the ceasefire with the NSCN (IM)."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article98 — image 4",
+            "hi": "लेख 98 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -203,6 +271,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article98 — image 5",
+            "hi": "लेख 98 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "THE WINNER TAKES ALL."
@@ -220,6 +305,23 @@
       "content": {
         "en": "Once again, the state has chosen to let the tensions simmer; To use military might to retain its control of the region; To fan the flames of difference that have arisen despite efforts on the parts of members of different communities from all over the north east to rise above them through these difficult months. On our part as activists and supporting organisations outside of the north-east, we too have tried to play our part, but the road has been full of obstacles."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article98 — image 6",
+            "hi": "लेख 98 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -390,7 +492,7 @@
         {
           "type": "paragraph",
           "content": {
-            "en": "Angela Ralte , Mizoram; Anthony Debbarma, Borok People’s Human Rights Organisation, Agartala; Babloo Loitongbam, Human Rights Alert, Imphal; BamangTago, Arunachal Citizens Rights (ACR), Itanagar; Bondita Acharya, Purva Bharti Trust, Jorhat; Borok Women Forum, Agartala; D.Vari, Hmar Women Association; Fr. Santiago, Director North East Diocesan Social Forum, Gauhati; Grace Shatsang, Naga Women’s Union Manipur, Senapati; HechinHaokip, CWG, Chandel; Helam Haokip, IRMA, Senapati; Jarjum Ete, Ex-Chairperson State Women Commission, Arunachal Pradesh; Lalam Mate, President, All Tribal Women Organisation, Chandel; Leimatombi, FAC, Bishenpu; Mary Beth Sanate, Rural Women’s Upliftment Society, Churachandpur; MhonKikon, Dice Foundation, Dimapur; Nazma Begum, OFT, Thoubal; Nonibala Narengbam, IRDSO, Wangjing; North East Network, Guwahati; Pramo, FFH, Thoubal; Rebati, ARDWE, Bishenpur; Rose Mangshi Haokip, Kuki Women Union Manipur; Shanghaidar Tontang, Weaker Section’s Development Council, Chandel; Shiluinla Jamir, Nagaland; Suhas Chakma, Asian Center for Human Rights (ACHR); Tamphasana, NEPSC, Imphal West"
+            "en": "Angela Ralte, Mizoram; Anthony Debbarma, Borok People’s Human Rights Organisation, Agartala; Babloo Loitongbam, Human Rights Alert, Imphal; Bamang Tago, Arunachal Citizens Rights (ACR), Itanagar; Bondita Acharya, Purva Bharti Trust, Jorhat; Borok Women Forum, Agartala; D.Vari, Hmar Women Association; Fr. Santiago, Director North East Diocesan Social Forum, Gauhati; Grace Shatsang, Naga Women’s Union Manipur, Senapati; Hechin Haokip, CWG, Chandel; Helam Haokip, IRMA, Senapati; Jarjum Ete, Ex-Chairperson State Women Commission, Arunachal Pradesh; Lalam Mate, President, All Tribal Women Organisation, Chandel; Leimatombi, FAC, Bishenpu; Mary Beth Sanate, Rural Women’s Upliftment Society, Churachandpur; Mhon Kikon, Dice Foundation, Dimapur; Nazma Begum, OFT, Thoubal; Nonibala Narengbam, IRDSO, Wangjing; North East Network, Guwahati; Pramo, FFH, Thoubal; Rebati, ARDWE, Bishenpur; Rose Mangshi Haokip, Kuki Women Union Manipur; Shanghaidar Tontang, Weaker Section’s Development Council, Chandel; Shiluinla Jamir, Nagaland; Suhas Chakma, Asian Center for Human Rights (ACHR); Tamphasana, NEPSC, Imphal West"
           }
         },
         {
@@ -522,90 +624,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article98 — image 1",
-            "hi": "लेख 98 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article98 — image 2",
-            "hi": "लेख 98 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article98 — image 3",
-            "hi": "लेख 98 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article98 — image 4",
-            "hi": "लेख 98 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article98 — image 5",
-            "hi": "लेख 98 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article98 — image 6",
-            "hi": "लेख 98 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -613,7 +631,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "स्वतंत्र भारत के पूर्वोत्तर राज्यों, खासकर मणिपुर और नागालैंड, में होने वाली घटनाएं समय-समय पर ज्वलंत रूप धारण करती रहती हैं। हिंसा, विद्रोह और दमन का चक्र कब से चला आ रहा है। रोष, गुस्से, दर्द, अस्वीकृति की भावना, निराशाजनक स्थिति और नुकसान झेलने के अनुभवों की कोई गिनती नहीं। सभी तबकों में परायेपन की भावना की यादों की गहरी पैंठ को कोई भूल सकता है क्या ?"
+          "hi": "स्वतंत्र भारत के पूर्वोत्तर राज्यों, खासकर मणिपुर और नागालैंड, में होने वाली घटनाएं समय-समय पर ज्वलंत रूप धारण करती रहती हैं। हिंसा, विद्रोह और दमन का चक्र कब से चला आ रहा है। रोष, गुस्से, दर्द, अस्वीकृति की भावना, निराशाजनक स्थिति और नुकसान झेलने के अनुभवों की कोई गिनती नहीं। सभी तबकों में परायेपन की भावना की यादों की गहरी पैंठ को कोई भूल सकता है क्या?"
         }
       },
       {
@@ -667,6 +685,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article98 — image 1",
+              "hi": "लेख 98 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "बस फिर क्या था? मानों अनेक राजनैतिक ज्वालामुखी एक-साथ फूट पड़े। एक तरफ, 40 सालों के बाद उनके घर आने पर नागा समुदाय में खुशी का माहौल था । इसमें उन्हें मान्यता हासिल होने और अपने संघर्ष तथा अपने नेता को पहचाने जाने की भावना का एहसास मिला। थुंगालेंग मुईया के स्वागत के लिए तुरंत स्वागत समितियों के गठन का एलान किया गया। पूरे रास्ते में जगह-जगह पर पारंपरिक स्वागत द्वार बनाये गये नागालैंड में दीमापुर से लेकर उखरूल और मणिपुर व नागालैंड की बार्डर चौकी, सेनापति और माओ गेट तक ।"
@@ -675,7 +710,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "दुसरे पक्ष में चिंता और घबराहट बढ़ी। कहीं यह प्रस्तावित यात्रा मणिपुर के क्षेत्रों पर नागा समुदाय द्वारा अपना हक जमाने की योजना तो नहीं थी ? याद रहे कि बृहत (ग्रेटर) नागालैंड की मांग का यह एक बहुत ही विवादित हिस्सा है। केंद्र सरकार द्वारा दी गई अनुमति कहीं उस मांग को पूरा करने का संकेत तो नहीं ? कहीं यह यात्रा अखण्डित मणिपुर की घाटी में मेतीज़ व अन्य समुदायों के दावे को कमज़ोर तो नहीं बना देगी ? इससे कहीं शांति वार्ता से प्रभावित पूर्वोत्तर के अन्य दावेदारों की शक्ति तो कम नहीं हो जाएगी ? अनेकों ऐसे सवाल उनके सामने उठ खड़े हुए। मणिपुर के मुख्यमंत्री इबोबी सिंह की सरकार ने कार्यवाही करने में देरी नहीं की और 'कानून तथा व्यवस्था' बरकरार रखने के नाम पर थुंगालेंग मुईवा को यात्रा को अनुमति नहीं दी।"
+          "hi": "दुसरे पक्ष में चिंता और घबराहट बढ़ी। कहीं यह प्रस्तावित यात्रा मणिपुर के क्षेत्रों पर नागा समुदाय द्वारा अपना हक जमाने की योजना तो नहीं थी? याद रहे कि बृहत (ग्रेटर) नागालैंड की मांग का यह एक बहुत ही विवादित हिस्सा है। केंद्र सरकार द्वारा दी गई अनुमति कहीं उस मांग को पूरा करने का संकेत तो नहीं? कहीं यह यात्रा अखण्डित मणिपुर की घाटी में मेतीज़ व अन्य समुदायों के दावे को कमज़ोर तो नहीं बना देगी? इससे कहीं शांति वार्ता से प्रभावित पूर्वोत्तर के अन्य दावेदारों की शक्ति तो कम नहीं हो जाएगी? अनेकों ऐसे सवाल उनके सामने उठ खड़े हुए। मणिपुर के मुख्यमंत्री इबोबी सिंह की सरकार ने कार्यवाही करने में देरी नहीं की और 'कानून तथा व्यवस्था' बरकरार रखने के नाम पर थुंगालेंग मुईवा को यात्रा को अनुमति नहीं दी।"
         }
       },
       {
@@ -701,10 +736,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article98 — image 2",
+              "hi": "लेख 98 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "6 मई 2010 तक हालात दिनों-दिन तनावपूर्ण होते गए। थुंगालेंग मुईया राज्य किनारे के आखिरी गांव में पहुँच चुके थे। सभी पहाड़ी इलाकों में मोमबत्ती की रोशनी में निगरानी व विरोध तथा जन सभाओं के कारण दबाव बढ़ रहा था। घाटी में लोग तनावपूर्ण लेकिन खामोशी से केंद्र और राज्य सरकारों के बीच समझौते का इंतज़ार कर रहे थे, जो किसी नतीजे पर नहीं पहुँचा। पहाड़ी क्षेत्र में, माओ गेट गांव में सुरक्षा बलों और विरोधियों के बीच मुठभेड़ हुई जिसमें मणिपुर पुलिस कमांडो और मणिपुर आईआरबी के सैन्य बलों ने अन्धाधुन्ध आँसू गैस छोड़ी, लाठी चार्ज किया और रबर तथा जैविक गोलियों की बौछार की। इसमें दो युवा छात्रों, लोशुओं और चाखो, की मृत्यु हुई, 95 अन्य छात्र जख्मी हुए जिन्हें अस्पताल में भर्ती कराना पड़ा और माओ गांव के 2,000 से अधिक लोग रातों-रात बेघर हो गए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article98 — image 3",
+              "hi": "लेख 98 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "customYellowBox",
@@ -790,6 +859,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article98 — image 4",
+              "hi": "लेख 98 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "customYellowBox",
         "items": [
           {
@@ -860,6 +946,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article98 — image 5",
+              "hi": "लेख 98 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "जो जीता वही सिकन्दर"
@@ -882,6 +985,23 @@
         "content": {
           "hi": "हम यही उम्मीद करते हैं कि वार्ता क्रम जारी रखने में सहायता की जाए; अपने संघर्षो के जुड़ावों को और मजबूत बनाकर राजकीय हिंसा और दमन, जैसा कि मई से जुलाई तक कि घटनाओं में देखने को मिला, और एएफएसपीए जैसे काले कानूनों के खिलाफ सांझे संघर्ष को आगे बढ़ाएं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article98 — image 6",
+              "hi": "लेख 98 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -963,90 +1083,6 @@
                 }
               ]
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article98 — image 1",
-              "hi": "लेख 98 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article98 — image 2",
-              "hi": "लेख 98 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article98 — image 3",
-              "hi": "लेख 98 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article98 — image 4",
-              "hi": "लेख 98 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article98 — image 5",
-              "hi": "लेख 98 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article98 — image 6",
-              "hi": "लेख 98 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

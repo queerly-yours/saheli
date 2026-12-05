@@ -88,6 +88,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article99 — image 1",
+            "hi": "लेख 99 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Globally, civil society members and NGOs are becoming more active on the issue of climate change and the ways to prevent further destruction of the natural resources. Alternate energy sources such as wind and solar are making rounds in the discussion without a serious mention of nuclear energy. However governments of some countries like China, India, Pakistan and Iran have been pushing for the nuclear energy as a green substitute for the fossil fuel. In addition to the people in the power, corporate sector is also pushing for expansion of the sector producing nuclear energy. At present ~15-16% of the global requirement of electricity is met with nuclear power. Before the Fukushima disaster some Asian countries, mainly China and India, had major expansion plans for the nuclear power whereas the countries from the developed world were more cautious in their plans of expansion and some had actively curtailed their plans and proceeded with shutting of the plants. Since Fukushima accident, China has halted all new reactor projects and already has 4.5 times more wind than nuclear energy."
@@ -133,6 +150,23 @@
       "content": {
         "en": "A number of nuclear power projects were planned in the aftermath of the deal. One of the major ones is in Jaitapur, Maharashtra. There are plans to set up six new nuclear power reactors of a French company Areva. No reactor of the kind proposed to be used in Jaitapur has been commissioned so far anywhere in the world causing apprehensions about the decision."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article99 — image 2",
+            "hi": "लेख 99 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -278,34 +312,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article99 — image 1",
-            "hi": "लेख 99 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article99 — image 2",
-            "hi": "लेख 99 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -325,7 +331,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "जहां विनाश का स्तर, हवा, पानी और मिट्टी के माध्यम से विकिरणों का प्रसार और फुकुशिमा दाई-ईची कारखाने के मज़दूरों के वीर प्रयास सभी के सामने हैं, क्या भारत सरकार इस हादसे से कुछ सीखने को तैयार है !"
+          "hi": "जहां विनाश का स्तर, हवा, पानी और मिट्टी के माध्यम से विकिरणों का प्रसार और फुकुशिमा दाई-ईची कारखाने के मज़दूरों के वीर प्रयास सभी के सामने हैं, क्या भारत सरकार इस हादसे से कुछ सीखने को तैयार है!"
         }
       },
       {
@@ -339,6 +345,23 @@
         "content": {
           "hi": "फुकुशिमा दुर्घटना के बाद, परमाणु शक्ति पर अंतर्राष्ट्रीय चर्चाएं और तीव्र हो गई हैं। जर्मनी ने, यह कहते हुए कि इस अवसर का उपयोग करते हुए जल्द ही अपने ऊर्जा स्रोतों को बदल कर अक्षय ऊर्जा स्रोतों, जैसे कि पवन और सौर ऊर्जा में तब्दील कर देगा, वचन दिया है कि वह वर्ष 2022 तक अपने सभी परमाणु बिजलीघर बंद कर देगा। फ्रांस का 75 प्रतिशत ऊर्जा स्रोत परमाणु ऊर्जा के होने के बावजूद वहां के 57 प्रतिशत लोगों का कहना है कि वे परमाणु ऊर्जा के खिलाफ हैं। ब्रिटेन, स्विट्ज़रलैंड, ताईवान, इटली और अमरीका में भी परमाणु ऊर्जा के विरोध में प्रदर्शन हुए, जिनके कारण इन देशों की सरकारें परमाणु ऊर्जा की अपनी नीतियों पर पुनर्विचार करने के लिए मजबूर हो गई हैं। वर्ल्डवौच इंस्टिट्यूट ने एक रिपोर्ट जारी की है, “द वर्ल्ड न्यूक्लीयर इंडस्ट्री स्टेटस रिपोर्ट फॉर 2010-11 : न्यूक्लीयर पॉवर इन अ पोस्ट फुकुशिमा वर्ल्ड,” जो कहती है कि परमाणु ऊर्जा का भविष्य अंधकारमय है । नई परियोजनाओं में 1980 के दशक के बाद से निरंतर गिरावट हुई है। पूरे विश्व से विरोध आ रहा है। 10 नोबल शांति पुरस्कार विजेताओं ने विश्व नेताओं को एक खुला पत्र लिखा है, जिसमें उन्होंने मांग की है कि परमाणु ऊर्जा के बदले अक्षय ऊर्जा स्रोतों का चयन किया जाए। उन्होंने ज़ोर दिया है कि परमाणु शक्ति स्वच्छ, सुरक्षित या सस्ती नहीं है। महिला एवं पर्यावरण नैटवर्क (डब्ल्यूईसीएफ) ने कहा है कि परमाणु ऊर्जा अब विकल्प नहीं है - यह मौसमी बदलाव और प्राकृतिक आपदाओं से ज्यादा ही प्रभावित होती है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article99 — image 1",
+              "hi": "लेख 99 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -393,6 +416,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article99 — image 2",
+              "hi": "लेख 99 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हालांकि सरकारी प्रवक्ता आश्वासन तो दे रहे हैं कि वे स्थानीय लोगों के सहयोग और स्वीकृति के बिना काम आगे नहीं बढ़ाएंगे, ज़मीनी स्थिति इन दावों से कहीं अलग है। इसके अतिरिक्त, जैतापुर में हाल ही में किए गए पर्यावरण प्रभाव आकलन में भी 'उपयुक्त' संशोधन' करके इस परियोजना के लिए रास्ता साफ कर दिया गया है। नैशनल इंस्टिट्यूट ऑफ ओशनोग्राफी, गोवा की 1990 में प्रकाशित एक रिपोर्ट की अंतिम टिप्पणी इसका विरोध करती है। इसमें कहा गया है, 'जैतापुर के आसपास की मुहाना और समुद्री पारिस्थितिकी में आज बेजोड़ प्राकृतिक एवं पारिस्थितिकीय संतुलन है। (...) लेकिन, जैवपरख अध्ययनों से ज्ञात हुआ है कि इस परियोजना में इस्तेमाल होने वाले ठंडक देने वाले पानी का समुद्र में छोड़ा जाना जैतापुर के आसपास के पर्यावरण की ऊष्ण प्रक्रियाओं पर नकारात्मक प्रभाव डालेगा’। हाल ही में संशोधित महाराष्ट्र सरकार की जैतापुर के लिए मुआवज़ा रणनीति में पहली बार मछियारा समुदाय की आजीविका को होने वाली क्षति का वर्णन किया गया है।"
@@ -433,34 +473,6 @@
         "content": {
           "hi": "स्थानीय, क्षेत्रीय, राष्ट्रीय और भूमण्डलीय स्तर पर साथ आएं और हमारी परमाणु विरासत की असलियत को बेनकाब करें।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article99 — image 1",
-              "hi": "लेख 99 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article99 — image 2",
-              "hi": "लेख 99 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

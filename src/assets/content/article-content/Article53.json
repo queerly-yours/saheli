@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article53 — image 1",
+            "hi": "लेख 53 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The wide publicity that the Gill-versus- Bajaj case received and the kind of media attention after the verdict raise many questions. Some of these writings question the correctness of the judgment based on the assumption that Mr. Gill is a ‘national hero‘. Some others question the severity of the sentence, though accepting that Mr. Gill was at fault. Those who accept feebly that Mr. Gill, was at fault still suggest that a man of his stature should not be sentenced to imprisonment for such a minor offense or what these people consider no offense at all! There are of course exceptions to this line of argument but they are more notable because they are exceptions!"
@@ -61,6 +78,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article53 — image 2",
+            "hi": "लेख 53 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In March this year, Dr BSN Reddy, Head of Department of Dermatology, LNJP Hospital, was accused of sexually harassing women resident doctors under him. The internal inquiry committee constituted gave him a clean chit. It was only as late as 19th October that he was chargesheeted. The charges are Sec 341 (illegal confinement) and Sec 509 (outraging the modesty of a woman). However, Dr Reddy, who is on earned leave, continues to enjoy his seniority, residence on campus and other facilities. The Indian Association of Dermatologists, of which Dr Reddy was the President, had suspended him for four months. However, he has now been recalled as the President. Thus, the culprit responsible for sexual harassment enjoys all privileges, while the women resident doctors continue to struggle to get justice. They face constant pressure to ‘compromise’, are taunted when they attend court or talk about the case, and are even now accused of ‘blowing things out of proportion’. Since March, the women doctors of LNJP along with students of Maulana Azad Medical College and several other medical institutions have been actively carrying out an agitation demanding the suspension and prosecution of Dr Reddy, with dharnas, rallies and public meetings. They are determined to carry on the struggle."
@@ -87,7 +121,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Going to a doctor may be hazardous to health! On 20th May, one Dr Shah raped a minor girl in the OPD of Safdarjang Hospital. This is just one of many incidents which occur with horrifying regularity. And this exploitation is not conﬁned to public hospitals."
+        "en": "Going to a doctor may be hazardous to health! On 20th May, one Dr Shah raped a minor girl in the OPD of Safdarjang Hospital. This is just one of many incidents which occur with horrifying regularity. And this exploitation is not confined to public hospitals."
       }
     },
     {
@@ -107,6 +141,23 @@
       "content": {
         "en": "A translator at the lndian Embassy in Paris faced sexual harassment from her boss, which included suggestive sexual remarks, calling her up at home and pestering her. Following her complaint, she was granted a transfer from that particular department. However, she was victimised and threatened with dismissal, and had to face immense trauma at the office for daring to protest against sexual harassment. Most women find it difficult to publicly tackle sexual harassment at the work place owing to the sensitive nature of the issue, and also because their jobs are at stake. In the case of this embassy employee, although she finally resigned from the job for other reasons, her personal file contains her bosses ’ complaint against her supposed ‘misconduct and disobedience‘, and of course is silent about the sexual harassment she has had to face."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article53 — image 3",
+            "hi": "लेख 53 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -143,51 +194,6 @@
       "content": {
         "en": "The survey clearly establishes that sexual harassment is not a rare, isolated act committed by a few deranged men, but is intentional, premeditated violence against women."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article53 — image 1",
-            "hi": "लेख 53 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article53 — image 2",
-            "hi": "लेख 53 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article53 — image 3",
-            "hi": "लेख 53 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -215,6 +221,23 @@
         "content": {
           "hi": "दिल्ली विश्वविद्यालय की लड़कियों पर किए गए एक हाल के अध्ययन से युवा मनों पर पड़ने वाले गहरे असर का कुछ अन्दाजा हो सकता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article53 — image 1",
+              "hi": "लेख 53 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -246,7 +269,7 @@
           {
             "type": "paragraph",
             "content": {
-              "hi": "सर्वे से एक बात स्पष्ट है कि यौनिक उत्पीड़न कभी-कभी घटित होने वाली घटना नहीं जिसके लिए कुछ विकृत मनोवृत्ति के तत्व ज़िम्मेदार हैं, बल्कि महिलाओं के खिलाफ जान-बूझकर, सोच-समझकर की गई हिंसा है !"
+              "hi": "सर्वे से एक बात स्पष्ट है कि यौनिक उत्पीड़न कभी-कभी घटित होने वाली घटना नहीं जिसके लिए कुछ विकृत मनोवृत्ति के तत्व ज़िम्मेदार हैं, बल्कि महिलाओं के खिलाफ जान-बूझकर, सोच-समझकर की गई हिंसा है!"
             }
           }
         ]
@@ -281,6 +304,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article53 — image 2",
+              "hi": "लेख 53 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "यौनिक उत्पीड़न, शील भंग, बलात्कार सभी महिलाओं के खिलाफ यौन हिंसा के विभिन्न रूप हैं, यौनिक उत्पीड़न के मामलों को पुलिस द्वारा भी गंभीरता से नहीं लिया जाता इसलिए अधिकांश मामलों की रपट तक दर्ज नहीं हो पाती ।"
@@ -304,7 +344,7 @@
           {
             "type": "subHeading",
             "content": {
-              "hi": "जख्म पर मरहम ?"
+              "hi": "जख्म पर मरहम?"
             }
           },
           {
@@ -320,6 +360,23 @@
         "content": {
           "hi": "इस भेदभाव को अदालत में चुनौती दी गई और इस लड़ाई में एयर होस्टेस विजयी हुई। महिला कामगारों को असमान वेतन के खिलाफ लड़ाई लड़नी पड़ती हैं। अधिकतर कार्यस्थलों पर हालात बहुत खराब है। शौचालय की उचित सुविधा नहीं है, क्रेश की सुविधा नहीं हैं, प्रसूति अवकाश का प्रावधान नहीं है, अवकाश प्राप्ति के बाद पेन्शन या ग्रेच्युटी आदि सुविधाएं नहीं हैं। असंगठित क्षेत्र की महिलाएं इन सभी सुविधाओ से वंचित रहती हैं। इन सारी विपरीत परिस्थितियों में महिलाओं को एक लड़ाई और लड़नी पड़ती है, वह है यौनिक उत्पीड़न के खिलाफ लड़ाई ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article53 — image 3",
+              "hi": "लेख 53 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -349,51 +406,6 @@
         "content": {
           "hi": "VISUAL: सब कार्यस्थल सुरक्षित बनाओ"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article53 — image 1",
-              "hi": "लेख 53 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article53 — image 2",
-              "hi": "लेख 53 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article53 — image 3",
-              "hi": "लेख 53 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

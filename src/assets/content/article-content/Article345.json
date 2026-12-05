@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article345 — image 1",
+            "hi": "लेख 345 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Mohammad Akhlaq's family are terrified and isolated. We met his elder brother, younger sister, his elder daughter-in-law and a few other relatives. Apart from the elder brother, none of them live in the village and had arrived after hearing of the incident. They are worried about the son (Danish) who is in hospital battling injuries from the attack and also for their 82 year old mother who was injured."
@@ -55,6 +72,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article345 — image 2",
+            "hi": "लेख 345 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "SAHELI'S OPEN LETTER OF SUPPORT TO WRITERS AND CREATIVE ARTISTS' FOR THEIR VOICE OF RESISTANCE"
@@ -71,34 +105,6 @@
       "content": {
         "en": "It is precisely in these times that your recent actions have so much meaning. In as much as relinquishing your awards and positions have been an act of resistance against the state, they have been a source of hope for many of us, an affirmation of our collective politics to fight for the diversity of peoples and cultures in this nation, for peace and amity, for the right to live and speak without fear and for justice for all irrespective of our gender, class, caste, religion or sexual orientation. We extend our solidarity, with our continuing belief that resistance is only possible through mutual support and alliance."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article345 — image 1",
-            "hi": "लेख 345 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article345 — image 2",
-            "hi": "लेख 345 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -146,6 +152,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article345 — image 1",
+              "hi": "लेख 345 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "मोहम्मद अखलाक का परिवार भयाक्रांत है और अकेला पड़ गया है। हम उनके बड़े भाई, छोटी बहन, बड़े बेटे की बहु और कुछ और रिश्तेदारों से मिले। बड़े भाई को छोड़ कोई भी गाँव में नहीं रहता और सब घटना की खबर मिलने पर ही वहाँ आये थे। वे बेटे (दानिश), जो हमले में घायल होने के बाद अस्पताल में मौत से जूझ रहा है, और 82 साल कि माँ को लेकर चिंतित हैं जो हमले में घायल हो गयी थीं।"
@@ -162,6 +185,23 @@
         "content": {
           "hi": "मीडिया में आयी खबरों से हमें पता चला है कि अखलाक का परिवार वहां सुरक्षित महसूस नहीं करता था इसलिए वहाँ से चला गया है। मीडिया में ऐसी कई घटनाओं की खबर भी छपी हैं जिनमे पवित्र गाय के नाम पर लोगों को हिंदुत्व की भीड़ ने डराया धमकाया, पीटा और मार भी डाला है। \nपूरे देश में कई विरोध प्रदर्शन हुये है जिनमें सबसे ज्यादा उल्लेखनीय है 'सम्मान वापसी' जिसे लेखक उदय प्रकाश ने लेखक एम. एम. कलबुर्गी की हत्या के विरोध में साहित्य अकादमी पुरस्कार वापस करके शुरू किया। उनके फौरन बाद नयनतारा सहगल ने कलबुर्गी की मौत, तर्कवादी नरेन्द्र डाभोलकर और गोविन्द पनसारे की हत्याओं और मोहम्मद अखलाक की भीड़ के हाथों हत्या के विरोध में पुरस्कार लौटाया। अकादमी को लिखे अपने ख़त में उन्होंने कहा, \"उन भारतीयों की याद में जिनका कत्ल किया गया है, उन सभी भारतीयों के समर्थन में जो असहमति के हक का समर्थन करते हैं और उन सभी असहमतों के समर्थन में जो अब भय और अनिश्चितता में जी रहे हैं।\" उनके इस कदम के बाद बहुतों ने अपने पुरस्कार लौटाए। सहेली में हमारे पास कोई पुरस्कार तो लौटाने को नहीं है लेकिन हमने विरोध करने वालों का समर्थन ज़रूर किया। (नीचे देखें)।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article345 — image 2",
+              "hi": "लेख 345 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -186,34 +226,6 @@
         "content": {
           "hi": "IMAGE CAPTION PAGE 10: चित्र: एम्मे एडमंड्स"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article345 — image 1",
-              "hi": "लेख 345 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article345 — image 2",
-              "hi": "लेख 345 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

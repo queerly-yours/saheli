@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article75 — image 1",
+            "hi": "लेख 75 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The Stonewall riot became a symbol of LGBT people standing up for their basic human rights. The next year, in June 1970, a march was held in New York, San Francisco and Los Angeles to commemorate what happened that night. Over the years, as LGBT people won increasing amounts of recognition of their basic human rights the Pride marches became more about celebration. In many countries today Pride is a way of showing how LGBT people live openly and happily in society."
@@ -59,23 +76,6 @@
       "content": {
         "en": "On June 29, LGBT people and their friends, family and supporters in Bengaluru, Delhi and Kolkata will march in the hope that this change will come soon. Kolkata first did this in 1999, and every year since 2003. Today in 2008, Queer Pride goes national as a sign that the time for national change has come."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article75 — image 1",
-            "hi": "लेख 75 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -117,6 +117,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article75 — image 1",
+              "hi": "लेख 75 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस तरह, स्टोनवाल दंगे क्वीयर लोगों द्वारा अपने अधिकारों के लिए संघर्ष की मिसाल बन गए। अगले साल जून 1970 में न्यू यॉर्क, सैन फ्रांसिस्को और लॉस एंजलिस में उस रात की याद में एक पदयात्रा निकाली गई । और तब से लगातार चल रहे संघर्ष के कारण क्वीयर लोगों के मूलभूत मानवाधिकारों को कई जगह मान्यता मिली और यह पदयात्राएं एक खुशी जताने का ज़रिया बन गई । बहुत. से देशों में क्वीयर लोग इन गौरव यात्राओं के ज़रिए समाज में अपनी जगह बनाने की खुशी जाहिर करते हैं।"
@@ -133,23 +150,6 @@
         "content": {
           "hi": "यह सब यातनाएं भारतीय दंड संहिता की धारा 377 के अंतर्गत ढाई जाती हैं, जिसके अनुसार क्वीयर लोगों को अपराधी करार किया गया है। दिल्ली उच्च न्यायालय में जारी एक याचिका में मांग की गई है कि इस कानून, जो अंग्रेज़ों ने हम पर थोपा है, को दो रजामंद व्यस्कों पर लागू न किया जाए। इस छोटे से कानूनी बदलाव से क्वीयर लोगों की समस्याएं पूरी तरह से खत्म तो नहीं होंगी, पर बराबरी का दर्जा मिलने और भारत के नागरिक के रूप में मान्यता मिलने के लिए यह पहला और आवश्यक कदम है। 29 जून, 2008 को क्वीयर लोग व उनके सहयोगी, परिवार जन और मित्र बंगलूरू, दिल्ली और कोलकाता में गौरव पदयात्रा निकालेंगे. इस उम्मीद से कि जल्द ही उनकी स्थिति सुधरेगी। कोलकाता में इन गौरव यात्राओं की पहल 1999 में हुई थी, और 2003 से हर साल वहां यह गौरव यात्रा निकाली जाती है। आज 2008 में यह पहल एक राष्ट्रीय रूप धारण कर रही है में बदलाव लाने का वक्त आ गया है"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article75 — image 1",
-              "hi": "लेख 75 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

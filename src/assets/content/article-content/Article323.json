@@ -61,6 +61,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article323 — image 1",
+            "hi": "लेख 323 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The victims also include hundreds of thousands of military and para-military personnel, largely drawn from underprivileged groups, who are exposed to the most trying service conditions in Kashmir and may soon be exposed to further danger."
@@ -83,23 +100,6 @@
       "content": {
         "en": "We appeal to the governments on both sides to refrain from further hostilities, overt or covert, and to resolve their differences within the framework of international law and human rights."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article323 — image 1",
-            "hi": "लेख 323 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -156,6 +156,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article323 — image 1",
+              "hi": "लेख 323 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस विवाद से लाखों सैनिक व अर्धसैनिक बल के जवान भी प्रभावित हुए हैं। ये वे युवा हैं जो अक्सर शोषित और अल्प सुविधा प्राप्त समुदायों से आते हैं, जो अपने कश्मीर के सेवाकाल में अत्यंत कष्टकारी परिस्थितियों का सामना करते हैं और शायद भविष्य में और अधिक खतरों का सामना करेंगे।"
@@ -178,23 +195,6 @@
         "content": {
           "hi": "हम दोनों ओर की सरकारों से यह दख्वास्त करते हैं कि वे आगे किसी भी प्रत्यक्ष या अप्रत्यक्ष लाग झगड़े से परहेज करें और अपने मत भेद अंतर्राष्ट्रीय कानून और मानव अधिकारों के ढाँचे के भीतर सुलझाने का प्रयास करें।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article323 — image 1",
-              "hi": "लेख 323 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

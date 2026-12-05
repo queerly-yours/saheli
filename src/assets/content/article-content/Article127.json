@@ -27,7 +27,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "While social awareness was seen as crucial, the role of a law in preventing the practice of sex determination was also seen to be important. The legal route was perceived to be a significant way to define the practice as a crime/unethical. Pressure from women's groups and FASDSP resulted in legislation in Maharashtra State in I986 to prevent sex determination. However, this Act was found lacking in many aspects and the campaign gained momentum for a demand for central legislation. Saheli played a signiﬁcant role in the campaign and also deposed in front of the joint Parliamentary Committee set up in I992 regarding provisions in the legislation as there was a serious need felt to plug the lacunae in the Maharashtra State Act. Finally, the Pre-Natal Diagnostic Techniques (Regulation and Prevention of Misuse) (PNDT) Act was passed by the Centre in I994. All the States were expected to notify it subsequently and implement it. It finally got notified as late as January I997."
+        "en": "While social awareness was seen as crucial, the role of a law in preventing the practice of sex determination was also seen to be important. The legal route was perceived to be a significant way to define the practice as a crime/unethical. Pressure from women's groups and FASDSP resulted in legislation in Maharashtra State in I986 to prevent sex determination. However, this Act was found lacking in many aspects and the campaign gained momentum for a demand for central legislation. Saheli played a significant role in the campaign and also deposed in front of the joint Parliamentary Committee set up in I992 regarding provisions in the legislation as there was a serious need felt to plug the lacunae in the Maharashtra State Act. Finally, the Pre-Natal Diagnostic Techniques (Regulation and Prevention of Misuse) (PNDT) Act was passed by the Centre in I994. All the States were expected to notify it subsequently and implement it. It finally got notified as late as January I997."
       }
     },
     {
@@ -145,6 +145,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article127 — image 1",
+            "hi": "लेख 127 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "It is likely that as the days go by either these newer techniques which are available only to the chosen few today because of their being expensive will become more commonly available and/or yet undeveloped techniques will become available. Thus, our apprehensions in excluding the term sex pre- selection from the PNDT Act I994 have come true and we feel it is necessary that any legislation like this Act should have a potential for its full implementation in the years to come."
@@ -181,9 +198,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article127 — image 2",
+            "hi": "लेख 127 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "Another major trigger for the serious re-thinking on the issue of sex-selective abortion by the government — speciﬁcally by the Department of Family Welfare, was a Supreme Court directive issued on 4th May, 2001 in response to a Public Interest Litigation (PIL) filed by Sabu George, CEHAT (Centre for Enquiry into Health and Allied Themes) from Mumbai and Pune and MASUM (Mahila Sarvangeen Utkarsh Mandal) from Pune in February 2000 with two goals. One, to activate the Central and State governments for rigorous implementation of the central legislation. Second, to interpret the legislation and/or to demand amendment to ensure that the techniques which use pre-conception or during-conception sex selection like, for instance, the Ericsson method (X and Y chromosome separation) and Pre-implantational Genetic Diagnosis (PGD) are also brought under the purview of the Act. l"
+        "en": "Another major trigger for the serious re-thinking on the issue of sex-selective abortion by the government — specifically by the Department of Family Welfare, was a Supreme Court directive issued on 4th May, 2001 in response to a Public Interest Litigation (PIL) filed by Sabu George, CEHAT (Centre for Enquiry into Health and Allied Themes) from Mumbai and Pune and MASUM (Mahila Sarvangeen Utkarsh Mandal) from Pune in February 2000 with two goals. One, to activate the Central and State governments for rigorous implementation of the central legislation. Second, to interpret the legislation and/or to demand amendment to ensure that the techniques which use pre-conception or during-conception sex selection like, for instance, the Ericsson method (X and Y chromosome separation) and Pre-implantational Genetic Diagnosis (PGD) are also brought under the purview of the Act. l"
       }
     },
     {
@@ -276,34 +310,6 @@
         "en": "Hence, we suspect that the battle against pre-natal diagnostics and sex-determination is still going to be long and drawn out."
       },
       "class": "fw-bold"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article127 — image 1",
-            "hi": "लेख 127 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article127 — image 2",
-            "hi": "लेख 127 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -517,6 +523,23 @@
         "content": {
           "hi": "समाज में प्रचलित पुत्र जुनून और लिंग चुनाव सुविधाओं के प्रचार व प्रसार का रोकने में परिपालन एजेन्सियों की ढुलमुलता को देखते हुए, मुनाफाखोर पूरा फायदा उठा रहे हैं। वैज्ञानिक ढंग से विकसित तकनीकों के साथ-साथ वे कुछ कपटपूर्ण पद्धतियों का प्रचार कर रहें है। उदाहरणस्वरूप, 'जेन सेलेक्ट' नामक एक किट की समन्वित पैठ (integrated approach) का प्रचार किया गया जिसके द्वारा बच्चे का लिंग चुनने के लिए दम्पति प्राकृतिक लिंग - चयन घटकों का इस्तेमाल कर सकते थे और उस किट की 96 प्रतिशत सफलता का दावा किया गया। इस किट के प्रचार में जो दावे किये गये वे अभी तक प्रमाणित नहीं हो सके। दरअसल, वर्तमान लिंग - जाँच विधेयक के अन्तर्गत इस तरह के विज्ञापन गैर कानूनी हैं। और खेद की बात है कि लोग ऐसे विज्ञापनों के झांसे में आ जाते है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article127 — image 1",
+              "hi": "लेख 127 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -765,6 +788,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article127 — image 2",
+              "hi": "लेख 127 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "लिंग- चुनाव आधारित गर्भपात के मुद्दे पर सरकार, खास तौर पर परिवार कल्याण विभाग, की गम्भीरता का दूसरा कारण था दिनांक 4 मई 2001 को सर्वोच्च न्यायालय द्वारा जारी किए निर्देश | ये निर्देश एक जनहित याचिका के उत्तर में थे, जिसे मुम्बई के 'सेहत’ (सेण्टर फॉर इनक्वायरी इंटू हेल्थ एण्ड एलायड थीम्स) की पुणे के 'मासूम’ (महिला सर्वांगीण उत्कर्ष मण्डल) नामक संगठन और डॉ साबू जार्ज में फरवरी 2000 में दर्ज किया था। इस याचिका के दो उद्देश्य थे: एक केन्द्रीय कानून को सख्ती से अमल में लाने के लिए केन्द्रीय और राज्य सरकारों को सक्रिय करवाना। और दूसरा लिंग- जाँच की व्याख्या करवाना और/या विधेयक में परिवर्तन की मांग करते हुए गर्भधारण के पूर्व और दौरान इस्तेमाल की जाने वाली लिंग-चुनाव की पद्धतियों को विधेयक के अधिकार क्षेत्र में शामिल करवाना। उदाहरणत, एरिक्सन पद्धति (एक्स और वाइ कोषाणुओं को अलग करना) और प्री-इम्प्लाण्टेशन जेनेटिक डाइग्नोसिस (पी.जी.डी.) पद्धति।"
@@ -865,34 +905,6 @@
         "content": {
           "hi": "पोस्टर"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article127 — image 1",
-              "hi": "लेख 127 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article127 — image 2",
-              "hi": "लेख 127 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

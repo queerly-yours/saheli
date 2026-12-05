@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article305 — image 1",
+            "hi": "लेख 305 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "A nationwide lockdown for 21 days announced at 8 p.m. on 25 March 2020 with a four-hour notice by PM Modi resulted in complete paralysis of work and life. Due to invocation of the Act, there was nationwide curfew imposed making any kind of travel - by road, railway, air - a punishable offence. Was the lockdown necessary?"
@@ -101,6 +118,23 @@
       "content": {
         "en": "A serious consequence of this unpreparedness and poor health infrastructure is that non-Covid-19 patients, pregnant women or women in need of abortion, patients who get their drugs from government health centres, including women seeking contraceptive pills, children who need to be vaccinated, the elderly with other health problems have all been deprived of their needs. This is going to add to the burden of disease and ill health enormously."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article305 — image 2",
+            "hi": "लेख 305 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -236,6 +270,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article305 — image 3",
+            "hi": "लेख 305 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Where do we go from here?"
@@ -270,51 +321,6 @@
       "content": {
         "en": "We are in the process of evolving a “new normal” way of life. The lockdown had imposed severe restrictions on people’s movements and travel. Those Indians who have access to internet have evolved a new normal which includes working from home, holding work meetings online, meeting friends and relatives online without real human contact. Unfortunately, it has also extended to meeting your family member or a friend admitted to the hospital online and also attending memorial meetings online. Majority of the populace from “Bharat” does not have access to internet and smart phones. The internet access is an additional divisive force between different groups of people. The gap between the rich and the poor, those with internet access and those without, students who can join online teaching and those who cannot, is widening. SARS-CoV2 virus is not the only contributor to it but the poor economic situation of the country and poor management of resources is also responsible. This “new normal” is even more discriminatory and unjust for the underprivileged sections of the society. There is urgent need to fight the spread of the virus and the “new normal” way of life."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article305 — image 1",
-            "hi": "लेख 305 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article305 — image 2",
-            "hi": "लेख 305 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article305 — image 3",
-            "hi": "लेख 305 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -374,6 +380,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article305 — image 1",
+              "hi": "लेख 305 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "प्रधान मंत्री मोदी द्वारा चार घंटे के नोटिस के साथ 25 मार्च, 2020 को रात 8 बजे 21 दिनों के लिए देशव्यापी लॉकडाउन की घोषणा की गई, जिसके परिणामस्वरूप काम और जीवन दोनों बुरी तरह प्रभावित हुआ। क़ानून के लागू होने के कारण देशव्यापी कर्फ्यू लगा दिया गया, जिससे किसी भी तरह की यात्रा सड़क, रेलवे, हवाई-दंडनीय अपराध हो गया। क्या लॉकडाउन ज़रूरी था?"
@@ -420,6 +443,23 @@
         "content": {
           "hi": "देश के विभिन्न हिस्सों में न्यूनतम 8-10 सप्ताह के लॉकडाउन के बाद 'अनलॉक' के वर्तमान चरण में, हम अभी भी COVID-19 के मामलों में तेज़ी से वृद्धि देख रहे हैं, स्वास्थ्य का बुनियादी ढाँचा चरमरा रहा है, क्योंकि गंभीर रोगियों की संख्या बहुत अधिक है जिन्हें सहायता की ज़रूरत है। बुनियादी ढाँचे मैं सुधार के प्रयासों के बावजूद ये स्थिति है। हालाँकि, आप मर रहे घोड़े को थोड़ा-सा खाना खिलाकर वापस से दौड़ा नहीं सकते। दिल्ली में सत्तारूढ़ आम आदमी पार्टी द्वारा पिछले कुछ वर्षों में स्वास्थ्य के बुनियादी ढाँचे में सुधार के प्रयासों के बावजूद, मौजूदा संकट निपटने में विफलता हर किसी के चेहरे पर साफ़ दिखाई दे रही है। अन्य मेट्रो शहरों तथा महाराष्ट्र, तमिलनाडु जैसे और राज्यों में स्थिति और भी गंभीर है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article305 — image 2",
+              "hi": "लेख 305 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -505,6 +545,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article305 — image 3",
+              "hi": "लेख 305 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "हम यहाँ से कहाँ जाएँगे?"
@@ -545,51 +602,6 @@
         "content": {
           "hi": "Page 42, Image 1\n स्रोत फाइनेंशियल टाइम्"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article305 — image 1",
-              "hi": "लेख 305 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article305 — image 2",
-              "hi": "लेख 305 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article305 — image 3",
-              "hi": "लेख 305 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

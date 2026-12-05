@@ -13,26 +13,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Although the Justice Jan Inquiry Commission and the High Court had clearly established that Asiya and Neelofar were sexually assaulted and possibly murdered, little was done to bring the culprits to book. If anything, the investigation was systematically obstructed due to gross mishandling by civil administration, police and doctors. Against the backdrop of this failure to deliver justice as well as growing political turmoil in the valley, the Shopian case was handed over to the CBI for fresh investigation in September 2009. It published its report three months later, and its so-called ‘findings’ have seriously called into question credibility of CBI and exposed its complicity in furthering state sponsored violence."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "To begin with, the CBI built an extra-judicial case and used the media to discard earlier investigations as motivated or incompetent. These news leaks included ‘findings’ of an intact hymen in a body that had been buried for as long as four months; accusations regarding substitution of vaginal swabs by the gynaecologists; and allegations that the victims had drowned by accident. Overall, its so-called ‘investigation’ declared that there was no rape or murder and that the implicated police personnel were in fact innocent. Needless to add, the report fails to explain how the search team only noticed the women’s bodies by the morning of the next day; how the hymen could possibly remain intact after so long and how these women could have drowned in a nallah which is scarcely two feet deep. If anything, the report makes a mockery of CBI’s supposed impartial character, and highlights its role in covering-up for the state."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Given this, the protesters who had gathered on the 13 December marched with sheets criticizing the CBI, and finally gifted them as metaphors for their next ‘cover-up’. This symbolic act of shaming met with endorsements from across the country, and the sheer weight of the sheets revealed our collective faithlessness in the CBI. The delegation, consisting of Shakeel Ahmed as well as several representatives of the network Women Against Sexual Violence and State Repression met the Director, CBI and also gave him the report of the fact-finding team called of the Independent Women’s Initiative for Justice. Although he heard the delegation patiently and promised to look into the independent findings, he did not offer a timeframe within which he would respond. Given this, it has been decided that the matter must not be allowed to rest with the CBI alone, and the Central Vigilance Commission should also be approached. Already, open letters have been addressed to the Chief Justice of India, the National Commission of Women and the National Human Rights Commission demanding an immediate reopening of the case and justice for Neelofar and Asiya. Although the state of affairs makes it difficult for us to be too hopeful, making ourselves heard through every such channel is perhaps our best bet."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -44,7 +26,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Although the Justice Jan Inquiry Commission and the High Court had clearly established that Asiya and Neelofar were sexually assaulted and possibly murdered, little was done to bring the culprits to book. If anything, the investigation was systematically obstructed due to gross mishandling by civil administration, police and doctors. Against the backdrop of this failure to deliver justice as well as growing political turmoil in the valley, the Shopian case was handed over to the CBI for fresh investigation in September 2009. It published its report three months later, and its so-called ‘findings’ have seriously called into question credibility of CBI and exposed its complicity in furthering state sponsored violence."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/2.jpg",
@@ -59,8 +53,14 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "To begin with, the CBI built an extra-judicial case and used the media to discard earlier investigations as motivated or incompetent. These news leaks included ‘findings’ of an intact hymen in a body that had been buried for as long as four months; accusations regarding substitution of vaginal swabs by the gynaecologists; and allegations that the victims had drowned by accident. Overall, its so-called ‘investigation’ declared that there was no rape or murder and that the implicated police personnel were in fact innocent. Needless to add, the report fails to explain how the search team only noticed the women’s bodies by the morning of the next day; how the hymen could possibly remain intact after so long and how these women could have drowned in a nallah which is scarcely two feet deep. If anything, the report makes a mockery of CBI’s supposed impartial character, and highlights its role in covering-up for the state."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images editorial-figure",
       "content": [
         {
           "type": "image",
@@ -87,8 +87,14 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "Given this, the protesters who had gathered on the 13 December marched with sheets criticizing the CBI, and finally gifted them as metaphors for their next ‘cover-up’. This symbolic act of shaming met with endorsements from across the country, and the sheer weight of the sheets revealed our collective faithlessness in the CBI. The delegation, consisting of Shakeel Ahmed as well as several representatives of the network Women Against Sexual Violence and State Repression met the Director, CBI and also gave him the report of the fact-finding team called of the Independent Women’s Initiative for Justice. Although he heard the delegation patiently and promised to look into the independent findings, he did not offer a timeframe within which he would respond. Given this, it has been decided that the matter must not be allowed to rest with the CBI alone, and the Central Vigilance Commission should also be approached. Already, open letters have been addressed to the Chief Justice of India, the National Commission of Women and the National Human Rights Commission demanding an immediate reopening of the case and justice for Neelofar and Asiya. Although the state of affairs makes it difficult for us to be too hopeful, making ourselves heard through every such channel is perhaps our best bet."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -119,26 +125,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "हालांकि जस्टिस जान जांच पड़ताल कमीशन और उच्च न्यायलय ने साफ तौर से यह स्थापित किया था कि आसिया और निलोफर का बलात्कार और हत्या हुई थी, अपराधियों को सज़ा देने के लिए कोई कार्यवाही नहीं की गई। उल्टे, प्रशासन, पुलिस और डाक्टरों की लापरवाही से जांच में बाधाएं खड़ी की गई। घाटी में बढ़ती अशांति और न्याय प्रक्रिया के फेल हो जाने के कारण शोपियाँ मामले को पुनः जांच के लिए सी.बी.आई. को सौंप दिया गया। तीन महीने बाद प्रकाशित सी० बी० आई० की रिपोर्ट में दिए गए जांच परिणामों ने सी.बी.आई. की विश्वसनीयता पर गंभीर सवाल खड़े कर दिए और राज्य प्रायोजित हिंसा में इस की मिलीभगत का पर्दाफाश किया।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "सी.बी.आई. ने शोपियाँ के मामले की कानून के दायरे के बाहर का मामला बनाने की कोशिश की और पहले की गई जांच को पक्षपान पूर्ण और अक्षम करार देने के लिए मीडिया का सहारा लिया। मीडिया माध्यम से दी गई ख़बरों में शामिल था कि चार महीने से दफनाई गए शरीर में योनिच्छद (hymen) सुरक्षित था, स्त्री रोग विशेषज्ञ डाक्टरों पर आरोप लगाया गया कि उन्होने योनि नमूनों की अदला बदली की और पीड़ितो की मौत दुर्घटना वश डूबने से हुई। कुल मिला कर इस जांच के अनुसार न बलात्कार हुआ था और न ही हत्या और अपराध में शामिल मान गए पुलिस कर्मी बिल्कुल बेकसूर थे। यह कहने की जरूरत नहीं कि रिपोर्ट यह बता पाने में बिल्कुल असफल है कि जांच टीम को महिलाओं की लाशें अगले दिन सुबह कैसे मिलीं, चार महीने से दफनाई लाशों में हायमन (hymen ) बरकरार कैसे था और मुश्किल से दो फीट गहरे नाले में कोई डूब कैसे सकता था। यह रिपोर्ट सी.बी.आई. के निष्पक्ष चरित्र का माखौल उड़ाती है और राज्य की गलतियों को छुपाने की भूमिका को उजागर करती है।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "यह देखते हुए 13 दिसम्बर को एकत्रित हुए प्रदर्शनकारियों ने सी.बी.आई. के अगले कवर-अप के लिए चादरों का उपहार दिया। इस प्रकार से सी.बी.आई. को शर्मिन्दा करने के तरीके के लिए देश भर के महिला और दूसरे संगठनों का समर्थन मिला। बड़ी संख्या में आई चादरों से हमारा सी.बी.आई. में अविश्वास साफ जाहिर हो रहा था। शकील अहमद और वूमेन अगेन्स्ट सेक्सुअल वायलेन्स एण्ड स्टेट रिप्रेशन के नेटवर्क के प्रतिनिधियों का प्रतिनिधि मण्डल सी.बी.आई. के निदेशक से मिला और इन्डिपेन्डन्ट वूमेन्स इनिशियेटव फार जस्टिस की जांच की रिपोर्ट भी सौंपी। हालाँकि उन्होंने प्रतिनिधि मण्डल की बात शान्ति से सुनी और स्वतन्त्र जांच का वादा भी किया, लेकिन उन्होंने इसके लिए कोई समय सीमा नहीं बताई। यह देखते हुए यह निर्णय लिया गया कि यह मामला केवल सी० बी० आई० तक नहीं छोड़ा जा सकता और केन्द्रीय निगरानी आयोग (Central Vigilance Commission) को सम्पर्क करना होगा। पहले इस मामले को लेकर सर्वोच्च न्यायाधीश, राष्ट्रीय महिला आयोग और राष्ट्रीय मानवाधिकार आयोग को प्रार्थना पत्र लिखे जा चुके हैं, जिनमें इस मामले को दोबारा खोलने और नीलोफर और आसिया को न्याय दिलाने की मांग रखी गई है। जिस प्रकार की परिस्थितियाँ हैं उनमें ज्यादा उम्मीद नहीं रखी जा सकती, फिर भी हर संभव माध्यम से अपनी आवाज़ उठाना शायद सबसे सही होगा।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -150,7 +138,19 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हालांकि जस्टिस जान जांच पड़ताल कमीशन और उच्च न्यायलय ने साफ तौर से यह स्थापित किया था कि आसिया और निलोफर का बलात्कार और हत्या हुई थी, अपराधियों को सज़ा देने के लिए कोई कार्यवाही नहीं की गई। उल्टे, प्रशासन, पुलिस और डाक्टरों की लापरवाही से जांच में बाधाएं खड़ी की गई। घाटी में बढ़ती अशांति और न्याय प्रक्रिया के फेल हो जाने के कारण शोपियाँ मामले को पुनः जांच के लिए सी.बी.आई. को सौंप दिया गया। तीन महीने बाद प्रकाशित सी० बी० आई० की रिपोर्ट में दिए गए जांच परिणामों ने सी.बी.आई. की विश्वसनीयता पर गंभीर सवाल खड़े कर दिए और राज्य प्रायोजित हिंसा में इस की मिलीभगत का पर्दाफाश किया।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
           {
             "type": "image",
             "url": "/2.jpg",
@@ -165,8 +165,14 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "सी.बी.आई. ने शोपियाँ के मामले की कानून के दायरे के बाहर का मामला बनाने की कोशिश की और पहले की गई जांच को पक्षपान पूर्ण और अक्षम करार देने के लिए मीडिया का सहारा लिया। मीडिया माध्यम से दी गई ख़बरों में शामिल था कि चार महीने से दफनाई गए शरीर में योनिच्छद (hymen) सुरक्षित था, स्त्री रोग विशेषज्ञ डाक्टरों पर आरोप लगाया गया कि उन्होने योनि नमूनों की अदला बदली की और पीड़ितो की मौत दुर्घटना वश डूबने से हुई। कुल मिला कर इस जांच के अनुसार न बलात्कार हुआ था और न ही हत्या और अपराध में शामिल मान गए पुलिस कर्मी बिल्कुल बेकसूर थे। यह कहने की जरूरत नहीं कि रिपोर्ट यह बता पाने में बिल्कुल असफल है कि जांच टीम को महिलाओं की लाशें अगले दिन सुबह कैसे मिलीं, चार महीने से दफनाई लाशों में हायमन (hymen ) बरकरार कैसे था और मुश्किल से दो फीट गहरे नाले में कोई डूब कैसे सकता था। यह रिपोर्ट सी.बी.आई. के निष्पक्ष चरित्र का माखौल उड़ाती है और राज्य की गलतियों को छुपाने की भूमिका को उजागर करती है।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images editorial-figure",
         "content": [
           {
             "type": "image",
@@ -193,8 +199,14 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "यह देखते हुए 13 दिसम्बर को एकत्रित हुए प्रदर्शनकारियों ने सी.बी.आई. के अगले कवर-अप के लिए चादरों का उपहार दिया। इस प्रकार से सी.बी.आई. को शर्मिन्दा करने के तरीके के लिए देश भर के महिला और दूसरे संगठनों का समर्थन मिला। बड़ी संख्या में आई चादरों से हमारा सी.बी.आई. में अविश्वास साफ जाहिर हो रहा था। शकील अहमद और वूमेन अगेन्स्ट सेक्सुअल वायलेन्स एण्ड स्टेट रिप्रेशन के नेटवर्क के प्रतिनिधियों का प्रतिनिधि मण्डल सी.बी.आई. के निदेशक से मिला और इन्डिपेन्डन्ट वूमेन्स इनिशियेटव फार जस्टिस की जांच की रिपोर्ट भी सौंपी। हालाँकि उन्होंने प्रतिनिधि मण्डल की बात शान्ति से सुनी और स्वतन्त्र जांच का वादा भी किया, लेकिन उन्होंने इसके लिए कोई समय सीमा नहीं बताई। यह देखते हुए यह निर्णय लिया गया कि यह मामला केवल सी० बी० आई० तक नहीं छोड़ा जा सकता और केन्द्रीय निगरानी आयोग (Central Vigilance Commission) को सम्पर्क करना होगा। पहले इस मामले को लेकर सर्वोच्च न्यायाधीश, राष्ट्रीय महिला आयोग और राष्ट्रीय मानवाधिकार आयोग को प्रार्थना पत्र लिखे जा चुके हैं, जिनमें इस मामले को दोबारा खोलने और नीलोफर और आसिया को न्याय दिलाने की मांग रखी गई है। जिस प्रकार की परिस्थितियाँ हैं उनमें ज्यादा उम्मीद नहीं रखी जा सकती, फिर भी हर संभव माध्यम से अपनी आवाज़ उठाना शायद सबसे सही होगा।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",

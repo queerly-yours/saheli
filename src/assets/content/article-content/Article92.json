@@ -221,6 +221,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article92 — image 1",
+            "hi": "लेख 92 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Rosemary Dzuvichu, a feminist activist from Nagaland spoke about the interpretation and implementation of customary laws in the North East with special reference to Nagaland, and the conflations and contradictions within the laws and criminal justice system as per the Indian Constitution. She started by saying that patriarchal and discriminatory customary laws rule everywhere in the North East and it is a misconception that they are gender equal. Article 371-A is enforced in Nagaland and 371(G) in Mizoram which provides legal sanction to customary laws and practices of different tribal groups. One of the major issues relating to customary laws in Nagaland is that they are not documented and are therefore subject to different kinds of interpretation by the village councils and elders. At the same time, because they are not codified, they are amenable to change and even progressive interpretation. However, these councils are patriarchal bodies which exclude women from decision making forums. Rosemary also pointed out that practices like bride price are common, divorces by men are frequent, custody of children always lies with men and maintenance is virtually unheard of. Because of the difficult terrains and poor connectivity in the interiors of the State, community members are largely dependent on village councils as they take up all kinds of cases, from civil to criminal, and village councils are known to give retrogressive justice in cases of violence against women and sexual assault."
@@ -433,6 +450,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article92 — image 2",
+            "hi": "लेख 92 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Hasina, a long time feminist activist, raised the point that with the silence of women’s movements in the 1990s over the personal law issue, Muslim women’s groups were pushed to discuss these issues at their own level and engage with their communities and community leaders over Muslim women’s rights within family and marriage. This has not been an easy process and even within the Muslim women’s rights groups there are different understandings as to how to approach these issues."
@@ -479,34 +513,6 @@
       "content": {
         "en": "The four meetings were exhaustive and brought in many new and fresh angles to the whole debate on gender just laws not only in the areas that fall within the spheres of family and marriage but also outside these, taking the debate beyond individual rights to community rights and women’s positions within them. This meant that the issues of women’s rights need to be addressed in varied ways, requiring multipronged efforts. There is a need to actively connect with struggles which at times are against families (or even notions of family), at times against communities and at times against the state. There is a need to take into account their socio-cultural, historical and economic locations which again are varied and complex, and also to understand the fluidity of these situations and possibilities that these offer. In the current political situation where market and right wing forces are hand in glove with each other, the idea of rights and claims of the marginalised is very precariously situated and needs to be addressed from different slants. This is a difficult process requiring not just solidarities but actually engaging with women at different intersections with a clear secular socialist and feminist perspective."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article92 — image 1",
-            "hi": "लेख 92 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article92 — image 2",
-            "hi": "लेख 92 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -684,6 +690,23 @@
         "content": {
           "hi": "बैठकों के इस सिलसिले में तीसरी बैठक जागोरी और सहेली ने 22 सितम्बर 2014 को आयोजित की जिसमें 14 संगठनों से करीब 40 लोगों ने भाग लिया। इसकी शुरुआत सहेली द्वारा आयोजित पिछले दो सत्रों में समान नागरिक संहिता (यूसीसी) और निजी तथा रीति अनुकूल कानूनों पर हुई चर्चा के ब्योरे से की और वो संदर्भ पेश किया जिसमें हम विभिन्न क्षेत्रों में प्रचलित सामुदायिक पहचान से जुड़े रीति अनुकूल कानूनों तथा प्रथाओं पर अपनी सामूहिक समझ को गहरा करने की कोशिश कर रहे थे; व्यक्तिगत अधिकारों के संवैधानिक परिप्रेक्ष्य से यह जो चुनौतियां खड़ी करते हैं और इन सभी बहसों / चर्चाओं में समान अधिकारों के लिए महिलाओं के संघर्ष का क्या स्थान है। इस बैठक में हमने चर्चा को परिवार के भीतर महिला अधिकारों से परे ले जाकर व्यापक बनाने की कोशिश भी की।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article92 — image 1",
+              "hi": "लेख 92 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -891,6 +914,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article92 — image 2",
+              "hi": "लेख 92 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "ईसाई निजी कानूनों के बारे में बात शुरु करते हुए, यंग विमेन्स क्रिश्चियन एसोसिएशन की विनोदिनी मोज़ेज़ ने इस तथ्य पर जोर दिया कि कुछ सुधारों के बावजूद, ईसाई निजी कानून महिला-विरोधी पूर्वाग्रहों से अभी भी ग्रस्त हैं। उन्होंने समुदाय के नेताओं का मुद्दा उठाया जो निजी कानूनों में सुधार के संवाद के दौरान सरकार द्वारा ईसाई समुदाय की आवाज़ों के रूप में चुने जाते हैं। अन्य महिला समूहों की खामोशी के कारण असहज होने की बात भी कही। एडवोकेट हेलेन सलदानिया ने धर्मनिरपेक्ष लोकतांत्रिक जगहों के सिकुड़ने का मुद्दा उठाते हुए कहा कि इसमें अल्पसंख्यक समुदायों की महिलाओं की चिंताओं की बात करना मुशिकल हो गया था, यहां तक कि समुदाय के भीतर भी नहीं हो पा रहा था। उन्होंने ज़िक किया कि दक्षिणपंथी ईवैन्जेलिकल समूह उभर रहे थे जो महिला -विरोधी हैं और गिरजाघरों में भी महिलाएं अपनी जगह खो रही हैं। उन्होंने महिला अधिकारों को नागरिक होने के नाते धर्मनिरपेक्ष विशेष विवाह अधिनियम के तहत रखने के लिए तर्क दिया। समुदाय खुद एकरूप नहीं है और उसमें कई पंथ हैं जिनके अपने अलग-अलग कानून हैं जिनका विश्लेषण करने की ज़रूरत है।"
@@ -931,34 +971,6 @@
         "content": {
           "hi": "चारों बैठकें बहुत ही व्यापक व विस्तृत थीं। लैंगिक न्यायसंगत कानूनों की पूरी चर्चा में कई नये और ताज़ा नज़रिये उभर कर आए न सिर्फ परिवार और शादी के मामलों के बारे में, बल्कि उनके दायरे के बाहर के भी जो बहस को व्यक्तिगत अधिकारों से आगे ले जाकर समुदाय अधिकारों और उनके भीतर महिलाओं की स्थिति तक ले गए। इसका मतलब था कि महिला अधिकारों के मुद्दों को अलग-अलग तरीकों से संबोधित करने की जरूरत थी और उनके लिए बहुआयामी प्रयास चाहिए। सक्रिय रूप से संघर्षों के साथ जुड़ने की आवश्यकता थी जो कभी परिवार के ( या परिवार की धारणाओं के भी) खिलाफ होते हैं, कभी समुदायों के खिलाफ और कभी राज्य के खिलाफ होते हैं। महिलाओं की सामाजिक-सांस्कृतिक, ऐतिहासिक और आर्थिक स्थितियों को भी ध्यान में रखना होगा जो कई तरह की और जटिल हैं और इन स्थितियों की तरलता तथा उनसे पैदा होन वाली संभावनाओं को भी समझना होगा। मौजूदा राजनीतिक स्थिति में जहां बाज़ार और दक्षिणपंथी ताकतों के एक दूसरे के साथ गहरे संबंध हैं, हाशिये के लोगों के अधिकारों और दावों का विचार बहुत ही नाजुक व अनिश्चित स्थिति में है और उसे विभिन्न दृष्टिकोणों से संबोधित करने की जरूरत है। यह एक मुश्किल प्रक्रिया है जिसके लिए न केवल एकजुटता की ज़रूरत है, बल्कि एक स्पष्ट धर्मनिरपेक्ष समाजवादी और नारीवादी परिप्रेक्ष्य के साथ विभिन्न स्तरों पर महिलाओं के साथ काम करने की जरूरत है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article92 — image 1",
-              "hi": "लेख 92 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article92 — image 2",
-              "hi": "लेख 92 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

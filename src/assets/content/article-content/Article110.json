@@ -49,6 +49,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article110 — image 1",
+            "hi": "लेख 110 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Who Gains?"
@@ -83,6 +100,23 @@
       "content": {
         "en": "A large number of women who do not wish to have children resist using contraceptives even when they are available free of cost. They prefer to take their chances with back street abortions. This is because contraceptive technology has not really taken in to account the needs of women. Indian experience with the Lippes loop is a case in point. In the sixties, this IUD was promoted without even ascertaining the period for which it could be left inside the uterus. Stories about it spread faster than its adoption. The Indian government deemed it fit to work out the operational aspects of IUD administration a full four years after it had been used extensively in the family planning programme. This did not happen because the government suddenly developed a concern for women’s well being but because women started rejecting the device due to bleeding problems, infections, and contraceptive failure."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article110 — image 2",
+            "hi": "लेख 110 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -133,6 +167,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article110 — image 3",
+            "hi": "लेख 110 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Strategies and Outcomes"
@@ -173,6 +224,23 @@
       "content": {
         "en": "While we managed to stir up quite a few events opposing Norplant and managed to get widespread support for our demands, the opposition to other hazardous technologies has not been so consistent. RU-486, an abortifacient pill undergoing clinical trials right now, has not been properly investigated by us nor opposed systematically. Fortunately, the anti-fertility vaccine of the National Institute of Immunology has become the target of an international campaign. But it was the sudden licensing of Depo-Provera which gave us a rude shock."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article110 — image 4",
+            "hi": "लेख 110 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -835,6 +903,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article110 — image 5",
+            "hi": "लेख 110 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "DEPO PROVERA [Injectable contraceptive]"
@@ -1356,79 +1441,6 @@
       "content": {
         "en": "World Population day – demonstration outside MOHFW opposing hazardous contraceptives and demanding safe birth control methods."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article110 — image 1",
-            "hi": "लेख 110 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article110 — image 2",
-            "hi": "लेख 110 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article110 — image 3",
-            "hi": "लेख 110 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article110 — image 4",
-            "hi": "लेख 110 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article110 — image 5",
-            "hi": "लेख 110 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1474,6 +1486,23 @@
         "content": {
           "hi": "गर्भ निरोधक तकनीकों की विकास प्रक्रिया में इस बात पर कोई ध्यान ही नहीं दिया जाता कि औरतों की अपने शरीर के बारे में कोई समझ होनी चाहिए व उन्हें अपनी तंदरुस्ती का ज्ञान होता है। यही नहीं ये तकनीकियां, बढ़ती हुई संख्या में फैसले को डाक्टरों के हाथ सौंपकर औरतों को निस्सहाय बना देती हैं। इस सोच के साथ ही लम्बे असर वाले, शरीर की हर प्रक्रिया को छेड़ने वाले व औरतों को डाक्टरों पर निर्भर बनाने वाले गर्भ निरोधक विकसित रहे हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article110 — image 1",
+              "hi": "लेख 110 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1635,6 +1664,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article110 — image 2",
+              "hi": "लेख 110 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "गर्भ निरोधक का इस्तेमाल बंद करने के बाद प्रजनन क्षमता बहाल होना एक और ऐसा मुद्दा है जहां बच्चे चाहने वाले समाज की औरतें व्यापक रूप से जनसंख्या विरोधी तकनीकी से अपने आप को एकमत नहीं पातीं। इस विषय पर आम तो शोध की ही नहीं जाती, पर जब की भी जाती है तो वह शोध कम, खाना पूर्ति ज्यादा होती है। उदाहरण के लिए भारत में नेट-एन प्रचलित करने की कोशिश में इस विषय पर शोध तो हुई पर इसमें यह तक स्पष्ट नहीं किया गया कि इन औरतों ने कितने समय तक नेट-एन का इस्तेमाल किया था, यह भी नहीं देखा गया कि गर्भवती महिलाओं को स्वस्थ बच्चे हुए या नहीं व नेट-एन की तुलना कापर-टी का इस्तेमाल कर चुकी औरतों की प्रजनन क्षमता से की गई (ध्यान रहे कि कापर-टी के बाद कई औरतों को बच्चे नहीं होते)। हालांकि जिन औरतों की माहवारी नेट-एन के कारण रूक गई थी उनमें से आधी को साल भर कोशिश के बाद गर्भ तक नहीं ठहरा पर इस अध्ययन से यह निष्कर्ष निकाला गया कि नेट-एन के इस्तेमाल के बाद प्रजनन क्षमता लौट आती है।"
@@ -1753,6 +1799,23 @@
         "content": {
           "hi": "इन गर्भ निरोधक उपायों का औरतों पर हमला रोकने का हमारा कार्य 1986 से चला आ रहा है जब हमने सर्वोच्च न्यायालय में नेट-एन पर रोक लगाने के लिए अपील की थी। यह कानूनी रणनीति तो हमने नेट-एन पर तब चल रहे परीक्षण पर रोक लगाने के लिए अपनाई, पर तब भी और आज भी हम यह भली-भांति जानते हैं कि 40 साल के प्रचार से जनसंख्या विस्फोट का डर सब सत्ताधारियों की मानसिकता पर छा चुका है। अतः हमारे केस का आधार केवल जनाधिकारों का हनन व चिकित्सीय अनैतिकता नहीं हो सकता था। इसलिए हमने इस कोर्ट केस के लिए इस गर्भनिरोधक के रसायन के निरापदता के रिकार्ड को समझने की कोशिश की। इस प्रक्रिया में हमने पाया कि निरापदता स्थापित करने की शोध में तथ्यों को सरासर तोड़ा मरोड़ा गया था। हमारे तर्कों का खंडन, इंडियन काउंसिल ऑफ मेडिकल रिसर्च, भारतीय औषधि नियंत्रक व स्वयं भारत सरकार मिलकर भी नहीं कर पाए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article110 — image 3",
+              "hi": "लेख 110 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1929,6 +1992,23 @@
         "content": {
           "hi": "नॉरप्लांट विरोधी अभियान में हम काफी हद तक विरोध प्रकट करने, समर्थन पाने व अपनी मांगों को मनवाने में सफल है पर हम हर खतरनाक तकनीक पर उतना ध्यान नहीं दे पाए। आर यू 486, एक गर्भपात की गोली है, जिस पर अभी परीक्षण चल रहे हैं, उसका न तो हम सही प्रकार से अध्ययन कर पाए न ही विरोध। यह हम अपना सौभाग्य ही समझते हैं कि गर्भ-रोधी टीका, जिसके विकास में हमारे देश का राष्ट्रीय प्रतिरक्षण संस्थान लगा हुआ है, आज अंतर्राष्ट्रीय विरोध का केंद्रबिंदु बन गया है। पर डेपो प्रोवेरा को अनायास इस देश में लाइसेंस मिल जाने से हमें एक धक्का लगा। अक्टूबर 1992 में इस इंजेक्शन को अमरीका में एक अनोखे ढंग से लाइसेंस मिला। खुद वहां की औषधि नियंत्रक एजेंसी ने निर्माता को संदेश भेजा कि वह लाइसेंस के लिए अर्जी दे, क्योंकि एक खोखले अध्ययन के बाद विश्व स्वास्थ्य संगठन ने इस इंजेक्शन को निरापद घोषित करते हुए कहा कि इससे कैंसर होने की संभावना नहीं बढ़ती है। अमरीका की इस घटना से प्रभावित होकर भारतीय औषधि नियंत्रक ने भी बगैर पूरे परीक्षण के इसे लाइसेंस दे दिया, यही नहीं आइ सी एम आर ने भी इस इंजेक्शन के विषय में औषधि नियंत्रक को अपनी स्वीकृति दे दी जबकि सत्तर के दशक में खुद उसने भी इसके विपरीत असर को देखते हुए इसे नामंजूर कर दिया था। हमने फिर महिला आयोग को शिकायत की, जिसके फलस्वरूप औषधि नियंत्रक द्वारा भारतीय शोध की जानकारी मांगने पर अपजॉन कम्पनी ने 20 साल से अधिक पुराने व बेसिर-पैर के अध्ययन उपलब्ध करा दिए। ये लाइसेंस का आधार बने।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article110 — image 4",
+              "hi": "लेख 110 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2551,6 +2631,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article110 — image 5",
+              "hi": "लेख 110 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -3333,79 +3430,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article110 — image 1",
-              "hi": "लेख 110 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article110 — image 2",
-              "hi": "लेख 110 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article110 — image 3",
-              "hi": "लेख 110 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article110 — image 4",
-              "hi": "लेख 110 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article110 — image 5",
-              "hi": "लेख 110 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article15 — image 1",
+            "hi": "लेख 15 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Saheli organised a protest in NOIDA on January 12, 2009 to protest such rising cases of violence against women and public apathy and to support women facing such violence. We were also joined by other women's groups from Delhi, who were signatories to the pamphlet (given below). An attempt was made to involve local residents’ welfare associations and we even tried to mobilise students from nearby colleges. The protest started outside the Great India Place Mall, NOIDA and the march went through market in Sector 18. Many young and old women and men in the market joined us in the march as well as in lighting candles to show solidarity for the cause."
@@ -35,6 +52,23 @@
       "content": {
         "en": "We are upset by the rising incidents of violence against women in Delhi and NCR. The gang rape of a young woman in NOIDA on January 6, has shocked us all. This is indicative of a sick mentality where rape is used to celebrate a victory. And instead of demanding a proper inquiry and punishment for the guilty, the elders of the village as well as teachers give testimonials to the accused “they are from good families, their parents are government officers.” Master Prem Singh, managing his own private college insists “there is nothing wrong with our boys, the police is harassing them unnecessarily” – thereby condoning the crime and giving a baseless clean chit to the accused and abdicating his moral responsibility. A former Sarpanch of the village has stated “she was just raped” – making light of a heinous crime."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article15 — image 2",
+            "hi": "लेख 15 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -154,34 +188,6 @@
       },
       "start": 1,
       "markerType": "decimal"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article15 — image 1",
-            "hi": "लेख 15 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article15 — image 2",
-            "hi": "लेख 15 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -211,6 +217,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article15 — image 1",
+              "hi": "लेख 15 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "महिलाओं के प्रति इस तरह के बढ़ते हिंसक मामलों और ऐसे में जनता की चुप्पी का विरोध करने और हिंसा से पीड़ित महिलाओं को समर्थन देने के लिए, 12 जनवरी 2009 को सहेली ने नौएडा में एक विरोध प्रदर्शन का आयोजन किया । दिल्ली के अन्य महिला संगठन व समूह भी इस विरोध प्रदर्शन में शामिल हुए"
@@ -233,6 +256,23 @@
         "content": {
           "hi": "दिल्ली और राष्ट्रीय राजधानी क्षेत्र में महिलाओं के प्रति बढ़ती हिंसा हमारे लिए चिंता का विषय है। 6 जनवरी 2009 को नौएडा में एक युवा स्त्री के बलात्कार से हम सब को आघात पहुंचा है। जीत की खुशी मनाने के लिए बलात्कार करना एक हीन और बीमार मानसिकता ही दर्शाता है। मामले की सही जांच-पड़ताल करने और अत्याचारियों को सजा दिलवाने के बजाय गांव के बुजुर्ग और अध्यापकगण अत्याचारियों के हक में गवाही दे रहे हैं, वे अच्छे परिवारों से आते हैं, उनके माता-पिता सरकारी अफसर हैं। अपना निजी कालेज चलाने वाले मास्टर प्रेम सिंह जोर देकर कहते हैं हमारे लड़को में कोई खराबी नहीं, पुलिस उन्हें बेकार ही परेशान कर रही है।\" इस तरह वे अपराध को नकारते हुए अत्याचारियों को बिना आधार के क्लीन चिट दे रहे हैं और अपनी नैतिक जिम्मेवारी से भी हाथ धो रहे हैं। गांव के एक भूतपूर्व सरपंच कहते हैं, \"उसका बलात्कार ही तो हुआ\" एक हिंसक अपराध को इस कदर सहज बताना कहा की इंसानियत है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article15 — image 2",
+              "hi": "लेख 15 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -275,34 +315,6 @@
         "content": {
           "hi": "visual to be inserted here"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article15 — image 1",
-              "hi": "लेख 15 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article15 — image 2",
-              "hi": "लेख 15 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

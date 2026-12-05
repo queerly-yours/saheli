@@ -21,6 +21,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article363 — image 1",
+            "hi": "लेख 363 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The next morning even our middle class colony witnessed the collection of small mobs of people who took over the streets. There were two other Sikh families on our street apart from uncle and aunty who were alone in their home as the mobs began to freely roam the streets in the neighbourhood. We tried to stave them off from attacking the Sikh houses and as we did that I remember being outraged by a 'helpful' student who lived across from our house telling me to change from a salwar-kameez to a sari so that I wouldn't look like a Sikh and thus be safe. Uncle and aunty who were more visible because they lived in the front part of the house, were persuaded by us to come into our flat at the back so that they would be less visible—it was a poignant moment because up until then we had sheltered under their protective care, nurtured by their warmth and affection. Now as uncle came into our flat he brought in with him his licensed firearm, saying with so much sadness, 'for self-protection'."
@@ -57,6 +74,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article363 — image 2",
+            "hi": "लेख 363 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Even before the curfew was lifted, the first peace marches had happened as concerned citizens took out processions in colonies where hostile crowds of arsonists still had control of the streets. They went to Trilokpuri, the site of horrifying violence and found deserted streets with only a few half crazed souls cowering in fear. Later, Dilip Simeon, a colleague from Delhi University, recalled an event which he has never forgotten, of a child in her mother's arms crying out in fear as she saw a group of people coming towards them: 'meri ma ko mat marna!' (Don't kill my mother!). She thought another attack was imminent—that is what groups of men did to innocent people and I wonder if she has ever been able to get over the fear she experienced in 1984."
@@ -73,6 +107,23 @@
       "content": {
         "en": "For years afterwards, and even to this day, I come across stories of 1984. It's like an underthread in the life of Delhi. You get into a cab or go to a certain kind of gathering and ask, 'where were you when 1984 happened?' and people will tell you their stories - of landing at airports and being hidden, of hair being cut, of getting home to hear more accounts of relatives being killed, of acts of great brutality and occasionally of great generosity. Perhaps it was these stories and the need to counter the state narrative of 1984 that led to my obsession with archiving the voices of the living present. I kept talking about it to everyone until Nandita Haksar, my student from Miranda House and by 1984 a young lawyer, said, 'okay then let's do it'. She got hold of a couple of tape recorders and a few cassettes, and we formed ourselves into a group of six people who began the process of documenting 1984. It took us three years to collect the narratives, transcribe and translate them, find a publisher, put money into the publication and then bring the work out (it was published as The Delhi Riots: Three Days in the Life of a Nation). This book through its narratives picks up on many threads - the terrible killings of innocent families who were mourning for Mrs Indira Gandhi because they were her supporters—she had given them plots of land that made them independent home owners for the first time. Some were even observing a fast but were mercilessly killed nevertheless. The first narrator, Nanki Bai, described the rapes of young girls an issue that has been unredressed as sexual violence was buried by the complicity of every member of the community and thereafter in every Commission report. As Manoj Mitta has now written, it was inconvenient to acknowledge the rapes when the narrative of grieving mobs on a retaliatory rampage was being put in place. Another account of an elderly Sikh man who had lost three sons in the killings and was left with a daughter in law who went into sessions of possession after that was almost mythic in its narration. In a slow recounting he told us of the continuing dislocation of the Labaniya Sikhs since the partition, coming from Sindh in 1948 first to Bombay, then on to Ajmer, and then to Delhi moving from one cluster of jhuggies to another till they got the prized 25 gaz ka plot and thought they had finally found a home for themselves. But no, they were cruelly uprooted once more and were then in Tilak Vihar where every survivor was angry, traumatised and hurt by the massacres they had witnessed. The young were baying for revenge. But not Phanda Singh. He wanted justice, not revenge. Kanoon dwara nyaya he told us and so he condemned the transistor bombs that had recently exploded in DTC buses. Unfortunately for him kanoon dwara nyaya never came. It's a burden we must all carry—the denial of justice to the victims and survivors of 1984."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article363 — image 3",
+            "hi": "लेख 363 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -93,6 +144,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article363 — image 4",
+            "hi": "लेख 363 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "I also re-discovered one of the interviews that was left out in the book with Lalita Ramdas which I will include in a shorter version of Three Days, which is now out of print, because of its relevance to the response of women's groups to the 1984 pogrom. This interview dwells on the work of women's groups as part of the Nagrik Ekta Manch who tried to continue to work with the widows of 1984 as they sought to rebuild their lives. As the community itself closed ranks the widows had to battle against community and kinship norms that made the women prisoners of their families or what survived of it. They were forced into marriages with brothers-in- laws and the takeover of what little compensation money they got in dribs and drabs by a state that played politics with their devastated lives, making it subject to wheeling and dealing with the Sikh political leadership. They had terrible anxieties around the marriages of daughters that led to panic marriages; the adolescent boys were in distress - many of them slowly fell into wayward lives - as they tried to deal with their unexpressed anger at the violence they had been subjected to. The interview also describes the anger of the women when the killers of Indira Gandhi were hanged while their cases never moved, no matter which government came to power. They could see that justice for the victims of 1984 was merely a matter of rhetoric and we have seen how commission after commission and case after case has denied the substantive issue of state accountability and command responsibility and ensured that impunity for the guilty stays. Ten years later when Urvashi Butalia and I went to Tilak Vihar to meet some of the women one of them told us, 'we did not get justice from the courts. We got it from rab (god) when Rajiv Gandhi was blown to pieces by a suicide bomber'."
@@ -110,7 +178,7 @@
         {
           "type": "subHeading",
           "content": {
-            "en": "WHO ARE THE GUILTY ?"
+            "en": "WHO ARE THE GUILTY?"
           }
         },
         {
@@ -162,62 +230,6 @@
       "content": {
         "en": "PG 30 : From Saheli publication, The First Four Years, 1985"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article363 — image 1",
-            "hi": "लेख 363 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article363 — image 2",
-            "hi": "लेख 363 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article363 — image 3",
-            "hi": "लेख 363 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article363 — image 4",
-            "hi": "लेख 363 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -246,8 +258,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "जब 31 अक्टूबर 1984 की सुबह इंदिरा गांधी के बारे में खबर फैलने लगी, सब जुबानी था तो किसी को पता नहीं चला कि उन्हें असल में क्या हुआ था। देर शाम को जाकर पता लगा जब उनकी मौत की खबर की घोषणा आधिकारिक तौर पर राज्य टीवी और रेडियो पर की गई। तब तक यह किसी भी अन्य दिन की तरह था। मैं मिरांडा हाउस में थी, महिला कॉलेज जहां मैं पढ़ाती थी, कुछ छात्राओं के साथ जो किसी इंटर कॉलेज समारोह में हिस्सा लेने के लिए एक नाटक की रिहर्सल कर रही थीं। और मैं उनके साथ इसलिए थी क्योंकि उस साल के लिए मैं कॉलेज की ड्रामा सोसाइटी की सलाहकार थी। दोपहर के करीब 12 बजे या उसके आसपास, एक सहयोगी आई और जिस कमरे में हम रिहर्सल कर रहे थे उसकी खिड़की से झांक कर कुछ रहस्यमय तरीके से पूछा, 'क्या तुमने खबर सुनी...' ? मैंने कहा, 'नहीं, कुछ नहीं, क्या मतलब है तुम्हारा' ? लेकिन वह रहस्य अपने तक ही रखकर चली गई । और अगले दो घंटों में ऐसा कई बार हुआ, विभिन्न सहयोगी आते, सिर अंदर करते और फिर चले जाते हमारे जाने बिना कि ऐसी कौन सी रहस्यमयी घटना थी जिसकी और वे इशारा कर रहे थे। अंत में, जब बीबीसी की घोषणा फैली तो 'घटना' साफ हुई। श्रीमति गांधी की उनके सुरक्षा कर्मियों द्वारा हत्या कर दी गई। खबर से हम दंग रह गए और स्थिति से उलझन के कारण हमें नहीं पता था कि कैसी प्रतिक्रिया करें। कैम्पस में नागरिक अधिकारों पर मेरी एक बैठक थी जहां मैं गई, जो निर्धारित कार्यक्रम के अनुसार हुई, और फिर मैं घर गई। हम एक सिक्ख स्कूल प्रिंसिपल के घर में किरायेदार के रूप में रहते थे और मैं सीधे अंकल के पास गई, जैसे हम उन्हें बुलाते थे और उनकी पत्नी, आंटी नरिन्दर के फ्लैट में गई । वे गलियारे में हमारे दरवाजे के पार रहते थे और पिछले सात सालों वे हमारे लिए और हमारे दोनों बच्चों के लिए वे परिवार की तरह थे और हम अक्सर उनके साथ राजनीति पर चर्चा करते थे । उस समय तक, वे भी हत्या के बारे में जान चुके थे, तो ज्यों ही हमने अंदर कदम रखा अंकल ने कहा, 'यह क्या हुआ। जिस तरह की राजनीति श्रीमति गांधी ने पंजाब में खेली, उससे हम सभी काफी चिंतित थे - पहले, पंजाब की अधिक स्वायत्तता के लिए पूरी तरह से जायज मांग के खिलाफ भिंडरावाले को खड़ा कर दिया, और फिर, जब उन्हीं द्वारा तैयार किया दानव उनके खिलाफ हो गया तो उन्होंने अमृतसर में स्वर्ण मंदिर, जहां भिंडरावाले छिपे हुए थे, पर सैनिक हमले का आदेश दे दिया। यह सैनिक हमला एक गहरी आक्रामक कार्रवाई थी जो राष्ट्र पर एक स्थायी निशान छोड़ गई। 'यह क्या हुआ' इस बात की स्वीकृति थी कि राजनीतिक मुद्दों को राजनीतिक रूप से ही निपटाने की ज़रूरत होती है; हत्या सिर्फ सत्तारूढ़ लोगों के समूह को दूसरे समूह से बदल देती है जो वैसी ही गलतियां करते हैं, तो कुछ नहीं बदलता । उसके बजाय हालात बदतर हो जाते हैं ।"
+          "hi": "जब 31 अक्टूबर 1984 की सुबह इंदिरा गांधी के बारे में खबर फैलने लगी, सब जुबानी था तो किसी को पता नहीं चला कि उन्हें असल में क्या हुआ था। देर शाम को जाकर पता लगा जब उनकी मौत की खबर की घोषणा आधिकारिक तौर पर राज्य टीवी और रेडियो पर की गई। तब तक यह किसी भी अन्य दिन की तरह था। मैं मिरांडा हाउस में थी, महिला कॉलेज जहां मैं पढ़ाती थी, कुछ छात्राओं के साथ जो किसी इंटर कॉलेज समारोह में हिस्सा लेने के लिए एक नाटक की रिहर्सल कर रही थीं। और मैं उनके साथ इसलिए थी क्योंकि उस साल के लिए मैं कॉलेज की ड्रामा सोसाइटी की सलाहकार थी। दोपहर के करीब 12 बजे या उसके आसपास, एक सहयोगी आई और जिस कमरे में हम रिहर्सल कर रहे थे उसकी खिड़की से झांक कर कुछ रहस्यमय तरीके से पूछा, 'क्या तुमने खबर सुनी...'? मैंने कहा, 'नहीं, कुछ नहीं, क्या मतलब है तुम्हारा'? लेकिन वह रहस्य अपने तक ही रखकर चली गई । और अगले दो घंटों में ऐसा कई बार हुआ, विभिन्न सहयोगी आते, सिर अंदर करते और फिर चले जाते हमारे जाने बिना कि ऐसी कौन सी रहस्यमयी घटना थी जिसकी और वे इशारा कर रहे थे। अंत में, जब बीबीसी की घोषणा फैली तो 'घटना' साफ हुई। श्रीमति गांधी की उनके सुरक्षा कर्मियों द्वारा हत्या कर दी गई। खबर से हम दंग रह गए और स्थिति से उलझन के कारण हमें नहीं पता था कि कैसी प्रतिक्रिया करें। कैम्पस में नागरिक अधिकारों पर मेरी एक बैठक थी जहां मैं गई, जो निर्धारित कार्यक्रम के अनुसार हुई, और फिर मैं घर गई। हम एक सिक्ख स्कूल प्रिंसिपल के घर में किरायेदार के रूप में रहते थे और मैं सीधे अंकल के पास गई, जैसे हम उन्हें बुलाते थे और उनकी पत्नी, आंटी नरिन्दर के फ्लैट में गई । वे गलियारे में हमारे दरवाजे के पार रहते थे और पिछले सात सालों वे हमारे लिए और हमारे दोनों बच्चों के लिए वे परिवार की तरह थे और हम अक्सर उनके साथ राजनीति पर चर्चा करते थे । उस समय तक, वे भी हत्या के बारे में जान चुके थे, तो ज्यों ही हमने अंदर कदम रखा अंकल ने कहा, 'यह क्या हुआ। जिस तरह की राजनीति श्रीमति गांधी ने पंजाब में खेली, उससे हम सभी काफी चिंतित थे - पहले, पंजाब की अधिक स्वायत्तता के लिए पूरी तरह से जायज मांग के खिलाफ भिंडरावाले को खड़ा कर दिया, और फिर, जब उन्हीं द्वारा तैयार किया दानव उनके खिलाफ हो गया तो उन्होंने अमृतसर में स्वर्ण मंदिर, जहां भिंडरावाले छिपे हुए थे, पर सैनिक हमले का आदेश दे दिया। यह सैनिक हमला एक गहरी आक्रामक कार्रवाई थी जो राष्ट्र पर एक स्थायी निशान छोड़ गई। 'यह क्या हुआ' इस बात की स्वीकृति थी कि राजनीतिक मुद्दों को राजनीतिक रूप से ही निपटाने की ज़रूरत होती है; हत्या सिर्फ सत्तारूढ़ लोगों के समूह को दूसरे समूह से बदल देती है जो वैसी ही गलतियां करते हैं, तो कुछ नहीं बदलता । उसके बजाय हालात बदतर हो जाते हैं ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article363 — image 1",
+              "hi": "लेख 363 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -292,6 +321,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article363 — image 2",
+              "hi": "लेख 363 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "कर्फ्यू अभी हटाया भी नहीं गया था, जब पहले शांति जुलूस निकाले गए चिंतित नागरिकों ने उन कॉलोनियों में जुलूस निकाले जहां उपद्रवियों के शत्रुतापूर्ण झुंडों का गलियों पर नियंत्रण कायम था । वे त्रिलोकपुरी गए जो भयानक हिंसा का घटनास्थल था और उन्होंने वहां गलियों को सुनसान पाया जिसमें थोड़े से लोग आधे पागल की दशा में डर से दुबके हुए थे। बाद में, दिलिप सिमिजन, दिल्ली विश्वविद्यालय से एक सहयोगी, ने एक घटना याद की जो वह कभी नहीं भूले; एक बच्ची के बारे में जो अपनी माँ की बाहों में थी और जब उसने लोगों के एक समूह को उनकी ओर आते देखा तो डर के मारे रो पड़ी, 'मेरी माँ को मत मारना!' उसको लगा कि एक और हमला होने वाला था पुरुषों के झुंडों ने यह किया उन मासूम / निर्दोष लोगों के साथ और मैं सोचती हूं कि क्या वह बच्ची अपने उस डर पर कभी काबू पा सकी जिसका अनुभव उसने 1984 में किया था।"
@@ -306,7 +352,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "कई साल बाद तक, और आज भी, मुझे 1984 की कहानियां सुनने को मिलती हैं। यह दिल्ली के जीवन में एक अंडरथ्रेड की तरह है। आप टैक्सी में बैठो या किसी खास तरह के जनसमूह में जाओ और पूछो, 'आप कहां थे जब 1984 हुआ था ? और लोग आपको अपनी कहानियां बताएंगे - हवाई अड्डों पर पहुंचने के बाद और छिपाए जाने की, बाल कटवाने की, घर पहुंचने के बाद रिश्तेदारों के मारे जाने के और किस्से सुनने की, बहुत ही क्रूरता के कृत्यों की और कभी कभार बहुत उदारता की। शायद इन कहानियों और 1984 पर राज्य के कथनों का मुंह तोड़ जवाब देने की ज़रूरत के कारण मौजूदा जीवित लोगों की आवाज़ों का संग्रह करने / अभिलेख तैयार करने के लिए मुझमें एक जुनून उठा। मैं इस बारे में हरएक से बात करती रही, जब तक कि नंदिता हक्सर, मिरांडा हाउस की मेरी एक पूर्व छात्रा और 1984 में एक युवा वकील ने कहा, 'ठीक है तो चलो फिर करते हैं। उसने कुछ टेप रिकार्डर और कुछ कैसेट्स इकट्ठा किए और हमने छः लोगों का अपना एक समूह बनाया जिसने 1984 के दस्तावेजीकरण की प्रक्रिया शुरु की।"
+          "hi": "कई साल बाद तक, और आज भी, मुझे 1984 की कहानियां सुनने को मिलती हैं। यह दिल्ली के जीवन में एक अंडरथ्रेड की तरह है। आप टैक्सी में बैठो या किसी खास तरह के जनसमूह में जाओ और पूछो, 'आप कहां थे जब 1984 हुआ था? और लोग आपको अपनी कहानियां बताएंगे - हवाई अड्डों पर पहुंचने के बाद और छिपाए जाने की, बाल कटवाने की, घर पहुंचने के बाद रिश्तेदारों के मारे जाने के और किस्से सुनने की, बहुत ही क्रूरता के कृत्यों की और कभी कभार बहुत उदारता की। शायद इन कहानियों और 1984 पर राज्य के कथनों का मुंह तोड़ जवाब देने की ज़रूरत के कारण मौजूदा जीवित लोगों की आवाज़ों का संग्रह करने / अभिलेख तैयार करने के लिए मुझमें एक जुनून उठा। मैं इस बारे में हरएक से बात करती रही, जब तक कि नंदिता हक्सर, मिरांडा हाउस की मेरी एक पूर्व छात्रा और 1984 में एक युवा वकील ने कहा, 'ठीक है तो चलो फिर करते हैं। उसने कुछ टेप रिकार्डर और कुछ कैसेट्स इकट्ठा किए और हमने छः लोगों का अपना एक समूह बनाया जिसने 1984 के दस्तावेजीकरण की प्रक्रिया शुरु की।"
         }
       },
       {
@@ -316,9 +362,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article363 — image 3",
+              "hi": "लेख 363 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "'थ्री डेज इन द लाइफ आफ ए नेशन' इतना भारीभरकम था कि अन्ततः मुझे और नंदिता को कुछ साक्षात्कारों को छोड़ना पड़ा, और किताब के पन्नों से गायब वह साक्षात्कार अब पेपर्स के मेरे निजी संकलन का हिस्सा हैं। इस संकलन में कई अन्य पेपर्स भी हैं; अख़बार की कतरनें हैं, ऐसे लोग जो मारे गए या गायब हैं उनकी सूची भी है, जिसे हमने उन बस्तियों की हमारी यात्राओं के दौरान तैयार किया था, जो भयानक हमलों का शिकार हुई थीं ; कुछ फोटोग्राफस भी हैं। कागजातों के उस संकलन में मुझे एक छात्र द्वारा लिखी एक छोटी रचना भी मिली : जिसमें उस नाटक का जिक्र था, जो हम लोगों ने 1984 में तैयार किया था और जो मेरे कागज़ के भंडार में कहीं खो गया था। छात्रों के पास बताने के लिए अपनी अलग कहानियां थी, जैसे उन दिनों महिला कालेज में होने के क्या मायने थे, जब आप को कथित तौर पर छात्रों की सुरक्षा के लिए संस्थान के लोहे के गेट के पीछे तालाबन्द रखा जाता था, मगर इसके बावजूद उन ताला. बन्द गेटों के अन्दर अफवाहें पहुंचती थी। अफवा यह थी कि मिराण्डा हाउस कालेज के उस पार की सड़क पर स्थित खालसा कालेज के छात्र 'उन पर' हमला करने के लिए आ रहे हैं। हकीकत यही थी कि कोई सिख व्यक्ति उन दिनों सड़क पर निकलने का साहस नहीं कर सकता था। और एक तरह से डरी हुई महिलाओं को लेकर अफवाहें - जो शारीरिक तौर पर खतरे में थी - दरअसल उस हिंसा को सुलगाते रहने की रणनीति का हिस्सा थी ।"
+          "hi": "'थ्री डेज इन द लाइफ आफ ए नेशन' इतना भारीभरकम था कि अन्ततः मुझे और नंदिता को कुछ साक्षात्कारों को छोड़ना पड़ा, और किताब के पन्नों से गायब वह साक्षात्कार अब पेपर्स के मेरे निजी संकलन का हिस्सा हैं। इस संकलन में कई अन्य पेपर्स भी हैं; अख़बार की कतरनें हैं, ऐसे लोग जो मारे गए या गायब हैं उनकी सूची भी है, जिसे हमने उन बस्तियों की हमारी यात्राओं के दौरान तैयार किया था, जो भयानक हमलों का शिकार हुई थीं; कुछ फोटोग्राफस भी हैं। कागजातों के उस संकलन में मुझे एक छात्र द्वारा लिखी एक छोटी रचना भी मिली : जिसमें उस नाटक का जिक्र था, जो हम लोगों ने 1984 में तैयार किया था और जो मेरे कागज़ के भंडार में कहीं खो गया था। छात्रों के पास बताने के लिए अपनी अलग कहानियां थी, जैसे उन दिनों महिला कालेज में होने के क्या मायने थे, जब आप को कथित तौर पर छात्रों की सुरक्षा के लिए संस्थान के लोहे के गेट के पीछे तालाबन्द रखा जाता था, मगर इसके बावजूद उन ताला. बन्द गेटों के अन्दर अफवाहें पहुंचती थी। अफवा यह थी कि मिराण्डा हाउस कालेज के उस पार की सड़क पर स्थित खालसा कालेज के छात्र 'उन पर' हमला करने के लिए आ रहे हैं। हकीकत यही थी कि कोई सिख व्यक्ति उन दिनों सड़क पर निकलने का साहस नहीं कर सकता था। और एक तरह से डरी हुई महिलाओं को लेकर अफवाहें - जो शारीरिक तौर पर खतरे में थी - दरअसल उस हिंसा को सुलगाते रहने की रणनीति का हिस्सा थी ।"
         }
       },
       {
@@ -332,6 +395,23 @@
         "content": {
           "hi": "दंगों के बाद के दिनों में जिन गतिविधियों में दिल्ली विश्वविद्यालय के अध्यापक शामिल थे उनमें एक काम था दंगों के प्रभाव का आकलन करने के लिए तथ्य इकटठे करना कितने लोग मारे गए, गायब हुए या घायल हुए, दंगापीड़ितों को फौरी राहत पहुंचाने का भी काम था, और महिलाओं और बच्चों को सांत्वना दिलाने, भरोसा दिलाने की दूरगामी कोशिशें भी सम्मिलित थीं। नंदिता और मैंने तैयार की किताब में मिता बोस की सशक्त लेखनी ने उसे कलमबन्द किया हैं । वह मर्मस्पर्शी ढंग से एक विधवा का समर्थन के लिए चली उन नाकाफी कोशिशों के बारे में बताती हैं, जिसने बाद में खुदकुशी की क्योंकि वह उस छोटे बच्चे को कभी भूल नहीं सकी जिसे 1984 में जिन्दा जलाया गया था। 1984 के दंगों के उत्तरजीवियों के साथ, खासकर उनके बच्चों के साथ, इंद्रप्रस्थ कालेज मजबूती से खड़ा रहा, जब उसने दो साल तक गर्मियों के दिनों में कैम्प का आयोजन किया - जहां अन्य छात्रों ने, जिनमें से कई हाईस्कूल के थे, बच्चों के लिए तरह तरह की गतिविधियां निर्मित की। आज तीस साल बाद, युवा शोधकर्ताओं ने इस पूरी तरह से उपेक्षित क्षेत्र से शुरूआत की है, जिसका फोकस बच्चों की शिक्षा में आयी बाधा से, अकादमिक साल के नुकसान से, स्कूल से छात्रों के खासकर लड़कियों के नाम काटने से और ऐसे भयानक सदमे के प्रत्यक्षदर्शी रहे बच्चों के लिए मानसिक आघात से उबरने के लिए जरूरी परामर्श केन्द्रों की पूरी अनुपस्थिति से है ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article363 — image 4",
+              "hi": "लेख 363 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -353,62 +433,6 @@
             "content": {
               "hi": "दिल्ली में सिखों के नरसंहार पर नागरिकों की पहली रिपोर्ट: दोषी कौन हैं? 31 अक्टूबर से 10 नवंबर 1984 तक दिल्ली में हुए दंगों के कारण और प्रभाव की संयुक्त जांच रिपोर्ट। पीपल्स यूनियन फॉर सिविल लिबर्टीज़, पीपल्स यूनियन फॉर डेमोक्रेटिक राइट्स।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article363 — image 1",
-              "hi": "लेख 363 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article363 — image 2",
-              "hi": "लेख 363 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article363 — image 3",
-              "hi": "लेख 363 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article363 — image 4",
-              "hi": "लेख 363 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

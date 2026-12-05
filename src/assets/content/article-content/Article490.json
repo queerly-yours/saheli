@@ -109,6 +109,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article490 — image 1",
+            "hi": "लेख 490 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Dec 1994:"
@@ -258,23 +275,6 @@
         "en": "In addition, since July 1995 we have restarted the publication of the Saheli Newsletter which we try to bring out on a quarterly basis."
       },
       "class": "fs-italic"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.png",
-          "alt": {
-            "en": "Article490 — image 1",
-            "hi": "लेख 490 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -466,6 +466,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article490 — image 1",
+              "hi": "लेख 490 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -671,23 +688,6 @@
           "hi": "इसके अलावा हमने जुलाई 1995 से 'सहेली-हम से आप तक' का फिर से प्रकाशन शुरू कर दिया है, हमारी योजना इसे तीन महीने में एक बार निकालने की है।"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article490 — image 1",
-              "hi": "लेख 490 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

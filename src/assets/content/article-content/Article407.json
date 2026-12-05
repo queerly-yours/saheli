@@ -49,6 +49,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article407 — image 1",
+            "hi": "लेख 407 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Thank you too, because, after all your efforts to promote war, the normally divided Arab nations were, for the first time, at their meeting in Cairo during the last week in February, unanimous in their condemnation of any invasion."
@@ -133,23 +150,6 @@
       "content": {
         "en": "Women Against War"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article407 — image 1",
-            "hi": "लेख 407 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -202,6 +202,23 @@
         "content": {
           "hi": "धन्यवाद, कोलिन पौवेल को अपनी बेवकूफी दिखाने का मौका देने के लिए - वह संयुक्त राष्ट्र सुरक्षा परिषद को वह तस्वीरें दिखा रहे थे जिनपर एक हफ्ते बाद हन्स ब्लिक्स (इराक के मुख्य हथियार निरीक्षक) ने खुलेआम संदेह प्रकट किया। धन्यवाद, आपके मौजूदा विचारों के लिए जिनकी वजह से संयुक्त राष्ट्र की पूर्णसभा में फ्रांस के विदेश मंत्री, डोमिनिक डे विलेपिन, के जंग के खिलाफ भाषण का तालियों से स्वागत किया गया। यह, जहां तक मुझे पता है, संयुक्त राष्ट्र के इतिहास में केवल एक बार पहले हुआ है - नेलसन मंडेला के भाषण के बाद।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article407 — image 1",
+              "hi": "लेख 407 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -273,23 +290,6 @@
           "hi": "There is no honour in murder!"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article407 — image 1",
-              "hi": "लेख 407 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

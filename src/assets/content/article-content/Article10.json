@@ -123,6 +123,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article10 — image 1",
+            "hi": "लेख 10 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Also, since Section 377 continues to be the legislative tool in cases of child sexual abuse, we found that 'consent' with regard to sex suddenly ' became central to the public debate’. An issue that women's groups have for so long been trying to 'foreground in the context of control over women's bodies, forced marriage and rape.",
@@ -167,23 +184,6 @@
         "en": "Astrologer Suresh Kaushal, the Apostolic Churches Alliance and yoga guru, Baba Ramdev did file Special Leave Petitions in the Supreme Court challenging the High Court judgment. The Supreme Court then asked the Government of India for its response to the High Court judgement (because the Health and the Home ministries had taken contradictory stands in the High Court). At the subsequent hearing on 20 July, 2009, the government had requested for and received 8 weeks more time to revert on the matter. Meanwhile, the Supreme Court has refused to stay the High Court judgment. So Sec 377 remains read Down Down Down! As we wait for the next hearing on 14 September 2009 we are aware that a die been cast and there will be no looking back.",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article10 — image 1",
-            "hi": "लेख 10 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -217,6 +217,23 @@
         "content": {
           "hi": "भावनाओं से अभिभूत एस एम एस, फोन, आलिंगन से आपस में ही नहीं, दूसरे शहरों व देशों के दोस्तों और सह कार्यकर्ताओं के बीच भी खुशी बाँटी जा रही थी। आँसू-चीखों - हर प्रकार से इस फैसले का स्वागत हो रहा था। कइयों को तो ऐसी आशा ही नहीं थी कि वे जीते जी यह दिन भी देख पाएँगे। फैसले से कई लोग हरकत में आ गए। कुछ ने तो शादी भी कर ली, पर कई लोगों ने अपने दोस्तों, परिवार, दफ्तर व सार्वजनिक रूप से अपने यौनिक रुझान व संबंधों को जाहिर कर दिया। हालांकि इस फैसले का शादी से दूर-दूर तक लेना-देना नहीं है। कई लोगों ने हँसते हुए अपने संबंधों की अदृश्यता के अंत का मखौल बनाया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article10 — image 1",
+              "hi": "लेख 10 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -264,23 +281,6 @@
         "content": {
           "hi": "गौरव प्रदर्शन से शुरू हुई अधिकार पाने के उत्सव से उच्चतम न्यायालय में दी गई चुनौती तक"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article10 — image 1",
-              "hi": "लेख 10 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

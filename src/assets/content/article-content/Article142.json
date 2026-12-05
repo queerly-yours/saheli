@@ -36,6 +36,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article142 — image 1",
+            "hi": "लेख 142 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Apart from playing on the idea of the insider-outsider, the attacks were focused on cutting interaction between people from different religious communities. It is clear that these attacks were not merely to control women but critically to further their right wing communal agenda. It is also no coincidence that these attacks have coincided with the BJP being in power in Karnataka."
@@ -73,6 +90,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article142 — image 2",
+            "hi": "लेख 142 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The National Commission for Women sent a team to Managlore to investigate the attacks. The chairperson of the committee, NCW member, Nirmala Venkatesh’s report on the attack was shocking. Not only did she blame the attack on the lack of security within the pub but also on the women who she claimed were ‘skimpily dressed’ and ‘dancing’ and said that the women should know how to fend for themselves. The NCW rejected her report and dismissed her from her office claiming that she went out to the media with this report before submitting it to the NCW. Following which Nirmala Venkatesh called herself a victim of a deep political conspiracy to tarnish her home state of Karnataka, resigned as a member of the Congress and promptly joined the BJP!"
@@ -107,48 +141,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "On March 7, 2009, after failed attempts to meet the Commissioner of Police, Fearless Karnataka / Nirbhaya Karnataka members attempted to have a talk with the DGP who vanished even after having given them an appointment. They submitted a memorandum nonetheless and also held a Take Back The Night march at Banappa Park, near Hudson Circle, Bangalore on March 8, 2009."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Apart from the joint action protest outside Karnataka House, Saheli organised a Saturday meeting around the Mangalore incidents. At the meeting a film made by Sutapa Deb for NDTV called ‘Take Back my Night and Day’ was screened. The film highlighted the string of violent attacks by the SRS in Mangalore and the threats that inter-community couples who want to marry have to contend with. The meeting was an opportunity to start a discussion on the ways in which we can start planning a sustained campaign against the policing of choice relationships, the so called ‘honour killings’ in incidents of inter-caste or inter-religious marriages or relationships, and the shrinking of spaces that women are experiencing in many parts of the country. We hope that in the near future the women’s movement will be able to build such a sustained campaign."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article142 — image 1",
-            "hi": "लेख 142 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article142 — image 2",
-            "hi": "लेख 142 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -162,6 +156,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "On March 7, 2009, after failed attempts to meet the Commissioner of Police, Fearless Karnataka / Nirbhaya Karnataka members attempted to have a talk with the DGP who vanished even after having given them an appointment. They submitted a memorandum nonetheless and also held a Take Back The Night march at Banappa Park, near Hudson Circle, Bangalore on March 8, 2009."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Apart from the joint action protest outside Karnataka House, Saheli organised a Saturday meeting around the Mangalore incidents. At the meeting a film made by Sutapa Deb for NDTV called ‘Take Back my Night and Day’ was screened. The film highlighted the string of violent attacks by the SRS in Mangalore and the threats that inter-community couples who want to marry have to contend with. The meeting was an opportunity to start a discussion on the ways in which we can start planning a sustained campaign against the policing of choice relationships, the so called ‘honour killings’ in incidents of inter-caste or inter-religious marriages or relationships, and the shrinking of spaces that women are experiencing in many parts of the country. We hope that in the near future the women’s movement will be able to build such a sustained campaign."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -181,7 +187,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "औरतों की रक्षा के नाम पर उन्हीं पर हमला ?! इन भारतीय संस्कृति के रक्षकों' का असली मकसद उतना ही अस्पष्ट है जितना कि उस 'भारतीय संस्कृति' की परिभाषा जिसकी ये रक्षा करने की कोशिश कर रहे हैं। अगर हम इससे पहले हुए हमलों को देखें जिन पर मीडिया की नज़र नहीं पड़ी, तो यह एजेंडा स्पष्ट दिखाई देता है । पब में हुए इन हमलों के कुछ दिनों बाद एक युवती ने मुसलमान बस कंडक्टर से बात करने पर किये गये सार्वजनिक अपमान को झेल न पाने के कारण आत्महत्या कर ली। इन हमलों की प्रकृति, जिनकी जानकारी कम ही दी गयी, उससे साफ है कि मुद्दा 'भारतीय संस्कृति का नहीं बल्कि अंतर्धार्मिक संबंधों से जो 'खतरा' महसूस किया जा रहा है उसका है। मुद्दा है संबंधों में मर्जी या 'चयन' का । पुरुषों के साथ देखे जाने पर औरतों पर हमले किये गये हैं चाहे वे भाई हों, बेटे हो या पति हों। गैर हिंदू पुरुषों को सार्वजनिक स्थलों जैसे जूस स्टॉल, बसों, ट्रेनों या कॉलेज में हिंदू स्त्रियों के साथ देखे जाने पर पीटा गया है। मंगलूर के नागरिक, जिन्होंने अब तक सुरक्षा की भावना के साथ जिंदगी जी है अब धर्म और लिंग के आधार पर हिंसा की बढ़ती घटनाओं से खतरा महसूस कर रहे हैं।"
+          "hi": "औरतों की रक्षा के नाम पर उन्हीं पर हमला?! इन भारतीय संस्कृति के रक्षकों' का असली मकसद उतना ही अस्पष्ट है जितना कि उस 'भारतीय संस्कृति' की परिभाषा जिसकी ये रक्षा करने की कोशिश कर रहे हैं। अगर हम इससे पहले हुए हमलों को देखें जिन पर मीडिया की नज़र नहीं पड़ी, तो यह एजेंडा स्पष्ट दिखाई देता है । पब में हुए इन हमलों के कुछ दिनों बाद एक युवती ने मुसलमान बस कंडक्टर से बात करने पर किये गये सार्वजनिक अपमान को झेल न पाने के कारण आत्महत्या कर ली। इन हमलों की प्रकृति, जिनकी जानकारी कम ही दी गयी, उससे साफ है कि मुद्दा 'भारतीय संस्कृति का नहीं बल्कि अंतर्धार्मिक संबंधों से जो 'खतरा' महसूस किया जा रहा है उसका है। मुद्दा है संबंधों में मर्जी या 'चयन' का । पुरुषों के साथ देखे जाने पर औरतों पर हमले किये गये हैं चाहे वे भाई हों, बेटे हो या पति हों। गैर हिंदू पुरुषों को सार्वजनिक स्थलों जैसे जूस स्टॉल, बसों, ट्रेनों या कॉलेज में हिंदू स्त्रियों के साथ देखे जाने पर पीटा गया है। मंगलूर के नागरिक, जिन्होंने अब तक सुरक्षा की भावना के साथ जिंदगी जी है अब धर्म और लिंग के आधार पर हिंसा की बढ़ती घटनाओं से खतरा महसूस कर रहे हैं।"
         }
       },
       {
@@ -189,6 +195,23 @@
         "content": {
           "hi": "पब में औरतों पर हमले के पहले और बाद में मंगलूर में औरतों के खिलाफ हिंसा की घटनाओं की श्रृंखला रही। औरतों पर, चाहें वे अकेली रही हों या पुरुषों के साथ, पब में सड़कों पर सार्वजनिक यातायात में या अपनी निजी कार में सफ़र करते हुए हमले किये गये। यह हमले इस पूर्वानुमान पर किये गये लगते हैं कि यह औरतें बाहरी हैं और मंगलूर जैसे शहर के माहौल को बिगाड़ रही हैं । अखबारों में छपी रपटों के निम्नलिखित उद्धरण से यह साफ हो जाता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article142 — image 1",
+              "hi": "लेख 142 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -227,6 +250,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article142 — image 2",
+              "hi": "लेख 142 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "राष्ट्रीय महिला आयोग ने हमलों की जांच के लिए एक दल मंगलूर भेजा। जांच दल की अध्यक्षा राष्ट्रीय महिला आयोग की सदस्या निर्मला वेंकटेश थीं, जिनकी रिपोर्ट स्तब्ध करने वाली है। उन्होंने न केवल हमले के लिए पब में सुरक्षा इंतजामों की कमी को दोष दिया, बल्कि उन औरतों को भी दोषी ठहराया और दावा किया कि उन्होंने बहुत छोटे कपड़े पहने थे और 'नाच' रही थीं और कहा औरतों को अपनी हिफाज़त खुद करनी चाहिए । राष्ट्रीय महिला आयोग ने इस रिपोर्ट को मानने से इंकार कर दिया और निर्मला वेंकटेश को नौकरी से निकाल दिया गया। इसके बाद निर्मला वेंकटेश ने खुद को गहरे राजनीतिक षड़यंत्र का शिकार बताया, कहा कि अपने गृह राज्य कर्नाटक में उनकी छवि धूमिल करने की यह कोशिश थी, कांग्रेस से इस्तीफा दे दिया और भाजपा में शरीक हो गई ।"
@@ -249,6 +289,23 @@
         "content": {
           "hi": "इस अभियान ने मीडिया का ध्यान आकर्षित किया और इसका खूब प्रचार हुआ। स्त्री आन्दोलन की प्रतिक्रिया मिश्रित रही। इनमें कुछ समूहों ने गुलाबी रंग और चड्डियों के चुनाव पर असहजता महसूस की। उन्होंने पूछा कि गुलाबी चड्डियां क्यों भेजी जा रही हैं? क्या यह पुरुषों को चूड़ियां भेजने जैसा नहीं है, जो एक रूढ़िवादी रणनीति है, जो मर्दों की नामर्दगी जतला कर उन्हें शर्मिंदा करने की कोशिश करता है और लिंग आधारित छवियों को ही मजबूत करता है। कुछ ने इसे तुच्छ चाल बताया। दूसरी तरफ, औरों ने बलपूर्वक कहा कि यह एक सशक्त प्रतीकात्मक कदम था जो औरतों की पहरेदारी और उन पर नियंत्रण को 'न' कहता है । यह प्रतीकात्मक कदम इस विचार पर आधारित था कि चड्डी उतारना एक तरह की सीमा रेखा पार करना है । चड्डियों के साथ जुड़ी शर्म की भावना से ध्यान हटाने की यह एक कोशिश थी 'पब जाने वाली अनैतिक और अग्रणी औरतों का अभिकथन का यह एक अंग था। अभियान का जवाब अनेक जवाबी अभियानों ने दिया जैसे गुलाबी कंडोम अभियान ने और एस. आर. एस. ने भी वादा किया कि जिन्होंने गुलाबी चड्डी भेजी है, उनको वे गुलाबी साड़ियां भेजेंगे।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article142 — image 3",
+              "hi": "लेख 142 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -285,51 +342,6 @@
         "content": {
           "hi": "insert visuals"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article142 — image 1",
-              "hi": "लेख 142 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article142 — image 2",
-              "hi": "लेख 142 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article142 — image 3",
-              "hi": "लेख 142 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -142,6 +142,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article8 — image 1",
+            "hi": "लेख 8 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "And so also for communalism - to make the connections between the trauma that women were going through in a private space like the family… and its connections with larger questions of religious and community identity, social and judicial processes… seeking change… seeking accountability from the state and its institutions, the discrimination in laws, especially personal laws. We sought to make ‘women’s issues’ public issues.",
@@ -248,6 +265,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article8 — image 2",
+            "hi": "लेख 8 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -418,6 +452,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article8 — image 3",
+            "hi": "लेख 8 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Sex determination, after a long struggle, was banned in Maharashtra, and then a central law in 1994. After a PIL, the PCPNDT amendments were passed. But even now, we don’t know if the Act has teeth.There has been just one conviction so far.",
@@ -509,6 +560,23 @@
         "en": "Through case work too, we could clearly see how communities and religion controlled women’s lives. We intervened in inter-caste, inter-religious marriages, dealt with inequalities in personal laws, and confronted the lack of rights for women in the family. The manner in which personal laws reinforced the unequal status of women in the family became apparent, and it was clear that we had to struggle for women’s rights within the family. Even as the impact of communalism in society began to increase, it became more and more difficult to raise the issue of women and personal laws. At Saheli, our perspective has been to articulate women’s rights within the family, understanding women’s unequal status within the family, as well as inequality in religious laws. We felt that this issue had to be taken out of the framework of minority and majority religions, and looked at as one of women’s domestic labour. Second, we felt that to disentangle the issue from the religious debate, we had to take a perspective of democracy and citizenship. That women must have equal rights as citizens in this society. The women’s movement has faced these pressures, and with the growth of communalism, has come even more under pressure. Without going into the debate in detail here, it is enough to say that by now, it appears that the women’s movement has somewhat settled to a position of reform within personal laws, through which women’s lives will improve.",
         "hi": "हम अन्य लोगों के साथ मिलकर बदलाव लाने के लिए काम करते हैं - अपने अंदर अपने संगठन में और समाज में। यहां काफी स्वायत्त संगठन मौजूद हैं - मुंबई से, और दिल्ली से भी। हमें इसका इकरार करने से कोई आपत्ति नहीं कि हम औरों के साथ मिलकर काम करते हैं। और हम अपने छोटे आकार के लिए भी क्षमाप्रार्थी नहीं है (हालांकि अपने बीच में कभी-कभी इस बात से परेशान होते हैं)। लेकिन जो भी अभियान हमने आज तक चलाए हैं, यह स्पष्ट हैं कि छोटा आकार होने के बावजूद हम काफी शोर मचा लेते हैं। यह हमारी राजनीति का बहुत ही कुदरती हिस्सा रहा है। अभी हाल ही में हिंसा के विरुद्ध दिल्ली में किए अभियान ‘दिल्ली - चुप्पी तोड़ो' में हम केवल 7 लोग फ्लायओवर के ऊपर थे, लेकिन हमें हजारों लोगों ने देखा। स्वास्थ्य अभियानों में भी 1980 से ही हमने यह कहा है कि गरीबी का कारण जनसंख्या नहीं, जबकि इसका उल्टा है। उस समय यह सुनने के लिए कोई राजी नहीं था। हमने खतरनाक गर्भनिरोधकों का भी विरोध किया और इसका भी कि किस तरह औरतों के शरीर को निशाना बनाया जा रहा- यह भी कोई सुनने को तैयार नहीं था, हम भी धीरे-धीरे वामपंथी समाजशास्त्री और प्रगतिशील लोगों को अपना नजरिया दिखाने के लिये मनवा सके और 25 साल बाद, लगभग सभी इस पर एकमत हैं कि हमें जनसंख्या नियंत्रण का विरोध करना है, इसलिए जब हम रणनीतिक गठबंधन - हम किनके साथ काम करते हैं, एक व्यापक दायरे के प्रगतिशील संगठनों के साथ मुद्दा आधारित गठबंधन की बात करते हैं। साम्प्रदायिकता में हम नागरिक एकता मंच, साम्प्रदायिकता विरोधी आन्दोलन, पीपुल्स मूवमेंट फार सेक्युलैरिज़म और अमन एकता मंच का हिस्सा थे। हम संयुक्त फोरम के साथ मिल कर काम करते हैं, अपनी नारीवादी राजनीति साथ लेकर जाते हैं।"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article8 — image 4",
+            "hi": "लेख 8 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -771,6 +839,23 @@
         "en": "We work together with others to bring this change – within ourselves, our organisation and within society. There are many autonomous groups here – from Mumbai, and also from Delhi. We make no bones about the fact that we have to work with others. And we do not apologise for being small (though we do lament in secret!). But whichever campaigns we have taken up it is clear that although a small group, we are able to make a lot of noise. It has been a very natural part of our politics. While conducting a campaign against violence recently with the ‘Dilli Chuppi Todo’ placard, only seven of us were on the flyover, and thousands of people could see what we were saying. Even in health campaigns –right from the early 1980s, we dared to stand up and say that population was not the reason for poverty, but the other way round. No one wanted to hear it at the time. We also protested against hazardous contraceptives and how women’s bodies were being targeted – no one wanted to hear that either. We slowly managed to convince the Left, the socialists, and other progressives, to see our point of view. And now there is a consensus, 25 years later, that we must all fight against population control. So when we talk of strategic alliances, who do we work with – issue-based alliances with broad range of progressive organisations. In communalism, we were part of Nagrik Ekta Manch, SVA, PMS and Aman Ekta Manch. We participate in joint forms, taking with us our feminist politics.",
         "hi": "दिल्ली से आई ! मुंबई से आई !"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article8 — image 5",
+            "hi": "लेख 8 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -1921,6 +2006,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article8 — image 6",
+            "hi": "लेख 8 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Nidhi then went on to translate what Akshara said into Hindi.",
@@ -2222,6 +2324,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article8 — image 7",
+            "hi": "लेख 8 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -2504,6 +2623,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article8 — image 8",
+            "hi": "लेख 8 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Said Abha, while volunteering to come for a Saturday meeting in Saheli, after not climbing up the stairs since the split, “A little bending down is not so bad. For our politics, for the purpose of building a wider, stronger movement. We have to discuss issues threadbare... but let’s not despair, but take this time to build together.”",
@@ -2682,6 +2818,23 @@
         ],
         "hi": []
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article8 — image 9",
+            "hi": "लेख 8 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -2964,135 +3117,6 @@
         ],
         "hi": []
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article8 — image 1",
-            "hi": "लेख 8 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article8 — image 2",
-            "hi": "लेख 8 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article8 — image 3",
-            "hi": "लेख 8 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article8 — image 4",
-            "hi": "लेख 8 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article8 — image 5",
-            "hi": "लेख 8 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article8 — image 6",
-            "hi": "लेख 8 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article8 — image 7",
-            "hi": "लेख 8 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article8 — image 8",
-            "hi": "लेख 8 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article8 — image 9",
-            "hi": "लेख 8 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -3153,6 +3177,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article8 — image 1",
+              "hi": "लेख 8 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "और जब पाटनचेरू के एक महिला समूह ने नेटएन गर्भनिरोधक सुइयों के अनैतिक ढंग से इस्तेमाल किए जाने का पता लगाया, तो सहेली ने गलत स्वास्थ्य नीतियों को महिलाओं पर हिंसा के मुद्दे से जोड़ कर उसे प्रकाशित किया। जनसंख्या नियंत्रण के राष्ट्रीय एजेंडे का महिलाओं पर प्रभाव, खतरनाक गर्भ निरोधकों के महिलाओं पर इस्तेमाल को महिलाओं पर हिंसा व स्वास्थ्यनीतियों से जोड़ा और उन्हें प्रकाश में लाया गया।"
@@ -3205,6 +3246,23 @@
         "content": {
           "hi": "हमने इधर हाल में कार्यस्थल पर यौन उत्पीड़न पर काम किया है। सुप्रीम कोर्ट में विशाखा फैसले के बाद हमें ऐसा लगा कि ज्यादातर औरतें इस फैसले के बारे में कुछ भी नहीं जानती हैं इसलिए हमने एक सर्वे किया- महिलाओं के साथ इस मुद्दे पर बातचीत की, जागरूकता पैदा की और इस पर एक रिपोर्ट - एक अन्य व्यावसायिक खतरा'  शीर्षक से निकाली। फिर हमने एक नाटक “माहौल बदलना है\" बनाया। लेकिन इस मुद्दे पर हम काफी अर्से से काम कर रहे हैं। जब हमने अपनी 80 के दशक की रोजाना डायरीज़ में देखा तो वहां कई ऐसी महिलाओं के केस दर्ज थे जिन्होंने हमें बताया कि किन-किन तरीकों से उनके पुरुष साथी उनके साथ छेड़-छाड़ करते थे।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article8 — image 2",
+              "hi": "लेख 8 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -3268,6 +3326,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article8 — image 3",
+              "hi": "लेख 8 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "खतरनाक दवाईयां - इनकी एक लंबी और जटिल कहानी है। नेट एन. डीपो प्रोवीरा, नॉर प्लांट, क्विनाक्रीन स्टेरिलाइज़ेशन और जननक्षमता कम करने की वैक्सीन - सूची काफी लंबी है। नेट एन और डीपो प्रोवीरा के साथ पतनचेरू के बाद काफी कुछ हुआ है-जब पहली बार गैरकानूनी परीक्षणों का पर्दाफाश हुआ था। केवल एक केस सुप्रीम कोर्ट में जाने से परिवार नियोजन कार्यक्रम में नेट एन के प्रवेश को 14 वर्ष तक रोकने में कामयाबी मिली।"
@@ -3329,6 +3404,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article8 — image 4",
+              "hi": "लेख 8 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "सती के मुद्दे को परंपरा बनाम आधुनिकता भारतीय बनाम पाश्चात्य के रूप में सामने रखा गया। हमारी संख्या कम होती थी- 12 से 20 तक यहां तक की रैलियों में भी बाकी सती समर्थक ताकतों की संख्या हमसे बहुत ज्यादा होती थी। हमें हमेशा यह सुनना पड़ता था कि हम औरतों को भड़का रहे हैं, बिगाड़ रहे हैं और सती विरोधी अभियान को भी इसी नज़र से देखा जा रहा था। 1987 से हमारा अभियान सती के खिलाफ, सती के महिमामंडन के खिलाफ और सती मंदिर के निर्माण के खिलाफ चलता रहा है। हम देख रहे हैं कि कानून तो जल्दी बन जाते हैं लेकिन उनका लागू होना एकदम बेअसर है। यह सवाल भी हमारे सामने रहा है।"
@@ -3371,6 +3463,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article8 — image 5",
+              "hi": "लेख 8 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "स्वायत्तता का दूसरा महत्वपूर्ण पहलू वित्तीय सहायता है। हम अपने काम के लिए व्यक्तिगत सहायता लेते हैं, स्वैच्छिक ताकत के सहारे काम करते हैं और संस्थागत वित्तीय मदद नहीं लेते - जिसकी हमने काफी गहरी समीक्षा की है। ऐसा नहीं है कि हमने कभी संस्थागत वित्तीय मदद नहीं ली है - हमने कुछ परियोजनाओं के लिए मदद ली है। इस पर भी हमने काफी बहस की थी। लेकिन पिछले 20 सालों से हमने अपने काम के लिए संस्थागत फंडिंग नहीं ली है।"
@@ -3404,35 +3513,35 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "इंग्लैंड से आई! अमरीका से आई !"
+          "hi": "इंग्लैंड से आई! अमरीका से आई!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "दिल्ली से आई ! मुंबई से आई !"
+          "hi": "दिल्ली से आई! मुंबई से आई!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "जनआंदोलन तो बन ही ना पाई। नारीवाद बहना धीरे-धीरे आई !"
+          "hi": "जनआंदोलन तो बन ही ना पाई। नारीवाद बहना धीरे-धीरे आई!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "वर्ल्ड बैंक से आईं। बैंक आर्थर से आई !"
+          "hi": "वर्ल्ड बैंक से आईं। बैंक आर्थर से आई!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "आक्सफैम से आई ! नोरैडे से आई !"
+          "hi": "आक्सफैम से आई! नोरैडे से आई!"
         },
         "class": "fs-italic"
       },
@@ -3452,14 +3561,14 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "नफरत नेतागिरी से और दिक्कत है हायरार्की से !"
+          "hi": "नफरत नेतागिरी से और दिक्कत है हायरार्की से!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "पर कलेक्टिव ने सबको रुलाई !"
+          "hi": "पर कलेक्टिव ने सबको रुलाई!"
         },
         "class": "fs-italic"
       },
@@ -3472,28 +3581,28 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "सरकार से आई। महिला आयोग से आई !"
+          "hi": "सरकार से आई। महिला आयोग से आई!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "यू.एन. से आई !बीजिंगवा से आई !"
+          "hi": "यू.एन. से आई!बीजिंगवा से आई!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "सब मिलके खिचड़ी पकाई !"
+          "hi": "सब मिलके खिचड़ी पकाई!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "नारीवाद बहना धीरे-धीरे आई !"
+          "hi": "नारीवाद बहना धीरे-धीरे आई!"
         }
       },
       {
@@ -3506,7 +3615,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "मुलायम ने दोहराई !"
+          "hi": "मुलायम ने दोहराई!"
         },
         "class": "fs-italic"
       },
@@ -3527,14 +3636,14 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "निराशा लेफ्ट से पाई ! सात बहनें अपनाई!"
+          "hi": "निराशा लेफ्ट से पाई! सात बहनें अपनाई!"
         },
         "class": "fs-italic"
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "आठ मार्च अपनाई ! मोर्चा खूब चलाई!"
+          "hi": "आठ मार्च अपनाई! मोर्चा खूब चलाई!"
         },
         "class": "fs-italic"
       },
@@ -3589,6 +3698,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article8 — image 6",
+              "hi": "लेख 8 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हमें बड़े अलग-अलग तरह के प्रत्युत्तर मिले। कुछ जवाब भावुक यादों के थे, कुछ अफसोस भरे, कुछ कड़वे। हमने उन सबको जोड़ कर एक दस्तावेज़ बनाया जिसमें स्वायत्त महिला आंदोलन के 25 वर्षों का मोटा मोटा वह इतिहास है जिसमें सहेली की भूमिका के बारे में बताया गया है। इसमें सब कुछ शामिल करना असंभव था और हम यह दावा भी नहीं करते हैं कि हमारे द्वारा प्रस्तुत इतिहास सबसे ज़्यादा सही व मान्य है। हमने इस इतिहास को यथासंभव ईमानदारी से सामने रखा है क्योंकि हमारी इतिहास बनाने की प्रक्रिया तब भी चल रही थी और आज भी चल रही है।"
@@ -3615,7 +3741,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "और जो भी सहेली में शामिल होना चाहती हैं कृप्या मंच पर आ जाएं और वाकई कोई आया ! दीप्ति ने यह भी बताया कि जो सहेली मंच पर हैं वह हमारी पूरी तस्वीर नहीं है, कुछ सहेली जो मौजूद नहीं हैं - सतनाम, जो बीमारी की वजह से नहीं आ सकी,  दवी डर्बन में है और लता लंडन में, इस मौके पर हमें उनकी कमी खल रही है।"
+          "hi": "और जो भी सहेली में शामिल होना चाहती हैं कृप्या मंच पर आ जाएं और वाकई कोई आया! दीप्ति ने यह भी बताया कि जो सहेली मंच पर हैं वह हमारी पूरी तस्वीर नहीं है, कुछ सहेली जो मौजूद नहीं हैं - सतनाम, जो बीमारी की वजह से नहीं आ सकी,  दवी डर्बन में है और लता लंडन में, इस मौके पर हमें उनकी कमी खल रही है।"
         }
       },
       {
@@ -3677,6 +3803,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article8 — image 7",
+              "hi": "लेख 8 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -3721,7 +3864,7 @@
               "type": "paragraph",
               "class": "",
               "content": {
-                "hi": " जब सहेली में शामिल हुई वह 21 वर्ष की थी और दिल्ली में आंदोलन का हिस्सा बनी। उसने कहा \"हमारी जड़े सहेली में हैं और फिर हमने अलग-अलग रास्ते पकडे... अपनी राजनीति को प्रयोग में लाने के लिए आगे बढ़े। पहाड़ों में रह रही मलिका, अपनी वन पंचायत की सरपंच है और एक महिला समूह 'माटी' की सदस्य भी है। अब हमारी लड़ाई दूसरी तरह की है। हम समझते हैं कि जो राजनैतिक हैं वह व्यक्तिगत भी है। पहाड़ के लोगों के साथ क्या हो रहा है? हमारी जिंदगी पहाड़ों, जंगलों, घास और पानी से जुड़ी हुई है। हमें वहां महिलाओं की जिंदगी पर भूमंडलीकरण का असर साफ दिखाई दे रहा है। कैसे? जब किन्हीं संसाधनों पर हमारा हक नहीं है तो जिंदगी और रोजी-रोटी दोनों की ही तबाही है। हम सहेली के पास वापस आते रहे हैं क्योंकि हमारी आशा है कि आप हमारे संघर्ष की आवाज़ हैं। उसका चेहरा है, उस रिश्ते को जिंदा रखने के लिए जो 25 साल पहले बना था और 50-100 साल तक बना रहेगा !"
+                "hi": " जब सहेली में शामिल हुई वह 21 वर्ष की थी और दिल्ली में आंदोलन का हिस्सा बनी। उसने कहा \"हमारी जड़े सहेली में हैं और फिर हमने अलग-अलग रास्ते पकडे... अपनी राजनीति को प्रयोग में लाने के लिए आगे बढ़े। पहाड़ों में रह रही मलिका, अपनी वन पंचायत की सरपंच है और एक महिला समूह 'माटी' की सदस्य भी है। अब हमारी लड़ाई दूसरी तरह की है। हम समझते हैं कि जो राजनैतिक हैं वह व्यक्तिगत भी है। पहाड़ के लोगों के साथ क्या हो रहा है? हमारी जिंदगी पहाड़ों, जंगलों, घास और पानी से जुड़ी हुई है। हमें वहां महिलाओं की जिंदगी पर भूमंडलीकरण का असर साफ दिखाई दे रहा है। कैसे? जब किन्हीं संसाधनों पर हमारा हक नहीं है तो जिंदगी और रोजी-रोटी दोनों की ही तबाही है। हम सहेली के पास वापस आते रहे हैं क्योंकि हमारी आशा है कि आप हमारे संघर्ष की आवाज़ हैं। उसका चेहरा है, उस रिश्ते को जिंदा रखने के लिए जो 25 साल पहले बना था और 50-100 साल तक बना रहेगा!"
               }
             }
           ]
@@ -3788,7 +3931,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "पुणे से आई जानीमानी नारीवादी लेखिका विद्या बाल ने जब यह कहा कि मेरे यहां आने के कई कारण हैं लेकिन सबसे प्रमुख कारण मेरी बेटी विनीता है, तो काफी लोग हंसे। उन्होंने कहा, \"आज मैं इस सभा में अपना परिचय विनीता की मां की तरह दूंगी। 20-30 साल पहले उसका परिचय मेरी बेटी की तरह दिया जाता था। और लोग पूछते थे की क्या वह भी लिखती है और वह दूसरे सवाल से बहुत चिढ़ती थी !\" विद्या ताई ने अपने संगठन 'नारी समता मंच' के अनुभव बताए जो अगले वर्ष अपने 25 वर्ष पूरे करने जा रहा है।"
+          "hi": "पुणे से आई जानीमानी नारीवादी लेखिका विद्या बाल ने जब यह कहा कि मेरे यहां आने के कई कारण हैं लेकिन सबसे प्रमुख कारण मेरी बेटी विनीता है, तो काफी लोग हंसे। उन्होंने कहा, \"आज मैं इस सभा में अपना परिचय विनीता की मां की तरह दूंगी। 20-30 साल पहले उसका परिचय मेरी बेटी की तरह दिया जाता था। और लोग पूछते थे की क्या वह भी लिखती है और वह दूसरे सवाल से बहुत चिढ़ती थी!\" विद्या ताई ने अपने संगठन 'नारी समता मंच' के अनुभव बताए जो अगले वर्ष अपने 25 वर्ष पूरे करने जा रहा है।"
         }
       },
       {
@@ -3847,6 +3990,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article8 — image 8",
+              "hi": "लेख 8 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -3937,7 +4097,7 @@
               "type": "paragraph",
               "class": "",
               "content": {
-                "hi": " ने भी सामूहिकता पर जोर देते हुए कहा, \"सबसे पहले तो हमें एक दूसरे को बधाई देनी चाहिए। जिस अवधारणा से सहेली बना था, वह आज भी आगे बढ़ रही है। हमारे दरवाजे, हमारे मन हमेशा सब औरतों के लिए खुले रहेंगे। सफाई के मुद्दे पर गंभीरता से बात करते हुए कहा, \"मैं बहुत ईमानदारी से झाडू लगा सकती हूं (शायद मैं कन्या राशि की हूं इसलिये !) और गौरी भी कर लेगी। लेकिन बाकी हम सब लोग जगह को कूड़ेदान बनाकर छोड़ दे सकते हैं। एक बहुत बड़ी बहस है, क्यों सभी नारीवादी गंदे होते हैं और क्यों सभी नारीवादी अपनी मौवें नहीं बनाते ? और यह एक हमेशा चलने वाली बहस है।\" "
+                "hi": " ने भी सामूहिकता पर जोर देते हुए कहा, \"सबसे पहले तो हमें एक दूसरे को बधाई देनी चाहिए। जिस अवधारणा से सहेली बना था, वह आज भी आगे बढ़ रही है। हमारे दरवाजे, हमारे मन हमेशा सब औरतों के लिए खुले रहेंगे। सफाई के मुद्दे पर गंभीरता से बात करते हुए कहा, \"मैं बहुत ईमानदारी से झाडू लगा सकती हूं (शायद मैं कन्या राशि की हूं इसलिये!) और गौरी भी कर लेगी। लेकिन बाकी हम सब लोग जगह को कूड़ेदान बनाकर छोड़ दे सकते हैं। एक बहुत बड़ी बहस है, क्यों सभी नारीवादी गंदे होते हैं और क्यों सभी नारीवादी अपनी मौवें नहीं बनाते? और यह एक हमेशा चलने वाली बहस है।\" "
               }
             }
           ]
@@ -4022,6 +4182,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article8 — image 9",
+              "hi": "लेख 8 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -4224,135 +4401,6 @@
         "content": {
           "hi": "अगला कार्यक्रम भोजन का था और सबने बढ़िया पूरी, सब्जी, पुलाव, रायते व गुलाब जामुन का आनंद लिया। सभी पुराने मित्रों के साथ बतियाते, दीवाल पर लिखे साक्षात्कारों के अंश पढ़ रहे थे, गपशप में कितना ही समय बीत गया। यह सिलसिला चलता ही जाता, अगर उनसे कुछ गंभीर चर्चाओं के लिए हाल के अंदर आने को नहीं कहा जाता।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article8 — image 1",
-              "hi": "लेख 8 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article8 — image 2",
-              "hi": "लेख 8 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article8 — image 3",
-              "hi": "लेख 8 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article8 — image 4",
-              "hi": "लेख 8 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article8 — image 5",
-              "hi": "लेख 8 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article8 — image 6",
-              "hi": "लेख 8 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article8 — image 7",
-              "hi": "लेख 8 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article8 — image 8",
-              "hi": "लेख 8 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article8 — image 9",
-              "hi": "लेख 8 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

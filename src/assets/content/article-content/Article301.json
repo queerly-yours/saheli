@@ -70,6 +70,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article301 — image 1",
+            "hi": "लेख 301 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -112,6 +129,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article301 — image 2",
+            "hi": "लेख 301 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -209,6 +243,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article301 — image 3",
+            "hi": "लेख 301 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -260,6 +311,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article301 — image 4",
+            "hi": "लेख 301 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -300,6 +368,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article301 — image 5",
+            "hi": "लेख 301 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The weight of the system also stood firmly with the cJi. The moment the news of this complaint broke, the then union Finance Minister, Arun Jaitley said in his blog, “it’s time to stand up with the judiciary” and added that, “if those who peddle falsehood to destroy the institution are not dealt with in an exemplary manner, this trend will only accelerate.” Not a word on justice, on the right to a fair trial, or any of the values that the Supreme Court is meant to stand for."
@@ -322,6 +407,23 @@
       "content": {
         "en": "All of us who were protesting across the country against this travesty of justice, found ourselves also facing the wrath of the establishment. Day after day, we were forced to hold flash protests, be it outside the Supreme Court, in marketplaces, at public venues... before we were ruthlessly hauled off to a police station and held in detainment until the evening on the accusation that we had violated Section 144!"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article301 — image 6",
+            "hi": "लेख 301 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -401,6 +503,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article301 — image 7",
+            "hi": "लेख 301 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "From national protests to a national consultation"
@@ -413,6 +532,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article301 — image 8",
+            "hi": "लेख 301 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Page 21 image 1 and 2 : Scenes from the protests in Delhi"
@@ -423,6 +559,23 @@
       "content": {
         "en": "“As women, transgender people and other marginalised communities, the courts have been our main recourse against societal and structural inequalities, discrimination and violence. We believe that the challenge today is for us not to be cowed down by the fact that the higher judiciary cannot be held accountable except through Parliamentary impeachment or via the President's Office. As civil, democratic, labour and women's rights activists and organisations, we have always thought out of the box, spoken against and beyond societal norms, and challenged the notion of what is acceptable - sometimes even to ourselves and our saathis. It's time for us to do that again today. Together.”"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article301 — image 9",
+            "hi": "लेख 301 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -465,135 +618,6 @@
       "content": {
         "en": "page 22 image 1 Turning the Police station into another protest site"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article301 — image 1",
-            "hi": "लेख 301 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article301 — image 2",
-            "hi": "लेख 301 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article301 — image 3",
-            "hi": "लेख 301 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article301 — image 4",
-            "hi": "लेख 301 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article301 — image 5",
-            "hi": "लेख 301 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article301 — image 6",
-            "hi": "लेख 301 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article301 — image 7",
-            "hi": "लेख 301 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article301 — image 8",
-            "hi": "लेख 301 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article301 — image 9",
-            "hi": "लेख 301 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -635,6 +659,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article301 — image 1",
+              "hi": "लेख 301 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "K को नौकरी से निकाल दिया गया, उसके परिवार के दो पुरुष सदस्यों को उनकी नौकरियों-एक न्यायालय में थी, और दूसरी दिल्ली पुलिस में, से सस्पेंड कर दिया गया। K ने एक बयान में कहा, “आज मेरी सबसे बरी आशंकाएँ सच हो गयी हैं, और मेरी इस देश के सबसे ऊँचे न्यायालय से न्याय और समाधान की सारी उम्मीदें टूट गयी हैं\"।"
@@ -645,6 +686,23 @@
         "content": {
           "hi": "महिला समूहों से जुड़े ऐक्टिविस्ट और नागरिक समाज के ऐसे सदस्य होने के नाते, जो 1970 के अंत से न्याय, अधिकारों, और क़ानूनी सुधारों के मुद्दों से, ख़ासकर महिलाओं, लैंगिक हिंसा और महिलाओं के उनके काम की जगह में यौन उत्पीड़न के मुद्दों से जुड़े हुए हैं, हमने कहा था: “आज हम उच्चतम न्यायालय को लेकर विश्वसनीयता के एक अनोखे संकट का सामना कर रहे हैं। उच्चतम न्यायालय के विरुद्ध यौन उत्पीड़न की"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article301 — image 2",
+              "hi": "लेख 301 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -677,6 +735,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article301 — image 3",
+              "hi": "लेख 301 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "यह बात हैरान करने वाली है हैं कि विशाखा फ़ैसले के बाईस सालों और अधिनियम के आने के छः सालों के बाद भी मुख्यन्यायाधीश, वर्तमान और सेवा निवृत न्यायाधीशों के विरुद्ध यौन उत्पीड़न की शिकायतों के समाधान के लिए सर्वोच्च कोई साफ़ प्रक्रिया नहीं बनाई गई है। यह धारणा कि इस स्तर पर यौन उत्पीड़न नहीं होता है, देश भर में वर्तमान न्यायाधीशों के विरुद्ध आई हालिया शिकायतों के चलते झूठी साबित हुई है। बहरहाल न्यायतंत्र को क़ानून का पालन करने और उपयुक्त प्रक्रियाओं को बनाने की आवश्यकता है। और इस तरह की प्रक्रियाओं की ना- मौजूदगी में, कम से कम मौजूदा कानून के भावना को बनाए रखना चाहिए। परंतु ऐसा करने में उच्चतम न्यायालय पूरी तरह से असफल रहा है।"
@@ -693,6 +768,23 @@
         "content": {
           "hi": "महिला और समाज के अन्य कमजोर तबकों का होने के नाते, हमारे पास सामाजिक ताक़त नहीं है और हम एक न्यायोचित सुनवाई के लिए न्यायालयों की ओर रुख करते हैं। खाप पंचायत और “समाज के ताकतवर तबकों की नैतिकता” की धारणा पर चलने वाली व्यवस्थाओं से हम न्याय की उम्मीद नहीं रखते। हमने न्याय पाने के लिए न्यायिक और संवैधानिक प्रक्रियाओं में अपना विश्वास रखा है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article301 — image 4",
+              "hi": "लेख 301 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -725,6 +817,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article301 — image 5",
+              "hi": "लेख 301 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "व्यवस्था की पूरी ताक़त मुख्य न्यायाधीश के साथ थी। जैसे ही इस मामले का खुलासा हुआ, केंद्रीय वाणिज्य मंत्री, अरुण जेटली ने अपने ब्लॉग में कहा, “यह न्यायतंत्र के साथ खड़े रहने का समय है\" और साथ ही यह भी कहा कि \"जो इस संस्थान को झूठी अफ़वाहों से बर्बाद करने की कोशिश कर रहे हैं, यदि उनके साथ कड़े तरीके से नहीं निबटा गया तो यह सिलसिला बढ़ता ही जाएगा\"। इस सबमें न्याय, निष्पक्ष सुनवाई, या उच्चतम न्यायालय के महान मूल्यों के बारे में एक शब्द भी नहीं था।"
@@ -747,6 +856,23 @@
         "content": {
           "hi": "हम सभी जो देश भर में न्याय के इस निरे उपहास के विरुद्ध प्रदर्शन कर रहे थे, को सरकार का गुस्सा झेलना पड़ा। दिन प्रतिदिन हमें फ़्लैश प्रदर्शन करने को मजबूर होना पड़ा, चाहे वो उच्चतम न्यायालय के बाहर हो, बाज़ार में हो या सार्वजनिक स्थानों पर। यह तब तक चला जब तक कि हमें निर्दयतापूर्ण तरीके से पुलिस स्टेशन नहीं ले जाया गया और वहाँ हमें शाम तक सेक्शन 144 का उल्लंघन करने के आरोप में रखा गया। पत्रकारों, वकीलों, प्रदर्शनकर्ताओं, चाहे वे बुजुर्ग हो या युवा, सभी ने अपने नारे, गाने, ट्वीट और लिखना जारी रखा ताकि हमारी आवाज़ दूर दूर तक जाए और क़ानूनहीन कानून निर्माताओं के विरुद्ध हमारा विरोध देखा और समझा जाए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article301 — image 6",
+              "hi": "लेख 301 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -779,6 +905,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article301 — image 7",
+              "hi": "लेख 301 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "देशव्यापी विरोधों से देशव्यापी परामर्शों तक"
@@ -791,6 +934,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article301 — image 8",
+              "hi": "लेख 301 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "22"
@@ -801,6 +961,23 @@
         "content": {
           "hi": "“महिला, ट्रांस जेंडर और अन्य अधिकारहीन समुदायों के लोगों के तौर पर, न्यायलय हमारे लिए सामाजिक और संरचनात्मक असमानताओं, पक्षपात और हिंसा के विरुद्ध समाधान पाने का ज़रिया रहे हैं। हम मानते हैं कि आज हमारे सामने चुनौती यह है कि हम इस बात से घबरा ना जाए कि उच्च न्याय तंत्र को संसदीय दोषारोपण या राष्ट्रपति के कार्यालय के माध्यम के अलावा जवाबदेह नहीं ठहराया जा सकता। नागरिक, लोकतांत्रिक, श्रम और महिला अधिकारों पर काम करने वाले ऐक्टिविस्ट और संस्थाओं के तौर पर हमने हमेशा हमारे लिए निर्धारित सीमाओं से बाहर जा कर सोचा है, सामाजिक क़ायदों के ख़िलाफ़ और उनके परे बोला है और समाज में, हमारे लिए और हमारे साथियों के लिए क्या मान्य है उसे चुनौती दी है। यह हमारे लिए फिर से वही करने का समय है\"।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article301 — image 9",
+              "hi": "लेख 301 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -973,135 +1150,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article301 — image 1",
-              "hi": "लेख 301 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article301 — image 2",
-              "hi": "लेख 301 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article301 — image 3",
-              "hi": "लेख 301 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article301 — image 4",
-              "hi": "लेख 301 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article301 — image 5",
-              "hi": "लेख 301 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article301 — image 6",
-              "hi": "लेख 301 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article301 — image 7",
-              "hi": "लेख 301 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article301 — image 8",
-              "hi": "लेख 301 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article301 — image 9",
-              "hi": "लेख 301 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

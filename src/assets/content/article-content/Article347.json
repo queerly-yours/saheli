@@ -49,6 +49,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article347 — image 1",
+            "hi": "लेख 347 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Some general observations on the current state of development in south Chhaffisgarh:-"
@@ -119,23 +136,6 @@
       "content": {
         "en": "As we go to press, a few articles about the incidents we enquired into are finding space in the mainstream media, and some dialogues are happening outside activist and academic circles. This gives us hope that the issue might move out of the confines of the conflict debate, to wider concerns. Since we've returned from our fact-finding, subsequent trips have unearthed more instances of violence. It seemed that the afternoon in Sarkeguda when we recorded hours of testimonies was just a prelude to what would follow. The women were eager to share their stories; they were not ashamed to show their bruises, they were not afraid to speak the truth, not afraid to fight for justice. The fear of backlash does not affect them anymore because they are living under constant tyranny, and silence is not an option anymore."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article347 — image 1",
-            "hi": "लेख 347 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -207,6 +207,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article347 — image 1",
+              "hi": "लेख 347 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दंतेवाड़ा और बीजापुर इलाकों में लंबी और अच्छी मुख्य सड़कें तो हैं पर उनपर हर थोड़ी दूरी पर सुरक्षा कैप दिखाई देते हैं। सड़क के दोनों और 50-60 फीट तक खुली जमीन है क्योंकि बेहतर 'नजर' रखने के लिए पेड़ों को काट गिरा दिया गया है। सड़क के दोनों ओर फैले इन बंजर हिस्सों में या तो सीआरपीएफ के कैप दिखाई देते है या जिंदल स्टील का विज्ञापन करते बिलबोर्ड। सरकार और कंपनियों की मिलीभगत का ये बेखौफ प्रदर्शन, वही नींव है जिससे उत्पीड़न, गरीबी और अपराधियों की दंड माफी जन्म लेती है।"
@@ -259,23 +276,6 @@
         "content": {
           "hi": "न्यूजलैटर छपते छपते हम देख रहे हैं कि हमारे द्वारा जिन घटनाओं की पड़ताल की गई उनमें से कुछ के बारे में मुख्यधारा का मीडिया लिख रहा है और आंदोलनकारियों और शिक्षकों के दायरे के बाहर भी उनपर चर्चा हो रही है। इससे हमें उम्मीद होती है कि ये मुद्दा लड़ाई की बहस से निकलकर व्यापक चिंताओं को सामने लाएगा। जबसे हम अपनी फैक्ट फाइंडिंग से लौटे है, ऐसे अन्य दौरों में हिंसा के और मामले सामने आए हैं। ऐसा लगता है कि सरकेगुड़ा की वो दोपहर जब हमने घंटों तक लोगों की आपबीती रिकॉर्ड की, वो आनेवाली घटनाओं की बस शुरुआत थी। औरतें अपने अनुभव बताने को उत्सुक थीं, अपने घाव दिखाने में उन्हें कोई शर्म नहीं थी, उन्हें सच बोलने में कोई डर नहीं था ना ही वो न्याय के लिए लड़ने से डर रहीं थी। प्रतिघात का खौफ अब उनपर असर नहीं डालता, क्योंकि वो हर वक्त खौफ में रह रहे हैं, और चुप रहना अब कोई विकल्प नहीं है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article347 — image 1",
-              "hi": "लेख 347 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

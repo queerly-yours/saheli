@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article93 — image 1",
+            "hi": "लेख 93 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Chayanika discussed the work of the ‘triad’ of feminist science philosophers -Evelyn Fox Keller, Sandra Harding and Donna Haraway -and how they changed the way we look at science today. She herself believes that knowledge and production of knowledge are different from each other. Chayanika concluded by saying that in the process of trying to get more women into science, we as feminists should change the nature of science education, evolve a feminist critique of science, and look forward to a different kind of science."
@@ -71,6 +88,23 @@
       "content": {
         "en": "The relationship of the women movement with technology has been contentious, especially where it concerned interventions in women’s bodies – be it for health or even reasons of ‘beauty’ that fit the norms set by the market and the patriarchal world around us. At the same time, we were not anti-technology, but rather have worked and have been made to navigate these “murky waters”. Debates have become much more complex with our growing awareness of how different the relationship is between technology and bodies when it comes to addressing issues related to disability or gender/ sex as well as reassignment surgeries."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article93 — image 2",
+            "hi": "लेख 93 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -109,6 +143,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article93 — image 3",
+            "hi": "लेख 93 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Feminists and Technology: Another perspective is possible!"
@@ -131,51 +182,6 @@
       "content": {
         "en": "Three among many thought provoking presentations in what turned out to be an exciting interaction over two short days. FAT is planning to hold regional meetings and consolidate on the discussions which took place in Delhi. There are also plans for capacity building and using the expertise of the group to analyse and critique national and state level S&T policies through a gendered lens. The meeting ended with enthusiasm and optimism for further discussions and plans to work together."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article93 — image 1",
-            "hi": "लेख 93 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article93 — image 2",
-            "hi": "लेख 93 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article93 — image 3",
-            "hi": "लेख 93 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -217,6 +223,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article93 — image 1",
+              "hi": "लेख 93 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "सम्मलेन के अन्य वक्ताओं ने विस्तृत विषयों पर बात करी: कैसे विभिन्न व्यवसायों और परिस्थितियों में तकनीकी से जुड़ी महिलाओं को पुरुषों से बराबरी का दर्जा नहीं मिलता, उदाहरण, सरकारी बिजली विभाग में महिला और पुरुष तकनीकी कर्मचारियों की भूमिकाओं को आंकलन; जेंडर सचेत विज्ञान शिक्षा की राजनीति; महिलाओं के तकनीकी प्रशिक्षण के सकारात्मक परिणाम; सोशल मीडिया का प्रभावशाली प्रयोग; इंटरनेट प्रशासन और क्यों नारीवादियों को इसके बारे में ध्यान देना चाहिए।"
@@ -251,6 +274,23 @@
         "content": {
           "hi": "वाणी ने इन विज्ञान और तकनीकी से जुड़ी बाह्य/बाहरी दुविधाओं समूह में काम करते दौरान पैदा होने वाली आंतरिक प्रक्रियाओं से जोड़ा। समूह में ऊंच-नीच न रखने के हर प्रयास के बावजूद, वर्ग, जाति, और भाषा की अभिव्यक्ति शक्ति को लेकर अपरिहार्य रूप से ऊंच-नीच पैदा हो जाती है। अब इस में जुड़ सकती है - तकनीकी ज्ञान को समझने की क्षमता। कार्यकर्ताओं को इन ज्ञान के अलग स्तरों से जूझना होगा। हमें समूह के अन्दर असमानताओ को मिटाने के प्रयास करने होंगे। वाणी ने कार्यकर्ताओं की तकनीकी के साथ उलझे संबंधों का सार इस प्रकार दिया - \"हम तकनीकी चाहते हैं, पर हम इसको अपने नज़रिए से समझना चाहते हैं, उसको अपने लिए उपयुक्त बनाना चाहते है, उसकी उलझनों की पकड़ बनाना चाहते हैं, और आगे बढ़ते हुए लड़ना चाहते हैं।\""
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article93 — image 2",
+              "hi": "लेख 93 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -295,48 +335,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "विनीता ने आगे कहा कि नारीवादी स्वास्थ्य कार्यकर्ता और पर्यावरणविद होने के नाते हमारा तकनीकी के विकास पर कोई सीधा नियंत्रण नहीं है। कार्यकर्ताओं के रूप में हमें तकनीकी विकास को विवेकपूर्ण ढंग से देखना चाहिए, और तकनीकों के अवांछनीय प्रसार को विनियमित करने तथा उनके उपयोग के लिए विनियामक शर्ते डालने के लिए वकालत करनी चाहिए। उन्होने तकनीकों के मानव जीवन पर (विशेष रूप से महिलाओं के जीवन पर) वास्तविक और संभावित प्रभाव के आधार पर इनको पांच श्रेणियों में, उदाहरण के साथ वर्णित किया। 1. वह तकनीकें जो कि संकल्पना, विकास और उपयोग में निहित रूप से महिलाओं के हित के विरुद्ध है (जैसे अलैंगिक प्रजनन)। 2. तकनीकें जिनका आरंभिक उद्देश्य महिलाओं के हित के विरुद्ध न होते हुए भी प्रयोग के दौरान ऐसी बन जाती है (जैसे प्रजनन प्रतिरूपण, आपात गर्भ निरोधक) 3. न चाहते हुए भी, तकनीकों के गौण परिणाम महिलाओं के हित के विरूद्ध बन जाते है (जैसे कैमरा सहित मोबाइल फोन, इंटरनेट) 4. कुछ तकनीकों का बहुत बड़े पैमाने पर उपयोग महिलाओं के हित के विरुद्ध बन जाता है (जैसे पराश्रव्य चित्रण यानि अल्टासोनोग्राफी, आनुवंशिक रूप से संशोधित फसलें) 5. प्रबल रूप से स्वीकार्य और न्यूनतम आपत्तिजनक तकनीकें (जैसे पुरुष और महिला गर्भ निरोधक कंडोम, आयोडीन युक्त नमक)। इन तकनीकों की स्वीकार्यता के बारे में सोचते समय, अनिवार्य रूप से व्यक्तिगत नैतिक सरोकार शामिल हो जाते हैं। नई तकनीकों के विकास के साथ-साथ कार्यकर्ताओं को नैतिकता की समझ बनानी होगी। सामाजिक और तकनीकी संदर्भ में इनका विश्लेषण करना होगा। उभरती तकनीकों को किस श्रेणी में बैठने की संभावना है? संभाव्य योजनाओं का परिसर फिर इनके विरोध से लेकर विनियम से लेकर स्वीकृति के बीच होगा। समाधान के कुछ तरीके हो सकते है, कानूनी रणनीतियां (जैसे महिलाओं के अनुकूल कानून बनाने या पुराने कानून संशोधित करने के लिए सरकार के साथ काम करना), तकनीकी विकल्प या फिर गैर लाभकारी संस्थाओं से जुड़कर काम करना।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "दो दिनों के उतेजक सम्मलेन दौरान, कई विचारप्रेरक प्रस्तुतियों में से यह केवल तीन थी। अब एफएटी इस विचार-विमर्श को समेकित करने और क्षेत्रीय बैठकें आयोजित करने की योजना बना रही हैं। वह समूह की विशेषज्ञता लेकर राष्ट्रीय और राज्य स्तरीय विज्ञान और तकनीकी नीतियों का जेंडर के नज़रिए से विश्लेषण और आलोचना करना चाहते हैं और साथ ही क्षमता निर्माण की योजना बना रहे हैं। विचार-विमर्श को आगे बढ़ाने, और मिलकर काम करने की योजना के साथ यह सम्मलेन एक उत्सुक और आशावादी भाव से समाप्त हुआ।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article93 — image 1",
-              "hi": "लेख 93 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article93 — image 2",
-              "hi": "लेख 93 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -350,6 +350,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "विनीता ने आगे कहा कि नारीवादी स्वास्थ्य कार्यकर्ता और पर्यावरणविद होने के नाते हमारा तकनीकी के विकास पर कोई सीधा नियंत्रण नहीं है। कार्यकर्ताओं के रूप में हमें तकनीकी विकास को विवेकपूर्ण ढंग से देखना चाहिए, और तकनीकों के अवांछनीय प्रसार को विनियमित करने तथा उनके उपयोग के लिए विनियामक शर्ते डालने के लिए वकालत करनी चाहिए। उन्होने तकनीकों के मानव जीवन पर (विशेष रूप से महिलाओं के जीवन पर) वास्तविक और संभावित प्रभाव के आधार पर इनको पांच श्रेणियों में, उदाहरण के साथ वर्णित किया। 1. वह तकनीकें जो कि संकल्पना, विकास और उपयोग में निहित रूप से महिलाओं के हित के विरुद्ध है (जैसे अलैंगिक प्रजनन)। 2. तकनीकें जिनका आरंभिक उद्देश्य महिलाओं के हित के विरुद्ध न होते हुए भी प्रयोग के दौरान ऐसी बन जाती है (जैसे प्रजनन प्रतिरूपण, आपात गर्भ निरोधक) 3. न चाहते हुए भी, तकनीकों के गौण परिणाम महिलाओं के हित के विरूद्ध बन जाते है (जैसे कैमरा सहित मोबाइल फोन, इंटरनेट) 4. कुछ तकनीकों का बहुत बड़े पैमाने पर उपयोग महिलाओं के हित के विरुद्ध बन जाता है (जैसे पराश्रव्य चित्रण यानि अल्टासोनोग्राफी, आनुवंशिक रूप से संशोधित फसलें) 5. प्रबल रूप से स्वीकार्य और न्यूनतम आपत्तिजनक तकनीकें (जैसे पुरुष और महिला गर्भ निरोधक कंडोम, आयोडीन युक्त नमक)। इन तकनीकों की स्वीकार्यता के बारे में सोचते समय, अनिवार्य रूप से व्यक्तिगत नैतिक सरोकार शामिल हो जाते हैं। नई तकनीकों के विकास के साथ-साथ कार्यकर्ताओं को नैतिकता की समझ बनानी होगी। सामाजिक और तकनीकी संदर्भ में इनका विश्लेषण करना होगा। उभरती तकनीकों को किस श्रेणी में बैठने की संभावना है? संभाव्य योजनाओं का परिसर फिर इनके विरोध से लेकर विनियम से लेकर स्वीकृति के बीच होगा। समाधान के कुछ तरीके हो सकते है, कानूनी रणनीतियां (जैसे महिलाओं के अनुकूल कानून बनाने या पुराने कानून संशोधित करने के लिए सरकार के साथ काम करना), तकनीकी विकल्प या फिर गैर लाभकारी संस्थाओं से जुड़कर काम करना।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "दो दिनों के उतेजक सम्मलेन दौरान, कई विचारप्रेरक प्रस्तुतियों में से यह केवल तीन थी। अब एफएटी इस विचार-विमर्श को समेकित करने और क्षेत्रीय बैठकें आयोजित करने की योजना बना रही हैं। वह समूह की विशेषज्ञता लेकर राष्ट्रीय और राज्य स्तरीय विज्ञान और तकनीकी नीतियों का जेंडर के नज़रिए से विश्लेषण और आलोचना करना चाहते हैं और साथ ही क्षमता निर्माण की योजना बना रहे हैं। विचार-विमर्श को आगे बढ़ाने, और मिलकर काम करने की योजना के साथ यह सम्मलेन एक उत्सुक और आशावादी भाव से समाप्त हुआ।"
+        }
       }
     ]
   }

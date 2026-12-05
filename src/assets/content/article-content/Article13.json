@@ -20,6 +20,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article13 — image 1",
+            "hi": "लेख 13 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "No doubt it has been devastating to see our colourful, 27 year old office, our walls, cupboards, filing cabinets, documents, files, reports and other publications, reduced to soot and ash… everything turned into shades of black. But over these last few weeks, we have been trying to come to terms with this ‘event’ in the life of Saheli and move on. Material that could be saved in whatever state it was, is being sorted and stored, some very basic repair of the office is already finished and we are soon hoping that it will be in some shape so we can use it for a while, till repair work from Public Works Department (PWD) gets over and we can think of a more permanent renovation of the office… but all this will take maybe six months or more."
@@ -30,6 +47,23 @@
       "content": {
         "en": "As we chug along with various tasks that need to be done before we can get back to our ‘real’ work as activists, we are also dealing with our small/big but precious losses within this collective loss. The hand written minutes books and daily dairies, saved for 30 years, detailing... the political and personal journeys we’ve all made are the ones we will miss the most. These are documents that can never be recreated. Though we have managed to save some, most is lost… and rest we are hoping will not disintegrate with time… half burnt and smudged with water as they are."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article13 — image 2",
+            "hi": "लेख 13 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -54,6 +88,23 @@
       "content": {
         "en": "On that ‘fiery day’, as we like to remember it, as word of the disaster spread, along with many past, present and future Sahelis like Divya, Sree, Vani, Shweta, Sadhna, Ramani, Nalini, Janaki, Jaishree, Savita; a lot of others friends and supporters like Pooja, Rudra, Shomona, Suro, Gurjeet, Param and Pamela; Mukesh from Hazards Centre; Mario, Shalini, Anusha and Shubham from Nigah; Preeti, Anupriya from Jagori; Jaya from Nirantar; Sarojini, Binu, Anjali and Deepa from Sama… all showed up to help in whatever way they could. To hold our hand as we gazed upon the devastation in front of us, to share our shock, to weep with us, to determinedly start working our way through the rubble to salvage files, reports, almirahs… anything that could be saved, working tirelessly in that smoke filled office by torches and candlelight."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.png",
+          "alt": {
+            "en": "Article13 — image 3",
+            "hi": "लेख 13 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -85,10 +136,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.png",
+          "alt": {
+            "en": "Article13 — image 4",
+            "hi": "लेख 13 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In addition to the people who showed up that day, we have also had many emails and phone calls  from fellow feminists, comrades and friends expressing their grief... for us and also for themselves – for their own relationships with Saheli the group, the space, the idea."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.png",
+          "alt": {
+            "en": "Article13 — image 5",
+            "hi": "लेख 13 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -99,8 +184,25 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "In addition, many more Sahelis like Shweta, Ranjana,  Ashima,  Laxmi ,  Nilanjana and Davi have been offering to take on specifics t asks like making an inventory of  material  and raising funds, etc.  And at  this point ,  how can we not  mention the amazing support  we have got  from Dalip, Shaheen and Suresh of  Deez Biryani  just below our office!"
+        "en": "In addition, many more Sahelis like Shweta, Ranjana,  Ashima,  Laxmi,  Nilanjana and Davi have been offering to take on specifics t asks like making an inventory of  material  and raising funds, etc.  And at  this point,  how can we not  mention the amazing support  we have got  from Dalip, Shaheen and Suresh of  Deez Biryani  just below our office!"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.png",
+          "alt": {
+            "en": "Article13 — image 6",
+            "hi": "लेख 13 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -143,6 +245,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article13 — image 7",
+            "hi": "लेख 13 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -170,6 +289,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article13 — image 8",
+            "hi": "लेख 13 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -213,6 +349,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article13 — image 9",
+            "hi": "लेख 13 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "You six young wall mounted fans had the big responsibility of keeping us hot headed Sahelis cool! We marvelled at how you moved around every time we pulled a string… wishfully thinking how wonderful if you could turn the same magic to stir the many other things we are constantly trying to move, at the pull of a string! Now you are gone and a new pedestal fan is trying to take your place. Beware, fading memory!"
@@ -223,6 +376,23 @@
       "content": {
         "en": "A blue fridge with an identity crisis was the storer of many a packets of chips, mithai, roohafza and keys! When we first gifted you to ourselves in 2005, it brought much joy and cheers to the lives of sweat-drenched and heat-hit Sahelis. Breaking down was not an option because you had overheard the fate of the previous fridge that was turned into a file storage cabinet! But, no matter how badly we treated you, you never once protested! How ironic that you, the maker of ice, melted."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article13 — image 10",
+            "hi": "लेख 13 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -247,6 +417,23 @@
       "content": {
         "en": "In another old wooden shelf, remnant of an officious table that once occupied a large part of the office, we struggle to open a drawer. Inside, everything looks glisteningly new and clean (all things being relative, you see!). An untouched roll of scotch tape… still sticky and workable, tumbles out... mocking us?! Or was it the good-as-new red and black marker pens that were having the last laugh?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/11.jpg",
+          "alt": {
+            "en": "Article13 — image 11",
+            "hi": "लेख 13 — चित्र 11"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -348,6 +535,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/12.jpg",
+          "alt": {
+            "en": "Article13 — image 12",
+            "hi": "लेख 13 — चित्र 12"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Runu Chakraborty"
@@ -412,6 +616,23 @@
         "en": "We as FAOW never had place neither any documentation... and hence always found solace that all that is important is there in Saheli.... So this is great collective loss to all of us... But, may be this will give us opportunity to resolve towards creating more history, making even more vital contributions to feminist movement..."
       },
       "class": "fs-italic"
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/13.jpg",
+          "alt": {
+            "en": "Article13 — image 13",
+            "hi": "लेख 13 — चित्र 13"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -486,6 +707,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/14.jpg",
+          "alt": {
+            "en": "Article13 — image 14",
+            "hi": "लेख 13 — चित्र 14"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Meena Saraswathi Seshu"
@@ -558,6 +796,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/15.jpg",
+          "alt": {
+            "en": "Article13 — image 15",
+            "hi": "लेख 13 — चित्र 15"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Rakesh Shukla"
@@ -608,6 +863,23 @@
         "en": "... so I was wondering if we could use this moment, all of us, particularly those who remember the early history of Saheli, its campaigns, its publications, to record in writing or on tape, what we remember, to do it individually and collectively, and to make this then part of Saheli’s new archive - a remembered history, but a history nonetheless."
       },
       "class": "fs-italic"
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/16.jpg",
+          "alt": {
+            "en": "Article13 — image 16",
+            "hi": "लेख 13 — चित्र 16"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -662,6 +934,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/17.jpg",
+          "alt": {
+            "en": "Article13 — image 17",
+            "hi": "लेख 13 — चित्र 17"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Jashodhara Das"
@@ -712,6 +1001,23 @@
         "en": "Sahelis, I’m not in Delhi, and it’s all much more worrying when you’re far away... Lots of love and hugs, Saheli means too too much, yaar, to all of us! Thank the goddess nobody was hurt."
       },
       "class": "fs-italic"
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/18.jpg",
+          "alt": {
+            "en": "Article13 — image 18",
+            "hi": "लेख 13 — चित्र 18"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -839,258 +1145,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.png",
-          "alt": {
-            "en": "Article13 — image 1",
-            "hi": "लेख 13 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.png",
-          "alt": {
-            "en": "Article13 — image 2",
-            "hi": "लेख 13 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.png",
-          "alt": {
-            "en": "Article13 — image 3",
-            "hi": "लेख 13 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.png",
-          "alt": {
-            "en": "Article13 — image 4",
-            "hi": "लेख 13 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.png",
-          "alt": {
-            "en": "Article13 — image 5",
-            "hi": "लेख 13 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.png",
-          "alt": {
-            "en": "Article13 — image 6",
-            "hi": "लेख 13 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article13 — image 7",
-            "hi": "लेख 13 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article13 — image 8",
-            "hi": "लेख 13 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article13 — image 9",
-            "hi": "लेख 13 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/10.jpg",
-          "alt": {
-            "en": "Article13 — image 10",
-            "hi": "लेख 13 — चित्र 10"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/11.jpg",
-          "alt": {
-            "en": "Article13 — image 11",
-            "hi": "लेख 13 — चित्र 11"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/12.jpg",
-          "alt": {
-            "en": "Article13 — image 12",
-            "hi": "लेख 13 — चित्र 12"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/13.jpg",
-          "alt": {
-            "en": "Article13 — image 13",
-            "hi": "लेख 13 — चित्र 13"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/14.jpg",
-          "alt": {
-            "en": "Article13 — image 14",
-            "hi": "लेख 13 — चित्र 14"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/15.jpg",
-          "alt": {
-            "en": "Article13 — image 15",
-            "hi": "लेख 13 — चित्र 15"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/16.jpg",
-          "alt": {
-            "en": "Article13 — image 16",
-            "hi": "लेख 13 — चित्र 16"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/17.jpg",
-          "alt": {
-            "en": "Article13 — image 17",
-            "hi": "लेख 13 — चित्र 17"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/18.jpg",
-          "alt": {
-            "en": "Article13 — image 18",
-            "hi": "लेख 13 — चित्र 18"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1109,15 +1163,49 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article13 — image 1",
+              "hi": "लेख 13 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "आंदोलन से जुड़े ‘असली काम' को दोबारा शुरू करने से पहले जिन्दगी को पटरी पर लाने के लिए जो कई काम हम सब कर रहे हैं, उनमें संगठन को हुए नुकसान के साथ-साथ अपने छोटे-बड़े पर बहुमूल्य घाटों का लेखा-जोखा भी शामिल है। हमारी बैठकों और रोज़मर्रा के काम के हाथ से लिखे ब्यौरे (मिनट्स), जिनमें हमारी व्यक्तिगत और राजनीतिक सोच के सफर का इतिहास छुपा था, हमें सबसे ज़्यादा याद आएंगे, इन दस्तावेजों को दोबारा बनाया नहीं जा सकता, इनमें से कुछ को तो हम बचा पाए हैं, लेकिन अधिकांश खो गया है। उम्मीद बस इतनी है कि बचे में भी जो अधजला या पानी से गला है वो समय के साथ खत्म ना हो जाए ।"
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article13 — image 2",
+              "hi": "लेख 13 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "हर साल सहेली दिवस के दिन आने वाली वो चिट्ठियां और कार्ड भी बहुत याद आएंगे... और डेली डायरी में छोड़े गए छोटे-छोटे संदेश... प्यार, तकरार, झगड़े और दोस्ती की दास्तानें जिनका ब्यौरा यह याद दिलाता था कि 'आखिरकार हम नारीवादी महिलाएं भी इंसान ही हैं' !"
+          "hi": "हर साल सहेली दिवस के दिन आने वाली वो चिट्ठियां और कार्ड भी बहुत याद आएंगे... और डेली डायरी में छोड़े गए छोटे-छोटे संदेश... प्यार, तकरार, झगड़े और दोस्ती की दास्तानें जिनका ब्यौरा यह याद दिलाता था कि 'आखिरकार हम नारीवादी महिलाएं भी इंसान ही हैं'!"
         }
       },
       {
@@ -1139,10 +1227,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article13 — image 3",
+              "hi": "लेख 13 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "इस दौरान देश और दुनिया के अलग-अलग कोनों से दोस्तों और साथियों के संदेश आते रहें। जो दिल्ली में थे, वो खुद आए, खाना, पानी और प्यार के साथ। किसी ने लाल अलमारी से तस्वीरें निकालने की कोशिश की (और कई तस्वीरें बचा ली गईं), तो कुछ ने जब हम राख और धुंए से थककर सब अधजला सामान रद्दीवाले को देने लगे, तब चुपचाप हमें हटाकर उस सामान को छांटने की जिम्मेदारी ली... तय किया कि क्या रखने लायक है और किसे अभी रखकर बाद में फैसला लेना चाहिए। उस दिन सबकी मदद से हम अपना सामान जंगपुरा में पार्टनर्स फॉर लॉ इन डेवलपमेंट (पीएलडी) के दफ़्तर, काजल के घर और रंजना के गैराज में रख पाए। इस सबके लिए महज़ 'शुक्रिया' कहना नाकाफी होगा !"
+          "hi": "इस दौरान देश और दुनिया के अलग-अलग कोनों से दोस्तों और साथियों के संदेश आते रहें। जो दिल्ली में थे, वो खुद आए, खाना, पानी और प्यार के साथ। किसी ने लाल अलमारी से तस्वीरें निकालने की कोशिश की (और कई तस्वीरें बचा ली गईं), तो कुछ ने जब हम राख और धुंए से थककर सब अधजला सामान रद्दीवाले को देने लगे, तब चुपचाप हमें हटाकर उस सामान को छांटने की जिम्मेदारी ली... तय किया कि क्या रखने लायक है और किसे अभी रखकर बाद में फैसला लेना चाहिए। उस दिन सबकी मदद से हम अपना सामान जंगपुरा में पार्टनर्स फॉर लॉ इन डेवलपमेंट (पीएलडी) के दफ़्तर, काजल के घर और रंजना के गैराज में रख पाए। इस सबके लिए महज़ 'शुक्रिया' कहना नाकाफी होगा!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.png",
+            "alt": {
+              "en": "Article13 — image 4",
+              "hi": "लेख 13 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1155,6 +1277,23 @@
         "content": {
           "hi": "तो पिछले कुछ हफ़्ते दौड़भाग में गुज़रे हैं। कल्पना, सतनाम और जानकी, बैंक के अकांउटेंट के पीछे लगने के साथ-साथ बैंक के चक्कर लगाते रहे हैं। वाणी, दीप्ति और कल्पना इंजीनियर्स और पीडब्ल्यूडी के अधिकारियों से मरम्मत के काम का अदांजा लेते रहे हैं। जयश्री, नलिनी, सविता, निधि, दीप्ति और साधना इलेकेट्रीशियन और प्लंबर के पीछे दौड़ते रहे हैं। सतनाम के हिस्से अनुदान और उसकी रसीदों का हिसाब रहा और ये सब कब और कैसे हो रहा है, ये जानकारी इंटरनेट के जरिए पहुंचाने की जिम्मेदारी थी विनीता की। टीना, कृति, हर्शिता, साधना, प्रभात, माया, राधा, दीप्ति, लता, राहुल, अक्षरा, वाणी, शुभम, दिव्या, चरण, सोफी, पूजा, अंजलि, मैना, नंदिनी, सुझाना (एनटीयूआई), इलाक्षी, शालिनी और कितने ही और लोगों ने चिलचिलाती गर्मी और उड़ती राख में आग से झुलसे और पानी से तर हमारे कागज़ात छांटे- क्या नष्ट हो गया है और क्या पढ़ा और रखा जा सकता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.png",
+            "alt": {
+              "en": "Article13 — image 5",
+              "hi": "लेख 13 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1183,14 +1322,48 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "सब लोगों के आने से पहले, दफ़्तर की खूब साफ-सफाई हुई। पंखे किराए पर लिए गए, टेंट हाउस से दरियां और कुर्सियां लाई गईं और फिर हमने छत से लटक रही जली हुई नकली सीलिंग पर रंगीन फेयरी लाइट्स लगाईं! सहेली के नाम का एक नया बोर्ड भी बनाया गया! जैसे-जैसे लोग आना शुरू हुए, हम एक पल के लिए भूल ही गए कि ये बैठक किन हालातों में की जा रही है.... ऐसा लगा मानो ये सहेली की एक आम बैठक ही है (लेकिन ज्यादा सुनियोजित !)... क्योंकि ढेरों दोस्तों की आवाज़ों की गर्मी से गूंज रहा था भरा-पूरा सा हमारा दफ़्तर ।"
+          "hi": "सब लोगों के आने से पहले, दफ़्तर की खूब साफ-सफाई हुई। पंखे किराए पर लिए गए, टेंट हाउस से दरियां और कुर्सियां लाई गईं और फिर हमने छत से लटक रही जली हुई नकली सीलिंग पर रंगीन फेयरी लाइट्स लगाईं! सहेली के नाम का एक नया बोर्ड भी बनाया गया! जैसे-जैसे लोग आना शुरू हुए, हम एक पल के लिए भूल ही गए कि ये बैठक किन हालातों में की जा रही है.... ऐसा लगा मानो ये सहेली की एक आम बैठक ही है (लेकिन ज्यादा सुनियोजित!)... क्योंकि ढेरों दोस्तों की आवाज़ों की गर्मी से गूंज रहा था भरा-पूरा सा हमारा दफ़्तर ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.png",
+            "alt": {
+              "en": "Article13 — image 6",
+              "hi": "लेख 13 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "शुरुआत कुछ गीतों के साथ हुई और फिर कई लोगों ने बताया कि सहेली का दफ़्तर क्यों उनके लिए एक जगह से कहीं ज्यादा मायने रखता है। ग़म को दरकिनार करते हुए, 'मैं ज़िदगी का साथ निभाता चला गया... हर फिक्र को धुएं में उड़ाता चला गया...', गीत भी गाया गया। लेकिन मस्ती, मज़ाक और अपनेपन के इस मिलेजुले अहसास में कुछ व्यावहारिक बातें करना भी जरूरी था। दफ़्तर की मरम्मतों के बारे में चर्चा करते हुए हमने सरकारी विभागों, जैसे पीडब्ल्यूडी, एमटीएनएल और अन्य एजेंसियां जैसे बीएसईएस से काम करवाने के अपने अनुभव बांटे। इस सबके लिए दोस्तों के समय और आर्थिक मदद की जरूरत की चर्चा भी की। कई साथियों ने पुनर्निर्माण के लिए नए विचार दिए और उनके क्रियान्वयन के लिए समय देने की इच्छा भी जताई। मसलन मरम्मत करवाने के लिए दफ़्तर में बैठना, बचाए गए दस्तावेजों को छांटना या सरकारी दफ्तरों के चक्कर लगाना। ज़ाहिर है इस दोपहर ने हमें नई ऊर्जा दी, और अगले दिन से ही मरम्मत का काम जोर-शोर शुरू हो गया। छत से नकली छत की अधजली बल्लियों से दफ़्तर का एक दरवाज़ा बनवाया गया। दरवाज़ों और खिड़कियों के टूटने से जो हिस्सा खाली हो गया था, उसे ढकने के लिए एक अस्थायी दीवार बनवाई गई। कई और छोटे-छोटे कामों के साथ बिजली, पानी और नलों को भी दुरूस्त करवाया गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article13 — image 7",
+              "hi": "लेख 13 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1205,6 +1378,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article13 — image 8",
+              "hi": "लेख 13 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दीवार पर टंगे छः पंखों के कंधों पर बड़ी जिम्मेदारी थी, हम गर्म-दिमाग सहेलियों को नर्म रखने की! हमें आश्चर्य होता था कि कैसे एक डोरी खींचने से तुम हमारे मन-माफिक चल पड़ते थे... काश! ऐसा ' जादू तुम उन सब लोगों, चीज़ों और मुद्दों पर चला देते जिन्हें हम झकझोड़ना, बदलना या समझाना चाहते हैं। सोचो ये सब एक डोरी खींचने जैसा आसान हो जाए... लेकिन अब तुम्हारी जगह ज़मीन पर रखा पंखा लेने की कोशिश कर रहा है... सावधान, ओ धुंधली होती यादें!"
@@ -1213,8 +1403,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "एक नीला फ्रिज भी था जिसे अपनी पहचान के बारे में अक्सर भ्रम होता था, हो भी क्यों ना, हम उसमें मिठाई और रुहअफज़ा से लेकर चिप्स और चाबियां जो रखते थे! जब हम साल 2005 में खुद के लिए तुम्हें एक तोहफे के रूप में लाए तो गर्मी से त्रस्त और पसीने से लथ-पथ प्यासी सहेलियों के जीवन में मानो ठंडी हवा का झौंका सा आया, और जैसे ही तुम्हें पता चला कि खराब होने पर पिछला फ्रिज फाइलें रखने के लिए इस्तेमाल किया गया था, वैसे ही तुम समझ गए कि ये विकल्प तुम्हारे पास है ही नहीं। पर हमने तुम्हारा जितना भी शोषण किया, तुमने एक बार भी उफ ! तक नहीं कहा... कैसी विडम्बना है, ओ पानी को जमा देने वाले फ्रिज आग ने तुम्हें ही पिघाल दिया।"
+          "hi": "एक नीला फ्रिज भी था जिसे अपनी पहचान के बारे में अक्सर भ्रम होता था, हो भी क्यों ना, हम उसमें मिठाई और रुहअफज़ा से लेकर चिप्स और चाबियां जो रखते थे! जब हम साल 2005 में खुद के लिए तुम्हें एक तोहफे के रूप में लाए तो गर्मी से त्रस्त और पसीने से लथ-पथ प्यासी सहेलियों के जीवन में मानो ठंडी हवा का झौंका सा आया, और जैसे ही तुम्हें पता चला कि खराब होने पर पिछला फ्रिज फाइलें रखने के लिए इस्तेमाल किया गया था, वैसे ही तुम समझ गए कि ये विकल्प तुम्हारे पास है ही नहीं। पर हमने तुम्हारा जितना भी शोषण किया, तुमने एक बार भी उफ! तक नहीं कहा... कैसी विडम्बना है, ओ पानी को जमा देने वाले फ्रिज आग ने तुम्हें ही पिघाल दिया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article13 — image 9",
+              "hi": "लेख 13 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1225,7 +1432,7 @@
       {
         "type": "subHeading",
         "content": {
-          "hi": "दो शब्द उनके नाम जो ज़िन्दा बच निकले !"
+          "hi": "दो शब्द उनके नाम जो ज़िन्दा बच निकले!"
         }
       },
       {
@@ -1241,22 +1448,39 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/10.jpg",
+            "alt": {
+              "en": "Article13 — image 10",
+              "hi": "लेख 13 — चित्र 10"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "बर्मा की सागौन की लकड़ी के एक पुराने बक्से में रखे हमारे पोस्टर भी काफी हद तक सलामत रहे। वैसे तो उस बक्से पर आग बुझाने के लिए खूब पानी डाला गया, लेकिन उसपर रखे गद्दे ने पोस्टर्स की जान बचा ली। उन्हें निकालते हुए हमें कुछ रंगीन मुखौटे भी मिले -  पिछले साल की क्वीयर प्राइड मार्च के !"
+          "hi": "बर्मा की सागौन की लकड़ी के एक पुराने बक्से में रखे हमारे पोस्टर भी काफी हद तक सलामत रहे। वैसे तो उस बक्से पर आग बुझाने के लिए खूब पानी डाला गया, लेकिन उसपर रखे गद्दे ने पोस्टर्स की जान बचा ली। उन्हें निकालते हुए हमें कुछ रंगीन मुखौटे भी मिले -  पिछले साल की क्वीयर प्राइड मार्च के!"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "कई सालों तक अपने मूत्राशय/वस्ति पर दबाव की राजनीति से नियंत्रण रखने के बाद, आखिरकार 1995 में हमने सहेली के दफ़्तर में बाथरूम बनवाया। इस आग में हमारे प्रिय बाथरूम की दीवारें तो काली हुई हीं, हाथ धोने का वॉशबेसिन, पॉट और पानी की टंकी सब नष्ट हो गए, पर हैरानी तब हुई जब धुंआ छंटने पर दिखा कि चमचमाती हरी और सफेद बाल्टियां और एक मग्गा बच गए। प्लास्टिक के होने के बावजूद ऐसा कैसे... बूझो तो जानें !!"
+          "hi": "कई सालों तक अपने मूत्राशय/वस्ति पर दबाव की राजनीति से नियंत्रण रखने के बाद, आखिरकार 1995 में हमने सहेली के दफ़्तर में बाथरूम बनवाया। इस आग में हमारे प्रिय बाथरूम की दीवारें तो काली हुई हीं, हाथ धोने का वॉशबेसिन, पॉट और पानी की टंकी सब नष्ट हो गए, पर हैरानी तब हुई जब धुंआ छंटने पर दिखा कि चमचमाती हरी और सफेद बाल्टियां और एक मग्गा बच गए। प्लास्टिक के होने के बावजूद ऐसा कैसे... बूझो तो जानें!!"
         }
       },
       {
         "type": "pullQuote",
         "layout": "left",
         "content": {
-          "hi": "तिरछी मुस्कान के साथ एक अग्निशमक कर्मी, जले हुए कागजों के ढेर के इर्द-गिर्द हमें हैरान परेशान होता देख रहा था। हमने उससे पूछा, “भाईसाहब, ये कैसी आग है?\" तो कुछ हंसते हुए वो बोला “मैं यह काम पच्चीस साल से कर रहा हूं, लेकिन आज तक आग को नहीं समझ पाया हूं”।\nसमझे तो हम भी नहीं हैं, मेरे भाई, समझे तो हम भी नहीं !"
+          "hi": "तिरछी मुस्कान के साथ एक अग्निशमक कर्मी, जले हुए कागजों के ढेर के इर्द-गिर्द हमें हैरान परेशान होता देख रहा था। हमने उससे पूछा, “भाईसाहब, ये कैसी आग है?\" तो कुछ हंसते हुए वो बोला “मैं यह काम पच्चीस साल से कर रहा हूं, लेकिन आज तक आग को नहीं समझ पाया हूं”।\nसमझे तो हम भी नहीं हैं, मेरे भाई, समझे तो हम भी नहीं!"
         }
       },
       {
@@ -1279,6 +1503,23 @@
           "hi": "सदमें में हूं। बस यही कह सकती हूं अभी। ये बहुत बुरी खबर है। फ्लाईओवर के नीचे का पता हम सबको हमेशा अपना सा लगता है। ये कहने की जरूरत नहीं कि हम उसे फिर वैसा ही बनाएंगे।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/11.jpg",
+            "alt": {
+              "en": "Article13 — image 11",
+              "hi": "लेख 13 — चित्र 11"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1332,9 +1573,26 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "प्यारे दोस्तों !  सहेली ऐसी जगह रही है जिसमें सभी को शामिल होने की आजादी है। एक स्नेहपूर्ण, मस्ती से भरा, संगीत और चुटकलों के माहौल में, जहां इतना अपनापन है कि बाहरी होने का अहसास काफूर हो जाता है। समलैंगिक समाज का हिस्सा होने की वजह से ऐसी जगहों की अहमियत हमारे लिए और भी ज्यादा है। ये दुर्भाग्यपूर्ण है कि दिल्ली ने सहेली की ये जगह और इतिहास को खो दिया है। सहेली के सभी साथियों को निग़ाह की ओर से हमारा पूरा समर्थन है।"
+          "hi": "प्यारे दोस्तों!  सहेली ऐसी जगह रही है जिसमें सभी को शामिल होने की आजादी है। एक स्नेहपूर्ण, मस्ती से भरा, संगीत और चुटकलों के माहौल में, जहां इतना अपनापन है कि बाहरी होने का अहसास काफूर हो जाता है। समलैंगिक समाज का हिस्सा होने की वजह से ऐसी जगहों की अहमियत हमारे लिए और भी ज्यादा है। ये दुर्भाग्यपूर्ण है कि दिल्ली ने सहेली की ये जगह और इतिहास को खो दिया है। सहेली के सभी साथियों को निग़ाह की ओर से हमारा पूरा समर्थन है।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/12.jpg",
+            "alt": {
+              "en": "Article13 — image 12",
+              "hi": "लेख 13 — चित्र 12"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1393,6 +1651,23 @@
         "class": "fs-italic"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/13.jpg",
+            "alt": {
+              "en": "Article13 — image 13",
+              "hi": "लेख 13 — चित्र 13"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "मीना सरस्वती सेशु"
@@ -1449,6 +1724,23 @@
         "class": "fs-italic"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/14.jpg",
+            "alt": {
+              "en": "Article13 — image 14",
+              "hi": "लेख 13 — चित्र 14"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "निलान्जना बिस्वास"
@@ -1489,6 +1781,23 @@
           "hi": "वो साथ जिन्होंने सालों साल फ्लाईओवर के नीचे तपते दफ़्तर में, कूलर और शौचालय के बगैर काम किया है-उसी ना झुकने वाले जज़्बे को सलाम! फीनिक्स (अमर पक्षी) की तरह सहेली भी राख से उभरेगी, दोबारा महिलाओं से नफ़रत करने वाली पितृसत्तात्मक ताकतों को चुनौती देने के लिए!  एकता में,"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/15.jpg",
+            "alt": {
+              "en": "Article13 — image 15",
+              "hi": "लेख 13 — चित्र 15"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1545,6 +1854,23 @@
           "hi": "...तो मैं सोच रही थी कि इस पल का उपयोग किया जाए। खासतौर पर हम लोग, जो सहेली के शुरुआती दिनों के अभियानों और प्रकाशित सामग्री से वाकिफ हैं। हमें जो कुछ याद हो, वो लिखें या टेप पर रिकॉर्ड करें, सामूहिक तौर पर या व्यक्तिगत रूप में, सहेली का नया पुरालेख बनाने के लिए—यादों के जरिए ही सही, इतिहास तो इतिहास ही होगा ना।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/16.jpg",
+            "alt": {
+              "en": "Article13 — image 16",
+              "hi": "लेख 13 — चित्र 16"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1610,6 +1936,23 @@
         "class": "fs-italic"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/17.jpg",
+            "alt": {
+              "en": "Article13 — image 17",
+              "hi": "लेख 13 — चित्र 17"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जया श्रीवास्तव"
@@ -1664,6 +2007,23 @@
           "hi": "हमारे सेंटर में सहेली के जिन दस्तावेज़ों की प्रतिलिपियां हैं, मैं उन्हें इस ईमेल में अटैचमेंच के तौर पर जोड़ कर भेज रही हूं-हमारे संगठित इतिहास को दोबारा संजोने के अभियान में एक छोटा सा योगदान... सप्रेम"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/18.jpg",
+            "alt": {
+              "en": "Article13 — image 18",
+              "hi": "लेख 13 — चित्र 18"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1762,7 +2122,7 @@
           {
             "type": "subHeading",
             "content": {
-              "hi": "धन्यवाद !"
+              "hi": "धन्यवाद!"
             }
           },
           {
@@ -1774,7 +2134,7 @@
           {
             "type": "paragraph",
             "content": {
-              "hi": "हमारी एकजुटता ज़िन्दाबाद !"
+              "hi": "हमारी एकजुटता ज़िन्दाबाद!"
             },
             "class": "fs-italic"
           }
@@ -1851,258 +2211,6 @@
         "content": {
           "hi": "दफ्तर में वापस, जब पी डब्लू दी न निकाले"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article13 — image 1",
-              "hi": "लेख 13 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article13 — image 2",
-              "hi": "लेख 13 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.png",
-            "alt": {
-              "en": "Article13 — image 3",
-              "hi": "लेख 13 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.png",
-            "alt": {
-              "en": "Article13 — image 4",
-              "hi": "लेख 13 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.png",
-            "alt": {
-              "en": "Article13 — image 5",
-              "hi": "लेख 13 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.png",
-            "alt": {
-              "en": "Article13 — image 6",
-              "hi": "लेख 13 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article13 — image 7",
-              "hi": "लेख 13 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article13 — image 8",
-              "hi": "लेख 13 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article13 — image 9",
-              "hi": "लेख 13 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/10.jpg",
-            "alt": {
-              "en": "Article13 — image 10",
-              "hi": "लेख 13 — चित्र 10"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/11.jpg",
-            "alt": {
-              "en": "Article13 — image 11",
-              "hi": "लेख 13 — चित्र 11"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/12.jpg",
-            "alt": {
-              "en": "Article13 — image 12",
-              "hi": "लेख 13 — चित्र 12"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/13.jpg",
-            "alt": {
-              "en": "Article13 — image 13",
-              "hi": "लेख 13 — चित्र 13"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/14.jpg",
-            "alt": {
-              "en": "Article13 — image 14",
-              "hi": "लेख 13 — चित्र 14"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/15.jpg",
-            "alt": {
-              "en": "Article13 — image 15",
-              "hi": "लेख 13 — चित्र 15"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/16.jpg",
-            "alt": {
-              "en": "Article13 — image 16",
-              "hi": "लेख 13 — चित्र 16"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/17.jpg",
-            "alt": {
-              "en": "Article13 — image 17",
-              "hi": "लेख 13 — चित्र 17"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/18.jpg",
-            "alt": {
-              "en": "Article13 — image 18",
-              "hi": "लेख 13 — चित्र 18"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

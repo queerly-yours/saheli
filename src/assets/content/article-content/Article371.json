@@ -79,6 +79,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article371 — image 1",
+            "hi": "लेख 371 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The role of the principal in the working of the CC also came into light. While it was agreed that the functioning of the CCs should be kept separate from the principal's control, a common problem faced was that the principal demanded to see the final report and had some control over altering the report's recommendations, or over their implementation. This is an especially harmful situation as the principal's involvement compromises the case and renders the concerned students and faculty vulnerable, as usually the principal's interest lies in protecting the accused and maintaining the power structure. in such a situation, Janaki pointed out that the case needs to move out of the Du college to the apex committee. A similar suggestion was made for a situation where there is inter-college harassment, that is, the complainant and the accused are not in the same college. A more general suggestion was the at there should be a timeframe for when the sexual harassment CC report is tabled in the Executive Council meeting."
@@ -103,6 +120,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article371 — image 2",
+            "hi": "लेख 371 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "upon the aspect of 'civil remedies' for complaints of sexual harassment, as opposed to criminal ones, Uma Chakravarty spoke about the original intent to create remedies outside of punitive measures. As well as the additional aspect of 'GS', that is gender sensitisation, there was a suggestion to conduct mandatory, not punitive, workshops for students in hostels as well as teachers."
@@ -125,34 +159,6 @@
       "content": {
         "en": "A final suggestion that was also taken very well was to formulate an independent gender policy for universities, to include aspects such as a clause on no discrimination based on sexuality, clear guidelines on addressing sexual harassment mandatory gender sensitisation workshops for faculty, staff and students, etc. At the conclusion of the meeting, it was decided that we would hold a workshop on complaints committees with the goal to study the policies of DU and JNU, design a handbook for activists, study the different service laws in order to determine a viable recommendations for punishment, and also thoroughly study the Protection of Women against Sexual Harassment at the Workplace Act."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article371 — image 1",
-            "hi": "लेख 371 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article371 — image 2",
-            "hi": "लेख 371 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -247,6 +253,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article371 — image 1",
+              "hi": "लेख 371 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस तथ्य की ओर इशारा करते हुए कि शिकायत समितियाँ कानूनी संस्थाएँ नहीं है, पामेला ने कहा कि ये समितियाँ सिविल निदान दिलाने के लिए है। यदि ऐसा है तो फिर सजाओं के क्या प्रारूप होने चाहिए। साधना ने अपने कॉलेज का उदाहरण देते हुए बताया कि दोषी को सारे स्टॉफ एसोसिएशन के सामने माफी माँगने के लिए कहा गया। यह उसे सबके सामने शर्मिन्दा करने के लिए काफी था। नन्दिनी ने बताया कि एक मामले में दोषी को पदच्युत करने की सिफारिश की गई क्योंकि वह बार-बार ऐसा अपराध कर रहा था और यह मामला संगीन होता जा रहा था। विजयलक्ष्मी ने बताया कि एक मामले में दोषी छात्र को परीक्षा में बैठने नहीं दिया गया और उसका एक साल खराब हुआ।"
@@ -263,6 +286,23 @@
         "content": {
           "hi": "दीप्ती का यह भी सुझाव था कि यदि किसी के खिलाफ यौन उत्पीड़न का मामला बनता है तो यह उनके सर्विस रिकार्ड में लिखा जाना चाहिए, इस सुझाव का सबने समर्थन किया, हालांकि इस बात पर स्पष्टता नहीं थी कि ग्रुप डी के कर्मचारियों के सर्विस रिकार्ड रखे जाते है या नहीं। सेवा सम्बन्धी नियमों को ध्यान से देखने की ज़रूरत है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article371 — image 2",
+              "hi": "लेख 371 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -287,34 +327,6 @@
         "content": {
           "hi": "एक आखिरी सुझाव जिस का सबने स्वागत किया, वह था कि विश्वविद्यालय के लिए अलग जेन्डर नीति होनी चाहिए, जिसमें कई पहलुओं को शामिल करने की ज़रूरत है जैसे कि यौनिकता के आधार पर भेदभाव न करना, अनिवार्य जेन्डर संवेदनशीलता कार्यशालाएँ, यौनिक उत्पीड़न की शिकायतों के निदान के लिए स्पष्ट निर्देश इत्यादि। मीटिंग के अन्त में यह तय किया गया कि दिल्ली विश्वविद्यालय और जे.एन.यू. की नीतियों को समझने के उद्देश्य से हमें कुछ कार्यशालाएँ करना चाहिए। हमें सेवा सम्बन्धी नियमों को समझना ज़रूरी है ताकि हम सजा की सीमाऐं निश्चित कर सकें। इन सब के साथ कार्यस्थल पर यौन उत्पीड़न से सुरक्षा पर बने नए कानून का अध्ययन करना भी ज़रूरी है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article371 — image 1",
-              "hi": "लेख 371 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article371 — image 2",
-              "hi": "लेख 371 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

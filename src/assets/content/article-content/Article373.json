@@ -73,6 +73,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article373 — image 1",
+            "hi": "लेख 373 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Then the army started its court-martial procedure and summoned the girl a fifth time. This time round the army also organized a completely unnecessary identification parade with three men in uniform. The girl could not identify Upadhyaya. The identification parade is meant for serving the cause of justice but here it was clearly used to confuse the victim because the identity of the accused had never been in any doubt."
@@ -125,23 +142,6 @@
       "content": {
         "en": "A democratic, constitutional political establishment must not deploy the army or the Central Armed Police Forces (CAPF) against its own people, but address the grievances and demands of all citizens of this country through democratic processes and institutions. Draconian laws like the Armed Forces (Special Powers) Act must be repealed and immunity provided to security forces through laws like the Army Act must be done away with."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article373 — image 1",
-            "hi": "लेख 373 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -211,6 +211,23 @@
         "content": {
           "hi": "सिबसागर जिले में पूछताछ करके सेना के अफसर संतुष्ट नहीं हुए व अगले दिन उन्होंने माँ व बेटी को जाँच समिति के सामने डिबरुगढ़ में पेश होने को कहा, इसके विरोध में पुलिस के उपायुक्त ने साफ कह दिया कि किसी भी हाल में लड़की को जिले के बाहर नहीं बुलवाया जा सकता है। अतः माँ-बेटी से चौथी पूछताछ जिले के सर्किट हाउस में हुई। इस दौरान अभियुक्त से न तो कोई पूछताछ की गई न ही उसकी कोई जाँच हुई।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article373 — image 1",
+              "hi": "लेख 373 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -289,23 +306,6 @@
         "content": {
           "hi": "NOT SPECIAL POWERS TO THE ARMED FORCES"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article373 — image 1",
-              "hi": "लेख 373 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

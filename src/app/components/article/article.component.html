@@ -1,10 +1,13 @@
-<div class="article-container">
+<div class="article-container" [attr.lang]="currentLang">
     <ng-template #imageComboTemplate let-combo>
-    <div class="image-combo" [ngClass]="combo.class">
-        @for (item of combo.content; track $index) {
-        <div class="image-combo-item">
+    <div class="image-combo" [ngClass]="combo.class" >
+        @for (row of imageRows(combo.content); track $index) {
+        <div class="image-row">
+        @for (item of row; track $index) {
+        <div class="image-combo-item" [style.flex-grow]="item.imageAspectRatio || 1">
             <img [src]="imageURL + articleId + item.url" [alt]="item.alt[currentLang]" [class]="item.class"
-                [style.width.px]="item.displayWidth ?? null" />
+                [style.width.px]="row.length === 1 ? item.displayWidth ?? null : null"
+                (load)="setImageAspectRatio(item, $event)" />
             @if(item.creditType === elements.TEXT){
             <span class="credit">
                 <span [innerHTML]="item.credit | articleLinks"></span>
@@ -15,6 +18,8 @@
                 {{ item.credit }}
             </a>
             }
+        </div>
+        }
         </div>
         }
     </div>
@@ -177,10 +182,10 @@
     @case (elements.HEADING) {
     <ng-container>
         @if (section.level === 2) {
-        <h2><span [innerHTML]="section.content[currentLang] | articleLinks"></span></h2>
+        <h2 class="article-subheading"><span [innerHTML]="section.content[currentLang] | customCapitalize | articleLinks"></span></h2>
         }
         @if (section.level === 3) {
-        <h3><span [innerHTML]="section.content[currentLang] | articleLinks"></span></h3>
+        <h3 class="article-subheading"><span [innerHTML]="section.content[currentLang] | customCapitalize | articleLinks"></span></h3>
         }
     </ng-container>
     }
@@ -189,7 +194,7 @@
     <!--- SUBHEADING --->
     @case (elements.SUBHEADING) {
     <div [class]="'article-subheading subh-' + currentLang" [ngClass]="section.class">
-        <span [innerHTML]="section.content[currentLang] | articleLinks"></span>
+        <span [innerHTML]="section.content[currentLang] | customCapitalize | articleLinks"></span>
     </div>
     }
 
@@ -377,8 +382,8 @@
         }
 
         @if (item.type === elements.SUBHEADING) {
-        <div class="article-subheading" [ngClass]="item.class">
-            <span [innerHTML]="item.content[currentLang] | articleLinks"></span>
+        <div [class]="'article-subheading subh-' + currentLang" [ngClass]="item.class">
+            <span [innerHTML]="item.content[currentLang] | customCapitalize | articleLinks"></span>
         </div>
         }
 

@@ -570,6 +570,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article225 — image 1",
+              "hi": "लेख 225 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "स्वयं को महिला समर्थक बताने वाले शोध संस्थान तथा पैसा मुहैय्या कराने वाली संस्थाऐं, यह जोर से कहने में नहीं चूकते कि पुरुषों पर प्रयोग में लाए जाने वाले ग० नि० टी० टीकों पर भी शोध जारी है। किन्तु पुरूष स्वास्थ्य को ले कर जोखिमों पर भी ध्यान दिया जाना जरूरी है। साथ ही साथ, बुनियादी असलियत यह है कि ऐसे अधिकांश टीके महिलाओं पर प्रयोग करने हेतु विकसित हो रहे हैं।"
@@ -641,6 +658,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article225 — image 2",
+              "hi": "लेख 225 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "शोध एवं ग० नि० टी०"
@@ -676,7 +710,7 @@
           {
             "type": "subHeading",
             "content": {
-              "hi": "शोध पैसा कौन देता है ?"
+              "hi": "शोध पैसा कौन देता है?"
             }
           },
           {
@@ -757,6 +791,23 @@
         "content": {
           "hi": "31अक्तूबर को सहेली तथा फोरम फॉर विमेन्स हेल्थ द्वारा एक बैठक का समायोजन किया गया। यद्यपि दिल्ली के बाहर से कुछ समूह इसमें उपस्थित थे परन्तु अधिकांश स्थानीय थे। बैठक के पूर्वान्ह सत्र में भारत की स्वास्थ्य नीति का जायजा लिया गया। साथ ही साथ, प्रजनन स्वास्थ्य नीति में हो रहे परिवर्तनों पर दृष्टि डाली गई। तदोपरान्त, गर्भ निरोधक की दिशा तथा राजनीति तथा महिला आन्दोलन के समक्ष उपस्थित चुनौतियों पर एक प्रस्तुतिकरण किया गया। अपरान्ह सत्र अर्न्तराष्ट्रीय अभियान पर रहा। तदोपरान्त, वैज्ञानिकों के सामाजिक दायित्व को ले कर चर्चा हुई। अन्त में रणनीति योजन को लेकर एक सत्र हुआ जिसमें जनसंख्या नियन्त्रण अमलों द्वारा महिला आन्दोलन के महत्वपूर्ण मुद्दों के सहयोजन को लेकर चर्चा हुई।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article225 — image 3",
+              "hi": "लेख 225 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -846,53 +897,8 @@
         "type": "pullQuote",
         "layout": "left",
         "content": {
-          "hi": "जनसंख्या नीति एवं मुनाफाखोरी का गर्भ निरोधन शोध में कोई स्थान नहीं है !"
+          "hi": "जनसंख्या नीति एवं मुनाफाखोरी का गर्भ निरोधन शोध में कोई स्थान नहीं है!"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article225 — image 1",
-              "hi": "लेख 225 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article225 — image 2",
-              "hi": "लेख 225 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.png",
-            "alt": {
-              "en": "Article225 — image 3",
-              "hi": "लेख 225 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

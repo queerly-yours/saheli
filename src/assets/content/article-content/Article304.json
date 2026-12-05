@@ -101,6 +101,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article304 — image 1",
+            "hi": "लेख 304 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "accusations in a transphobic world. Caste and class are other power vectors that complicate this analysis. Marital/partner rape should be rethought. We need to broaden the array of gender identities and spell things out within a legal framework."
@@ -378,6 +395,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article304 — image 2",
+            "hi": "लेख 304 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "on the positive side, it was shared that at several previous consultations including with the Law Commission of India, LBT groups have recommended all inheritance be made gender neutral; that persons must be free to assign legal representation status to persons beyond blood relatives and sexual partners for legal, medical, financial and other matters. And these are just some of the out-of-the-box ideas that have already come up. Because in the women’s movement many of our discussions and strategies were directed by the fact that majority of women were/are in marriages, but the queer/trans* movement has the capacity to think and imagine things differently. Because the fact that we break the gender binary holds capacity to disrupt lot of ideas of family, sex, etc. and think of our citizenship in more creative, autonomous ways."
@@ -617,34 +651,6 @@
       "content": {
         "en": "pG 34, IMAGE 1 : The only photograph of the meeting that captures barely half of the gathering"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article304 — image 1",
-            "hi": "लेख 304 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article304 — image 2",
-            "hi": "लेख 304 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -739,6 +745,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article304 — image 1",
+              "hi": "लेख 304 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "list",
         "style": "bullet",
         "class": "",
@@ -823,7 +846,7 @@
             {
               "type": "text",
               "class": "",
-              "text": "हम सांस्कृतिक विभिन्नताओं को कैसे देखते हैं ? उदाहरण के लिए मणिपुर में एक साथ रहने, बच्चों को पालने वाली महिलाओं को पारंपरिक रूप से स्वीकार किया जाता है, लेकिन वे लेस्बियन की पश्चिमी परिभाषा में वह फिट नहीं होते हैं।"
+              "text": "हम सांस्कृतिक विभिन्नताओं को कैसे देखते हैं? उदाहरण के लिए मणिपुर में एक साथ रहने, बच्चों को पालने वाली महिलाओं को पारंपरिक रूप से स्वीकार किया जाता है, लेकिन वे लेस्बियन की पश्चिमी परिभाषा में वह फिट नहीं होते हैं।"
             },
             {
               "type": "text",
@@ -1034,7 +1057,7 @@
             {
               "type": "text",
               "class": "",
-              "text": "इसी तरह, क्यूंकि गोद लेने का अधिकार जेंडर विशिष्ट है, इसलिए गोद लेने वाले माता-पिता की पहचान किस जेंडर से की जाएगी-जन्म से प्राप्त/बदलाव से पूर्व या बाद में अपनाई गयी पहचान ? प्रथागत कानूनों द्वारा शासित मामलों, विशेष रूप से आदिवासी समुदाय के मामलों में क्या होता है?"
+              "text": "इसी तरह, क्यूंकि गोद लेने का अधिकार जेंडर विशिष्ट है, इसलिए गोद लेने वाले माता-पिता की पहचान किस जेंडर से की जाएगी-जन्म से प्राप्त/बदलाव से पूर्व या बाद में अपनाई गयी पहचान? प्रथागत कानूनों द्वारा शासित मामलों, विशेष रूप से आदिवासी समुदाय के मामलों में क्या होता है?"
             }
           ]
         }
@@ -1044,6 +1067,23 @@
         "content": {
           "hi": "चर्चा से यह बात निकल कर आई कि पुलिस, अदालत, धार्मिक संस्थान और समाज का व्यवहार और दृष्टिकोण भिन्न-भिन्न मामलों और राज्यों के आधार पर अलग- अलग होता है। कुछ मामलों में ट्रांस विवाह को पूर्ण मान्यता प्रदान हैं, कुछ में अमान्य करार दिया जाता हैं। बहु से ऐसे मामले भी है जिनमे पति/पत्नी, पुलिस और अन्य लोग जबरदस्ती पैसे ऐठते हैं। पार्टनरशिप के अंतर्गत हिंसा के मामले में, आश्रय मिल पाना असंभव है और यदि खोज भी लेते है तो पुलिस द्वारा उत्पीड़न, दुर्व्यवहार का सामना करना पड़ता है, उन पर भाग जाने और अपहरण के मामले दर्ज किये जाते है, सार्वजनिक रूप से स्ट्रिपिंग और तिरस्कार द्वारा उनके जेंडर का सत्यापन किया जाता हैं। गाँव और सामुदायिक स्तर पर, ज्यादा से ज्यादा वह इसी बात की उम्मीद करते है कि उन्हें मौन रूप से स्वीकृति दे दी जाये। ट्रांस लोगों के सिस पार्टनर्स भी सुरक्षा/अधिकारों के लिए संघर्ष करते हैं और हमें उनके बारे में भी सोचना चाहिए। दूसरी औरतें लंगाना सरकार की बालिकाओं के विवाह के लिए कल्याण लक्ष्मी/शादी मुबारक जैसी योजनाएँ भी है, जिनका लाभ ट्रांसवुमेन द्वारा भी लिया जा रहा है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article304 — image 2",
+              "hi": "लेख 304 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1285,34 +1325,6 @@
         "content": {
           "hi": "PAGE 34 IMAGE 1: मीटिंग की एकमात्र तस्वीर, जिसमे आधे से ज़्यादा शामिल प्रतिभागियों नहीं हैं"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article304 — image 1",
-              "hi": "लेख 304 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article304 — image 2",
-              "hi": "लेख 304 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

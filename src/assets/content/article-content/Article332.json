@@ -13,6 +13,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article332 — image 1",
+            "hi": "लेख 332 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "On 27-28 February 2016, Bebaak Collective, an autonomous women's group, organised a two-day conference on Muslim Women's Rights in Delhi. Trupti was struggling with an aggressive lung cancer for quite a while; yet, she had decided to come and participate. She looked frail, but she stunned us with her undaunting spirit. 'I thought I will meet everyone here', she said with characteristic warmth and a smile! She knew she was going, but wanted to meet her comrades one last time. We hoped there would be more time ahead, but were inspired by her courage and the positivity, especially when she stepped onto stage and sang with the Sahiyar team!"
@@ -64,23 +81,6 @@
       "content": {
         "en": "Trupti (far right), singing with the Sahiyar team at the Bebaak Collective meeting, Feb 2016."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article332 — image 1",
-            "hi": "लेख 332 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -96,6 +96,23 @@
         "content": {
           "hi": "नारीवादी घेरों में तृप्ति स्वायत्त नारीवादी राजनीति का पर्याय थीं। अगस्त 2016 में 'सहेली' ने 'स्वायत्त राजनीतिः एक  अन्त:आन्दोलन संवाद' पर दो दिन की गोष्ठी की। इस बैठक में हमने तृप्ति की अनुपस्थिति को गहराई से महसूस किया क्योंकि इस बैठक में उसके विचार और सुझाव बहुत ही महत्त्वपूर्ण होते। पर हमारे साथ 'सहियार' के अन्य साथी थे जिनके साथ मिलकर हमें तृप्ति के जाने का दुःख बाँटने का मौका मिला।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article332 — image 1",
+              "hi": "लेख 332 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -114,23 +131,6 @@
         "content": {
           "hi": "27-28 फरवरी 2016 को स्वायत्त महिला संस्थाओं के नेटवर्क बेबाक कलैक्टिव ने दिल्ली में मुस्लिम महिलाओं के अधिकारों पर दो दिन के सम्मेलन का आयोजन किया था। तृप्ति उस समय फेफड़े के कैंसर की आखिरी अवस्था में थी। फिर भी उन्होंने इस सम्मेलन में हिस्सा लेने का तय किया। वह बहुत ही कमज़ोर नज़र आ रही थी लेकिन उन्होंने अपने साहस से हमें अचम्भित कर दिया। \"मैंने सोचा मैं आऊँगी तो सब साथियों से मिल लूँगी\" बहुत ही स्नेहपूर्ण और आत्मीय मुस्कान के साथ वह बोली। वह जानती थी कि वह जा रही है लेकिन एक आखिरी बार वह अपने कामरेडों से मिलना चाहती थी। अपनी आश्चर्यजनक सकारात्मकता के साथ उन्होंने सहियार की टीम के साथ मिलकर स्टेज पर जाकर एक गीत भी गाया।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article332 — image 1",
-              "hi": "लेख 332 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -22,6 +22,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article25 — image 1",
+            "hi": "लेख 25 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We started out in 1981, as a campaign group and to reach out to women facing domestic violence. As we worked to uncover hidden violence and to challenge its acceptability in society (civil and otherwise), we sought to expose the oppression of women within marriage, family and the community that controls their sexuality, property and life choices. Raising public awareness on dowry murders, women’s representation in the media, the impact of hazardous contraceptives and coercive population control policies on women, we sought to make ‘women’s issues’ public, while at the same time, targeting the State, demanding accountability from its institutions.",
@@ -48,6 +65,23 @@
         "en": "In recent decades, increased communalisation has resulted in some of the most violent communal carnages - whether it was the anti-Sikh riots in 1984 or the Gujarat genocide in 2002 - and violence against women has become an oft repeated motif. For women already in the stranglehold of religious laws controlling marriage, divorce, custody and inheritance, such assaults have increased vulnerability and forced a retreat into the community, raising serious concerns about how to combat the many ways in which community identity and matters of faith continue to divide us as women.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article25 — image 2",
+            "hi": "लेख 25 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -110,34 +144,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article25 — image 1",
-            "hi": "लेख 25 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article25 — image 2",
-            "hi": "लेख 25 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -159,6 +165,23 @@
         "content": {
           "hi": "लेकिन सच कहें तो, आज यह जगह थोड़ी अलग भी है। फ्लाईओवर पर आने से पहले हमने एक गैराज में शुरुआत की थी (दिलचस्प बात यह है कि यह 'महिलाओं की जगह' हमेशा गाड़ियों से घिरी रही है!) समय के साथ हमारे ज़्यादातर नाम बदल गए हैं, साथ ही कुछ मुद्दे भी बदल गए हैं जो हमारे लिए चिंता के कारण हैं, हम जो काम करते हैं, हम उसे कैसे करते हैं, हम किसके साथ हाथ मिलाते हैं और हाँ, किस तरह से हम अपनी निराशा व्यक्त करते हैं, अपने दुख साँझा करते हैं और अपने एकसाथ होने का जश्न मनाते हैं, यह सब बदल गया है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article25 — image 1",
+              "hi": "लेख 25 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -183,6 +206,23 @@
         "content": {
           "hi": "हाल के दशकों में, बढ़ती सांप्रदायिकता की वजह से बहुत अधिक हिंसक सांप्रदायिक नरसंहार हुए हैं - चाहे वह 1984 के सिख विरोधी दंगे हों या 2002 का गुजरात नरसंहार - और महिलाओं के खिलाफ हिंसा बार बार दोहराई गई है। शादी, तलाक, कस्टडी और उत्तराधिकार को नियंत्रित करने वाले धार्मिक कानूनों के शिकंजे में पहले से ही फंसी महिलाओं के लिए, ऐसे हमलों ने उन्हें और असुरक्षित बना दिया है। साथ ही उन्हें समुदाय में वापसी पर मजबूर कर दिया है, जिससे इस बात को लेकर गंभीर चिंताएँ पैदा हुई हैं कि उन कई तरीकों से कैसे निपटा जाए जिनसे समुदाय, पहचान और आस्था के मसले हमें महिलाओं के तौर पर बाँटते रहते हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article25 — image 2",
+              "hi": "लेख 25 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -255,34 +295,6 @@
         "content": {
           "hi": "25 साल का सफर ऐसे ही चलता रहे..."
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article25 — image 1",
-              "hi": "लेख 25 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article25 — image 2",
-              "hi": "लेख 25 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

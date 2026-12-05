@@ -77,6 +77,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article7 — image 1",
+            "hi": "लेख 7 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Mindsets will not change unless there is structural change. Yet, hierarchies of oppression are created. For instance, sexuality – there is resistance to bring it into the framework. Autonomy should also mean autonomy to think outside the settled framework. That is the challenge before us. Both sets of groups need to conceptualise afresh so that all structures of oppression can be brought in, and that would help us to strategise better.",
@@ -125,6 +142,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article7 — image 2",
+            "hi": "लेख 7 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "There are instances from all over the country of wanting to marry/not wanting to marry, how to live together. Concept of ‘one true love’, problems of gender behaviour within these couples etc. ­issues we are not looking at. We are told marriage is such a patriarchal institution. We feel till it is an institution/model available to everyone, we want it too. It has to be available to all. We say - say ‘no’ to marriage for all, then we say no to marriage for lesbian women. When this is the only model available and women want it, what do we do? The queer movement, and women’s movement, are not taking up this issue? We need to look at families differently, new structures of living.",
@@ -145,10 +179,31 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "paragraphCombo",
       "content": {
-        "en": "I am nervous about talking in English and Hindi, so I will sing now to ease my tension. This Kannada song is by a famous Dalit poet, and I am very proud to be singing this song. It is about letting our silences speak. It’s called ‘Hejje Maatadu’, written by the Dalit poet Ramaiyya.",
-        "hi": "\"मुझे अंग्रेजी और हिंदी में बात करनी है यह सोचकर थोड़ी सी घबराहट हो रही है। इसलिए अपना तनाव दूर करने के लिए मैं एक गाना गाऊंगी। वह 'हमारी खामोशियों को बोलने दो' के बारे में हैं। कन्नड़ में गाने का शीर्षक है \"हे जे मातादु (दलित कवि रमैया द्वारा रचित)"
+        "en": [
+          {
+            "type": "paragraph",
+            "content": {
+              "en": "I am nervous about talking in English and Hindi, so I will sing now to ease my tension. This Kannada song is by a famous Dalit poet, and I am very proud to be singing this song. It is about letting our silences speak. It’s called ‘"
+            },
+            "class": ""
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "en": "Hejje Maatadu"
+            },
+            "class": "fs-italic"
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "en": "’, written by the Dalit poet Ramaiyya."
+            },
+            "class": ""
+          }
+        ]
       }
     },
     {
@@ -165,122 +220,28 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
+      "class": "editorial-verse",
       "content": {
-        "en": "Let our footsteps speak",
-        "hi": "हमारे कदमों को बोलने दो"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Let our anklets speak",
-        "hi": "हमारी पायल को बोलने दो"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Let the fragrance of the jasmine speak",
-        "hi": "जेस्मीन की खुशबू को बोलने दो"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Let our silences speak",
-        "hi": "हमारी खामोशियों को बोलने दो"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The garden of flowers is distant.",
-        "hi": "फूलों के बाग बहुत दूर हैं।"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The path is full of thorns.",
-        "hi": "रास्ता कांटों से भरा है।"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The night is cold.",
-        "hi": "रात बहुत ठंडी है। अगर हमारे सामने"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Even if an army of swords should come upon us",
-        "hi": "तलवारों की सेना भी आ जाए"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "One lamp is enough to light another and another",
-        "hi": "एक दिया ही काफी है दूसरा दिया जलाने के लिए और दूसरा"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Until the path is bright with the glow of any lamps.",
-        "hi": "जब तक रास्ता रोशन नहीं हो जाता बहुत से दियों की रोशनी से।"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Our eyes will dream of the garden of flowers",
-        "hi": "हमारी आंखे सपना देखेंगी"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "We will sing and dance on the journey",
-        "hi": "फूलों के बागों का हम सफर में गाएंगे, नाचेंगे"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The rainbow will reappear",
-        "hi": "इंद्रधनुष फिर से दिखेगा दुनिया फिर से होगी रोशन।"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The world with be regenerated, radiant.",
-        "hi": "हम दूसरों के छोड़े कंकडों के पीछे चलेंगे बिना नक्शे के निशानों की यात्रा पर"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "We will follow the pebbles that others left to mark the unmapped journey",
-        "hi": "हमारी प्यार भरी देखभाल तलवारों के जख्मों को भर देगी और राख की बंजर भूमि से"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Our loving care will heal the sword wounds and through the ashy barren land",
-        "hi": "फिर जवां धरती अंकुरित होगी।"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The youthful earth will sprout again.",
-        "hi": "एक वक्ता के बजाए मैं यहां एक मित्र की हैसियत से हूँ और बंगळूर से अपने अनुभव आपके साथ बांटने आई हूँ। मैं अपने जीवन की दो घटनाओं के बारे में बात करूंगी। जब मै पांचवी कक्षा में थी तो मुझे गांधी जी के बारे में एक कहानी सुनाई गई कि वे अपने लिए स्वयं सूत कातते थे। मै बहुत प्रभावित हुई। घर जाकर जब मैं अपने जूते खुद सिलने लगी तो पिताजी ने मुझे बहुत मारा। मुझे ताज्जुब हो रहा था कि मेरे पिता मुझे क्यों मार रहे हैं जबकि मैं गांधीजी के समान एक महान काम कर रही थी। दूसरे जब मैंने पावड़ा कर्मिओं (नगर निगम सफाई कर्मचारियों) के साथ काम करना शुरू किया मेरे पिताजी ने इसका कड़ा विरोध किया। मुझे 42 वर्ष की उम्र में इसके जवाब समझ में आए। मेरे पिताजी उस समुदाय के थे जो मरे जानवरों को लाकर उनकी खाल साफ करके चप्पल बनाते थे। यह एक श्राप की तरह था अपने मूल को छिपाना।"
+        "en": [
+          "Let our footsteps speak",
+          "Let our anklets speak",
+          "Let the fragrance of the jasmine speak",
+          "Let our silences speak",
+          "The garden of flowers is distant.",
+          "The path is full of thorns.",
+          "The night is cold.",
+          "Even if an army of swords should come upon us",
+          "One lamp is enough to light another and another",
+          "Until the path is bright with the glow of any lamps.",
+          "Our eyes will dream of the garden of flowers",
+          "We will sing and dance on the journey",
+          "The rainbow will reappear",
+          "The world with be regenerated, radiant.",
+          "We will follow the pebbles that others left to mark the unmapped journey",
+          "Our loving care will heal the sword wounds and through the ashy barren land",
+          "The youthful earth will sprout again."
+        ]
       }
     },
     {
@@ -310,6 +271,23 @@
         "en": "There were issues about (1) part time and full time activists, and raising money for them (2) collective democratic leadership, particularly that of women was very difficult and (3) lack of moral and emotional support. If I have emotional support, I can work like a donkey. But without it, can’t work. Got a lot of support from Manasa. I worked, but I had no official position. Therefore in decision-making, I found participation problematic. (4) Dealing with male ego was terrible, especially trade unionists with 40 years experience! It is very difficult to get women into collective decision-making. So it was very difficult for me to participate and justify my involvement in both Dalit and women’s movement.",
         "hi": "वहां कई मुद्दे थे - (1) अर्धकालिक व पूर्णकालिक एक्टीविस्टों के लिए पैसे जुटाना, (2) सामूहिक, जनतांत्रिक नेतृत्व,  महिलाओं के लिए इसमें खास मुश्किलें थीं| (3) नैतिक व भावनात्मक समर्थन व सहारे की कमी। अगर मुझे भावनात्मक सहारा मिले तो मैं गधे की तरह काम कर सकती हूं। लेकिन उसके बिना मैं काम नहीं कर सकती। मुझे 'मानसा' से बहुत सहारा मिला। मैं काम तो कर रही थी लेकिन मुझे आधिकारिक पद नहीं मिला हुआ था, इसलिए फैसले लेने में मुझे काफी मुश्किलें आती थीं। (4) 'पुरुष' अहम से निबटना भी मुश्किल काम था, खासकर 40 साल पुराने, अनुभवी ट्रेड यूनियन कार्यकर्ताओं, महिलाओं को सामूहिक फैसले लेने के लिए तैयार करना भी मुश्किल काम था। दलित और महिला दोनों आंदोलनों में मेरी भागीदारी और उसे न्यायसंगत ठहराना काफी मुश्किल था।"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article7 — image 3",
+            "hi": "लेख 7 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -372,6 +350,23 @@
         "en": "We had started knowing we will win after a long time and we were ready to lose in preparation for that victory. There are five aspects: organisation building; agitation/protest; ideological change - in mindsets and perspectives; mass movement and political mobilisation: electoral politics. With globalisation and money becoming available and all important, our strategy has to be multi-pronged. Politics means we have to think of alternatives for everything and everyone. We have to work on our own funding, and that is going to be our strength. Only then will the embers be fanned and flames rise. Thank you, Zindabad.",
         "hi": "हमें धीरे-धीरे यह समझ में आ रहा था कि हमें जीतने में काफी समय लगेगा। और उस जीत की तैयारी के लिए कुछ हारने को हम तैयार थे। चुनावी राजनीति के पांच पहलू हैं-संगठन बनाना, आंदोलन करना, सोच व नज़रिए में वैचारिक बदलाव, जन आंदोलन और राजनैतिक लामबंदी। वैश्वीकरण और पैसा मिलने के साथ यह बहुत जरूरी है कि हमारी रणनीति बहुर्मुखी हो। राजनीति का मतलब है हमें हरेक के लिए और हर चीज के विकल्प सोचने होंगे. हमें अपनी फंडिंग पर निर्भर रहना होगा और वही हमारी ताकत होगी। तभी अंगारों को हवा मिलेगी और लपटें उठेंगी। धन्यवाद ! जिंदाबाद!!\""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article7 — image 4",
+            "hi": "लेख 7 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -448,6 +443,23 @@
         "en": "The strong opposition from representatives of the women’s movement within the programme to the Sathins decision to unionise needs to be looked at in the light of the above. The Sathins were accused of undermining the spirit of the programme: of moving away from the spirit of ‘sewa’ and community service, to one of focusing on their own selfish interests. They were also accused of splitting the movement; of indulging in ‘netagiri’; breaching mutual trust and so on. The Sathin union began to be viewed as a threat not only because it widened the notion of empowerment, but also by having a spill over effect involving the vast category of the voluntary worker.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article7 — image 5",
+            "hi": "लेख 7 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -751,6 +763,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article7 — image 6",
+            "hi": "लेख 7 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -1160,6 +1189,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article7 — image 7",
+            "hi": "लेख 7 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -1565,7 +1611,7 @@
             "type": "paragraph",
             "class": "fs-italic",
             "content": {
-              "en": "Sanghathith",
+              "en": "Sanghathith Ho",
               "hi": "संगठित हो"
             }
           },
@@ -1573,7 +1619,7 @@
             "type": "paragraph",
             "class": "",
             "content": {
-              "en": " Ho, everyone made their way to the Saheli office under the flyover for a dinner of Deez Biryani (of course!).",
+              "en": ", everyone made their way to the Saheli office under the flyover for a dinner of Deez Biryani (of course!).",
               "hi": ""
             }
           }
@@ -1612,107 +1658,6 @@
         "en": "And as the evening turned into night, and the days into weeks, the memories, the warmth, the togetherness of that day lives on… and the hope that we can move forward together with renewed strength.",
         "hi": "'संगठित हो' गाने के बाद सभी फ्लाईओवर के नीचे सहेली के दफ्तर 'डीज़ बिरयानी' के रात्रि - भोजन के लिए गए। और जैसे जैसे शाम रात में बदली और दिन हफ्तों में, यादें भावनाओं की गरमाहट उस दिन का एक साथ बिताया समय, हम अभी भी महसूस कर रहे हैं। आशा है कि एक नई ताकत के साथ आगे बढ़ेंगे।"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article7 — image 1",
-            "hi": "लेख 7 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article7 — image 2",
-            "hi": "लेख 7 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article7 — image 3",
-            "hi": "लेख 7 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article7 — image 4",
-            "hi": "लेख 7 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article7 — image 5",
-            "hi": "लेख 7 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article7 — image 6",
-            "hi": "लेख 7 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article7 — image 7",
-            "hi": "लेख 7 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1846,6 +1791,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article7 — image 1",
+              "hi": "लेख 7 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -1894,14 +1856,53 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "स्वायत्ता पर बात - \"समूह स्वायत्त था क्योंकि शुरू में कोई उससे जुड़ना नहीं चाहता था। इसलिये हम अपने आप ही स्वायत्त हो गये ! धीरे-धीरे एक हेल्पलाइन शुरू हुई। 'कलेरी' की तरह अभियान समूह शुरू हुए। ‘गे’ समूह बने। 2002 के आसपास जो स्त्री संगम में राजनैतिक सोच की वजह से जुड़ी थीं उन्हें लगा कि वे एक सामाजिक जगह नहीं चला सकतीं। इसलिए 'लेबिया' (लेस्बियन और बाईसेक्सुअल इन एक्शन) बना स्पष्ट शब्दों में बोलते हुए कि हम हैं कौन। हमें आपसे कहने में कोई शर्म नहीं है। हम एक नारीवादी 'क्वीयर' समूह हैं। हिंदी में 'क्वीयर' का अनुवाद मुश्किल है। कोई एक शब्द नहीं है - सिर्फ एक अनुच्छेद है। लेकिन इसका मतलब है - नाना प्रकार की यौनिकता, हम अपने को 'हमजिन्सी' कहलाना पसंद करते हैं, 'समलैंगिक’ नहीं। जो भी 'इतरलिंगीयता' (heterosexuality) को सामान्य और अनिवार्य नहीं मानता - उस पर सवाल उठाता है या उसको तोड़ता है - वह 'क्वीयर' है।"
+          "hi": "स्वायत्ता पर बात - \"समूह स्वायत्त था क्योंकि शुरू में कोई उससे जुड़ना नहीं चाहता था। इसलिये हम अपने आप ही स्वायत्त हो गये! धीरे-धीरे एक हेल्पलाइन शुरू हुई। 'कलेरी' की तरह अभियान समूह शुरू हुए। ‘गे’ समूह बने। 2002 के आसपास जो स्त्री संगम में राजनैतिक सोच की वजह से जुड़ी थीं उन्हें लगा कि वे एक सामाजिक जगह नहीं चला सकतीं। इसलिए 'लेबिया' (लेस्बियन और बाईसेक्सुअल इन एक्शन) बना स्पष्ट शब्दों में बोलते हुए कि हम हैं कौन। हमें आपसे कहने में कोई शर्म नहीं है। हम एक नारीवादी 'क्वीयर' समूह हैं। हिंदी में 'क्वीयर' का अनुवाद मुश्किल है। कोई एक शब्द नहीं है - सिर्फ एक अनुच्छेद है। लेकिन इसका मतलब है - नाना प्रकार की यौनिकता, हम अपने को 'हमजिन्सी' कहलाना पसंद करते हैं, 'समलैंगिक’ नहीं। जो भी 'इतरलिंगीयता' (heterosexuality) को सामान्य और अनिवार्य नहीं मानता - उस पर सवाल उठाता है या उसको तोड़ता है - वह 'क्वीयर' है।"
         }
       },
       {
-        "type": "paragraph",
+        "type": "paragraphCombo",
         "content": {
-          "hi": "हमारी लड़ाई पितृसत्ता और इतरलिंगीय सामान्यता - दोनों से है। लेस्बियन महिलाओं के आंदोलन द्वारा महिला आंदोलन पर कई सवाल उठाए गए हैं। अगर महिला समूह एक हेल्पलाइन चला रहे हैं तो लेस्बियन महिलाओं का मुद्दा उसमें शामिल होना चाहिए। हमें यौनिकता पर बोलने को कहा जाता है क्योंकि हमें यौनिकता के ढांचे की अच्छी समझ है और हम उसकी समीक्षा कर सकते हैं। लेकिन 'क्वीयर' होने के नाते हम व्यवस्था के दूसरे पहलुओं पर (केवल यौनिकता नहीं) हमारी अलग राय हो सकती है लेकिन उसे ठीक से मान्यता नहीं मिलती है। जब समूह किसी खास पहचान को लेकर संगठित होते हैं (जैसे मुस्लिम महिलाएं) तो मुस्लिम औरतों से यह पूछना आसान होता है कि वे क्या सोचती हैं। और उसी को मानकर हम उनके मुद्दों के प्रति अपनी ज़िम्मेदारी दरकिनार कर देते हैं। इसमें अच्छा पक्ष यह है कि हम किसी दूसरे की ओर से नहीं बोलना चाहते। लेकिन बुरा पक्ष यह है कि उन्हें 'घैटो (ghertoise) में सीमित कर रहे हैं, लेस्बियन महिलाओं के साथ भी यही कुछ हो रहा है।"
+          "hi": [
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "हमारी लड़ाई पितृसत्ता और इतरलिंगीय सामान्यता - दोनों से है। लेस्बियन महिलाओं के आंदोलन द्वारा महिला आंदोलन पर कई सवाल उठाए गए हैं। अगर महिला समूह एक हेल्पलाइन चला रहे हैं तो लेस्बियन महिलाओं का मुद्दा उसमें शामिल होना चाहिए। हमें यौनिकता पर बोलने को कहा जाता है क्योंकि हमें यौनिकता के ढांचे की अच्छी समझ है और हम उसकी समीक्षा कर सकते हैं। लेकिन 'क्वीयर' होने के नाते हम व्यवस्था के दूसरे पहलुओं पर (केवल यौनिकता नहीं) हमारी अलग राय हो सकती है लेकिन उसे ठीक से मान्यता नहीं मिलती है। जब समूह किसी खास पहचान को लेकर "
+              },
+              "class": ""
+            },
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "संगठित हो"
+              },
+              "class": "fs-italic"
+            },
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "ते हैं (जैसे मुस्लिम महिलाएं) तो मुस्लिम औरतों से यह पूछना आसान होता है कि वे क्या सोचती हैं। और उसी को मानकर हम उनके मुद्दों के प्रति अपनी ज़िम्मेदारी दरकिनार कर देते हैं। इसमें अच्छा पक्ष यह है कि हम किसी दूसरे की ओर से नहीं बोलना चाहते। लेकिन बुरा पक्ष यह है कि उन्हें 'घैटो (ghertoise) में सीमित कर रहे हैं, लेस्बियन महिलाओं के साथ भी यही कुछ हो रहा है।"
+              },
+              "class": ""
+            }
+          ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article7 — image 2",
+              "hi": "लेख 7 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1922,9 +1923,45 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "paragraphCombo",
         "content": {
-          "hi": "\"मुझे अंग्रेजी और हिंदी में बात करनी है यह सोचकर थोड़ी सी घबराहट हो रही है। इसलिए अपना तनाव दूर करने के लिए मैं एक गाना गाऊंगी। वह 'हमारी खामोशियों को बोलने दो' के बारे में हैं। कन्नड़ में गाने का शीर्षक है \"हे जे मातादु (दलित कवि रमैया द्वारा रचित)"
+          "hi": [
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "\"मुझे अंग्रेजी और हिंदी में बात करनी है यह सोचकर थोड़ी सी घबराहट हो रही है। इसलिए अपना तनाव दूर करने के लिए मैं एक गाना गाऊंगी। वह '"
+              },
+              "class": ""
+            },
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "हमारी खामोशियों को बोलने दो"
+              },
+              "class": "fs-italic"
+            },
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "' के बारे में हैं। कन्नड़ में गाने का शीर्षक है \""
+              },
+              "class": ""
+            },
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "हे जे मातादु"
+              },
+              "class": "fs-italic"
+            },
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": " (दलित कवि रमैया द्वारा रचित)"
+              },
+              "class": ""
+            }
+          ]
         }
       },
       {
@@ -1934,172 +1971,36 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
+        "class": "editorial-verse",
         "content": {
-          "hi": "हमारे कदमों को बोलने दो"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हमारी पायल को बोलने दो"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "जेस्मीन की खुशबू को"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बोलने दो"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हमारी खामोशियों को बोलने दो"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "फूलों के बाग बहुत दूर हैं।"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "रास्ता कांटों से भरा है।"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "रात बहुत ठंडी है। अगर हमारे सामने"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "तलवारों की सेना भी आ जाए"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "एक दिया ही काफी है"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "दूसरा दिया जलाने के लिए"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "और दूसरा"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "जब तक रास्ता"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "रोशन नहीं हो जाता"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बहुत से दियों की रोशनी से।"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हमारी आंखे सपना देखेंगी"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "फूलों के बागों का हम सफर में गाएंगे, नाचेंगे"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इंद्रधनुष फिर से दिखेगा दुनिया फिर से होगी रोशन।"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हम दूसरों के छोड़े कंकडों के पीछे चलेंगे"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बिना नक्शे के निशानों की यात्रा पर"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हमारी प्यार भरी देखभाल"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "तलवारों के जख्मों को भर देगी"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "और राख की बंजर भूमि से"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "फिर जवां धरती अंकुरित होगी।"
-        },
-        "class": "fs-italic"
+          "hi": [
+            "हमारे कदमों को बोलने दो",
+            "हमारी पायल को बोलने दो",
+            "जेस्मीन की खुशबू को",
+            "बोलने दो",
+            "हमारी खामोशियों को बोलने दो",
+            "फूलों के बाग बहुत दूर हैं।",
+            "रास्ता कांटों से भरा है।",
+            "रात बहुत ठंडी है। अगर हमारे सामने",
+            "तलवारों की सेना भी आ जाए",
+            "एक दिया ही काफी है",
+            "दूसरा दिया जलाने के लिए",
+            "और दूसरा",
+            "जब तक रास्ता",
+            "रोशन नहीं हो जाता",
+            "बहुत से दियों की रोशनी से।",
+            "हमारी आंखे सपना देखेंगी",
+            "फूलों के बागों का हम सफर में गाएंगे, नाचेंगे",
+            "इंद्रधनुष फिर से दिखेगा दुनिया फिर से होगी रोशन।",
+            "हम दूसरों के छोड़े कंकडों के पीछे चलेंगे",
+            "बिना नक्शे के निशानों की यात्रा पर",
+            "हमारी प्यार भरी देखभाल",
+            "तलवारों के जख्मों को भर देगी",
+            "और राख की बंजर भूमि से",
+            "फिर जवां धरती अंकुरित होगी।"
+          ]
+        }
       },
       {
         "type": "paragraph",
@@ -2118,6 +2019,23 @@
         "content": {
           "hi": "वहां कई मुद्दे थे - (1) अर्धकालिक व पूर्णकालिक एक्टीविस्टों के लिए पैसे जुटाना, (2) सामूहिक, जनतांत्रिक नेतृत्व,  महिलाओं के लिए इसमें खास मुश्किलें थीं| (3) नैतिक व भावनात्मक समर्थन व सहारे की कमी। अगर मुझे भावनात्मक सहारा मिले तो मैं गधे की तरह काम कर सकती हूं। लेकिन उसके बिना मैं काम नहीं कर सकती। मुझे 'मानसा' से बहुत सहारा मिला। मैं काम तो कर रही थी लेकिन मुझे आधिकारिक पद नहीं मिला हुआ था, इसलिए फैसले लेने में मुझे काफी मुश्किलें आती थीं। (4) 'पुरुष' अहम से निबटना भी मुश्किल काम था, खासकर 40 साल पुराने, अनुभवी ट्रेड यूनियन कार्यकर्ताओं, महिलाओं को सामूहिक फैसले लेने के लिए तैयार करना भी मुश्किल काम था। दलित और महिला दोनों आंदोलनों में मेरी भागीदारी और उसे न्यायसंगत ठहराना काफी मुश्किल था।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article7 — image 3",
+              "hi": "लेख 7 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2156,9 +2074,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article7 — image 4",
+              "hi": "लेख 7 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "हमें धीरे-धीरे यह समझ में आ रहा था कि हमें जीतने में काफी समय लगेगा। और उस जीत की तैयारी के लिए कुछ हारने को हम तैयार थे। चुनावी राजनीति के पांच पहलू हैं-संगठन बनाना, आंदोलन करना, सोच व नज़रिए में वैचारिक बदलाव, जन आंदोलन और राजनैतिक लामबंदी। वैश्वीकरण और पैसा मिलने के साथ यह बहुत जरूरी है कि हमारी रणनीति बहुर्मुखी हो। राजनीति का मतलब है हमें हरेक के लिए और हर चीज के विकल्प सोचने होंगे. हमें अपनी फंडिंग पर निर्भर रहना होगा और वही हमारी ताकत होगी। तभी अंगारों को हवा मिलेगी और लपटें उठेंगी। धन्यवाद ! जिंदाबाद!!\""
+          "hi": "हमें धीरे-धीरे यह समझ में आ रहा था कि हमें जीतने में काफी समय लगेगा। और उस जीत की तैयारी के लिए कुछ हारने को हम तैयार थे। चुनावी राजनीति के पांच पहलू हैं-संगठन बनाना, आंदोलन करना, सोच व नज़रिए में वैचारिक बदलाव, जन आंदोलन और राजनैतिक लामबंदी। वैश्वीकरण और पैसा मिलने के साथ यह बहुत जरूरी है कि हमारी रणनीति बहुर्मुखी हो। राजनीति का मतलब है हमें हरेक के लिए और हर चीज के विकल्प सोचने होंगे. हमें अपनी फंडिंग पर निर्भर रहना होगा और वही हमारी ताकत होगी। तभी अंगारों को हवा मिलेगी और लपटें उठेंगी। धन्यवाद! जिंदाबाद!!\""
         }
       },
       {
@@ -2212,6 +2147,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article7 — image 5",
+              "hi": "लेख 7 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "सरकार के कड़े विरोधों के बीच मई 1993 में यूनियन का पहला राज्यस्तरीय कन्वेंशन हुआ। साथिनों ने महिला विकास कार्यक्रम में उनके बुनियादी अधिकार न दिए जाने और राज्य की महिला विरोधी नीतियों को मुख्य मुद्दा बनाकर सरकार को पेश किया और स्पष्ट शब्दों में कहा कि सरकार को इन पर ध्यान देना चाहिए। उस समय जो नारे लगाए गए उन में उनकी मांग स्पष्ट थी - उदाहरण के लिए \"मान और अधिकार चाहिए\", \"काम का पूरा दाम चाहिए\", \"कर्मचारी दर्जा दो\", \"सेवा के लिए सुरक्षा दो\"।"
@@ -2239,7 +2191,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "साथिनों को एकदम से तो यह समझ में ही नहीं आया कि यह उनकी उपलब्धि है या हार?  साथिनों की संख्या कई गुना बढ़ गई थी लेकिन कार्यक्रम के सशक्तीकरण के पहलू को दरकिनार कर दिया गया था। साथिनें अब अलग-थलग पड़ गई थीं और वे बिल्कुल ही प्रभावशाली नहीं रह गई थी। ज़्यादा उम्र हो जाने के कारण कई पुरानी साथिनों को वापस काम पर नहीं बुलाया गया। बैठकें बहुत छोटे समूहों में होती थीं और मूल समूह की पुरानी साथिनें तो कभी भी नहीं मिलती थीं। अंत में यह स्पष्ट था कि फंडिंग न लेने, स्वायत्तता और स्वतंत्र राजनैतिक स्थिति लेने से जन आंदोलन तो बनता है और लोगों से जुड़ाव भी होता है, लेकिन अंत में राज्य के साथ रिश्ते ही सब कुछ हैं। कार्यक्रम की दिशा क्या होगी बहुत हद तक सरकार ने परिभाषित कर ही दिया था। जब हम स्वायत्तता के स्वरूप पर बात कर रहे होते हैं तो शायद महिला आंदोलन और राज्य के बीच के रिश्ते को भी देखना चाहिए। अगर स्वायत्त महिला आंदोलन को वित्तीय संसाधनों के स्त्रोत और राजनैतिक गठजोड़ों से परिभाषित किया जाता है तो इस पर पुर्नावलोकन करने और इसका राज्य के साथ दायरा बढ़ाकर, इसमें रिश्ते की समझ को भी शामिल करने की ज़रूरत है। महिला शक्ति जिंदाबाद !"
+          "hi": "साथिनों को एकदम से तो यह समझ में ही नहीं आया कि यह उनकी उपलब्धि है या हार?  साथिनों की संख्या कई गुना बढ़ गई थी लेकिन कार्यक्रम के सशक्तीकरण के पहलू को दरकिनार कर दिया गया था। साथिनें अब अलग-थलग पड़ गई थीं और वे बिल्कुल ही प्रभावशाली नहीं रह गई थी। ज़्यादा उम्र हो जाने के कारण कई पुरानी साथिनों को वापस काम पर नहीं बुलाया गया। बैठकें बहुत छोटे समूहों में होती थीं और मूल समूह की पुरानी साथिनें तो कभी भी नहीं मिलती थीं। अंत में यह स्पष्ट था कि फंडिंग न लेने, स्वायत्तता और स्वतंत्र राजनैतिक स्थिति लेने से जन आंदोलन तो बनता है और लोगों से जुड़ाव भी होता है, लेकिन अंत में राज्य के साथ रिश्ते ही सब कुछ हैं। कार्यक्रम की दिशा क्या होगी बहुत हद तक सरकार ने परिभाषित कर ही दिया था। जब हम स्वायत्तता के स्वरूप पर बात कर रहे होते हैं तो शायद महिला आंदोलन और राज्य के बीच के रिश्ते को भी देखना चाहिए। अगर स्वायत्त महिला आंदोलन को वित्तीय संसाधनों के स्त्रोत और राजनैतिक गठजोड़ों से परिभाषित किया जाता है तो इस पर पुर्नावलोकन करने और इसका राज्य के साथ दायरा बढ़ाकर, इसमें रिश्ते की समझ को भी शामिल करने की ज़रूरत है। महिला शक्ति जिंदाबाद!"
         }
       },
       {
@@ -2307,6 +2259,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article7 — image 6",
+              "hi": "लेख 7 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -2315,7 +2284,7 @@
               "type": "paragraph",
               "class": "",
               "content": {
-                "hi": "\"हम राजनीति में प्रवेश करने के पहले क्यों सभी खतरों से खबरदार नहीं होते ?  क्या वोट करने वाले नहीं जानते कि हम किस व्यवस्था में काम कर रहे हैं? क्या वे नहीं समझते कि कौन ईमानदार है और कौन भ्रष्ट? यह व्यवस्था की अनिवार्यता है कि आप जानते-बूझते हुए गुंडो को वोट देते हैं”-मलिका की प्रतिक्रिया थी। "
+                "hi": "\"हम राजनीति में प्रवेश करने के पहले क्यों सभी खतरों से खबरदार नहीं होते?  क्या वोट करने वाले नहीं जानते कि हम किस व्यवस्था में काम कर रहे हैं? क्या वे नहीं समझते कि कौन ईमानदार है और कौन भ्रष्ट? यह व्यवस्था की अनिवार्यता है कि आप जानते-बूझते हुए गुंडो को वोट देते हैं”-मलिका की प्रतिक्रिया थी। "
               }
             },
             {
@@ -2511,6 +2480,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article7 — image 7",
+              "hi": "लेख 7 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -2533,7 +2519,7 @@
               "type": "paragraph",
               "class": "",
               "content": {
-                "hi": " ने इस बात पर जोर दिया कि हाशिए पर के समुदायों - मुस्लिम और दलितों की महिलाओं के साथ उनके समुदाय के पुरुष उनके साथ खड़े होते हैं और जब महिला आंदोलन उनका साथ नहीं देता तो पूरा समुदाय उन पर सवाल उठा सकता है। लेकिन 'लेस्बियन' महिलाएं या 'गे” पुरुष जिनकी गिनती पुरुषों में नहीं होती, उनके मुद्दों को कौन उठाएगा?  'इस समूह में भी इन पर कोई सवाल नहीं उठाए जा रहे हैं- क्यों ? और हमें सोचना है - क्या एक अलग महिला संगठन बने जो यूनियन को समर्थन दे और उनके मुद्दे भी उठाए?"
+                "hi": " ने इस बात पर जोर दिया कि हाशिए पर के समुदायों - मुस्लिम और दलितों की महिलाओं के साथ उनके समुदाय के पुरुष उनके साथ खड़े होते हैं और जब महिला आंदोलन उनका साथ नहीं देता तो पूरा समुदाय उन पर सवाल उठा सकता है। लेकिन 'लेस्बियन' महिलाएं या 'गे” पुरुष जिनकी गिनती पुरुषों में नहीं होती, उनके मुद्दों को कौन उठाएगा?  'इस समूह में भी इन पर कोई सवाल नहीं उठाए जा रहे हैं- क्यों? और हमें सोचना है - क्या एक अलग महिला संगठन बने जो यूनियन को समर्थन दे और उनके मुद्दे भी उठाए?"
               }
             }
           ]
@@ -2683,16 +2669,38 @@
               "type": "paragraph",
               "class": "",
               "content": {
-                "hi": " ने धन्यवाद ज्ञापन की ज़िम्मेदारी संभाली। कहा, 'जब हमने इस पूरी प्रक्रिया को शुरू किया था- इतिहास का दस्तावेज़ीकरण, तो हमारे मित्रों और शुभचिंतकों ने कहा था आप खुद ही अपने आलोचक क्यों हैं? इसलिये हम परंपरा तोड़कर सबसे पहले सिर्फ सहेलियों को धन्यवाद करना चाहते हैं। तो सभी सहेलियों को धन्यवाद! बहुत से लोग हैं, जिनका हम धन्यवाद करना चाहते हैं। आप सभी जो इस मौके पर हमारे साथ हैं, आप सब जो नहीं आ पाए लेकिन भावनात्मक रूप से हमारे साथ हैं, हमारे सभी बक्ता जिन्होंने अपने विचार बांटे। मेरी समझ में नहीं आ रहा है में क्या कहूं। हम अभिभूत हैं और अपने को बहुत छोटा अनुभव कर रहे हैं। उसने हमारे प्रिंटरों का भी धन्यवाद किया - संदीप, शफी और धनंजय, जिन्होंने इस दस्तावेज़ को एक तरह से रातोंरात प्रकाशन के लिये हम पागल औरतों के साथ पागलों की तरह काम किया। आनंदिता ने जो पोस्टर बनाया, अंजलि देशपाण्डे को अनुवाद के लिये, चोपराजी हमारी बिजली की व्यवस्था करने वाले, जिन्होंने हमारे आफिस के लिए मुफ्त पंखा दिया है। और लक्ष्मी जो हर रोज मुस्कराहट के साथ आफिस की सफाई करती रहीं, सभी संस्थापक सदस्य, वो सारी महिलाएं जिन्होंने आज का दिन और सहेली के लिये जगह बनाई। जो आज यहां हैं - उन सभी को ज़िंदाबाद!!! और नीलांजना ने जोड़ा, \"मैं जानती हूं हर कोई सहेली के स्वैच्छिक कार्यकर्ताओं को उनकी कड़ी मेहनत के लिए सारी समन्वय प्रक्रिया के लिए सब को एक जगह इकट्ठा करने के लिए धन्यवाद !\" "
+                "hi": " ने धन्यवाद ज्ञापन की ज़िम्मेदारी संभाली। कहा, 'जब हमने इस पूरी प्रक्रिया को शुरू किया था- इतिहास का दस्तावेज़ीकरण, तो हमारे मित्रों और शुभचिंतकों ने कहा था आप खुद ही अपने आलोचक क्यों हैं? इसलिये हम परंपरा तोड़कर सबसे पहले सिर्फ सहेलियों को धन्यवाद करना चाहते हैं। तो सभी सहेलियों को धन्यवाद! बहुत से लोग हैं, जिनका हम धन्यवाद करना चाहते हैं। आप सभी जो इस मौके पर हमारे साथ हैं, आप सब जो नहीं आ पाए लेकिन भावनात्मक रूप से हमारे साथ हैं, हमारे सभी बक्ता जिन्होंने अपने विचार बांटे। मेरी समझ में नहीं आ रहा है में क्या कहूं। हम अभिभूत हैं और अपने को बहुत छोटा अनुभव कर रहे हैं। उसने हमारे प्रिंटरों का भी धन्यवाद किया - संदीप, शफी और धनंजय, जिन्होंने इस दस्तावेज़ को एक तरह से रातोंरात प्रकाशन के लिये हम पागल औरतों के साथ पागलों की तरह काम किया। आनंदिता ने जो पोस्टर बनाया, अंजलि देशपाण्डे को अनुवाद के लिये, चोपराजी हमारी बिजली की व्यवस्था करने वाले, जिन्होंने हमारे आफिस के लिए मुफ्त पंखा दिया है। और लक्ष्मी जो हर रोज मुस्कराहट के साथ आफिस की सफाई करती रहीं, सभी संस्थापक सदस्य, वो सारी महिलाएं जिन्होंने आज का दिन और सहेली के लिये जगह बनाई। जो आज यहां हैं - उन सभी को ज़िंदाबाद!!! और नीलांजना ने जोड़ा, \"मैं जानती हूं हर कोई सहेली के स्वैच्छिक कार्यकर्ताओं को उनकी कड़ी मेहनत के लिए सारी समन्वय प्रक्रिया के लिए सब को एक जगह इकट्ठा करने के लिए धन्यवाद!\" "
               }
             }
           ]
         }
       },
       {
-        "type": "paragraph",
+        "type": "paragraphCombo",
         "content": {
-          "hi": "'संगठित हो' गाने के बाद सभी फ्लाईओवर के नीचे सहेली के दफ्तर 'डीज़ बिरयानी' के रात्रि - भोजन के लिए गए। और जैसे जैसे शाम रात में बदली और दिन हफ्तों में, यादें भावनाओं की गरमाहट उस दिन का एक साथ बिताया समय, हम अभी भी महसूस कर रहे हैं। आशा है कि एक नई ताकत के साथ आगे बढ़ेंगे।"
+          "hi": [
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "'"
+              },
+              "class": ""
+            },
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "संगठित हो"
+              },
+              "class": "fs-italic"
+            },
+            {
+              "type": "paragraph",
+              "content": {
+                "hi": "' गाने के बाद सभी फ्लाईओवर के नीचे सहेली के दफ्तर 'डीज़ बिरयानी' के रात्रि - भोजन के लिए गए। और जैसे जैसे शाम रात में बदली और दिन हफ्तों में, यादें भावनाओं की गरमाहट उस दिन का एक साथ बिताया समय, हम अभी भी महसूस कर रहे हैं। आशा है कि एक नई ताकत के साथ आगे बढ़ेंगे।"
+              },
+              "class": ""
+            }
+          ]
         }
       },
       {
@@ -2706,107 +2714,6 @@
         "content": {
           "hi": "सहेली इतिहास दस्तावेज़ का भव्य लोकर्पण"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article7 — image 1",
-              "hi": "लेख 7 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article7 — image 2",
-              "hi": "लेख 7 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article7 — image 3",
-              "hi": "लेख 7 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article7 — image 4",
-              "hi": "लेख 7 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article7 — image 5",
-              "hi": "लेख 7 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article7 — image 6",
-              "hi": "लेख 7 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article7 — image 7",
-              "hi": "लेख 7 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -25,6 +25,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article493 — image 1",
+            "hi": "लेख 493 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "1992/1993"
@@ -45,8 +62,25 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "The brutalisation of Muslim women in a chillingly systematic attempt to eliminate the ‘other community’ by attacking the ‘reproducers’ of the next generation was central to the Gujarat carnage. Testimonies reveal rape , mutilation, and other savagery on women’s bodies often in the presence of and with the participation of the police. It has been clear that the perpetrators of these crimes were confident that they would never be punished, and in the time that has elapsed, the abysmal performance of the legal machinery to prosecute the guilty has shown the unprecedented collusion of the State."
+        "en": "The brutalisation of Muslim women in a chillingly systematic attempt to eliminate the ‘other community’ by attacking the ‘reproducers’ of the next generation was central to the Gujarat carnage. Testimonies reveal rape, mutilation, and other savagery on women’s bodies often in the presence of and with the participation of the police. It has been clear that the perpetrators of these crimes were confident that they would never be punished, and in the time that has elapsed, the abysmal performance of the legal machinery to prosecute the guilty has shown the unprecedented collusion of the State."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article493 — image 2",
+            "hi": "लेख 493 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -65,34 +99,6 @@
       "content": {
         "en": "Genocidal projects such as the Gujarat carnage clearly reveal the centrality of sexual violence on women in the agenda of Hidutva. The biggest challenge facing women and women’s groups today lies in being able to communicate the significance of this shift to those we work with, in sharpening our strategies to confront the State as well as society, and ensure redressal for those affected . Only in doing so, can we hope to ensure justice for those who suffered, or hope for all those who live on."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article493 — image 1",
-            "hi": "लेख 493 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article493 — image 2",
-            "hi": "लेख 493 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -108,6 +114,23 @@
         "content": {
           "hi": "हालांकि सांप्रदायिक हिंसा में सिर्फ सांप्रदायिक दंगों से और बहुत ज़्यादा कुछ शामिल होता है, लेकिन ऐसी घटनाएं हिंसा की बदलती प्रवृत्ति का उदाहरण देती हैं, और साथ ही कैसे इसका महिला अधिकारों पर लंबा असर पड़ता है। 1980 से 1990 के दशक में प्रवेश करते हुए, दक्षिण-पंथी दलों के एकीकरण, सांप्रदायिक दंगों को अंजाम देती हिंसा की बदलती हुई प्रवृत्ति, और विभिन्न संप्रदायों को लक्ष्य बनाया जाना स्पष्ट होने लगा। विवाह और परिवार के दायरे में महिलाओं के अधिकारों का मुद्दा — जिसे ज़्यादातर धार्मिक व्यक्तिगत कानून परिभाषित कर रहे थे — सामुदायिक पहचानों की मुखरता के संदर्भ में एक महत्वपूर्ण चिंता का विषय बन गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article493 — image 1",
+              "hi": "लेख 493 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -134,32 +157,9 @@
         }
       },
       {
-        "type": "subHeading",
-        "content": {
-          "hi": "2002"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "गुजरात नरसंहार का मुख्य केंद्र थी मुस्लिम महिलाओं के साथ की गई क्रूरता, जो 'दूसरे समुदाय' को खत्म करने के एक बेहद सुनियोजित प्रयास का हिस्सा थी - जिसमें अगली पीढ़ी को जन्म देने वाली 'जनकों' पर हमला किया गया। गवाहियों में बलात्कार, अंग-भंग और अन्य तरह की बर्बरताएं की गईं, जहां अक्सर पुलिस मौजूद थी या शामिल भी थी। यह साफ है कि इन अपराधियों को पूरा विश्वास था कि उन्हें कभी सज़ा नहीं होगी, और इस बीच कानून व्यवस्था जिस तरह से दोषियों को सज़ा देने में विफल रही है, वह सिर्फ राज्य सरकार की अभूतपूर्व मिलीभगत को दर्शाता है।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article493 — image 1",
-              "hi": "लेख 493 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/2.jpg",
@@ -172,6 +172,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "2002"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "गुजरात नरसंहार का मुख्य केंद्र थी मुस्लिम महिलाओं के साथ की गई क्रूरता, जो 'दूसरे समुदाय' को खत्म करने के एक बेहद सुनियोजित प्रयास का हिस्सा थी - जिसमें अगली पीढ़ी को जन्म देने वाली 'जनकों' पर हमला किया गया। गवाहियों में बलात्कार, अंग-भंग और अन्य तरह की बर्बरताएं की गईं, जहां अक्सर पुलिस मौजूद थी या शामिल भी थी। यह साफ है कि इन अपराधियों को पूरा विश्वास था कि उन्हें कभी सज़ा नहीं होगी, और इस बीच कानून व्यवस्था जिस तरह से दोषियों को सज़ा देने में विफल रही है, वह सिर्फ राज्य सरकार की अभूतपूर्व मिलीभगत को दर्शाता है।"
+        }
       }
     ]
   }

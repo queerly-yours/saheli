@@ -116,6 +116,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article263 — image 1",
+            "hi": "लेख 263 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "The people’s version from the village visit"
@@ -250,6 +267,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article263 — image 2",
+            "hi": "लेख 263 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -571,34 +605,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article263 — image 1",
-            "hi": "लेख 263 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article263 — image 2",
-            "hi": "लेख 263 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -650,6 +656,23 @@
         "content": {
           "hi": "मुरहू थाने के प्रभारी का कथन थोड़ी ज्यादा जानकारी देता है। प्रभारी के अनुसार एमससी के 10-15 सदस्य, जिसमें कुछ औरतें भी शामिल थीं, जो सब कुंदन पाहन समूह से थे, मुरहू थाने के अंतर्गत आने वाली एक सड़क के तले लैंड माइन बिछाने की योजना बनाकर आए थे व दूसरी वारदातों की भी मंशा रखते थे। ईटी गाँव के पौलोस पुरति न उन्हें पनाह दे रखी थी व वह स्वयं भी इसमें शामिल था। 10 सशस्त्र पुलिसकर्मी उनसे निपटने के लिए जंगल में गए। दोनों पक्षों के बीच गोलीबारी भी हुई पर जब और अधिक पुलिस मौके पर आई तो नक्सलवादी फरार हो गए। उनमें से 4 को पुलिस ने ढूँढ निकाला। मुठभेड़ से बचकर 11 नक्सली भाग गए (जिनमें से 6 के नाम रपट में दर्ज हैं)। क्योंकि गिरफ्तारी ﻿जंगल में हुई इसलिए दो पुलिसकर्मियों ने ही गवाह के रूप में हस्ताक्षर किए व पौलोस पुरती की तलाशी लेते हुए उसे गिरफ्तार किया गया। उसके पास हथियार व विस्फोटक भी पाए गए। चारों की गिरफ्तारी गैर-कानूनी तरीके से हथियार आदि रखने के कारण हुई अतः उन पर भारतीय दण्ड संहिता की धारा 147/148/149/353/307, व सशस्त्र अधिनियम की धारा 25[1A]/26(2)/27, व विस्फोटक पदार्थ अधिनियम की धारा 3/4 एवं गैर कानूनी गतिविधि अधिनियम की धारा 10/20/19/38 लगाई गई।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article263 — image 1",
+              "hi": "लेख 263 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -932,6 +955,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article263 — image 2",
+              "hi": "लेख 263 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "लड़कियों की जुबान में उनकी आपबीती"
@@ -1026,34 +1066,6 @@
         "content": {
           "hi": "पुलिस की मनमानी और गैर-कानूनी गतिविधियों के शिकार मासूमों की इस कथा का तो अंत बुरा नहीं हुआ पर व्यापक रूप से ऐसे केस हर ग्रीन हंट वाले राज्य से सुनाई दे रहे हैं। इसके बाद भी डबल्यू एस एस ने अन्य शिकायतें बाल अधिकार आयोग के समक्ष रखी हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article263 — image 1",
-              "hi": "लेख 263 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article263 — image 2",
-              "hi": "लेख 263 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

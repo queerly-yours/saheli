@@ -25,6 +25,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article226 — image 1",
+            "hi": "लेख 226 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "INDECENT REPRESENTATION ACT"
@@ -59,6 +76,23 @@
       "content": {
         "en": "Grassroots organizing against beauty pageants continued in the 1980s and 1990s, including in colleges, one of the last ones in Delhi being the protest at the office of the Times of India in 1995 [they were the organisers of the Femina Miss India Contest – and we brought out a poster with the slogan ‘khaney ko nahi roti, dhoondney chaley beauty’] and the Miss World contest in Bangalore in 1996. By the 1990s, India had come to be recognized as a huge potential market for cosmetics – which explained the sudden victory of several Indian Miss Worlds and Universes. The protest was not only against commodification, but also against the huge gap between the women represented in these shows and women at large. However, even during these protests, there set in a certain unease at being identified with right-wing women’s groups that were protesting, and threatening to immolate themselves. While the focus of AWGs was on harm to women, that of the right-wing women’s groups was on nudity, ‘regulation of morals’ and ‘harm to Indian culture’. So vehement was the protest against it, that the pageant for 1997 was shifted to Seychelles (it was originally scheduled to be held in India for the second consecutive year, probably in ‘pink city’ Jaipur). While criticizing such moralistic overtures, we cannot but be concerned about the proliferation of ‘beauty pageants’ at all sorts of levels – Resident Welfare Associations, colleges, schools, and even kindergartens. The social acceptability of parading one’s bodily assets and being ‘judged’ against rather rigid standards of body dimensions and skin colour, is mind-boggling. The issue is more complicated now, by the fact that beauty pageants also proclaim to be ‘contests of brain power’, and pageants for men are also in vogue, patterned in much the same way."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article226 — image 2",
+            "hi": "लेख 226 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -121,6 +155,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article226 — image 3",
+            "hi": "लेख 226 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "THE CONSTRUCTION OF SEXUALITY"
@@ -149,6 +200,23 @@
       "content": {
         "en": "While there is no doubt that women are objectified in the media and the marketplace, the fact is that today, so are men. But structural gender inequalities and power imbalances manifest themselves in these expressions as well - when a male displays his body, it is an exhibition of his ‘powerful’ body; and when women’s bodies are displayed, they are the ‘object’ of voyeurism of the male gaze, despite the veneer of ‘coolness’ and ‘liberation’. In an age when everything seems to be transforming into a commodity for sale - from romance to love, to eating and desire to intellectual property - how do we separate the issues and focus on the commodification of women’s bodies alone?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article226 — image 4",
+            "hi": "लेख 226 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -189,7 +257,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "In the last decade or so, we have seen widespread vigilantism by right wing groups : the disruption of the making of films like Water (on the exploitation of Hindu widows) that they believe will be ‘harmful’ to Indian culture; the prevention of the screenings of others depicting lesbianism like Fire and Girlfriend ; the destruction of books at the Bhandarkar Institute, Pune; attacking of young people celebrating Valentine Day, and many more. Not only did these incidents evoke horror and a sense of being controlled by a ‘moral police’, it also brought into focus for us the fact that our own actions had at some time or other, been no less undemocratic."
+        "en": "In the last decade or so, we have seen widespread vigilantism by right wing groups : the disruption of the making of films like Water (on the exploitation of Hindu widows) that they believe will be ‘harmful’ to Indian culture; the prevention of the screenings of others depicting lesbianism like Fire and Girlfriend; the destruction of books at the Bhandarkar Institute, Pune; attacking of young people celebrating Valentine Day, and many more. Not only did these incidents evoke horror and a sense of being controlled by a ‘moral police’, it also brought into focus for us the fact that our own actions had at some time or other, been no less undemocratic."
       }
     },
     {
@@ -215,6 +283,23 @@
       "content": {
         "en": "Autonomous women’s groups have always been brilliant at highlighting what is wrong – from domestic violence, to rape and dowry, to falling sex ratios. Way back in 1982-83, Saheli had brought out material on amniocentesis and sex determination. It has taken the government and other movements almost 20 years to sit up and take notice of it. It is also true that AWGs tend to retreat once institutional mechanisms are in place. Campaigning for laws has been a way to highlight the issue and stating in no uncertain terms what is acceptable and what is not. However, we cannot afford to let go of the law as an arena of debate – it is a contested arena, and there has to be continuous inputs by the women’s movement into this arena, even after much-campaigned-for legislations are enforced. In this issue as in many others, we have been compelled to look at the courts as a possible course of redressal. Yet the fact is that the shortcomings of it as a strategy has never been more apparent – its whole terminology of ‘indecent’ representation of women, or ‘outraging of women’s modesty’ so rooted in a morality that we are ourselves challenging today."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.png",
+          "alt": {
+            "en": "Article226 — image 5",
+            "hi": "लेख 226 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -251,79 +336,6 @@
       "content": {
         "en": "Clearly, the sexist images that surround us need to be challenged and contested, and the strategies to do so must emerge from a feminist understanding, rather than a right-wing urge to silence anything that displeases. Early this year, a television commercial for the Maruti Zen had the car playing a ‘predator that stalked’ a woman. When women’s groups got together and sent a slew of letters to the company, the ad was withdrawn – without the traditional hue and cry, and media attention. Even as women’s groups continue to protest against sexist and discriminatory images, we need to keep reviewing our methods, in order for the action to be effective, impactful and sustainable."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article226 — image 1",
-            "hi": "लेख 226 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article226 — image 2",
-            "hi": "लेख 226 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article226 — image 3",
-            "hi": "लेख 226 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article226 — image 4",
-            "hi": "लेख 226 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.png",
-          "alt": {
-            "en": "Article226 — image 5",
-            "hi": "लेख 226 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -365,6 +377,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article226 — image 1",
+              "hi": "लेख 226 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "आज्ञाकारी भूमिकाएं"
@@ -387,6 +416,23 @@
         "content": {
           "hi": "1980 और 1990 के दौरान सौन्दर्य प्रतियोगिताओं के विरुद्ध जमीनी स्तर पर एकजुटता बनी। कई प्रदर्शन व विरोध हुए। इन्हीं में शामिल ये दिल्ली में 1995 में टाइम्स आफ इण्डिया (जो कि फेमिना मिस इण्डिया के संयोजक थे। इस दौरान हमने एक पोस्टर निकाला जिस का नारा था- खाने को नहीं रोटी, ढूंढने चले ब्यूटी) के दफ्तर के बाहर प्रदर्शन और 1996 में बंगलूर में विश्व सुन्दरी प्रतियोगिता के विरुद्ध प्रदर्शन। 1990 तक भारत सौन्दर्य प्रसाधनों के लिए एक बड़े बाजार के रूप में जाना जाने लगा था यही वजह थी कि अचानक अनेक विश्व और ब्रह्माण्ड सुन्दिरियाँ भारत से चुनी जाने लगी। ये विरोध केवल औरतों के वस्तुकरण के कारण नहीं थे बल्कि इसलिए भी थे कि इन प्रदर्शनों में औरतों का प्रतिनिधित्व करने वाली और आम औरतो में बेहद फर्क है। लेकिन इन विरोधों के दौरान एक प्रकार की बैचेनी भी शुरू हुई क्योंकि दक्षिण पन्थी महिला समूह भी विरोध कर रहे थे और आत्मदाह की धमकियाँ भी दे रहे थे। इन दक्षिण पन्थी समूह के विरोध का केन्द्र थे - सौन्दर्य प्रतिगोतियों में नग्नता, नैतिकता के आधार पर नियन्त्रण और इनका भारतीय संस्कृति को नुकसान। जबकि स्वायत्त महिला संगठन महिलाओं को होने वाले नुकसान की बात कर रहे थे। विरोध इतने जोरदार थे कि 1997 में होने वाली सौन्दर्य प्रतियोगिता की जगह बदल कर सेशेल्स कर दी गई जबकि मूल रूप से यह प्रतियोगिता लगातार दूसरी बार भारत में होने वाली थी। विरोधों में शामिल इन नैतिक तथ्यों से असहमति के बावजूद, जिस बड़े पैमाने पर यह प्रतियोगिताऐं होने लगी (स्कूलों, कालेजों, रिहायशी कोलोनियों, यहां तक कि किन्डर गार्डन में) एक चिन्ता का विषय था। जिस प्रकार से शरीर के प्रदर्शन और त्वचा के रंग और हर शरीर को एक ही मापदंड से तोलने को सामाजिक मान्यता मिल रही है, यह सच में दिमाग खराब कर देने वाली बात है। पूरा मुद्दा अब और भी उलझ गया हैं क्योंकि सौन्दर्य प्रतियोगिताओं में यह दावा किया जाने लगा है कि यह प्रतियोगिताऐं दिमागी क्षमता को भी परखती है, और अब तो इसी प्रकार की प्रतियोगिताएं पुरूषों के लिए भी होने लगी हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article226 — image 2",
+              "hi": "लेख 226 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -431,6 +477,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article226 — image 3",
+              "hi": "लेख 226 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "लैंगिकता की रचना"
@@ -466,7 +529,7 @@
           {
             "type": "paragraph",
             "content": {
-              "hi": "सेंसरशिप से मुझे आपत्ति है !"
+              "hi": "सेंसरशिप से मुझे आपत्ति है!"
             }
           }
         ]
@@ -500,6 +563,23 @@
         "content": {
           "hi": "पोर्न के खिलाफ आंदोलन में एक अहम सवाल पोर्नोग्राफी के उद्योग में काम कर रही महिलाओं के शोषण का भी है। महिला आंदोलन ने ऐसी संस्थाओं, परिस्थितियों, उद्योगों में काम करने वाली औरतों को हमेशा पीड़ित और 'बदलाव लाने की क्षमता' ना रख पाने वाली के रूप में ही समझा है। वो इसलिए क्योंकि आम समझ यही रही है कि ऐसे उद्योगों और संस्थाओं का माहौल ही प्रताड़ित करने वाला है, जिसमें औरतों का दमन और अपमान होता रहा है। लेकिन ये मान लेना कि इन महिलाओं का हमेशा शोषण ही होता है, भी शायद सही नहीं होगा। क्या इन उद्योगों में काम कर रही सभी महिलाओं के पास वाकई कोई विकल्प नहीं है? क्या वे इन उद्योगों में जबरदस्ती काम कर रही हैं? जब हम नारी शक्ति में विश्वास करते हैं, तो इन महिलाओं को इतना असहाय कैसे करार दे सकते हैं? इन सवालों के बीच, मनोरंजन और फैशन उद्योग, स्त्रीवादी महिलाओं के लिए एक पहेली बन गए हैं, जिसमें से और सवाल उभर के आते हैं। जैसे सौंदर्य प्रतियोगिताओं में हिस्सा लेने वाली लड़कियों, मॉडलस, डॉनसर्स और शराबघरों में काम करने वाली लड़कियों की मर्जी और आकाक्षाओं का सवाल। ऐसे उद्योगों में काम कर रही महिलाओं के और लड़कियों के रोल मॉडल के रूप में उभरने का सवाल। इन सभी के लिए हमारे पास कोई आसान जवाब नहीं है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article226 — image 4",
+              "hi": "लेख 226 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -550,6 +630,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.png",
+            "alt": {
+              "en": "Article226 — image 5",
+              "hi": "लेख 226 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "चमक धमक वाली इस पूंजीवादी दुनिया में मीडीया में दिखाई जाने वाली छवियों में यौन और यौनिकता तो पहले से ज्यादा सुस्पष्ट तरीके से दिखाई ही जाती है लेकिन साथ ही महिलाओं को एक ही ढर्रे वाली रूढ़ीवादी भूमिकाओं में ही दर्शाया जाता है। और होता कुछ यूं है कि जो स्पष्ट है, विद्रोह उसी का होता है। दबे-छिपे तरीके से जो मान्यताए प्रबल की जा रही हैं, वो आलोचना से बच जाती है। क्या इसके लिए भी किसी आंदोलन या कानूनी लड़ाई की जरूरत होगी?"
@@ -578,79 +675,6 @@
         "content": {
           "hi": "ये तो साफ है कि हमारे आस-पास प्रदर्शित की जाने वाली औरतों की पुरुष मानसिकता से उभरी सेक्सवादी छवि का विरोध करने की जरूरत है। लेकिन इस विरोध का रूप दक्षिणपंथी गुटों को दबा देने की नीति से नहीं, बल्कि हमारी नारीवादी समझ से निकलना चाहिए। 2004 की शुरूआत में मारूति ज़ेन के एक टीवी विज्ञापन में, कार को एक औरत का भक्षक बनाकर पीछा करते हुए दिखाया गया। इसके विरोध में कई नारीवादी संगठनों ने एकजुट होकर कंपनी को ढेरों चिट्ठियां लिखीं, जिसका खूब असर हुआ और कंपनी ने वो विज्ञापन वापस ले लिया (ये सब सहज ढंग से, बिना मीडिया का ध्यान आकर्षित किए हो गया)। मीडिया में औरतों की सेक्सवादी और भेदभावपूर्ण छवि के खिलाफ आंदोलन में हमें अपनी रणनीतियों पर लगातार पुर्नविचार करना होगा ताकि हमारा विरोध शक्तिशाली और प्रभावकारी हो तथा हम उसे लम्बे समय तक जारी भी रख सकें।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article226 — image 1",
-              "hi": "लेख 226 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article226 — image 2",
-              "hi": "लेख 226 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article226 — image 3",
-              "hi": "लेख 226 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article226 — image 4",
-              "hi": "लेख 226 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.png",
-            "alt": {
-              "en": "Article226 — image 5",
-              "hi": "लेख 226 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

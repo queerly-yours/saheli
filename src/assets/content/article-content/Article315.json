@@ -55,6 +55,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article315 — image 1",
+            "hi": "लेख 315 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "It has been months since the wave of #MeToo movement hit India. Today we are in a position to reflect and find gaps in it. Flowever, one critique that remained consistent from start has been the \"elitist nature\" of the moment. While it is true that most notions of feminism fail to penetrate across the different castes and classes of society, but in each instance throughout the history of feminist struggles, different sections of the society have found their own ways to work around these principles and moments. In speaking out with anger and clarity, Kashmir's #MeToo demonstrates the possibility to appropriate the movement and reach all sections of the society, beyond the urban elite. Kashmir's #MeToo movement was started by a group of ordinary women, who weren't celebrities, had no white collar jobs and were not even English speaking."
@@ -131,23 +148,6 @@
       "content": {
         "en": "Arshie Qureshi has been one of the core members of Kashmir Women's collective since its inception in 2017. She was engaged in doing casework at KWC before moving to Delhi for her studies. Her work centres around gender-based violence in J&K, the motivation for which has come from her involvement in KWC work."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article315 — image 1",
-            "hi": "लेख 315 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -189,6 +189,23 @@
         "content": {
           "hi": "घाटी में घरेलू हिंसा की हद का इससे अनुमान लगाया जा सकता है कि कितनी औरतें आत्महत्या कर लेती हैं या फिर उनके ससुराल वालों या माता-पिता द्वारा मार दी जाती हैं, जहां उनकी मृत्यु को या तो आत्महत्या का नाम दे दिया जाता है या फिर प्राकृतिक मौत का। राष्ट्रीय अपराध रिकार्ड ब्यूरो के अनुसार, कश्मीर में घरेलू हिंसा से औरतों की सुरक्षा अधिनियम, 2005 के अंतर्गत दर्ज किए गए घरेलू हिंसा के मामलों का आंकड़ा शून्य है। इसका एक कारण यह हो सकता है कि जम्मू कश्मीर राज्य में घरेलू हिंसा अधिनियम वर्ष 2010 में लागू किया गया था, इसलिए इसे घरेलू हिंसा अधिनियम 2005 के बजाए 2010 कहा जाता है। इसके बावजूद राष्ट्रीय अपराध रिकार्ड ब्यूरो घरेलू हिंसा से औरतों की सुरक्षा अधिनियम, 2005 के अंतर्गत ही आंकड़े मांगता आ रहा है, और राज्य पुलिस शून्य रिपोर्ट देती आ रही है, और कोई इसके नाम की विसंगति को पहचान नहीं रहा है - एक ऐसी तकनीकी विसंगति जो आसानी से इस राज्य में घरेलू हिंसा के रिकार्ड को मिटा रही है। रिपोर्टिंग की यह विसंगति अंततः कश्मीर में औरतों के खिलाफ शून्य घरेलू हिंसा के मामलों की गलत और हानिकारक कथा गढ़ रही है। इसी प्रकार की गलतियों की वजह से बाल यौन शोषण की भी कोई स्वीकृति नहीं है और न ही उस पर कोई चर्चा की जाती है। कथुआ में 8 साल की लड़की के भयंकर बलात्कार के बाद सरकार ने जल्दबाज़ी में एक अध्यादेश जारी किया जिसका नाम हैं: जम्मू कश्मीर यौन अपराधों से बाल सुरक्षा, 2018, लेकिन जैसा कि 2018 में दर्ज हुए मामलों से स्पष्ट है, बाल यौन शोषण एक अनियंत्रित और निरंतर चली आ रही समस्या है। कई पीड़ित लंबे समय से चुप्पी बांधे भुगत रहे हैं। 2018 में जितने मामले सामने आए वे दर्शाते हैं कि ये इक्के-दुक्के मामले नहीं हैं। मीडिया में स्कूलों, घरों और हर उस जगह  से रिपोर्टें आती हैं, जहां बच्चे जाते हैं। यह दोनों पहलू साबित करते हैं कि कश्मीर में औरतों और बच्चों के साथ होने वाली हिंसा को उजागर करना कितना ज़रूरी है और उसके खिलाफ कार्यवाही करना भी।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article315 — image 1",
+              "hi": "लेख 315 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -238,23 +255,6 @@
         "content": {
           "hi": "************************************************************************************************"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article315 — image 1",
-              "hi": "लेख 315 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article254 — image 1",
+            "hi": "लेख 254 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Porn Vs Erotica"
@@ -125,7 +142,7 @@
                 "type": "paragraph",
                 "class": "",
                 "content": {
-                  "en": " as \"the explicit description or exhibition of sexual activity in literature, ﬁlms, etc., intended to stimulate erotic rather than aesthetic or emotional feelings\" [interestingly, 'pornography' draws its root from the Greek word "
+                  "en": " as \"the explicit description or exhibition of sexual activity in literature, films, etc., intended to stimulate erotic rather than aesthetic or emotional feelings\" [interestingly, 'pornography' draws its root from the Greek word "
                 }
               },
               {
@@ -177,13 +194,13 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Is erotica tasteful and pornography crude? how class/culture speciﬁc are these terms?"
+        "en": "Is erotica tasteful and pornography crude? how class/culture specific are these terms?"
       }
     },
     {
       "type": "paragraph",
       "content": {
-        "en": "Does such a distinction then, reﬂect the arrogance or differentiation between ‘higher aesthetics & lower aesthetics’? or is it a matter of personal comfort and value?"
+        "en": "Does such a distinction then, reflect the arrogance or differentiation between ‘higher aesthetics & lower aesthetics’? or is it a matter of personal comfort and value?"
       }
     },
     {
@@ -197,6 +214,23 @@
       "content": {
         "en": "When we ventured beyond ourselves and explored the matter on the internet, we saw that we're not the only ones entangled in these quandaries, and that beyond a point the only difference between pornography and erotica seems to be a moral one. Theorists like Gayle Rubin have vociferously questioned society's moral positioning on matters related to sex. As far back as 1984, Rubin’s article, ‘Thinking Sex: Notes for a Radical Theory of the Politics of Sexuality,’ dlscusses the oppressions that fall upon groups of lesbians and gay men in the context of a more general intolerance of sexual difference, and a fear of (or at least a distaste for) sex itself. Rubin equates a shoe fetish with a taste for spicy food. To what extent are sexual preferences similar to, or different from, tastes in food or fashion choices? Society views one as a harmless variety and the other as a challenge to the current moral order. How is sexual expression also a symbolic support for, or a criticism of, the system of sexual norms as they currently exist? She sees intolerance of gays and lesbians as part of a broader \"moral panic\" which targets pornography, S/M, leather, prostitution, birth control, divorce, and sexual expression in general. Underpinning these discussions were several concerns and positions that feminists over the ages have, and continue to debate. Here are some of the main strands of thought and arguments, both in favour of and against pornography."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article254 — image 2",
+            "hi": "लेख 254 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -350,7 +384,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "A Lot of people, both women and men, may not have the space and the luxury of ﬁnding ‘high quality’ sexual experiences to discover the ‘ﬁner points’ of sex and sexuality ' as we define them."
+        "en": "A Lot of people, both women and men, may not have the space and the luxury of finding ‘high quality’ sexual experiences to discover the ‘finer points’ of sex and sexuality ' as we define them."
       }
     },
     {
@@ -360,9 +394,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article254 — image 3",
+            "hi": "लेख 254 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "The pornography industry is controlled by business-men, who run the empires and make proﬁt from"
+        "en": "The pornography industry is controlled by business-men, who run the empires and make profit from"
       }
     },
     {
@@ -426,6 +477,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article254 — image 4",
+            "hi": "लेख 254 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "BAN IT"
@@ -460,62 +528,6 @@
       "content": {
         "en": "We feel there is a need for the women's movement to engage with these issues afresh, with renewed insights, and take account of newer circumstances and technology. And not least, this engagement needs to be carried out with a good dose of humour — a quality at premium amongst many of us!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article254 — image 1",
-            "hi": "लेख 254 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article254 — image 2",
-            "hi": "लेख 254 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article254 — image 3",
-            "hi": "लेख 254 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article254 — image 4",
-            "hi": "लेख 254 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -533,9 +545,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article254 — image 1",
+              "hi": "लेख 254 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "अश्लील बनाम कामविषयक प्रारम्भ में इसी शब्द पर बात हुई ... हमने कोशिश की कुछ शब्दों की तह में जाने की जो बार-बार इस बहस में उभर कर आए । अश्लील और कामोद्दीपक ऐसे दो महत्वपूर्ण शब्द थे । वह था जो बार-बार उठे । इन दोनों में अगर कोई अंतर है तो क्या है ?"
+          "hi": "अश्लील बनाम कामविषयक प्रारम्भ में इसी शब्द पर बात हुई ... हमने कोशिश की कुछ शब्दों की तह में जाने की जो बार-बार इस बहस में उभर कर आए । अश्लील और कामोद्दीपक ऐसे दो महत्वपूर्ण शब्द थे । वह था जो बार-बार उठे । इन दोनों में अगर कोई अंतर है तो क्या है?"
         }
       },
       {
@@ -592,25 +621,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "क्या कामोद्वीपन सुरुचिपूर्ण और पोर्नोग्राफी भद्दी या असभ्य है ?? ये शब्द वर्ग और संस्कृति से कितने जुड़े हैं ??"
+          "hi": "क्या कामोद्वीपन सुरुचिपूर्ण और पोर्नोग्राफी भद्दी या असभ्य है?? ये शब्द वर्ग और संस्कृति से कितने जुड़े हैं??"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "क्या फिर ये भेद उच्च सौन्दर्यानुभूति और निम्न सौन्दर्यानुभूति के बीच के भेदिकरण या घमण्ड को प्रतिबिंबित करता है ??"
+          "hi": "क्या फिर ये भेद उच्च सौन्दर्यानुभूति और निम्न सौन्दर्यानुभूति के बीच के भेदिकरण या घमण्ड को प्रतिबिंबित करता है??"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "या फिर ये व्यक्तिगत सहजता और मूल्यों की बात है ??"
+          "hi": "या फिर ये व्यक्तिगत सहजता और मूल्यों की बात है??"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "‘जो मुझे अच्छा लगे वो कामोद्दीपक हैं और जिसमें मुझे संकोच हो वो पोर्नोग्राफी है’ फिर एक के लिए कामोद्वीपन हो वही दूसरे के लिए पोर्नाग्राफी हो सकती है? या फिर ऐसा है कि कामोद्दीपन ज्यादा सेक्स से जुड़ा है और शरीर व मन दोनों से संबंधित है, जबकि पोर्नोग्राफी केवल पुरुष / स्त्री लिंग उत्तेजन पर ही केंद्रित रहती है ? क्या कामोद्वीपन पुरूष / स्त्री समलिंगी है और पोर्नाग्राफी औरत के शरीर व सेक्स का केवल एक पितृसत्तात्मक दृष्टिकोण है? पोर्नोग्राफी द्वारा दर्शाए जानेवाले हिंसा और समर्पण के कृत्यों से कैसे समझा जाए ? और साथ ही इसके विपरीत दूसरा सवाल: सेक्स और सेक्स की अभिव्यक्ति के अन्य रूपों के बारे में हमारा क्या सोचना हैं?"
+          "hi": "‘जो मुझे अच्छा लगे वो कामोद्दीपक हैं और जिसमें मुझे संकोच हो वो पोर्नोग्राफी है’ फिर एक के लिए कामोद्वीपन हो वही दूसरे के लिए पोर्नाग्राफी हो सकती है? या फिर ऐसा है कि कामोद्दीपन ज्यादा सेक्स से जुड़ा है और शरीर व मन दोनों से संबंधित है, जबकि पोर्नोग्राफी केवल पुरुष / स्त्री लिंग उत्तेजन पर ही केंद्रित रहती है? क्या कामोद्वीपन पुरूष / स्त्री समलिंगी है और पोर्नाग्राफी औरत के शरीर व सेक्स का केवल एक पितृसत्तात्मक दृष्टिकोण है? पोर्नोग्राफी द्वारा दर्शाए जानेवाले हिंसा और समर्पण के कृत्यों से कैसे समझा जाए? और साथ ही इसके विपरीत दूसरा सवाल: सेक्स और सेक्स की अभिव्यक्ति के अन्य रूपों के बारे में हमारा क्या सोचना हैं?"
         }
       },
       {
@@ -618,6 +647,23 @@
         "content": {
           "hi": "जब हमने इस मुद्दे के बारे में इन्टरनेट पर देखा तो पाया कि केवल हम लोग ही इन सवालों से नहीं जूझ रहे कि एक हद के बाद पोर्नोग्राफी और कामोद्दीपन में केवल एक अंतर दिखाई मालूम पड़ता है नैतिकता का । गेल रूबिन जैसी चिंतक ने सेक्स से संबंधित मुद्दों पर समाज की नैतिक मान्यताओं का जोरदार तरीके से विरोध किया है। रूबीन का 1984 में छपा लेख 'Thinking Sex : Notes for Radical Theory of the Politics of Sexuality' समाज में यौनिक भेद के प्रति असहनशीलता और सेक्स के प्रति भय ( या कम से कम एक अरूचि / नफरत के संदर्भ में) समलैंगिक स्त्रियों और पुरुषों के दमन को संबोधित करता है । यौनिक अभिरुचि या पसंद किस हद तक खान-पान व फैशन में अभिरूचि से अलग है? समाज जहाँ एक को तो एक अहानिकारक विविधता, वहीं दूसरे को प्रचलित नैतिक मान्यताओं की चुनौती के रूप में देखता है । यौनिक अभिव्यक्ति साथ ही में यौनिक मान्यताओं की प्रचलित व्यवस्था का प्रतीकात्मक समर्थन या आलोचना कैसे हैं? रूबिन समलैगिक वर्गों के प्रति असहनशीलता को एक बृहत नैतिक डर का हिस्सा मानती हैं जो पोर्नोग्राफी, वेश्यावृत्ति, जन-नियन्त्रण, तलाक व सेक्सुअल अभिव्यक्ति को आमतौर पर निशाना बनाता है। इस बहस के पीछे ऐसे कई मुद्दे और दृष्टिकोण थे, जिनमें नारीवादी लंबे अरसे से बहस करते आ रहे हैं। ये हैं पोर्नोग्राफी के पक्ष में और इसके खिलाफ कुछ ख़ास तर्क और विचारधाराएँ ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article254 — image 2",
+              "hi": "लेख 254 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -758,7 +804,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "पोर्नोग्राफी से संबंधित हमारा असल मुद्दा क्या है? क्या वो यह है कि जिस तरह का चित्रण हम देखते हैं वो हमें \"अपमानजनक\" लगता है? अगर हाँ, तो क्या हम यह कह रहे हैं कि जहाँ भी हमें संकोच हो, असहज लगे वो पोर्नोग्राफी है, और इसलिए अस्वीकार्य ? या फिर असल मुद्दा इस तरह के चित्रण का आम पुरुष यौनिकता पर पड़ने वाला प्रभाव है? क्या और कई माध्यमों से और कई छवियाँ भी इसे नहीं प्रभावित करती? स्त्री-शरीर के वस्तुकरण से लेकर सौन्दर्य व्यवसाय में स्त्रियां या सेक्स उद्योग तक सब का सम्मिश्रण करने में हम कहीं गलती से \"सती- सीता माँ देवी\" प्रकार की नैतिक मान्यता तो नहीं बना रहे हैं, जो कि हिन्दुत्व ब्रिगेड की मान्यता से ज्यादा अलग नहीं है?"
+          "hi": "पोर्नोग्राफी से संबंधित हमारा असल मुद्दा क्या है? क्या वो यह है कि जिस तरह का चित्रण हम देखते हैं वो हमें \"अपमानजनक\" लगता है? अगर हाँ, तो क्या हम यह कह रहे हैं कि जहाँ भी हमें संकोच हो, असहज लगे वो पोर्नोग्राफी है, और इसलिए अस्वीकार्य? या फिर असल मुद्दा इस तरह के चित्रण का आम पुरुष यौनिकता पर पड़ने वाला प्रभाव है? क्या और कई माध्यमों से और कई छवियाँ भी इसे नहीं प्रभावित करती? स्त्री-शरीर के वस्तुकरण से लेकर सौन्दर्य व्यवसाय में स्त्रियां या सेक्स उद्योग तक सब का सम्मिश्रण करने में हम कहीं गलती से \"सती- सीता माँ देवी\" प्रकार की नैतिक मान्यता तो नहीं बना रहे हैं, जो कि हिन्दुत्व ब्रिगेड की मान्यता से ज्यादा अलग नहीं है?"
         }
       },
       {
@@ -778,6 +824,23 @@
         "content": {
           "hi": "पोर्नोग्राफी का विरोध करना क्या औरतों की प्रवृत्ति है? अगर हों, तो हम इसका विरोध कैसे करें? मुझे यह बताया गया था कि महिला समूह उन पोस्टरों को काला करते रहे हैं जिन पर सांकेतिक या अर्धनग्न औरतों के चित्र होते थे... ऐसा क्यों किया गया? वापिस देखते हुए क्या अब महिला समूह इस मुद्दे को सार्वजनिक क्षेत्र में अलग प्रकार से उठाएंगे?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article254 — image 3",
+              "hi": "लेख 254 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -825,14 +888,31 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "पोर्नोग्राफी के अलावा कई लोगों के पास और क्या विकल्प उपलब्ध है सिवाए उस हास्यजनक कामसूत्र के ! हम सेक्स शिक्षा की किताबों के अलावा कुछ सोच नहीं पाएं है (इसे भी कई लोग पोर्नोग्राफी ही मानते हैं, सिवाय इसके कि ये बच्चों को \"जीवन\" के बारे में शिक्षा देने का सामाजिक उद्देश्य रखती है ।) पत्रिकाओं में बहुत ही लोकप्रिय कालम जिनमें लोग अपनी सेक्स जीवन से जुड़ी समस्याऐं लिखते हैं, इनको पढ़ने में भी बहुत लोगों को मजा आता है। तो क्या यह भी पोर्नोग्राफी है?"
+          "hi": "पोर्नोग्राफी के अलावा कई लोगों के पास और क्या विकल्प उपलब्ध है सिवाए उस हास्यजनक कामसूत्र के! हम सेक्स शिक्षा की किताबों के अलावा कुछ सोच नहीं पाएं है (इसे भी कई लोग पोर्नोग्राफी ही मानते हैं, सिवाय इसके कि ये बच्चों को \"जीवन\" के बारे में शिक्षा देने का सामाजिक उद्देश्य रखती है ।) पत्रिकाओं में बहुत ही लोकप्रिय कालम जिनमें लोग अपनी सेक्स जीवन से जुड़ी समस्याऐं लिखते हैं, इनको पढ़ने में भी बहुत लोगों को मजा आता है। तो क्या यह भी पोर्नोग्राफी है?"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "और उन समस्याओं का क्या जो एक मुख्यधारा चित्रण में हैं, ऐसा चित्रण जो एक तरह की एकतरफा यौनिकता उत्पन्न क्या इन सब का कारण पोर्नोग्राफी है? या फिर और सभी करता है? आक्रामक पुरुष यौनिकता, दब्बू स्त्री यौनिकता माध्यमों की तरह, क्या पोर्नोग्राफी भी प्रचलित प्रभावों में पनपती है? तो अगर यौनिकता के बारे में हमारी सोच बेहतर होती और शोषण काबू में होता, तो क्या पोनोग्राफी भी बेहतर होती, या होती ही नहीं ?"
+          "hi": "और उन समस्याओं का क्या जो एक मुख्यधारा चित्रण में हैं, ऐसा चित्रण जो एक तरह की एकतरफा यौनिकता उत्पन्न क्या इन सब का कारण पोर्नोग्राफी है? या फिर और सभी करता है? आक्रामक पुरुष यौनिकता, दब्बू स्त्री यौनिकता माध्यमों की तरह, क्या पोर्नोग्राफी भी प्रचलित प्रभावों में पनपती है? तो अगर यौनिकता के बारे में हमारी सोच बेहतर होती और शोषण काबू में होता, तो क्या पोनोग्राफी भी बेहतर होती, या होती ही नहीं?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article254 — image 4",
+              "hi": "लेख 254 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -843,7 +923,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "कई लोग सोचते हैं कि इस पर रोक ही पोर्नोग्राफी का जवाब है। क्या हम इससे सहमत हैं? केबल टी वी और इंटरनेट के इस जमाने में ऐसे प्रतिबन्ध का क्या मतलब होगा ? साथ ही भारत में आज हम दमनकारी नियन्त्रण और सेंसरशिप व निगरानी के कसते हुए नियमों के दौर में जी रहे हैं। पोर्नोग्राफी के खिलाफ ये दृष्टिकोण फिर हमारे यौनिकता के बारे में (नैतिकता की प्रचलित सीमाओं के पार ) बात करने के अधिकार के प्रतिकूल कैसे है? अगर हम खुद ही अभिव्यक्ति की स्वतंत्रता को नियन्त्रित करवाने की कोशिश करें तो सबसे पहले निशाना कौन बनेगा? ऐसे में गे और लेस्बियन (समलैंगिक) साहित्य का क्या होगा जो यौन संकेतात्मक हो?"
+          "hi": "कई लोग सोचते हैं कि इस पर रोक ही पोर्नोग्राफी का जवाब है। क्या हम इससे सहमत हैं? केबल टी वी और इंटरनेट के इस जमाने में ऐसे प्रतिबन्ध का क्या मतलब होगा? साथ ही भारत में आज हम दमनकारी नियन्त्रण और सेंसरशिप व निगरानी के कसते हुए नियमों के दौर में जी रहे हैं। पोर्नोग्राफी के खिलाफ ये दृष्टिकोण फिर हमारे यौनिकता के बारे में (नैतिकता की प्रचलित सीमाओं के पार ) बात करने के अधिकार के प्रतिकूल कैसे है? अगर हम खुद ही अभिव्यक्ति की स्वतंत्रता को नियन्त्रित करवाने की कोशिश करें तो सबसे पहले निशाना कौन बनेगा? ऐसे में गे और लेस्बियन (समलैंगिक) साहित्य का क्या होगा जो यौन संकेतात्मक हो?"
         }
       },
       {
@@ -867,70 +947,14 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "एक रोचक पहलू यह था कि इस बहस में हिस्सा ले रहे हम में से अधिकांश लोगों ने कभी सक्रिय रूप से पोर्नोग्राफी खोजी नहीं थी, फिर भी इसके खिलाफ लग रहे थे। इस संकोच / घबराहट को और आगे जाँचने की ज़रूरत है। प्यार और भावना के बिना यौनिक संबंध के बारे में हमारे क्या विचार हैं ? व्यक्तिगत क्या है और पवित्र क्या हैं और हम इसे कैसे परिभाषित करते हैं?"
+          "hi": "एक रोचक पहलू यह था कि इस बहस में हिस्सा ले रहे हम में से अधिकांश लोगों ने कभी सक्रिय रूप से पोर्नोग्राफी खोजी नहीं थी, फिर भी इसके खिलाफ लग रहे थे। इस संकोच / घबराहट को और आगे जाँचने की ज़रूरत है। प्यार और भावना के बिना यौनिक संबंध के बारे में हमारे क्या विचार हैं? व्यक्तिगत क्या है और पवित्र क्या हैं और हम इसे कैसे परिभाषित करते हैं?"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "पोर्नोग्राफी के खिलाफ कई तर्क इस मान्यता पर भी आधारित हैं कि केवल पुरुषों को ही इसमें मजा आता है ( औरतों के शरीर पुरूषों के विलास के लिए ) । जहाँ यह सच हो सकता है कि ये उद्योग पुरुषों की रूचि के लिए ही है और औरतों के लिए यह शायद ही कुछ बनता हो, वहीं क्या यह भी संभावना नहीं है कि स्त्रियां भी यौनिक उत्तेजन चाहती हो और इनमें से कुछ इसका उपभोग भी कर रही हो ? यह सोचना कि स्त्रियों को पोर्नोग्राफी कभी अच्छी नहीं लग सकती, यह सोचने के बराबर है कि स्त्रियां यौनिक रूप से निष्क्रिय होती हैं और इस विचार का हम में से कई कड़ा विरोध करते हैं? हमने बात की हर एक के अधिकार की अपनी यौनिक अभिव्यक्ति के ढंग की, जब तक उसमें दूसरे की सहमति हो । हमने कुछ उन पहलुओं पर भी बात की जिसमें हमें संकोच या परेशानी लगी बच्चों पर हिंसा पोर्नोग्राफी का किसी की सहमति बिना इस्तेमाल या रचना और इस प्रकार के शोषण के और तरीके ! जरूरत है कि नारी आंदोलन इन मुद्दों को नए सिरे से अपनाए, नई अंतर्दृष्टि से सामना करे, नए हालात और तकनीकों को नजर में रखते हुए। और खासकर जरूरत है कि ये सब खूब विनोदशीलता से हो एक ऐसा गुण जिसकी हम में से कईयों में कमी है।"
+          "hi": "पोर्नोग्राफी के खिलाफ कई तर्क इस मान्यता पर भी आधारित हैं कि केवल पुरुषों को ही इसमें मजा आता है ( औरतों के शरीर पुरूषों के विलास के लिए ) । जहाँ यह सच हो सकता है कि ये उद्योग पुरुषों की रूचि के लिए ही है और औरतों के लिए यह शायद ही कुछ बनता हो, वहीं क्या यह भी संभावना नहीं है कि स्त्रियां भी यौनिक उत्तेजन चाहती हो और इनमें से कुछ इसका उपभोग भी कर रही हो? यह सोचना कि स्त्रियों को पोर्नोग्राफी कभी अच्छी नहीं लग सकती, यह सोचने के बराबर है कि स्त्रियां यौनिक रूप से निष्क्रिय होती हैं और इस विचार का हम में से कई कड़ा विरोध करते हैं? हमने बात की हर एक के अधिकार की अपनी यौनिक अभिव्यक्ति के ढंग की, जब तक उसमें दूसरे की सहमति हो । हमने कुछ उन पहलुओं पर भी बात की जिसमें हमें संकोच या परेशानी लगी बच्चों पर हिंसा पोर्नोग्राफी का किसी की सहमति बिना इस्तेमाल या रचना और इस प्रकार के शोषण के और तरीके! जरूरत है कि नारी आंदोलन इन मुद्दों को नए सिरे से अपनाए, नई अंतर्दृष्टि से सामना करे, नए हालात और तकनीकों को नजर में रखते हुए। और खासकर जरूरत है कि ये सब खूब विनोदशीलता से हो एक ऐसा गुण जिसकी हम में से कईयों में कमी है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article254 — image 1",
-              "hi": "लेख 254 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article254 — image 2",
-              "hi": "लेख 254 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article254 — image 3",
-              "hi": "लेख 254 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article254 — image 4",
-              "hi": "लेख 254 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

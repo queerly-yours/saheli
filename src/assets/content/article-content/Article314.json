@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article314 — image 1",
+            "hi": "लेख 314 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We are sharing coordinates of some activists/groups who are willing and waiting to meet/speak/email/FB/DM to start these new conversations, singly, or collectively, even as hundreds of women are taking over the public space to address what is clearly not a personal problem, but a political one!"
@@ -71,23 +88,6 @@
       "content": {
         "en": "page 7 image 1: Hanna Barczyk/ fort NCB News"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article314 — image 1",
-            "hi": "लेख 314 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -121,6 +121,23 @@
         "content": {
           "hi": "यह वक्त की जरूरत है कि हर कार्यस्थल पर निवारण प्रणालियां कायम की जाएं। यह उतना ही महत्वपूर्ण है कि न्याय हासिल करने की उनकी कोशिशों के दौरान उत्तरजीवियों और शिकायतकर्ताओं को सक्रिय समर्थन दिया जाए। संस्थान जब इस तरह कानून के रास्ते में बाधा बनते हैं तो, उत्तरजीवियों को अपनी स्थिति सार्वजनिक करने के लिए मजबूर होना पड़ता है। अधिकतर उद्योगों और संस्थानों में बार बार यही होता दिख रहा है। हमें इस बात पर गौर करना ही होगा कि आखिर कितनी भावनात्मक, व्यक्तिगत और पेशागत कीमत पर हर उत्तरजीवी बोलने का साहस करती है। क्या यही एकमात्र तरीका है जिससे कार्यस्थलों को महिलाओं के लिए सुरक्षित किया जा सकता है? क्या न्याय के लिए यह संघर्ष सिर्फ महिलाओं को ही ढोना पडेगा? आखिर हमें अभी और कितना काम करना है जिसके बाद कार्यस्थल कानून पर वाकई अमल शुरू हो सके और सत्तास्थानों पर विराजमान लोग यौन अत्याचार की व्यापकता कबूल करें?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article314 — image 1",
+              "hi": "लेख 314 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -157,23 +174,6 @@
         "content": {
           "hi": "एक मीम जो सोशल मीडिया में तेजी से फैल गया"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article314 — image 1",
-              "hi": "लेख 314 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

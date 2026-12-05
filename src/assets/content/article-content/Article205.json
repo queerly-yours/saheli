@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article205 — newsletter illustration 3",
+            "hi": "लेख 205 — पत्रिका का चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The ruling elite can obviously not remain in power if it raises the real demands of the people. Hence it diverts attention away from the miseries of the people at large. The demands which are raised and met mean hardly any loss for the elite and no material gain for the masses. It is easy to mobilize people and maintain a stranglehold over them if the demands stem from the common identity of the community i.e. demands rooted in customs, and religious identities. We call these ‘false demands’ because the people are made to believe that their identities are at stake, whereas in reality only the power of the elite is at stake. In reinforcing these identities someone has to suffer, and most often it is women who are the silent sufferers."
@@ -59,23 +76,6 @@
       "content": {
         "en": "In 1987, however, the national media took up the question of sati and a number of organizations also took up the issue. With the combined efforts of all organisations the government was forced to pass the Anit-Sati Act. However, this Act makes a mockery of our struggle by seeking to punish the woman victim. Needless to say that there is no effort on the criminals of Deorala are still at large. The Shankaracharya of Puri and Rajmata of Gwalior are making pro-sati statements with impunity. Our efforts to seek amendments to this new Act because it done not ban glorification of sati in the absolute have fallen on deaf ears."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article205 — newsletter illustration 3",
-            "hi": "लेख 205 — पत्रिका का चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -117,6 +117,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article205 — image 1",
+              "hi": "लेख 205 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "साम्प्रदायिकता की भूल भुलैया में फंसने के लिए आड़ ली जाती है परम्परा की - क्योंकि परम्परा के अलावा अमीर व गरीब में कोई समानता नहीं है। पर ये परम्पराएं भी कोई अच्छी परम्पराएं नहीं होती- कोई हिंदू यह नहीं कहता कि स्वयंवर की प्रथा फिर लागू हो, कोई जैनी यह नहीं कहता कि अब हम धन संचय नहीं करेंगे। परंपरा के नाम पर कुछ लोग अपने निहित स्वार्थ पूरे कर लेते हैं और यह समुदाय विशेष के दबे हुए हिस्से को और दबा कर किया जाता है। सत्ताधारी भी ऐसी मांगे पूरी कर देते हैं क्योंकि उन्हें पूरा करने में उनका कुछ नहीं बिगड़ता बल्कि समुदाय के शक्तिशाली लोगों का साथ जरूर मिलता है। हर समुदाय में परम्परा का भार औरतों पर पड़ता है क्योंकि वे सबसे ज्यादा दबी रहती है।"
@@ -147,6 +164,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article205 — image 2",
+              "hi": "लेख 205 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "यही वह संदर्भ है जिसमें हम कॉलेज की लड़कियों के साथ कार्यशालाएं और गोष्ठियां आयोजित करने के अपने प्रयास को देखते हैं। हमारा मकसद है खुली और साफ चर्चा के लिए मंच प्रदान करना, विचारों की पड़ताल करना, अनुभवों को बांटना और सूचना देना। पिछले कुछ सालों में हमने पूरी दिल्ली में अनेक कॉलेजों में ऐसे कार्यक्रम किये हैं। इनमें से कुछ तो कॉलेजों के प्राध्यापकों द्वारा अपने संगठन और अपने काम के बारे में बात करने के लिए मिले निमंत्रणों के कारण हुए। कुछ और कार्यक्रम रचनात्मक कार्यशालाओं के रूप में आयोजित किये गये, जिनमें औरतों ने औरतों के मुद्दों से जुडे गीत, नाटिकाएं, पोस्टर, नारों आदि को रचना सीखा और उन्हें रचा। अंतर्राष्ट्रीय महिला दिवस, 8 मार्च, एक और ऐसा अवसर है जब ऐसे कार्यक्रम आयोजित किये गये। कभी चर्चा मुद्दों पर आधारित रही... मसलन \"प्रसार माध्यमों में स्त्री की छवि\" या मासिक रक्तस्राव और गर्भनिरोधकों के विभिन्न पहलुओं पर।"
@@ -175,34 +209,6 @@
         "content": {
           "hi": "पीढ़ी दर पीढ़ी"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article205 — image 1",
-              "hi": "लेख 205 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article205 — image 2",
-              "hi": "लेख 205 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

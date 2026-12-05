@@ -88,9 +88,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article499 — image 1",
+            "hi": "लेख 499 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "practised a radical politics, fusing the ideologies of Ambedkar, Jyotirao Phule’s Satyashodhak Samaj and the vision of Karl Marx. In the process, the Dalit Panthers invigorated the use of the term ‘Dalit’ to refer to lower-caste communities, moving away from the more traditional terminology of ‘Shudras’, ‘Ati-Shudras’ ,and ‘achhoot’ or even Gandhi’s ‘harijan’. From the Left perspective, she spoke of the significance of Sharad Patil who established the Satyashodhak Communist Party in 1978, arguing that ‘a positive sublimation of contributions made by the Brahmanical and the non-Brahmanical streams of thought, flowing incessantly, cutting across one another and merging into one another in the fields of Indian history, philosophy, science, culture, literature and art etc is possible only through Marxism-Phule-Ambedkarism’. She also spoke of the contribution of the work of American scholar, sociologist and activist, Gail Omvedt, who has written extensively on the anti-caste movement, Dalit politics, and women’s struggles, especially in rural India. She said, ‘when books by Urmila Pawar, Shantabai Kamble and Babytai Kamble came out and were translated into English and Hindi, they formed the basis of our understanding, but besides them, we have not really tried to understand the movements from within, which has been a mistake on our part. It is disappointing to note that the Dalit-Bahujan movements and Dalit Bahujan Women’s Movement have not been understood or documented like the Anti Price Rise movement of the 1970s, and the socialist, Left, and autonomous women’s movements."
+        "en": "practised a radical politics, fusing the ideologies of Ambedkar, Jyotirao Phule’s Satyashodhak Samaj and the vision of Karl Marx. In the process, the Dalit Panthers invigorated the use of the term ‘Dalit’ to refer to lower-caste communities, moving away from the more traditional terminology of ‘Shudras’, ‘Ati-Shudras’,and ‘achhoot’ or even Gandhi’s ‘harijan’. From the Left perspective, she spoke of the significance of Sharad Patil who established the Satyashodhak Communist Party in 1978, arguing that ‘a positive sublimation of contributions made by the Brahmanical and the non-Brahmanical streams of thought, flowing incessantly, cutting across one another and merging into one another in the fields of Indian history, philosophy, science, culture, literature and art etc is possible only through Marxism-Phule-Ambedkarism’. She also spoke of the contribution of the work of American scholar, sociologist and activist, Gail Omvedt, who has written extensively on the anti-caste movement, Dalit politics, and women’s struggles, especially in rural India. She said, ‘when books by Urmila Pawar, Shantabai Kamble and Babytai Kamble came out and were translated into English and Hindi, they formed the basis of our understanding, but besides them, we have not really tried to understand the movements from within, which has been a mistake on our part. It is disappointing to note that the Dalit-Bahujan movements and Dalit Bahujan Women’s Movement have not been understood or documented like the Anti Price Rise movement of the 1970s, and the socialist, Left, and autonomous women’s movements."
       }
     },
     {
@@ -117,6 +134,23 @@
       "content": {
         "en": "later left the Hindu fold and embraced Buddhism as the religion that made a more egalitarian space for them. Lata critiqued Indian feminists for borrowing and trying to work with theories from the west instead of learning from Dalit, disabled and tribal women who have been consistently saying that they need to be brought to the centre from the margins. Then there have been matters of deep debates around occupations like prostitution, and their historic relation with caste based oppression. Carrying forward her critique, she said that the ‘women’s movement did not support the Mandal Commission recommendation for reservation for OBCs. During the Mandal agitation, it was the Dalits who helped the cause of the Bahujans the most. When Lalu Prasad Yadav, Mulayam Singh Yadav, and Sharad Yadav suggested that within the demand for 33% reservation for women in the parliament OBC women should have a separate quota, the women’s movement claimed that all women are equal. But today, we speak of women as not being one unified category but rather, comprising multiple genders, feminisms, classes and castes. But recognising diversities also means we need to understand the differences between us. And to identify those differences, we need to ask the question – from where/whom are each of us seeking autonomy?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article499 — image 2",
+            "hi": "लेख 499 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -160,6 +194,23 @@
       "content": {
         "en": "She narrated an incident from 1999, post the Ranveer Sena killings and attacks in Bihar. In the prestigious medical college of the Delhi University from which she graduated, a group of upper caste students had badly assaulted the Dalit students, and at the time of the attack, two or three Dalit Sikh students had hidden in the water tanks. Later these students recalled that this incident had reminded them of the 1984 anti-Sikh riots in Delhi when their fathers and uncles had to run to save their lives from a violent mob. As a Saheli, this was her first fact finding effort, and it was in her own college! Ajita said the process made her realise that ‘I too faced discrimination in subtle forms. I could not comprehend it at that time, but now I remember every form of it – discrimination by my teachers, seniors and peers. That is also what happened to Rohith Vemula of University of Hyderabad who committed suicide. Suicides by All India Institute of Medical Sciences, New Delhi (AIIMS) students, expulsion of Indian Institute of Technology (IIT), Delhi students… the experiences of all these Dalit students have had a similar pattern. The patterns of discrimination have not changed, and the redressal mechanisms remain unchanged, unresponsive. This, despite, the findings and recommendations of the Thorat Committee set up by the Government of India in September 2006 to enquire into allegations of differential treatment of SC and ST students in AIIMS – probably the first effort in Independent India to probe into caste discrimination suffered by students in any institution of higher learning."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article499 — image 3",
+            "hi": "लेख 499 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -224,6 +275,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article499 — image 4",
+            "hi": "लेख 499 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Dalit movements, and if so, then how is it accommodated? Nidhi Goyal (now of Rising Flame) asked, ‘When you say that the Dalit Women’s movement is intersectional, how have you been accommodating the issues of Dalit women with disabilities?’ Hasina Khan (Bebaak Collective, FAOW) shared her experience of how Muslim women’s groups have tried to avoid exclusion, make their questions and struggle the questions and struggles of the mainstream women’s movement. What efforts have Dalit groups made in such a situation because women’s movement is not bound by geographies or locations? Also, what are your thoughts on the role of Dalit women within Dalit organisations?’, she asked. Uma Chakravarti commented, ‘If we go back a little, the issue of caste has not come up only recently. This issue came up in 1980s also. Let us not forget that there is an old tension. Who will decide what issues will be taken up by the movements and how much space they get; there has to be certain honesty when we address this question.’ In addition, there were questions and comments on Dalit politics, religion, importance of internationalising issues, Muslim-Dalit solidarities, etc."
@@ -246,6 +314,23 @@
       "content": {
         "en": "Lata began responding by saying that Dalit politics is about participating and seeking inclusion in the State. ‘What kind of politics was Dalit Bahujan leadership talking about? First amongst these was student politics, I would include Anjali’s question also here; there is a need to look at Dalit Panthers. They did not deny Ambedkar’s politics; the problem was that for a long time Dalit voices were not audible after 1947. These voices had to be heard and the politics of Phule and Ambedkar needed to be highlighted, which in many parts of India was known as non- Brahmin politics. Lohia had raised his voice saying it is important to talk about caste; simultaneously, Jayaprakash Narayan’s movement also addressed the issue of caste and caste discrimination. A number of Dalit Bahujan women entered the women’s movement itself. Sugandha Shinde and Kumud Pawde’s struggles can be remembered here. Then there was Bhartiya Republican Paksh and that was transformed into Bhartiya Republican Bahujan Mahasangh which adopted the politics of Shudras and Ati-Shudras. After that, was the emergence of Kanshi Ram and Mayawati as a major political force in Uttar Pradesh. Consider the land and water related struggles: Chingara, Telangana or anti-arrack movements, in which women activists were there, who were engaging with the issues even if it was a question of wife beating. All these women are OBC fisherwomen. Nalini is sitting here, who is also NAPM national convenor; I too have been a national convenor. Every year I would have to struggle hard to put the point across that where are the Dalit-Bahujan women in decision making processes?’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article499 — image 5",
+            "hi": "लेख 499 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -333,6 +418,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article499 — image 6",
+            "hi": "लेख 499 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "information from the Sri Krishna Commission Report, and working with fellow comrades helped us understand how to fight back communal forces. However, we really wanted to work in the bastis; we wanted to assert that Muslim women have a political opinion, and our participation is a conscious, issue based decision. At the same time, when we went to the bastis, it was apparent that the rhetoric of rising Hindutva was growing and Muslims were the target. In such meetings, we rarely saw Muslim women. Also, the stereotype of the Muslim women in burkha, was increasingly seen as the only representation of the religion and community. We started questioning this identity. We sensed that under a major political debate on minority rights, women were going to inevitably be a further minority in the context of the Hindu nation as well as an unsupportive community structure."
@@ -370,6 +472,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article499 — image 7",
+            "hi": "लेख 499 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Taking on from here, Vrinda said that she would take up two issues."
@@ -399,6 +518,23 @@
       "content": {
         "en": "Then Vrinda talked about her involvement in the Ishrat Jahan case. ‘Picking from what Hasina and previously what Lata and Ajita have said, Ishrat Jahan’s case and what Parveena will discuss with us later today on the situation in Kashmir, we need to recognise what challenges feminism poses for the State. This is a straight but a very difficult question for each one of us. Should the feminist movement have a relationship with democratic rights’ movement or not? This needs to be addressed urgently. If we think that we are not intrinsically linked and can function independently and on parallel tracks, we are wrong. Should there not be a feminist position on anti-terror laws? Is it the work only of democratic rights, or Kashmiri or North Eastern groups, or should feminist groups also question police encounters?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article499 — image 8",
+            "hi": "लेख 499 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -448,6 +584,23 @@
       "content": {
         "en": "Taking off from points raised by Vrinda regarding communal situation in the country, Hasina recounted a conversation with members of the majority community in Shamli, which she had visited just a couple of days before this meeting. ‘Someone said let’s forgive and arrive at a peaceful mahaul. There’s already too much disharmony and violence in the country right now.’ Thus, the expectation is always that peace will be restored when the minority that has suffered, forgives and forgets. This takes back to crucial conversations about seeking justice. Starting from 1992, if we look at the various communal riots be it Hashimpura, Muzaffarnagar, there is a lot of fear amongst minorities in raising their voices. But we all know there can be no lasting peace without justice.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article499 — image 9",
+            "hi": "लेख 499 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -523,6 +676,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article499 — image 10",
+            "hi": "लेख 499 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Taking her presentation further, from the political to the personal, Shampa said that, ‘from the beginning, it was decided that the group will not be our source of income, and that journey of struggle continues till date. We have volunteers/interns/members who contribute their time, energy, money, and intellect to Sruti. But most of them have their own occupation and income – for me personally, however, the path was different. I realised that if I do not give all my time to the cause, it will take us nowhere. I had become financially independent from my early college days and all of a sudden, at the age of 36, I became economically dependent on my family. That was very difficult to accept since financial independence is something we all long for. But I constantly keep telling myself that the ‘cause’ is much more important than my own self- esteem and whenever there’s urgent need for money to attend a particular meeting or even when I can’t afford a saree which I like, I remind myself that the ‘cause’ cannot be compromised at any cost. But how does one survive without funds?’ (Yet Shampa refused to let Saheli pay for her tickets to this meeting, ‘that’ll be like taking from myself she had said!’, touchingly)."
@@ -539,6 +709,23 @@
       "content": {
         "en": "But at this moment, I feel even emotional outbursts need to be shared because these very emotions are our pillars of strength – without strong emotions the way we work and even the autonomy of our organisations cannot be sustained. Because temptations come in many forms – from big funders, who sometimes we have to be impolite to when they insist on visiting us, or asking us for project proposals. It’s extremely difficult to explain we do not run projects; we work for an issue we believe in. We cannot do target driven work because we look into our work holistically, unlike the majority of disability rights groups which are service-providers. They run schools, offer vocational training, etc. – essentially what the state is supposed to do. Instead of demanding that the state do its work, they help government in running away from their duties towards people with disabilities. So there’s a peculiar bond between the State and these NGOs. They organise awareness programmes, fail to understand the work we do and the difference between policy advocacy and raising awareness. So many of them also look down upon groups like ours. The Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 makes it compulsory for all service-providing organisations to be registered with the Disability Commissioner’s office, which of course Sruti has not. So we are excluded from the larger NGO sector as well as government networks.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/11.jpg",
+          "alt": {
+            "en": "Article499 — image 11",
+            "hi": "लेख 499 — चित्र 11"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -575,7 +762,7 @@
       "type": "pullQuote",
       "layout": "left",
       "content": {
-        "en": "There are hierarchies within movement. eg, people with leprosy are placed very differently from those with more visible forms if disability like blindness"
+        "en": "There are hierarchies within movement. eg, people with leprosy are placed very differently from those with more visible forms of disability such as blindness."
       }
     },
     {
@@ -595,6 +782,23 @@
       "content": {
         "en": "‘My first point of contact and engagement with disability rights of women started within the women’s movement. Many senior feminist activists who were disabled in some way, spoke about their experience in both, the disability movement and the women’s movement, that there was no space, no possibility for women with disabilities to be heard. Call it my good luck or fortune that I was working at a time when disabled women had started talking about their issues; spaces were beginning to open up. The process of acceptance had also begun. Yet when we talk about identity and/within the women’s movement, there is no particular point from where your issues can be addressed. So I am not saying we have got 100%, but still, a beginning towards acceptance has been made.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/12.jpg",
+          "alt": {
+            "en": "Article499 — image 12",
+            "hi": "लेख 499 — चित्र 12"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -618,13 +822,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "‘For me, it was a matter of difficulty that my privilege and position became challenging at various points. So, when I came to feminist movement, there was something called bra-burning feminists and I ‘When women’s movement comes out in support of you, then no one can question you, no-one can ask whether the issue is about disability or women’s rights.’"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "said I will not burn any bra; they are damn costly!’ Laughter burst across the room, as Nidhi gave us a glimpse of her ‘other persona’, that of a fabulous stand up comedian!"
+        "en": "‘For me, it was a matter of difficulty that my privilege and position became challenging at various points. So, when I came to feminist movement, there was something called bra-burning feminists and I said I will not burn any bra; they are damn costly!’ Laughter burst across the room, as Nidhi gave us a glimpse of her ‘other persona’, that of a fabulous stand-up comedian!"
       }
     },
     {
@@ -638,6 +836,23 @@
       "content": {
         "en": "‘Again, as Shampa mentioned, there are hierarchies between different kinds of disabilities. So, to struggle between them, as well as to fight for women across different disabilities, is very difficult, and continues to be challenging. Very recently, I was trying to help a hearing and speech impaired group with a case of sexual assault. After a point, because of language gap, because we all come from our own histories, it became very difficult to work together. It was felt that I could have been more attentive towards them, but it also became quite difficult for me to navigate internally within the movement.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/13.jpg",
+          "alt": {
+            "en": "Article499 — image 13",
+            "hi": "लेख 499 — चित्र 13"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -655,13 +870,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "At the end of her deeply engaging talk, Nidhi talked about funding by saying that, ‘how we keep ourselves and our thought process autonomous, is what is crucial’. She reminded us that, ‘I am sitting here today because I have a laptop, I have the software I need, and I could fly to Delhi. If a number of our disabled friends were coming here for this programme, and they have to undertake a 24-36 hour journey, my wheelchair bound friends would have to stay constipated ‘If we continue to talk in terms of mainstream and margin, then there will always be a line, if not many lines, that divide us.’"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "for all those hours! They wouldn’t eat or drink during the journey, or if they are menstruating at this time, then you can imagine… so what we call reasonable facilities for others cannot be called adequate for all. People with disabilities do need a lot of funding. But in my loyalty and commitment to the issue, my perspectives and work, I want to maintain autonomy.’"
+        "en": "At the end of her deeply engaging talk, Nidhi talked about funding by saying that, ‘how we keep ourselves and our thought process autonomous, is what is crucial’. She reminded us that, ‘I am sitting here today because I have a laptop, I have the software I need, and I could fly to Delhi. If a number of our disabled friends were coming here for this programme, and they have to undertake a 24-36 hour journey, my wheelchair bound friends would have to stay constipated for all those hours! They wouldn’t eat or drink during the journey, or if they are menstruating at this time, then you can imagine… so what we call reasonable facilities for others cannot be called adequate for all. People with disabilities do need a lot of funding. But in my loyalty and commitment to the issue, my perspectives and work, I want to maintain autonomy.’"
       }
     },
     {
@@ -717,191 +926,6 @@
       "content": {
         "en": "One of the posters on autonomy brought out by Saheli on the occasion"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article499 — image 1",
-            "hi": "लेख 499 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article499 — image 2",
-            "hi": "लेख 499 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article499 — image 3",
-            "hi": "लेख 499 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article499 — image 4",
-            "hi": "लेख 499 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article499 — image 5",
-            "hi": "लेख 499 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article499 — image 6",
-            "hi": "लेख 499 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article499 — image 7",
-            "hi": "लेख 499 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article499 — image 8",
-            "hi": "लेख 499 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article499 — image 9",
-            "hi": "लेख 499 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/10.jpg",
-          "alt": {
-            "en": "Article499 — image 10",
-            "hi": "लेख 499 — चित्र 10"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/11.jpg",
-          "alt": {
-            "en": "Article499 — image 11",
-            "hi": "लेख 499 — चित्र 11"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/12.jpg",
-          "alt": {
-            "en": "Article499 — image 12",
-            "hi": "लेख 499 — चित्र 12"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/13.jpg",
-          "alt": {
-            "en": "Article499 — image 13",
-            "hi": "लेख 499 — चित्र 13"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1030,6 +1054,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article499 — image 1",
+              "hi": "लेख 499 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "21"
@@ -1070,7 +1111,7 @@
               "type": "paragraph",
               "class": "",
               "content": {
-                "hi": " किसी को उनके 1927 के महाड़ सत्याग्रह में विशाल भागीदारी के बारे में नहीं पता है जिसकी मांग थी कि सार्वजनिक टंकियों से उन्हें भी पानी उपयोग करने का अधिकार दिया जाए; दलितों को एक अलग निर्वाचन इकाई बनाने की अंबेडकर की मांग, जिससे गांधी भी सहमत नहीं थे, के समर्थन में वे बड़ी संख्या में निकले; या फिर 1930 में नासिक में कालाराम मंदिर में प्रवेश के संघर्ष में उनकी भागीदारी ! "
+                "hi": " किसी को उनके 1927 के महाड़ सत्याग्रह में विशाल भागीदारी के बारे में नहीं पता है जिसकी मांग थी कि सार्वजनिक टंकियों से उन्हें भी पानी उपयोग करने का अधिकार दिया जाए; दलितों को एक अलग निर्वाचन इकाई बनाने की अंबेडकर की मांग, जिससे गांधी भी सहमत नहीं थे, के समर्थन में वे बड़ी संख्या में निकले; या फिर 1930 में नासिक में कालाराम मंदिर में प्रवेश के संघर्ष में उनकी भागीदारी! "
               }
             }
           ]
@@ -1081,6 +1122,23 @@
         "content": {
           "hi": "बेशक, कई दलित औरतों ने बाद में हिन्दू धर्म त्याग दिया और बौद्ध धर्म अपनाया जो उन्हें ज़्यादा समतावादी स्थान देता था। लता ने भारतीय नारीवादियों द्वारा पश्चिमी देशों के सिद्धांतों के साथ काम करने की आलोचना करते हुए कहा कि उन्हें दलित, विकलांगता के साथ जीने वाली और आदिवासी औरतों से सीखना चाहिए था, जो निरंतर कहती आई हैं कि उन्हें हाशिये से केंद्र में लाने की ज़रूरत है। और फिर कई व्यवसाय गहन विवाद के विषय भी रहे हैं जैसे कि वैश्यावृत्ति, और उनका जाति आधारित दमन से ऐतिहासिक रिश्ता। अपनी आलोचना जारी रखते हुए उन्होंने कहा कि 'महिला आंदोलन ने मण्डल कमिशन की अन्य पिछड़ी जातियों के लिए आरक्षण की संस्तुतियों का समर्थन नहीं किया। मण्डल आंदोलन के दौरान, वो दलित थे जिन्होंने बहुजनों के मुद्दे को सबसे ज़्यादा सहयोग दिया। जब लालू प्रसाद यादव, मुलायम सिंह यादव, और शरद यादव ने सुझाव दिया कि संसद में महिलाओं के लिए 33 प्रतिशत आरक्षण में अन्य पिछड़ी जातियों की औरतों के लिए अलग से कोटा होना चाहिए, तो महिला आंदोलन ने दावा किया कि सभी औरतें बराबर हैं। लेकिन आज हम बात करते हैं कि औरतें एकीकृत समुदाय नहीं हैं, बल्कि उनमें विभिन्न जेन्डर, नारीवाद, वर्ग और जातियां विद्यमान हैं। लेकिन विवधता को मान्यता देने का यह भी मतलब है कि हम अपने बीच के अंतर को भी समझें। और उन अंतर को पहचानने के लिए, हमें यह सवाल पूछना होगा- हम में से प्रत्येक कहां/किससे स्वायत्तता की मांग कर रहा है?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article499 — image 2",
+              "hi": "लेख 499 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -1170,6 +1228,23 @@
         "content": {
           "hi": "उन्होंने 1999 की, बिहार में रणवीर सेना द्वारा की गई हत्याओं और आक्रमणों के बाद की एक घटना के बारे में बताया। दिल्ली विश्वविद्यालय के एक प्रतिष्ठित मेडिकल कॉलेज, जहां से उन्होंने पढ़ाई की, में उच्च जाति के छात्रों के एक समूह ने दलित छात्रों को बुरी तरह से पीटा, और इस मारपीट के दौरान 2-3 दलित छात्र पानी की टंकी में छिप गए। बाद में इन छात्रों ने बताया कि इस घटना ने उन्हें 1984 के सिख विरोधी दंगों की याद दिला दी, जब उनके पिता और अन्य पुरुषों को हिंसक भीड़ से अपनी जान बचाने के लिए भागना पड़ा था। सहेली की सदस्य के रूप में, यह उनके लिए पहली फैक्ट फाइन्डिंग थी, और वो भी उनके खुद के कॉलेज में! अजीता ने कहा कि इस प्रक्रिया से उन्हें एहसास हुआ कि 'मैंने भी छोटे-छोटे स्तरों पर भेदभाव का सामना किया था। मैं उस समय समझ नहीं पाई थी, लेकिन अब मुझे हर एक प्रकार का भेदभाव याद है मेरे अध्यापकों, कॉलेज के सीनियर और मेरे साथ के छात्रों द्वारा भेदभाव। यही हैदराबाद विश्वविद्यालय के रोहित वेमुला के साथ भी हुआ, जिसने आत्महत्या कर ली। एम्स, नई दिल्ली के छात्रों द्वारा आत्महत्या, आई.आई.टी. के छात्रों का निकाला जाना... इन सब दलित छात्रों के अनुभव एक जैसे ही रहे हैं। भेदभाव के तरीकों में बदलाव नहीं आया है, और न ही उनके निवारण की प्रक्रियाओं में, जो कोई जवाब नहीं देतीं। और यह सब थोरट कमिटी की संस्तुतियों के बाद, जिसे सितंबर 2006 में भारत सरकार ने एम्स में छात्रों के साथ भेदभावपूर्ण व्यवहार की शिकायतों के बाद जांच करने के लिए गठित किया था - जो कि शायद स्वतंत्र भारत का किसी उच्च शिक्षा संस्थान में छात्रों के साथ होने वाले जाति भेदभाव की जांच का पहला प्रयास था।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article499 — image 3",
+              "hi": "लेख 499 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1316,6 +1391,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article499 — image 4",
+              "hi": "लेख 499 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -1389,6 +1481,23 @@
         "content": {
           "hi": "लता ने सवालों का जवाब देते हुए कहा कि दलित राजनीति में हम सरकार में भागीदारी और समावेश की बात करते हैं। 'दलित बहुजन नेतृत्व किस प्रकार की राजनीति की बात करता था? इसमें सबसे पहले तो छात्र राजनीति थी, और यहां मैं अंजली का प्रश्न भी शामिल करूंगी; दलित पैन्थर्स को दोबारा देखने की ज़रूरत है। उन्होंने अंबेडकर की राजनीति को अस्वीकार नहीं किया था; समस्या यह थी कि 1947 के बाद दलित आवाज़ें सुनाई नहीं दे रही थीं। इन आवाज़ों को सुनना ज़रूरी था और फुले तथा अंबेडकर की राजनीति को रेखांकित करना भी, जिसे भारत के कई हिस्सों में गैर-ब्राह्मण राजनीति कहा जाता था। लोहिया ने आवाज़ उठाते हुए कहा था कि जाति के बारे में बात करना ज़रूरी है; उसी समय जयप्रकाश नारायण के आंदोलन में भी जाति और जाति भेदभाव को संबोधित किया जा रहा था। कई दलित बहुजन महिलाएं महिला आंदोलन से ही जुड़ गई थीं। सुगंधा शिंदे और कुमुद पावड़े के संघर्षों को हम यहां याद कर सकते हैं। फिर भारतीय गणतंत्रवादी पक्ष था, जिसे बदल कर भारतीय गणतंत्रवादी बहुजन महासंघ बना दिया गया, जिसने शूद्रों और अति - शूद्रों की राजनीति अपनाई। उसके बाद, उत्तर प्रदेश में एक महत्वपूर्ण राजनीतिक बल के रूप में कांशी राम और मायावती का उदय हुआ। ज़मीन और जल संबंधित संघर्षों पर विचार कीजिए : चिंगारा, तेलंगाना और अरक - विरोधी आंदोलन, जिनमें महिला कार्यकर्ता शामिल थीं, जो कि मुद्दों को संबोधित कर रही थी, चाहें वह घरेलू हिंसा का मुद्दा क्यों न हो। यह सभी औरतें अन्य पिछड़ी जाति की मछुआरा समुदाय की औरतें हैं। नलिनी यहां बैठी हैं, जो कि जन आंदोलनों के राष्ट्रीय समन्वय की राष्ट्रीय संयोजक हैं; और मैं भी राष्ट्रीय संयोजक रह चुकी हूं। हर वर्ष मुझे यह मुद्दा खड़ा करने के लिए बहुत संघर्ष करना पड़ता था कि निर्णय प्रक्रिया में दलित-बहुजन महिलायें कहां हैं?'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article499 — image 5",
+              "hi": "लेख 499 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1500,6 +1609,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article499 — image 6",
+              "hi": "लेख 499 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "2002 में गुजरात में मुसलमानों के खिलाफ हिंसा देखने और झेलने के बाद, मुस्लिम औरतों के साथ काम करने वाली संस्थाओं की संख्या बढ़ गई। ये संस्थाएं सेवाएं देने वाली संस्थाओं के रूप में उभरीः वयस्क साक्षरता कक्षाएं, कंप्यूटर सिखाना, व्यावसायिक प्रशिक्षण आदि। महिला आंदोलन के अंतर्गत, महसूस किया गया कि मुस्लिम औरतों के साथ काम करने की ज़रूरत है; कई उर्दू नाम वाले समूह बने, जैसे कि गुफ्तगू मंच।  मुस्लिम औरतों को बड़ी संख्या में इन समूहों में जुड़ने के लिए प्रोत्साहित किया जाता था। इन सामुदायिक संस्थाओं ने कुछ नेतृत्वकर्ताओं की पहचान की; लेकिन नारीवादियों को जल्द ही स्पष्ट हो गया कि इन नेतृत्वकर्ताओं का कोई वैचारिक आधार नहीं था, कोई राजनीतिक समझ नहीं और न ही ज़मीनी स्तर पर काम करने का कोई अनुभव। परिणामस्वरूप, इन औरतों के साथ कोई वैचारिक चर्चाएं या समझ का विस्तार नहीं हुआ। हिन्दू राष्ट्र की परियोजना जैसे-जैसे आगे बढ़ रही थी, मुस्लिम औरतों को विभिन्न प्रकार के कायदों और सीमाओं में बांधा जा रहा था, सीमित किया जा रहा था।'"
@@ -1535,6 +1661,23 @@
         "content": {
           "hi": "बेबाक अचानक एक दिन खड़ा नहीं हो गया; कई मतभेद थे जिन्हें संबोधित करना था, और कई ऐसे मुद्दे जिन्हें व्यक्त करने की ज़रूरत थी। जब भी मुस्लिम औरतों की बात की जाती थी है, तो हमेशा मुस्लिम निजी कानून या सांप्रदायिकता के बारे में बात करना ज़रूरी है, यह एक बहुत ज़रूरी मुद्दा है और इसके गहरे और लंबे समय तक परिणाम रहते हैं। मुसलमान औरतों की बेचारी और पीड़ित होने की छवि को सभी राजनीतिक पार्टियों ने भुनाया है, हम इसके शिकंजे से बाहर आने की कोशिश कर रहे हैं। की बात होती है। हम इस छवि और बेड़ि को तोड़ना चाहते थे, जिसमें हमें बांध दिया गया था। बेशक, सांप्रदायिकता के बारे में बात करना ज़रूरी है, यह एक बहुत ज़रूरी मुद्दा है और इसके गहरे और लंबे समय तक परिणाम रहे है। मुसलमान औरतों की बेचारी और पीड़ित होने की छवि को सभी राजनीतिक पार्टियों ने भुनाया है, हम इसके शिकंजे से बाहर आने की कोशिश कर रहे हैं। अगर ट्रिपल तलाक को रद्द कर दिया जाता है, इसका मतलब यह नहीं है कि हमारे सारे मुद्दे खत्म हो जाएंगे। हम इस देश के बराबर नागरिक हैं और यही हमारे अधिकारों का आधार है। तार्किक रूप से, यह हमारा अधिकार है कि हमें सामाजिक सुरक्षा और संवैधानिक अधिकार मिलने चाहिए। हम अपनी भारतीय नागरिक और मुस्लिम औरतों की पहचान के बीच में फंसे नहीं रह सकते। इसलिए मैं अजीता और लता से यह सवाल पूछ रही थी कि शायद हमें इसकी ज़रूरत महसूस होती है, कम-से-कम हम में से कुछ मुस्लिम औरतों को तो होती ही है, कि हम मुख्यधारा महिला आंदोलन में जुड़कर अपनी मांगों को और आगे बढ़ाएं। बेबाक कलेक्टिव एक नई शुरुआत है। अभी यह शुरुआती स्तर पर है और कुछ कमज़ोर भी है, लेकिन हम अपनी जड़ें मजबूत करने की कोशिश कर रहे हैं। अभी भी कई खामियां, कमियां और गल्तियां बाकी हैं, लेकिन हम एकजुट होने और मुस्लिम औरतों के लिए सत्ता और स्वायत्तता के एक उच्चतर नारीवादी स्वप्न की दिशा में बढ़ने का प्रयास कर रहे हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article499 — image 7",
+              "hi": "लेख 499 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -1576,6 +1719,23 @@
         "content": {
           "hi": "इसके बाद वृंदा ने इशरत जहान मुकदमे में अपने अनुभव के बारे में बताया। 'हसीना, और उससे पहले लता और अजीता ने जो कहा, उसी बात को आगे ले जाते हुए, इशरत जहान के मुकदमे में, और आगे के सत्र में परवीना हमें कश्मीर कि स्थिति में जो बतायेंगी, हमें पहचानने की ज़रूरत है कि नारीवाद सरकार के लिए किस प्रकार की चुनौतियां खड़ी करता है। यह हम सबके लिए एक सीधा लेकिन बेहद कठिन सवाल है। नारीवादी आंदोलन को लोकतांत्रिक अधिकार आंदोलन के साथ जुड़ाव बनाना चाहिए या नहीं? इसे जल्द-से-जल्द संबोधित करना ज़रूरी है। अगर हमें लगता है कि हमारा कोई आंतरिक जुड़ाव नहीं है और हम एक-दूसरे से अलग और समानांतर रास्तों पर चल सकते हैं, तो हम गलत हैं। क्या आतंक-विरोधी कानूनों पर कोई नारीवादी दृष्टिकोण नहीं होना चाहिए? क्या यह केवल लोकतांत्रिक अधिकारों, या कश्मीरियों या उत्तर-पूर्वी समूहों का ही काम है, या फिर नारीवादी समूहों को भी पुलिस द्वारा की जाने वाली हत्याओं पर सवाल उठाने चाहिए?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article499 — image 8",
+              "hi": "लेख 499 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1711,6 +1871,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article499 — image 9",
+              "hi": "लेख 499 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -1804,6 +1981,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/10.jpg",
+            "alt": {
+              "en": "Article499 — image 10",
+              "hi": "लेख 499 — चित्र 10"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अपनी प्रस्तुति को राजनीतिक से निजी तक आगे ले जाते हुए शम्पा ने कहा कि, 'शुरू से ही, यह तय हो चुका था कि समूह हमारी आमदनी का स्त्रोत नहीं होगा, और संघर्ष का वह सफ़र आज तक चल ही रहा है। हमारे साथ स्वैच्छिक"
@@ -1833,6 +2027,23 @@
         "content": {
           "hi": "लेकिन इस समय में, मुझे लगता है कि हमें एक-दूसरे के साथ भावनात्मक गुबार बांटने चाहिए, क्योंकि यही भावनाएं हमारी मज़बूती के खंभे हैं - इन मज़बूत भावनाओं के बिना हमारे काम करने के तरीके और हमारी संस्थाओं की स्वायत्तता, कुछ भी कायम नहीं रह पाएगा। क्योंकि लालच कई तरीकों से आता है - बड़े वित्त- पोशाकों से, जिनके प्रति हमें थोड़ा अशिष्ट होना पड़ता है जब वे हमारे यहां आना चाहते हैं या हमसे परियोजना प्रस्ताव मांगते रहते हैं। यह समझाना बहुत मुश्किल है कि हम परियोजनाओं पर काम नहीं करते; हम उस मुद्दे पर काम करते हैं जिसमें हम विश्वास रखते हैं। हम लक्ष्य-आधारित काम नहीं कर सकते क्योंकि अन्य अधिकतर विकलांगता अधिकार समूह जो सेवाएं देने का काम करते हैं, उनके तरीके से अलग, हम अपने काम को परिपूर्ण तरीके से देखते हैं। वो लोग स्कूल चलाते हैं, व्यावसायिक प्रशिक्षण देते हैं, आदि - मतलब कि वो काम जो सरकार को करने चाहिए। सरकार से उसका काम करने की मांग करने के बजाए, वे सरकार को विकलांगता के साथ जी रहे लोगों के प्रति उसकी ज़िम्मेदारियों से भागने में मदद करते हैं। इसलिए इन संस्थाओं और सरकार के बीच एक अजीब-सा गठबंधन है। वे जागरूकता कार्यक्रम चलाते हैं, लेकिन हमारे काम को नहीं समझ पाते और न ही नीति पैरवी और जागरूकता बढ़ाने के बीच अंतर को ही समझते हैं। इसलिए उनमें से कई लोग हमारे जैसे समूहों की ओर नीची नज़र से देखते हैं। विकलांगता के साथ जी रहे व्यक्ति (समान अवसर, अधिकारों की सुरक्षा और सम्पूर्ण भागीदारी) अधिनियम, 1995 के अंतर्गत यह अनिवार्य है कि सभी सेवाएं देने वाली संस्थाएं विकलांगता कमिश्नर के कार्यालय में पंजीकृत हों, जो स्वाभाविक रूप से श्रुति नहीं है। इसलिए हम व्यापक स्तर के गैर-सरकारी संस्थाओं के नेटवर्क से भी बाहर हैं और सरकारी नेटवर्क से भी।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/11.jpg",
+            "alt": {
+              "en": "Article499 — image 11",
+              "hi": "लेख 499 — चित्र 11"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "pullQuote",
@@ -1905,6 +2116,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/12.jpg",
+            "alt": {
+              "en": "Article499 — image 12",
+              "hi": "लेख 499 — चित्र 12"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -1960,7 +2188,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "'ब्रा-बर्निंग' नारीवादी जैसी एक चीज़ होती थी और मैंने कहा कि मैं कोई ब्रा नहीं जलाऊंगी; वो बहुत महंगी होती हैं!' पूरा हॉल हंसी से गूंज उठता, जैसे- जैसे निधि अपने दूसरे अवतार की झलकियां देती, जो कि एक शानदार हास्य कलाकार की है !"
+          "hi": "'ब्रा-बर्निंग' नारीवादी जैसी एक चीज़ होती थी और मैंने कहा कि मैं कोई ब्रा नहीं जलाऊंगी; वो बहुत महंगी होती हैं!' पूरा हॉल हंसी से गूंज उठता, जैसे- जैसे निधि अपने दूसरे अवतार की झलकियां देती, जो कि एक शानदार हास्य कलाकार की है!"
         }
       },
       {
@@ -1968,6 +2196,23 @@
         "content": {
           "hi": "वापस गंभीर होते हुए, निधि ने कहा, 'विकलांगता के साथ जी रहे लोगों पर संयुक्त राष्ट्र संगोष्ठी में, विकलांगता के साथ जी रही औरतों के लिए एक विशेष धारा शामिल की गई है। बहुत चर्चा हो रही है, यहां तक कि मुख्यधारा मीडिया में भी, जो कि अब विकलांगता - संबंधित विरोध प्रदर्शनों को भी कवर करती है, और उसके अंतर्गत जेन्डर के पहलुओं को भी, जिनके बारे में बात करना राजनीतिक रूप से सही और लगभग फैशन बन गया है। तो उनके लिए मेरे जैसा व्यक्ति सही है - एक युवा, शहरी नारीवादी जिसे 'टोकन' के रूप में शामिल किया जा सकता है। मेरे लिए समझना मुश्किल हो गया कि मैं क्या करना चाहती हूं, क्या कदम लेने चाहती हूं? आखिरकार, एक युवा विकलांग नारीवादी के रूप में मैं मुद्दे उठाना चाहती थी, और जैसा कि शम्पा ने कहा, हमें जगहों तक पहुंच की ज़रूरत पड़ती है। लेकिन आप पहुंच कैसे बना सकते हैं? स्वाभाविक रूप से, पहुंच का सवाल पेंचीदा है और विभिन्न स्तरों पर काम करता है। विकलांगता के संदर्भ में, चर्चा की शुरुआत भौतिक पहुंच, इंटरनेट/डिजिटल पहुंच, और सामाजिक पहुंच से शुरू होती है। इसलिए मुझे जब महिला आंदोलन और विकलांगता आंदोलन, दोनों जगहों से टोकन - रूपी प्रस्ताव आने लगे, तब मुझे एक महत्वपूर्ण निर्णय लेना था। मैंने तय किया कि मैं दोनों आयोजनों में भाग लूंगी। मैंने तय किया कि मैं यह नहीं सोचूंगी कि मुझे किस मंशा से बुलाया गया है, टोकन-रूपी या कुछ और; मैं उन मुद्दों को रेखांकित करूंगी जिन्हें मैं महत्वपूर्ण समझती हूं और उसके माध्यम से एक सार्थक जगह बनाने में मदद करूंगी - मेरे खुद के लिए और दूसरों के लिए भी।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/13.jpg",
+            "alt": {
+              "en": "Article499 — image 13",
+              "hi": "लेख 499 — चित्र 13"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -2096,191 +2341,6 @@
         "content": {
           "hi": "Page 42 : इस मौके पर सहेली द्वारा प्रकाशित पोस्टर"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article499 — image 1",
-              "hi": "लेख 499 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article499 — image 2",
-              "hi": "लेख 499 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article499 — image 3",
-              "hi": "लेख 499 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article499 — image 4",
-              "hi": "लेख 499 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article499 — image 5",
-              "hi": "लेख 499 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article499 — image 6",
-              "hi": "लेख 499 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article499 — image 7",
-              "hi": "लेख 499 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article499 — image 8",
-              "hi": "लेख 499 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article499 — image 9",
-              "hi": "लेख 499 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/10.jpg",
-            "alt": {
-              "en": "Article499 — image 10",
-              "hi": "लेख 499 — चित्र 10"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/11.jpg",
-            "alt": {
-              "en": "Article499 — image 11",
-              "hi": "लेख 499 — चित्र 11"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/12.jpg",
-            "alt": {
-              "en": "Article499 — image 12",
-              "hi": "लेख 499 — चित्र 12"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/13.jpg",
-            "alt": {
-              "en": "Article499 — image 13",
-              "hi": "लेख 499 — चित्र 13"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

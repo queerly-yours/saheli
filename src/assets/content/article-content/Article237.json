@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article237 — image 1",
+            "hi": "लेख 237 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "For some days we saw this advertisement every time we went past that spot and finally we could bear it no more and decided to do something about it. In order also to pressurise the government into framing rules for the new law against the indecent portrayal of women, we got together and blackened this hoarding. We raised slogans like: ‘Sell things not women’ and ‘Implement existing laws’. Passers-by stopped and talked to us and many also asked us to keep the pressure on the government to stop this kind of thing. Office goers stopped to see what we were doing and we did not need to block the road to create a traffic jam."
@@ -51,7 +68,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Our campaign did not stop with Gossamer. We found, also on our way to the office, several advertisements for a film called ‘Fraternity Vacation’ which showed women in various pornographic poses. This was about four months after the Gossamer incident. Newspaper advertisements also carried pornographic pictures and words advertising this film. Most such films are so third rate that if people really knew what they were like, no one would go to see them. This is why they have to use advertisements that display women and hide what the films is really about. The posters of this film also had one special feature: they were sponsored by a cigarette company an advertising brand called Esquire. We decided to take our campaign forward by blackening these posters."
+        "en": "Our campaign did not stop with Gossamer. We found, also on our way to the office, several advertisements for a film called ‘Fraternity Vacation’ which showed women in various pornographic poses. This was about four months after the Gossamer incident. Newspaper advertisements also carried pornographic pictures and words advertising this film. Most such films are so third rate that if people really knew what they were like, no one would go to see them. This is why they have to use advertisements that display women and hide what the film is really about. The posters of this film also had one special feature: they were sponsored by a cigarette company and advertised a brand called Esquire. We decided to take our campaign forward by blackening these posters."
       }
     },
     {
@@ -61,9 +78,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article237 — image 2",
+            "hi": "लेख 237 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "The manager of the cinema hall was taken into custody. But there must have been some link up between him and the police for two days later the blackened hoardings were replaced with new ones showing the same scenes. We went again to the police station and sat there on dharna until the manager was forced a second time to remove the offending posters. After this we pressurised the government to speedily frame rules for the Act. Our campaign got publicity and finally, on 2nd October 1987 – nine months after Parliament passed the Act – the government gave in to public pressure and rules were framed implementing this law."
+        "en": "The manager of the cinema hall was taken into custody. But there must have been some link up between him and the police for two days later the blackened hoardings were replaced with new ones showing the same scenes. We went again to the police station and sat there on dharna until the manager was forced a second time to remove the offending posters. After this we pressurised the government to speedily frame rules for the Act. Our campaign got publicity and finally, on 2nd October 1987 – nine months after Parliament passed the Act – the government gave in to public pressure and rules were framed for implementing this law."
       }
     },
     {
@@ -87,7 +121,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Section 3 says, “No person shall publish or cause to be published, or arrange to take part in the publication or exhibition of, any advertisement which contains indecent representation of women in any form.”"
+        "en": "Section 3 says, “No person shall publish or cause to be published, or arrange or take part in the publication or exhibition of, any advertisement which contains indecent representation of women in any form.”"
       }
     },
     {
@@ -99,88 +133,12 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Section 2 (C) says, “Indecent representation of women means the depiction in any manner of the figure of a woman, her form of body or any part thereof in such a way as to have the effect of being indecent or of being derogatory or denigrating women or is likely to deprave, corrupt or injure the public morality or morals.”"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The Act was passed to supplement the existing Sections 292, 293 and 294 of the IPC relating to obscenity. The government felt the IPC provisions were inadequate to deal with the specific problem of indecent representation of women. However, we feel that the new law is also inadequate and confusing."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The new Act obscures the distinction between the terms ‘indecency’ and ‘obscenity’. As feminists we could hardly agree more with that part of the Act which defines indecent representation as anything which has “the effect of being derogatory or denigrating women”. But can we agree to a definition of indecency as that which is “likely to deprave, corrupt or injure the public morality”, when we ourselves question current standards of public moralitdefines indecent representation as anything which has “the effect of being derogatory or denigrating women”. But can we agree to a definition of indecency as that which is “likely to deprave, corrupt or injure the public morality”, when we ourselves question current standards of public morality?"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "In any case worldwide there has been no consensus on definitions of obscenity nor is there clarity on the question within the country. For greater debate is needed on the issue. In Canada, for instance, the criminal code defines obscenity as “undue exploitation of sex or of sex and any one or more of the following subjects, namelity?"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "In any case worldwide there has been no consensus on definitions of obscenity nor is there clarity on the question within the country. For greater debate is needed on the issue. In Canada, for instance, the criminal code defines obscenity as “undue exploitation of sex or of sex and any one or more of the following subjects, namely crime, horror, cruelty and violence”."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "A feminist viewpoint on the issue is that rather than obscenity we should use the term pornography which means the graphic description or depiction of women as sexually subordinate creatures, in servile and slavish positions."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Whatever our objects to the 1986 Act may be, we have had to take recourse to its provisions when we lodge complaints against objectionable hoardings, posters and material. We shall keep using the law whenever possible, while continuing to demand better legislation. We must remember that since there is no clarity in the law, much depends on the judgments of individual judges, which leaves scope for arbitrariness."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Indira Jaisingh, writing in The Lawyers Collective (October 1986), had warned that the IPC provisions had been misused by Orissa Chief Minister JB Patnaik in his battle against The Illustrated Weekly. Cases had been filed under Section 292 against the Weekly, alleging that its reports on Patnaik’ sexual abuse of people were obscene and an issue of the magazine had been seized by the police. Since the Indecent Representation Act gives the police wider powers of search and seizure, we must also be vigilant against misuse of these powers."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Ultimately, we believe, the struggle for a fair and just portrayal of women in media cannot be waged in the courts and legislators but in the minds of men and women. SO we shall carry on our public campaign with renewed vigour. We need to be vigilant about advertisements, articles, cartoons, jokes and programmes that appear in newspapers, magazines, televisions and radio. If you have complaints about these please send them to us at Saheli."
+        "en": "Section 2 (C) says, “Indecent representation of women means the depiction in any manner of the figure of a woman, her form or body or any part thereof in such a way as to have the effect of being indecent or of being derogatory or denigrating women or is likely to deprave, corrupt or injure the public morality or morals.”"
       }
     },
     {
       "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article237 — image 1",
-            "hi": "लेख 237 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article237 — image 2",
-            "hi": "लेख 237 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -192,7 +150,37 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The Act was passed to supplement the existing Sections 292, 293 and 294 of the IPC relating to obscenity. The government felt the IPC provisions were inadequate to deal with the specific problem of indecent representation of women. However, we feel that the new law is also inadequate and confusing."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The new Act obscures the distinction between the terms ‘indecency’ and ‘obscenity’. As feminists we could hardly agree more with that part of the Act which defines indecent representation as anything which has “the effect of being derogatory or denigrating women”. But can we agree to a definition of indecency as that which is “likely to deprave, corrupt or injure the public morality”, when we ourselves question current standards of public morality?"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In any case worldwide there has been no consensus on definitions of obscenity nor is there clarity on the question within the country. Far greater debate is needed on the issue. In Canada, for instance, the criminal code defines obscenity as “undue exploitation of sex or of sex and any one or more of the following subjects, namelity?"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "In any case worldwide there has been no consensus on definitions of obscenity nor is there clarity on the question within the country. Far greater debate is needed on the issue. In Canada, for instance, the criminal code defines obscenity as “undue exploitation of sex or of sex and any one or more of the following subjects, namely crime, horror, cruelty and violence”."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/4.jpg",
@@ -205,6 +193,30 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "A feminist viewpoint on the issue is that rather than obscenity we should use the term pornography which means the graphic description or depiction of women as sexually subordinate creatures, in servile and slavish positions."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Whatever our objections to the 1986 Act may be, we have had to take recourse to its provisions when we lodge complaints against objectionable hoardings, posters and material. We shall keep using the law whenever possible, while continuing to demand better legislation. We must remember that since there is no clarity in the law, much depends on the judgments of individual judges, which leaves scope for arbitrariness."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Indira Jaisingh, writing in The Lawyers Collective (October 1986), had warned that the IPC provisions had been misused by Orissa Chief Minister JB Patnaik in his battle against The Illustrated Weekly. Cases had been filed under Section 292 against the Weekly, alleging that its reports on Patnaik’s sexual abuse of people were obscene and an issue of the magazine had been seized by the police. Since the Indecent Representation Act gives the police wider powers of search and seizure, we must also be vigilant against misuse of these powers."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Ultimately, we believe, the struggle for a fair and just portrayal of women in media cannot be waged in the courts and legislators but in the minds of men and women. So we shall carry on our public campaign with renewed vigour. We need to be vigilant about advertisements, articles, cartoons, jokes and programmes that appear in newspapers, magazines, television and radio. If you have complaints about these please send them to us at Saheli."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -240,6 +252,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article237 — image 1",
+              "hi": "लेख 237 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "कुछ दिनों तक जब भी हम उस जगह से गुज़रते, हमें यह विज्ञापन दिखाई देता। आखिरकार हमसे और बर्दाश्त नहीं हुआ और हमने इसके खिलाफ़ कुछ करने का फ़ैसला किया। महिला-विरोधी और अश्लील चित्रण पर रोक लगाने वाले नए कानून के नियम बनाने के लिए सरकार पर दबाव डालने के उद्देश्य से भी हमने मिलकर उस होर्डिंग पर कालिख पोत दी। हमने नारे लगाए, जैसे: ‘चीज़ें बेचो, औरतें नहीं।’ और ‘मौजूदा कानून लागू करो।’ राह चलते लोग रुककर हमसे बात करने लगे और कई लोगों ने हमसे कहा कि सरकार पर इस तरह के विज्ञापनों को रोकने के लिए दबाव बनाए रखें। दफ्तर जाने वाले लोग भी रुककर देखने लगे कि हम क्या कर रहे हैं और हमें सड़क रोककर ट्रैफिक जाम करने की ज़रूरत नहीं पड़ी।"
@@ -262,6 +291,23 @@
         "content": {
           "hi": "28 अगस्त 1987 को लगभग 70-80 महिलाओं ने अर्चना सिनेमा के बाहर प्रदर्शन किया और इन फिल्मों के होर्डिंग पर कालिख पोत दी। पास के एक चौराहे पर, जहाँ हमने ट्रैफ़िक रोककर अपने पर्चे बांटे थे, वहाँ से एक होर्डिंग हटाने में पुलिस को हमारी मदद करनी पड़ी। हम पुलिस थाने भी गए और महिलाओं के अश्लील चित्रण (निषेध) अधिनियम के तहत शिकायत दर्ज कराई, हालांकि हमें पता था कि इस कानून को लागू करने के नियम अभी तक नहीं बनाए गए थे।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article237 — image 2",
+              "hi": "लेख 237 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -300,6 +346,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article237 — image 3",
+              "hi": "लेख 237 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "धारा 2(c) के अनुसार: “महिलाओं का अश्लील चित्रण” का मतलब है किसी महिला की आकृति, रूप या शरीर या उसके किसी हिस्से को इस तरह से दिखाना, जिससे वह अश्लील लगे, या महिलाओं का अपमान या अनादर हो, या जिससे सार्वजनिक नैतिकता या सदाचार बिगड़ने, भ्रष्ट होने या उसे नुकसान पहुँचने की संभावना हो\"।"
@@ -330,6 +393,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article237 — image 4",
+              "hi": "लेख 237 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "1986 के इस कानून को लेकर हमारी चाहे जितनी भी आपत्तियाँ हों, आपत्तिजनक होर्डिंग, पोस्टर और अन्य सामग्री के खिलाफ़ शिकायत दर्ज करते समय हमें इसी कानून के प्रावधानों का सहारा लेना पड़ा है। जहाँ भी संभव होगा, हम इस कानून का इस्तेमाल करते रहेंगे और साथ ही बेहतर कानून की माँग भी करते रहेंगे। हमें यह याद रखना चाहिए कि कानून में स्पष्टता नहीं होने के कारण बहुत कुछ व्यक्तिगत न्यायाधीशों के फैसले पर निर्भर करता है, जिससे मनमानी की गुंजाइश बनी रहती है।"
@@ -346,62 +426,6 @@
         "content": {
           "hi": "अंततः, हमारा मानना है कि मीडिया में महिलाओं के निष्पक्ष और न्यायपूर्ण चित्रण के लिए संघर्ष केवल अदालतों और विधानसभाओं में नहीं लड़ा जा सकता, बल्कि यह संघर्ष महिलाओं और पुरुषों की सोच और मानसिकता में लड़ना होगा। इसलिए हम अपने जन-अभियान को नए जोश के साथ जारी रखेंगे। हमें अखबारों, पत्रिकाओं, टेलीविज़न और रेडियो में आने वाले विज्ञापनों, लेखों, कार्टूनों, चुटकुलों और कार्यक्रमों के प्रति सतर्क रहने की ज़रूरत है। यदि आपको इनके बारे में कोई शिकायत है, तो कृपया उसे सहेली को भेजें।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article237 — image 1",
-              "hi": "लेख 237 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article237 — image 2",
-              "hi": "लेख 237 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article237 — image 3",
-              "hi": "लेख 237 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article237 — image 4",
-              "hi": "लेख 237 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

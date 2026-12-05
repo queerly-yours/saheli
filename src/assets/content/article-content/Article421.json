@@ -7,6 +7,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article421 — image 1",
+            "hi": "लेख 421 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The products most developed are variations of anti-hCG (Human Chorionic Gonadotropin) \"vaccines\" which will destroy the hCG needed for implantation of the fertilized egg. This contraceptive is based on creating immunity against hCG which is produced only after fertilization takes place and is not present in the body all the time."
@@ -23,6 +40,23 @@
       "content": {
         "en": "The problems with products developed so far are manifold, and these apply to the whole range of \"immunological contraceptives\"."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article421 — image 2",
+            "hi": "लेख 421 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "list",
@@ -71,6 +105,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article421 — image 3",
+            "hi": "लेख 421 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Immunological contraceptives are in fact unsurpassable in one respect - potential for abuse. This contraceptive can be administered without a person's knowledge or consent. Immunological contraceptives carried on other vaccines such as Tetanus Toxoid and Diphtheria Toxoid can be easily administered at least once and probably repeatedly through immunisation programmes. As such women may not even know that they have been immunised against pregnancies."
@@ -81,6 +132,23 @@
       "content": {
         "en": "This abuse potential makes it a very potent device in the hands of population controllers. A contraceptive which can be administered to all men and women, even though it does not satisfy any individual. Ethics of bio-medical research dictate that research can only be carried out if the potential product offers benefits over existing ones. But although immunological contraceptives like the \"vaccine\" do not meet this criteria, they have crossed this boundary and are freely being tried on women."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article421 — image 4",
+            "hi": "लेख 421 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -99,62 +167,6 @@
       "content": {
         "en": "FOR REAL FAMILY WELFARE AGAINST ANTI FERTILITY"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article421 — image 1",
-            "hi": "लेख 421 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article421 — image 2",
-            "hi": "लेख 421 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article421 — image 3",
-            "hi": "लेख 421 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article421 — image 4",
-            "hi": "लेख 421 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -164,6 +176,23 @@
         "content": {
           "hi": "गर्भरोधी \"टीके\" पर चल रही खोज का विरोध तीन साल से हो रहा है और इस विरोध में नारी संगठनों के अलावा देश - विदेश के छात्र संगठन, विज्ञान संगठन, ट्रेड यूनियनें भी जुड़ी हैं। इस खोज से जुड़े संस्थानों में से खास हैं - विश्व स्वास्थ्य संगठन, विश्व बैंक, संयुक्त राष्ट्र जनसंख्या कार्यक्रम कोष, संयुक्त राष्ट्र विकास कार्यक्रम का मानव प्रजनन शोध प्रोग्राम (ह्यूमन रिप्रोडक्शन रिसर्च प्रोग्राम), अमरीका की पाप्यूलेशन काउंसिल व भारत का राष्ट्रीय प्रतिरक्षण संस्थान (नेशनल इंस्टीट्यूट ऑफ इम्यूनालोजी)। अभियान के दौरान अंतरराष्ट्रीय अभियान दल ने विभिन्न शोध संस्थानों व दाता एजेंसियों से बात-चीत की है। इसी बात चीत के दौरान मानव प्रजनन शोध प्रोग्राम के \"टीके\" पर काम करने वाले दल के प्रमुख श्री डेविड ग्रिफिन ने कहा कि अगर उन्हें पता चले कि औरतें उनका बनाया \" टीका\" नहीं चाहती हैं तो वे अपनी शोध बंद करने की सोचेंगे। हमने सोचा कि यह एक अच्छा मौका है कि पूरी दुनिया से औरतें ग्रिफिन को पोस्टकार्ड लिखकर अपनी राय दें। टीके तो आखिर बीमारी से बचने के लिए लगाए जाते हैं और हमें इस बात से ही परेशानी है कि गर्भावस्था को बीमारी माना जाय, इसलिए हम इस अजीबो-गरीब टीके को \"टीका\" कहकर ही सम्बोधित करने पर मजबूर हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article421 — image 1",
+              "hi": "लेख 421 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -182,6 +211,23 @@
         "content": {
           "hi": "अब तक जो \"टीके\" बने हैं उनके साथ वैसे तो कई दिक्कतें हैं, पर कुछ दिक्कतें ऐसी हैं जो प्रतिरक्षण प्रणाली पर आधारित हर गर्भ निरोधक पर लागू होती हैं। ये हैं :"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article421 — image 2",
+              "hi": "लेख 421 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "list",
@@ -230,6 +276,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article421 — image 3",
+              "hi": "लेख 421 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हाँ, एक बात ज़रूर गौरतलब है - ये \"टीके” अब तक विकसित सभी गर्भ निरोधकों को दुरुपयोग की कसौटी पर पीछे छोड़ सकते हैं, क्योंकि इन्हें लगाने से पहले सहमति लेना तो दूर, औरतों को बताने तक की जरूरत नहीं है कि उन्हें गर्भ निरोधक लगाया जा रहा है। यह \"टीका” उन्हें दूसरे टीकों के साथ दिया जाना जैसे टिटेनस टॉक्साइड व डिफ्थीरिया टॉक्साइड के साथ - व टीकाकरण प्रोग्राम के तहत इसे आराम से लगाया जा सकता है। औरतों को तो यह बताने की जरूरत ही नहीं है कि अब वे गर्भ धारण करने लायक नहीं हैं, क्योंकि इनके विपरीत असर प्रजनन प्रणाली से ज्यादा जुड़े हुए नहीं है।"
@@ -240,6 +303,23 @@
         "content": {
           "hi": "दुरुपयोग की इस संभावना के चलते ये जनसंख्या नियंत्रण के मजबूत हथियार हैं। क्या हुआ, अगर ये व्यक्ति विशेष की जरूरतों को पूरा नहीं करते - कम से कम इन्हें हर आदमी और हर औरत को लगाया तो जा सकता है। 20 प्रतिशत बेअसर होने पर भी ये जन्मदर घटा तो देंगे। नैतिक डाक्टरी शोध का तकाजा है कि नए गर्भ निरोधक पुरानों से बेहतर हों पर ये \"टीके\" नैतिकता की सीमा से परे हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article421 — image 4",
+              "hi": "लेख 421 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -389,62 +469,6 @@
             "content": {
               "hi": "हम आपसे आग्रह करते हैं कि आप इस शोध को रोकिए, जिससे किसी औरत को फायदा तो नहीं है, पर उसकी जिंदगी से खिलवाड़ होने की पूरी सम्भावना है। इसके विपरीत आप ऐसे गर्भ निरोधकों पर शोध कीजिए जो भरोसेमंद हों, जिनसे स्वास्थ्य को खतरे न हों व जो उपभोक्ताओं के वश में हों।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article421 — image 1",
-              "hi": "लेख 421 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article421 — image 2",
-              "hi": "लेख 421 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article421 — image 3",
-              "hi": "लेख 421 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article421 — image 4",
-              "hi": "लेख 421 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

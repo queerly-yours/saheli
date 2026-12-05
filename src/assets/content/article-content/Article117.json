@@ -90,6 +90,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article117 — image 1",
+            "hi": "लेख 117 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We are also concerned about the various complex ways in which the post September 11 political climate and the ‘war against terror’ is being used to deepen divisions and conflicts in Indian society through the manipulations of prejudices and fears..."
@@ -124,6 +141,23 @@
       "content": {
         "en": "The few women who tried to bring charges of sexual violence have found the legal and investigative systems totally unresponsive to their needs. In many cases, it is the police who were the instigators and perpetrators of sexual violence against Muslim women. The entire system conspires to detract from the gravity of sexual violence as a crime including as a crime against humanity... The known connections of officials within the legal system including many members of the police, Public Prosecutors and the judiciary, with organisations of the Sangh Parivar clearly impairs the course of justice... What the experiences of Gujarat show more clearly than ever is the need to eliminate unjust evidentiary requirements that prevent prosecution without medical reports and other corroborating evidence... This situation is all the more unacceptable in the face of progress that has been made internationally in terms of prosecuting rape and sexual violence as torture, as a war crime and as a crime against humanity and genocide at the ad hoc Tribunals for the former Yugoslavia and Rwanda. These advances have now been expanded and codified in the Rome Statute of the International Criminal Court (ICC)."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article117 — image 2",
+            "hi": "लेख 117 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -167,6 +201,23 @@
       "content": {
         "en": "At the conclusion of our visit, the most immediate need remains to guarantee safety, and legal and social justice to the victims of violence in Gujarat at the individual and collective level..."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.png",
+          "alt": {
+            "en": "Article117 — image 3",
+            "hi": "लेख 117 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -495,6 +546,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.png",
+          "alt": {
+            "en": "Article117 — image 4",
+            "hi": "लेख 117 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -706,62 +774,6 @@
       "content": {
         "en": "3 Constituent groups of the International Initiative for Justice included: Citizen’s Initiative (Ahmedabad), Peoples’ Union for Civil Liberties - Shanti Abhiyan (Vadodara), Communalism Combat (Mumbai), Lawyer’s Collective (Mumbai), Awaaz-e-Niswaan (Mumbai), Forum Against Oppression of Women (Mumbai), Stree Sangam (Mumbai), Jagori (Delhi), Sama (Delhi), Saheli (Delhi), Nirantar (Delhi), Organised Lesbian Alliance for Visibility and Action (Pune), etc."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article117 — image 1",
-            "hi": "लेख 117 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article117 — image 2",
-            "hi": "लेख 117 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.png",
-          "alt": {
-            "en": "Article117 — image 3",
-            "hi": "लेख 117 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.png",
-          "alt": {
-            "en": "Article117 — image 4",
-            "hi": "लेख 117 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -836,6 +848,23 @@
         "content": {
           "hi": "गुजरात में चुनावों के बाद जो स्थिति उभर कर आई है उससे संसार का सबसे बड़ा लोकतंत्र होने के भारत के दावे का भी पर्दाफाश होता है। इससे यह सवाल उठता है कि केवल 'स्वतंत्र और निष्पक्ष' चुनाव हो जाना क्या किसी समाज में लोकतंत्र के स्थापित व सुनिश्चित होने का सूचक हो सकता है? किसी भी शासन तंत्र में लोकतंत्रीय कामकाज जिन प्रमुख सिद्धांतों पर आधारित होते है, वे हैं, संस्थाओं के बीच संतुलित संबंध स्थापित करना, जिनके माध्यम से राज्य की जवाबदेही और पारदर्शिता सुनिश्चित हो सकती हो। भारत जैसे बहुलवादी समाज में सारे समुदायों की एक जैसी भागीदारी और प्रतिनिधित्व और अल्पसंख्यकों व महिलाओं के अधिकारों की गारंटी, वास्तविक लोकतंत्र की सबसे महत्वपूर्ण कसौटी है। समुदायों के बीच डर और द्वेष फैलाना न केवल इन सिद्धांतों के लिए अभिशाप है बल्कि यह राष्ट्रीय और अंतर्राष्ट्रीय कानूनों दोनों की भी अवहेलना है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article117 — image 1",
+              "hi": "लेख 117 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -922,6 +951,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article117 — image 2",
+              "hi": "लेख 117 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "footnote"
@@ -963,6 +1009,23 @@
         "content": {
           "hi": "चुनावों के बाद जबकि उन सभी क्षेत्रों में भाजपा जीत गई है, जहाँ ज़्यादा हिंसा हुई थी, मुसलमानों को लगने लगा है कि उनके लिए न्याय और प्रतिनिधित्व के सारे रास्ते बंद हो चुके हैं। चुनाव परिणामों से यह और भी पक्का हो गया है कि हिंसा करने वाले और उसमें शामिल लोगों के खिलाफ कोई भी कानूनी कार्यवाही नहीं होगी। उनके इस तरह और अधिक ताकतवर हो जाने से मुसलमान समुदाय का डर और अधिक बढ़ा है। चुनावों के बाद के भाषणों और व्यक्तव्यों द्वारा उन सब को भी धमकियाँ मिली हैं, जिन्होंने गुजरात में मुसलमान समुदाय की स्थिति पर ध्यानाकर्षित करने की कोशिश की। कहा जा रहा है कि ये लोग 'छद्म धर्मनिरपेक्ष' हैं जो गुजरात की छवि खराब कर रहे हैं। उदाहरण के लिए हम प्रवीण तोगड़िया का व्यक्तव्य यहाँ दे रहे हैं, \"हिन्दुत्व के सभी विरोधियों को मृत्युदंड मिलेगा और हम इसे क्रियान्वित करने का काम लोगों पर छोड़ देंगे” (हिन्दू, 18 दिसम्बर, 2002)। ऐसे व्यक्तव्यों से गैरसरकारी संस्थाओं, सामुदायिक नेताओं और प्रगतिशील प्रचार माध्यमों में यह डर और असुरक्षा की भावना आती है कि अगली बार उन्हें निशाना बनाया जाएगा। कई एक गाँवों में महिला कार्यकर्ताओं से कहा गया है कि 'हमें पता है कि आप कहाँ रहती हो, हमें पता है कि आप अकेले खेतों में जाती हो, जो मुसलमान औरतों के साथ हुआ वो आपके साथ भी हो सकता है।' इस तरह के नफरत फैलाने वाले प्राचार को सहना भी नैतिक अपराध है। इस प्रकार कनवेशन अगेंस्ट जीनोसाइड और अंतर्राष्ट्रीय कोवेनेंनट ऑन सिविल एंड पोलिटिकल राईट्स के तहत किसी समुदाय के खिलाफ नफरत फैलाने को रोकने के लिए तय किये गए राष्ट्रीय और अंतर्राष्ट्रीय मानकों की जानबूझ कर की जा रही अवहेलना है। ध्यान रहे कि भारत ने भी इन दोनों पर हस्तक्षार किए हुए हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article117 — image 3",
+              "hi": "लेख 117 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "pullQuote",
@@ -1099,6 +1162,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.png",
+            "alt": {
+              "en": "Article117 — image 4",
+              "hi": "लेख 117 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "वाहिदा नैनार वीमेंस कॉकस फॉर जैंडर जस्टिस के विकास केंद्र की निर्देशिका हैं। यह एक नैटवर्क है जिसने इंटरनेशनल क्रिमिनल कोर्ट की प्रक्रियाओं में न्याय की मशीनरी की भाषा को प्रभावित करके लिंग के दृष्टिकोण से दखल दिया। आवाज़-ए-निसवान, मुंबई, के साथ ज़मीनी कार्यकर्ता के रूप में काम शुरु करने के बाद उन्होंने वीमेंनस राइट्स एक्शन ग्रुप की स्थापना की और चार साल उसका निर्देशन किया, इस समय में उन्होंने देश भर में मुसलमान समाजों में औरतों और कानून का अध्ययन किया।"
@@ -1211,64 +1291,8 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "आज गोधरा में 131 मुसलमानों के खिलाफ साबरमति एक्सप्रेस के एस-6 कोच को जलाने, जिसमें 57 मुख्यतः हिन्दू पुरुष, महिलाएं और बच्चे मारे गए थे, के आरोप में पोटा (प्रिवेंशन ऑफ टैरररिज़म एक्ट) के तहत आरोप पत्र दाखिल हो गया है। परन्तु मुसलमान औरतों के खिलाफ यौन हिंसा के ढेरों प्रमाणों के बावजूद गुजरात के न्यायालयों में सिर्फ तीन मामले चल रहे हैं; मुसलमानों के खिलाफ बड़े स्तर पर हो रहे आर्थिक बायकॉट के बावजूद कोई कार्यवाही नहीं की जा रही; बड़ी तादाद में मुसलमानों की संपत्ति और जीविका के नुकसान के बावजूद नाममात्र का मुआवजा दिया जा रहा है; दंगों, लूटमार जलाने की सबसे अधिक बड़े स्तर पर फिल्में बनने और टेलिविज़न पर दिखाए जाने के बावजूद राज्य गुनहगारों के खिलाफ एक भी मामला दर्ज करने में असफल रहा है ! ऐसे में यह बहुत ज़रूरी है कि ‘न्याय के लिए अंतर्राष्ट्रीय पहल' जैसी कोशिशें गुजरात 2002 की कहानी को कम से कम ज़िंदा तो रखें, उस चुप्पी को तो तोड़ें जो इसकी गंभीरता पर हावी हो गई है, इसके शिकार नागरिकों को न्याय और मुआवजा मिले इसके लिए दबाव बनाए रखें और बढ़ाएं। बहुसंख्यकों की इस सांप्रदायिकता और अल्पसंख्यकों के खिलाफ इस जघन्य अपराध को मिली आम स्वीकृति से निपटने के लिए अपनी मिली जुली क्षमता को और बढ़ाएं।"
+          "hi": "आज गोधरा में 131 मुसलमानों के खिलाफ साबरमति एक्सप्रेस के एस-6 कोच को जलाने, जिसमें 57 मुख्यतः हिन्दू पुरुष, महिलाएं और बच्चे मारे गए थे, के आरोप में पोटा (प्रिवेंशन ऑफ टैरररिज़म एक्ट) के तहत आरोप पत्र दाखिल हो गया है। परन्तु मुसलमान औरतों के खिलाफ यौन हिंसा के ढेरों प्रमाणों के बावजूद गुजरात के न्यायालयों में सिर्फ तीन मामले चल रहे हैं; मुसलमानों के खिलाफ बड़े स्तर पर हो रहे आर्थिक बायकॉट के बावजूद कोई कार्यवाही नहीं की जा रही; बड़ी तादाद में मुसलमानों की संपत्ति और जीविका के नुकसान के बावजूद नाममात्र का मुआवजा दिया जा रहा है; दंगों, लूटमार जलाने की सबसे अधिक बड़े स्तर पर फिल्में बनने और टेलिविज़न पर दिखाए जाने के बावजूद राज्य गुनहगारों के खिलाफ एक भी मामला दर्ज करने में असफल रहा है! ऐसे में यह बहुत ज़रूरी है कि ‘न्याय के लिए अंतर्राष्ट्रीय पहल' जैसी कोशिशें गुजरात 2002 की कहानी को कम से कम ज़िंदा तो रखें, उस चुप्पी को तो तोड़ें जो इसकी गंभीरता पर हावी हो गई है, इसके शिकार नागरिकों को न्याय और मुआवजा मिले इसके लिए दबाव बनाए रखें और बढ़ाएं। बहुसंख्यकों की इस सांप्रदायिकता और अल्पसंख्यकों के खिलाफ इस जघन्य अपराध को मिली आम स्वीकृति से निपटने के लिए अपनी मिली जुली क्षमता को और बढ़ाएं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article117 — image 1",
-              "hi": "लेख 117 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article117 — image 2",
-              "hi": "लेख 117 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.png",
-            "alt": {
-              "en": "Article117 — image 3",
-              "hi": "लेख 117 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.png",
-            "alt": {
-              "en": "Article117 — image 4",
-              "hi": "लेख 117 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

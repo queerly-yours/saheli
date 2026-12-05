@@ -62,6 +62,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article76 — image 1",
+            "hi": "लेख 76 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -178,23 +195,6 @@
       "content": {
         "en": "Queers and their allies in Delhi will splash the colours of our lives on the streets of Delhi. We invite queers of every stripe, as well as all those who stand with us, to rejoice in the rainbow of diversity."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article76 — image 1",
-            "hi": "लेख 76 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -220,7 +220,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "28 नवंबर 2010 को दिल्ली के लोग तीसरी प्राइड परेड का जश्न मनाएंगे ! इस मौके पर बहुत सारे क्वियर लोग, अपने 'विषमलिंगी मगर उदार सहयोगियों के साथ भारत और दुनिया भर के हाशियायी यौन रुझानों व पहचानों वाले लोगों के अधिकारों व प्रतिष्ठा का उत्सव मनाने के लिए इकट्ठा होंगे।"
+          "hi": "28 नवंबर 2010 को दिल्ली के लोग तीसरी प्राइड परेड का जश्न मनाएंगे! इस मौके पर बहुत सारे क्वियर लोग, अपने 'विषमलिंगी मगर उदार सहयोगियों के साथ भारत और दुनिया भर के हाशियायी यौन रुझानों व पहचानों वाले लोगों के अधिकारों व प्रतिष्ठा का उत्सव मनाने के लिए इकट्ठा होंगे।"
         }
       },
       {
@@ -242,9 +242,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article76 — image 1",
+              "hi": "लेख 76 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
-          "hi": "लेकिन ये जुलूस क्यों ?"
+          "hi": "लेकिन ये जुलूस क्यों?"
         }
       },
       {
@@ -377,23 +394,6 @@
         "content": {
           "hi": "दिल्ली क्वियर प्राइड 2010 के बारे में और जानकारी के लिए यहां सम्पर्क करें: delhiqueerpride@gmail.com"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article76 — image 1",
-              "hi": "लेख 76 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

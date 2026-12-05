@@ -13,6 +13,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article464 — image 1",
+            "hi": "लेख 464 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In Abha's case, she had already married in secrecy. But her father forced her to return home and locked her up for 6 months. She was a Ph.D Scholar."
@@ -29,23 +46,6 @@
       "content": {
         "en": "However, the Hindu fundamentalists had created circumstances which forced Anjani to convert to Islam in order to solemnize her marriage. It meant that she would forego her special rights and protection within the marriage that the Special Marriage Act would have ensured her."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article464 — image 1",
-            "hi": "लेख 464 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -63,6 +63,23 @@
           "hi": "अंजनी के मामले में, वह 24 साल की थी और उस लड़के को 7 साल से जानती थी। जब अदालतों ने उसके परिवार को इस बारे में सूचित किया, तो उन्होंने शादी को रोकने के लिए उसे धमकाया और प्रताड़ित किया, और उसे कैद में रखा।"
         },
         "class": "fw-bold"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article464 — image 1",
+              "hi": "लेख 464 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -83,23 +100,6 @@
           "hi": "हालाँकि, हिंदू कट्टरपंथियों ने ऐसे हालात पैदा कर दिए थे कि अंजनी को अपनी शादी संपन्न करने के लिए इस्लाम धर्म अपनाना पड़ा। इसका मतलब यह था कि उसे शादी के रिश्ते में मिलने वाले अपने उन विशेष अधिकारों और सुरक्षा से हाथ धोना पड़ा, जिनकी गारंटी विशेष विवाह अधिनियम उसे देता था।"
         },
         "class": "fw-bold"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article464 — image 1",
-              "hi": "लेख 464 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

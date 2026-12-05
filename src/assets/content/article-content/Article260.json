@@ -9,8 +9,25 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "The Narmada Bachao Andolan was protesting the decision of the Narmada Control Authority to raise the height of the Narmada Dam in Gujarat from 110.64m to 121.92m. The NBA points out that about 35,000 families are yet to be rehabilitated, which in a violation of the Narmada award and the Supreme Court orders. The NBA is demanding a thorough assessment of the Sardar Sarovar Project on economic, social, environmental and developmental parameters. Until such an assessment, with the active participation of affected communities, is done, they are demanding a standstill in project construction. The tremendous outpouring of support to the NBA , with women’s groups, students’ groups and others going on relay hunger fasts in solidarity pushed the government to send a high level ministerial team to the Narmada Valley to assess the situation and review the decision. Meanwhile, the NBA is going strong “Dilli ke footpath par hamri ladai chaluchey,” they chant (out struggle is alive on the footpaths of Delhi)."
+        "en": "The Narmada Bachao Andolan was protesting the decision of the Narmada Control Authority to raise the height of the Narmada Dam in Gujarat from 110.64m to 121.92m. The NBA points out that about 35,000 families are yet to be rehabilitated, which in a violation of the Narmada award and the Supreme Court orders. The NBA is demanding a thorough assessment of the Sardar Sarovar Project on economic, social, environmental and developmental parameters. Until such an assessment, with the active participation of affected communities, is done, they are demanding a standstill in project construction. The tremendous outpouring of support to the NBA, with women’s groups, students’ groups and others going on relay hunger fasts in solidarity pushed the government to send a high level ministerial team to the Narmada Valley to assess the situation and review the decision. Meanwhile, the NBA is going strong “Dilli ke footpath par hamri ladai chaluchey,” they chant (out struggle is alive on the footpaths of Delhi)."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article260 — image 1",
+            "hi": "लेख 260 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -25,26 +42,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "At the dharna site in Jantar Mantar, across the road form the NBA dharna, the Bhopal survivors are also a “fast for justice”. A die-in with a about 200 people, covered with shrouds, and mourners sitting at the head of the dead, and Jan Natya Manch’s silent dance through the corpses wearing masks of George Bush, Manmohan Singh and their lackeys drew the attention of Delhi-ites inured to daily protests. Passersby remarked, “The government of India is killing sits own people”."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images editorial-figure",
       "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article260 — image 1",
-            "hi": "लेख 260 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
         {
           "type": "image",
           "url": "/2.jpg",
@@ -55,13 +55,7 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
+        },
         {
           "type": "image",
           "url": "/3.jpg",
@@ -74,6 +68,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "At the dharna site in Jantar Mantar, across the road form the NBA dharna, the Bhopal survivors are also a “fast for justice”. A die-in with a about 200 people, covered with shrouds, and mourners sitting at the head of the dead, and Jan Natya Manch’s silent dance through the corpses wearing masks of George Bush, Manmohan Singh and their lackeys drew the attention of Delhi-ites inured to daily protests. Passersby remarked, “The government of India is killing sits own people”."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -91,6 +91,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article260 — image 1",
+              "hi": "लेख 260 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "नर्मदा बचाओ आंदोलन के सहयोग में आए देश भर के महिला व छात्र संगठनों और अन्य लोगों द्वारा क्रमिक अनशनों के दबाव ने सरकार को पुनःस्थापन की स्थिति की जाँच करने और बांध की ऊँचाई बढ़ाए जाने के निर्णय हेतु एक उच्च स्तरीय मंत्रियों का दल बनाने के लिए मजबूर कर दिया। और इस दौरान, नर्मदा बचाओ आंदोलन का संघर्ष पुरजोर से चल रहा था \"दिल्ली के फुटपाथ पर हमरी लड़ाई चालू छे” और ऐसे कई नारों के साथ ।"
@@ -103,32 +120,9 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "जंतर मंतर के धरना स्थल पर नर्मदा बचाओ आंदोलन धरने के सामने, भोपाल पीडित भी \"न्याय के लिए अनशन पर बैठे थे। लगभग 200 लोगों द्वारा रचाई गई \"मौत की झलकी\" और जन नाट्य मंच की नाटकीय लाशों के बीच से जार्ज बुश और मनमोहन सिंह के मुखौटे पहने कलाकारों द्वारा मूक नृत्य ने दिल्ली वासियों (जो कि रोज़ रोज़ के प्रदर्शनों से तंग आ चुके हैं) को भी झकझोर दिया।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "जब प्रधानमंत्री ने भोपालियों की 4 मांगें मान लीं और नर्मदा घाटी में मंत्रियों के दल को भेजा तो ऐसा लगा कि जैसे दिल्ली की ताकतें जन संघर्ष की आवाज़ सुनने के लिए मजबूर हो गईं। लेकिन, राज्य व केन्द्रीय सरकारों के राजनैतिक खेल ने एक बार फिर इन दशकों से चले आ रहे संघर्षो को एक चुनौतीपूर्ण स्थिति में ला कर खड़ा कर दिया। इस दौरान, नर्मदा बचाओ आंदोलन द्वारा मध्य प्रदेश में पोलखोल यात्रा और दिल्ली में राजपथ पर न्याय के लिए मार्च द्वारा संघर्ष को और तेज़ किया।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article260 — image 1",
-              "hi": "लेख 260 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/2.jpg",
@@ -143,8 +137,14 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "जंतर मंतर के धरना स्थल पर नर्मदा बचाओ आंदोलन धरने के सामने, भोपाल पीडित भी \"न्याय के लिए अनशन पर बैठे थे। लगभग 200 लोगों द्वारा रचाई गई \"मौत की झलकी\" और जन नाट्य मंच की नाटकीय लाशों के बीच से जार्ज बुश और मनमोहन सिंह के मुखौटे पहने कलाकारों द्वारा मूक नृत्य ने दिल्ली वासियों (जो कि रोज़ रोज़ के प्रदर्शनों से तंग आ चुके हैं) को भी झकझोर दिया।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -158,6 +158,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जब प्रधानमंत्री ने भोपालियों की 4 मांगें मान लीं और नर्मदा घाटी में मंत्रियों के दल को भेजा तो ऐसा लगा कि जैसे दिल्ली की ताकतें जन संघर्ष की आवाज़ सुनने के लिए मजबूर हो गईं। लेकिन, राज्य व केन्द्रीय सरकारों के राजनैतिक खेल ने एक बार फिर इन दशकों से चले आ रहे संघर्षो को एक चुनौतीपूर्ण स्थिति में ला कर खड़ा कर दिया। इस दौरान, नर्मदा बचाओ आंदोलन द्वारा मध्य प्रदेश में पोलखोल यात्रा और दिल्ली में राजपथ पर न्याय के लिए मार्च द्वारा संघर्ष को और तेज़ किया।"
+        }
       }
     ]
   }

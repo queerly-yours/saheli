@@ -31,6 +31,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article400 — image 1",
+            "hi": "लेख 400 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In the second incident, on the afternoon of 23rd March 2007, a group of young Kuki students demonstrated on Parliament Street regarding the abduction of 400 Kuki villagers from Manipur by UNLF and Burmese Army troops earlier this month. At about 5.30 pm, the police dispersed the group of protestors, firing tear-gas and using water cannons. The protest began by 12 pm, and was not dispersed until 5.30 pm, giving the police ample time to mobilise women police. However, not a single woman police officer was in evidence in the force which dispersed the young Kuki crowd."
@@ -77,23 +94,6 @@
       "content": {
         "en": "It is imperative that you take immediate and visible action to ensure that such incidents do not recur in the future. Such acts by instruments of the State against citizens exercising their right to protest are a blot in the name of the democracy we claim to be!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article400 — image 1",
-            "hi": "लेख 400 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -127,6 +127,23 @@
         "content": {
           "hi": "बाद में इन कार्यकर्ताओं के साथ संसद मार्ग पुलिस स्टेशन मे भी बहुत आपतिजनक बर्ताव किया गया। उनके साथ फिर गाली गलौच की गई और धमकी भी दी गई। सभी को थाने में बिना भोजन या पानी के 6 घंटों तक प्रतिक्षा कराई गई और सभी को खाली अरेस्ट मेमों फार्म भरने के लिए मजबूर किया गया। मजिस्ट्रेट द्वारा न्यायिक हिरासत में रखे जाने के आदेश के बाद भी आंदोलनकारियों को सुबह के 4 बजे तक एक बस मे बिठा कर शहर भर में घुमाया गया और उसके बाद महिलाओं को चाणक्य पुरी थाने में (और पुरूषों को वापस संसद मार्ग स्थित थाने में ले जाया गया), न कि जेल में ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article400 — image 1",
+              "hi": "लेख 400 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -175,23 +192,6 @@
         "content": {
           "hi": "यह अत्यावश्यक है कि आप शीघ्र ही प्रत्यक्ष एवं उचित कार्यवाही करें ताकि भविष्य में इस प्रकार की दुखद घटनाओं को होने से रोका जा सके। इस तरह के कृत्य जिनमें देश की मशीनरी नागरिकों को अपने विरोध प्रदर्शन के अधिकार से वंचित करती हैं, हमारे लोकतंत्र के उपर एक कलंक है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article400 — image 1",
-              "hi": "लेख 400 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

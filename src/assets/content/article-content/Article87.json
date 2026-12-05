@@ -49,6 +49,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article87 — image 5",
+            "hi": "लेख 87 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "As a result of this campaign, pressure was brought to bear from several quarters, and questions were raised in Parliament regarding the sale and manufacture of EP drugs. The Drug Controller, for the third time, reviewed the case, and on the recommendation of the Indian Council of Medical Research, issued a directive banning manufacture of these drugs from December 31, 1982 and their sale from June 30, 1983. This ban, while welcome, granted drug manufacturers a leeway of six months and one year respectively. Using this loophole, the drug companies promptly got a stay order from the respective high courts against the ban, on the grounds that the drug could not be really dangerous if they were being allowed to sell it for a year. The drug remained in the market."
@@ -71,6 +88,23 @@
       "content": {
         "en": "This directive of the Supreme Court created a strange situation. To begin with, the Drug Controller had banned these drugs on the recommendation of the Indian Council of Medical Research. He was now being asked to publicly review his own decision! While these hearings would give voluntary agencies and activists a good chance to present their case, could we stand up to the massive resources and influence of drug companies?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article87 — image 6",
+            "hi": "लेख 87 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -166,34 +200,6 @@
       "content": {
         "en": "Given this situation, seeking redress for the thousands of victims of drug abuse and misuse can be an impossible task. In India, women are subjected to a large number of harmful hormonal drugs to treat gynaecological problems, or as contraceptives. The prolonged EP campaign has come to a successful end with the June 1988 ban, which removes one harmful preparation from the market. It will need all the experience gained from this campain to continue our struggle against other hazardous drugs."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article87 — image 5",
-            "hi": "लेख 87 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article87 — image 6",
-            "hi": "लेख 87 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -217,6 +223,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article87 — image 1",
+              "hi": "लेख 87 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "खैर शोध की खबर अखबारों तक पहुँचने व लोक सभा में इस विषय पर सवाल उठने का नतीजा यह रहा कि औषधि नियंत्रक को अपने फैसले पर पुर्नविचार करना पड़ा। उन्होंने फिर विशेषज्ञों से सलाह ली। विशेषज्ञों के अनुसार दवा खतरनाक तो थी पर उसके दूसरी बीमारियों में फायदे भी थे। अब गर्भावस्था की जाँच के लिए होने वाले इसके इस्तेमाल पर पाबंदी लगा देने के आदेश हुए।"
@@ -234,7 +257,7 @@
           {
             "type": "subHeading",
             "content": {
-              "hi": "ई.पी.फोर्ट क्या है ?"
+              "hi": "ई.पी.फोर्ट क्या है?"
             }
           },
           {
@@ -276,6 +299,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article87 — image 2",
+              "hi": "लेख 87 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "वालंटरी हेल्थ ऐसोसियेशन ऑफ इन्डिया के साथ मिलकर हमने इन बातों को उठाते हुए डाक्टरों व दवा विक्रेताओं को पत्र भी लिखे व हस्ताक्षर अभियान भी चलाया। इस समय हमारी माँग थी कि दवा के इस दुरुपयोग पर रोक लगाई जाय व निषेध आज्ञा को साफ अक्षरों में स्थानीय भाषा में छापा जाय। औरतों को खतरों से अवगत कराने के लिए हमने एक पोस्टर भी छापा।"
@@ -294,6 +334,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article87 — image 3",
+              "hi": "लेख 87 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दिसम्बर 1982 में विसेंट पनिकुलांगरा ने सुप्रीम कोर्ट में प्रतिबंध के बावजूद बिक रही खतरनाक दवाओं के बारे में केस दायर किया। इन दवाओं में ई.पी.फोर्ट भी शामिल थी। हाँलाकि दवा कम्पनियों के बिक्री चालू रखने पर औषधि  नियंत्रक को नाराज व उत्तेजित होना चाहिए था उन्होंने इस केस में अत्यंत उदासीनता दिखाई व चार वर्ष तक कोर्ट के सामने पेश ही नहीं हुए। बयानों के अभाव में कोर्ट ने स्वयं फैसला लेने से इंकार कर दिया और औषधि नियंत्रक को यह आदेश दिया कि वे जन सुनवाई करके अपने फैसले पर पुर्नविचार करें।"
@@ -310,6 +367,23 @@
         "content": {
           "hi": "मद्रास व दिल्ली की दो सुनवाइयों में हमारा पक्ष काफी कमजोर रहा। अखबारों में पर्याप्त सूचना न दिए जाने के कारण उपभोक्ताओं के प्रतिनिधि कम थे, पर दवा कम्पनियाँ अपने पक्ष के विशेषज्ञ पूरे देश से बटोर लाई थीं। ई.पी. फोर्ट के पक्ष में कई सौ डाक्टरों की चिट्ठियाँ भी उन्होंने जुगाड़ ली थी। साथ ही दिल्ली की सुनवाई के बाद बाकी दो सुनवाइयों को रद्द करने की सूचना हमें मिली।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article87 — image 4",
+              "hi": "लेख 87 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -393,62 +467,6 @@
         "content": {
           "hi": "ऐसे हालातों में दवा के गलत इस्तेमाल से पीड़ितों के लिए न्याय दिलवाना असम्भव है। भारत में स्त्री रोग के इलाज व गर्भ नियंत्रण के लिए हार्मोनों पर आधारित कई दवाओं का इस्तेमाल किया जाता है। ई.पी.फोर्ट की एक सफल लड़ाई से हमें आगे के लिए ये सबक ध्यान में रखने होंगे, तभी हम दूसरी खतरनाक दवाओं का विरोध कर सकते हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article87 — image 1",
-              "hi": "लेख 87 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article87 — image 2",
-              "hi": "लेख 87 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article87 — image 3",
-              "hi": "लेख 87 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article87 — image 4",
-              "hi": "लेख 87 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

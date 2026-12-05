@@ -55,6 +55,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article372 — image 1",
+            "hi": "लेख 372 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "- 10/7/12 A Muslim girl, a student of class 7, was gangraped by four men who also took her pictures. After agitation the accused are in jail."
@@ -172,23 +189,6 @@
       "content": {
         "en": "28th was a sunday and while the convention was going on the government officials were enjoying their siesta. People present felt that the district Magistrate should come to the venue and receive the memorandum and give his response. When asked, he initially refused - but then he was told that if he did not come the entire crowd would march through the town and go to him he relented. He at once dispatched his tehsildar. After reading the memo to him we all stepped out and lit candles in memory of those not with us any more including Bharati and resolved to continue the struggle."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article372 — image 1",
-            "hi": "लेख 372 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -228,6 +228,23 @@
         "content": {
           "hi": "14/2 /12 - तेरह वर्षीय दलित लड़की जो बुखार के लिए दवा लेने गई थी का पड़ोसी गाँव के राजपूत जाति के पुरुष द्वारा बलात्कार। अपने प्रभाव का इस्तेमाल करते हुए आरोपी ने मेडिकल रिपोर्ट बदलवा दी। महिला संगठनों के प्रयासों से आरोपी जेल में।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article372 — image 1",
+              "hi": "लेख 372 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -347,23 +364,6 @@
         "content": {
           "hi": "28 तारीख को रविवार होने के बावजूद सम्मेलन चल रहा था, जबकि सरकारी अधिकारी छुट्टी मना रहे थे। सम्मेलन में मौजूद लोगों की माँग थी कि जिला अधिकारी उनके माँगपत्र को लेने के लिए स्वंय प्रस्तुत हो और अपनी प्रतिक्रिया भी दें। जिला अधिकारी ने इस बात के लिए पहले तो साफ इन्कार कर दिया लेकिन जब उनसे ये कहा गया कि अगर वे खुद नही आए तो सम्मेलन में शामिल लोग शहर से मार्च करते हुए उनके घर तक आएंगे, तो वे अपनी तहसीलदार को भेजने के लिए राजी हुए। तहसीलदार को माँगपत्र देने के बाद हम सम्मेलन स्थल से बाहर आए और उन सबके लिए मोमबत्तियाँ जलाईं, जो अब हमारे बीच नहीं है, और अपने संघर्ष करे जारी रखने का संकल्प लिया।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article372 — image 1",
-              "hi": "लेख 372 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

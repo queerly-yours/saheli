@@ -50,6 +50,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article141 — image 1",
+            "hi": "लेख 141 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In fact, the funding status of the NGO, the lack of fair labour practices and appropriate grievance redressal mechanisms have a direct impact on the witnesses due to the lack of job security. The witnesses, colleagues and staff find it difficult to express their displeasure against the management and support any of their colleagues in distress, as the complainant was. It is hardly surprising that the staff at Chintan toed the line, and was unwilling to support anybody perceived to be against the management. Time and again one has seen how women fighting for their rights are isolated and labelled as ‘trouble makers’."
@@ -91,23 +108,6 @@
       "content": {
         "en": "The handling of cases of sexual harassment requires both sensitivity towards the victim and understanding and experience of the issues involved. The current report has far-reaching negative implications for women already victimised by sexual harassment, failing to do what is most essential: to strengthen the courageous voices which speak out against sexual harassment."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article141 — image 1",
-            "hi": "लेख 141 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -162,6 +162,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article141 — image 1",
+              "hi": "लेख 141 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "'चिंतन' की निर्देशिका ने पहले 'सहेली' से बातचीत के दौरान यह आश्वासन दिया था कि वह शिकायतकत्री के लिए कार्यालय के माहौल को बेहतर बनाने का प्रयास करेंगी तथा यौन उत्पीड़न के मुद्दे पर अधिक जागरूकता व सर्वेदनशीलता लाने के लिए अपने सभी कर्मचारियों के लिए कार्यशाला का आयोजन करवाएगी, लेकिन अभी तक ऐसा कुछ भी नहीं किया गया। 'चिंतन' संस्था के साथ विभिन्न स्तरों पर बातचीत के बावजूद कोई परिणाम नहीं निकला व किसी भी प्रकार की संवेदनशीलता पैदा नहीं हो पाई। शिकायतकत्री को आज भी वहीं सब सहना पड़ रहा है जिससे कार्यालय का माहौल उसके लिए और भी दूभर होता जा रहा है। इस पूरी प्रक्रिया में एक गंभीर हनन यह भी हुआ कि 'चिंतन' की निर्देशिका ने शिकायत कमेटी को इस मुद्दे पर औपचारिक जानकारी देते हुये शिकायतकत्री के चरित्र पर कई लांछन लगाए। ऐसे तमाम विचार और अनुमान इस मुद्दे को हल करने में कहीं से भी मददगार साबित नहीं होते, बल्कि शिकायत को दबाने का ही काम करते हैं। ऐसी परिस्थितियों में संस्था की मालिक होने के नाते वे यौन उत्पीड़न के खिलाफ खड़े होने में नाकाम रही हैं और उन्होनें ऐसी शिकायत को भी गंभीरता से नहीं लिया है।"
@@ -184,23 +201,6 @@
         "content": {
           "hi": "यौन उत्पीड़न के मुद्दों से निपटने के लिए यह बेहद जरूरी हो जाता है कि पीड़िता के प्रति संवेदनशीलता हो तथा ऐसे मुद्दों की गहरी समझ व अनुभव हो। मौजूदा रिपोर्ट ने यौन उत्पीड़न की शिकार उन तमाम महिलाओं पर गहरे नकारात्मक प्रभाव छोड़े हैं तथा यह रिपोर्ट हिम्मत करके यौन उत्पीड़न के खिलाफ आगे आने वाली तमाम आवाज़ों को मजबूत करने में नाकामयाब साबित हुई है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article141 — image 1",
-              "hi": "लेख 141 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

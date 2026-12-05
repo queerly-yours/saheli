@@ -78,6 +78,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article213 — image 1",
+            "hi": "लेख 213 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -126,6 +143,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article213 — image 2",
+            "hi": "लेख 213 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -223,14 +257,14 @@
           {
             "type": "text",
             "class": "",
-            "text": "In many cases, perpetrators of sexual harassment at the workplace have been independent contractors, suppliers and such like who women employees have to interact with in the course of their work. Hencethe phrase “or any third party encountered in the course of work” needs to be included in the definition of the “employee’’.",
+            "text": "In many cases, perpetrators of sexual harassment at the workplace have been independent contractors, suppliers and such like who women employees have to interact with in the course of their work. Hence the phrase “or any third party encountered in the course of work” needs to be included in the definition of the “employee’’.",
             "runs": [
               {
                 "text": "In many cases, perpetrators of sexual harassment at the workplace have been independent contractors, suppliers and such like who women employees have to interact with in the course of their work. ",
                 "class": ""
               },
               {
-                "text": "Hencethe phrase “or any third party encountered in the course of work” needs to be included",
+                "text": "Hence the phrase “or any third party encountered in the course of work” needs to be included",
                 "class": "fw-bold"
               },
               {
@@ -480,34 +514,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article213 — image 1",
-            "hi": "लेख 213 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.png",
-          "alt": {
-            "en": "Article213 — image 2",
-            "hi": "लेख 213 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -560,6 +566,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article213 — image 1",
+              "hi": "लेख 213 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -594,6 +617,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article213 — image 2",
+              "hi": "लेख 213 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -746,34 +786,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article213 — image 1",
-              "hi": "लेख 213 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article213 — image 2",
-              "hi": "लेख 213 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

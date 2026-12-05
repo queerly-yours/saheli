@@ -56,6 +56,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.png",
+          "alt": {
+            "en": "Article58 — image 1",
+            "hi": "लेख 58 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The DAVSS also organised a convention on Anti-Dalit Caste System in New Delhi on 19th July, 2003, which focused on the spread of casteism and its increasing impact on our lives. The eminent panel, consisting of activists, academics, journalists and a former judge, echoed deep concern caused by the current political scenario in the country. As a DAVSS leaflet states, “The Hindu cultural revivalism of the 1990s has not only increased religious fascism, but also strengthened anti-Dalit sentiments by highlighting reactionary practices and values like untouchability, cow protection, etc. On the one hand, Togadia is mobilising Dalits against the Muslims by distributing them ‘trishuls’ (tridents) to ‘hinduise’ them; yet on the other hand in Dulina, the Sangh Parivar actively colludes with the police in the killing of Dalits in the name of cow protection.” Such contradictions are further heightened by the reality of political parties that woo Dalits as an electoral constituency, without any measures whatsoever to secure their rights."
@@ -122,23 +139,6 @@
       "content": {
         "en": "* The DAVSS comprises PUCL, CADAM, AIPRF, AICTU Satya Shodhak Samaj, Bigul, Mazdoor Dasta, Sandhaan, Justice Party, Samajik Nyaya Morcha, RPI, Badalti Duniya, RPI [B], Inquilaabi Mazdoor Front, Aarohi, Kraantikari Mission, Inquilaabi Naujawan Sabha, Samajwadi Shikshak Manch, Dalit Lekhak Sangh, Delhi Municipal Workers’ Union, Social Development Foundation, Sarvahara Party Nepal, PSU, Stri Adhikaar Sangathan, Socialist Front, Saheli, DSU."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.png",
-          "alt": {
-            "en": "Article58 — image 1",
-            "hi": "लेख 58 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -199,6 +199,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article58 — image 1",
+              "hi": "लेख 58 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "डी.ए.वी.एस.एस. ने 19 जुलाई 2003 को नई दिल्ली में 'दलित विरोधी जाति व्यवस्था' विषय पर एक सम्मेलन का भी आयोजन किया। इसमें एकत्रित कार्यकर्ताओं, पत्रकारों, बुद्धिजीवियों और एक भूतपूर्व न्यायाधीश ने हमारे जीवन पर जातिवाद के बढ़ते असर और मौजूदा राजनैतिक स्थिति पर चिंता व्यक्त की। डी.ए.वी.एस.एस. के एक पर्चे के अनुसार, '90 के दशक में पैदा हुए हिंदू सांस्कृतिक पुनरुत्थान ने एक तरफ़ धार्मिक फ़ासीवाद को जन्म दिया, तो दूसरी तरफ अस्पृश्यता, गोरक्षा जैसे प्रतिक्रियावादी मूल्यों के नाम पर दलित समुदाय के खिलाफ़ सामाजिक फासीवादी संरचना रची जा रही है। मुसलमानों के खिलाफ़ तोगड़िया द्वारा त्रिशूल वितरण कर, दलित वर्ग का हिंदुत्वकरण कर उन्हें गोलबंद किया जा रहा है, तो वहीं संघ परिवार दुलिना में गोहत्या के नाम पर पुलिस के साथ मिलकर दलितों की हत्या में भागीदार भी होता है।' आज की चुनावी राजनीति में ऐसे विरोधाभास और भी प्रखर होते हैं जब हम देखते हैं कि राजनैतिक दल वोटों के लिए तो दलितों की खुशामदी करते हैं लेकिन उनके अधिकार सुनिश्चित करने में इन दलों की कोई दिलचस्पी नहीं।"
@@ -228,23 +245,6 @@
         "content": {
           "hi": ">>>>>>>>>>>>"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article58 — image 1",
-              "hi": "लेख 58 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

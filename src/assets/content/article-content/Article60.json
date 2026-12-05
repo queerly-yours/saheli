@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article60 — newsletter illustration 3",
+            "hi": "लेख 60 — पत्रिका का चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Communalist trends of the pre-independence days in collusion with British policies, brought about a Constitution where religious freedom has merely encroached on civic rights. Rather than treating citizens of our country on an equal footing, women were forced into a subordinate position within the family."
@@ -178,23 +195,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article60 — newsletter illustration 3",
-            "hi": "लेख 60 — पत्रिका का चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -222,6 +222,23 @@
         "content": {
           "hi": "साम्प्रदायिकता के सवाल पर सहेली ने 1984 में काम करना शुरू किया। 1984 में सिखों पर हुए व्यापक हमले के बाद हम दूसरे संगठनों के साथ राहत कार्य में जुट गए। अभी सती का पुनरुत्थान व मुस्लिम महिला कानून संघर्ष के मुद्दे नहीं बने थे, पर हमारे सामने दूसरे देशों के अनुभव मौजूद थे जहाँ औरतों पर मूलभूतवाद का जोरदार प्रहार पड़ रहा था। हम जान चुके थे कि साम्प्रदायिकता के मजबूत होने से लोग असुरक्षित महसूस करेंगे व अपनी साम्प्रदायिक पहचान को मजबूत करने की कोशिश करेंगे। इसके लिए सहारा लिया जायगा परम्परा का और चूँकि हर समुदाय में औरतें ही परम्परा बनाए रखने की मुख्य भूमिका अदा करती हैं उन्हीं पर परम्परा द्वारा पहचान बनाए रखने का बोझ भी डाला जाएगा। 1985 में सहेली ने दूसरे छोटे ग्रुपों के साथ मिलकर अतंर्राष्ट्रीय महिला दिवस पर साम्प्रदायिकता व हिंसा की ओर ध्यानाकर्षित किया। उस दिन हमने साम्प्रदायिकता के खिलाफ संघर्ष करने का आह्वान दिया ताकि मूलभूतवाद सती प्रथा के रूप में अपना सर न उभार सकें - उस दिन की हमारी चिंता दो साल बाद सही साबित हुई।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article60 — image 1",
+              "hi": "लेख 60 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -425,6 +442,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article60 — image 2",
+              "hi": "लेख 60 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दंगों व हत्याकांडों का जो उपयोग राजनेता साम्प्रदायिक राजनीति को उभारने के लिए करते हैं उनसे अलग से जूझना आवश्यक है। दंगाइयों को कभी सजा नहीं होती बल्कि वे राजनेताओं की छत्र-छाया में और फलते-फूलते हैं। हर दंगे के साथ लम्पट तत्वों को बढ़ावा मिलता है और वे दंगों के अभाव में भी लोकतंत्र व नारी सुरक्षा के लिए एक खतरा बन जाते हैं। हमें इस बात को भी नहीं भूलना चाहिए कि पुलिस व सशस्त्र रक्षा दल भी दंगों के दौरान हत्या व लूट-मार में प्रत्यक्ष भागीदारी रखते हैं। जब तक देश के कायदे-कानून दंगाइयों व उनके नेताओं पर लागू नहीं होंगे दंगे रोक पाना असम्भव है।"
@@ -524,34 +558,6 @@
         "content": {
           "hi": "साम्प्रदायिकता पर लगाम न लगाने का सबसे विपरीत प्रभाव हम औरतों पर पड़ेगा। साम्प्रदायिकता के चलते नारी आंदोलन भी आगे बढ़ने के बजाय औरतों के मौजूदा अधिकारों की रक्षा के काम में ही फँसा रहेगा। व्यापक स्तर पर साम्प्रदायिकता का विपरीत असर जन आंदोलन पर पड़ेगा। इसी समझ के साथ सहेली साम्प्रदायिकता विरोधी आंदोलन को प्रखर करने के काम में जुट रही है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article60 — image 1",
-              "hi": "लेख 60 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article60 — image 2",
-              "hi": "लेख 60 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

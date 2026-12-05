@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article227 — image 1",
+            "hi": "लेख 227 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Violence on women as direct and indirect consequences of war"
@@ -57,7 +74,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "In the ﬁrst type of violence, women as combatants or civilians are subjected to brutal crime as a means of warfare - they are raped, tortured, injured, degraded, intimidated and punished for actual or alleged deeds attributed to them or members of their family. Rape is also used as a form of ‘ethnic cleansing’ measure."
+        "en": "In the first type of violence, women as combatants or civilians are subjected to brutal crime as a means of warfare - they are raped, tortured, injured, degraded, intimidated and punished for actual or alleged deeds attributed to them or members of their family. Rape is also used as a form of ‘ethnic cleansing’ measure."
       }
     },
     {
@@ -117,7 +134,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Medical services, eroded over decades of misrule, collapsed completely in many communities during the war. The lack of such assistance was particularly critical given the prevalence of HIV among soldiers and irregular combatants, estimated by one expert at 60 per cent among military forces in the region. With the increase in rapes, many women were exposed not just to acquired immune deﬁciency syndrome (AIDS) but also to other sexually transmitted diseases (STDs). They, like many of those seriously injured by rape and other sexual assaults, have not been able to receive appropriate medical treatment."
+        "en": "Medical services, eroded over decades of misrule, collapsed completely in many communities during the war. The lack of such assistance was particularly critical given the prevalence of HIV among soldiers and irregular combatants, estimated by one expert at 60 per cent among military forces in the region. With the increase in rapes, many women were exposed not just to acquired immune deficiency syndrome (AIDS) but also to other sexually transmitted diseases (STDs). They, like many of those seriously injured by rape and other sexual assaults, have not been able to receive appropriate medical treatment."
       }
     },
     {
@@ -266,23 +283,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article227 — image 1",
-            "hi": "लेख 227 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -407,6 +407,23 @@
         "content": {
           "hi": "1990 के खाड़ी युद्ध के बाद संयुक्त राष्ट्र संघ ने इराक पर आर्थिक प्रतिबन्ध लगाए जिसने अगले एक दशक में इराक के पूरे चेहरे को बदल दिया। बिगड़ती हुई आर्थिक परिस्थितियों ने औरतों को सबसे बुरी तरह प्रभावित किया। पुरुषों की अपेक्षा बड़ी संख्या में औरतों को अपनी नौकरियों से हाथ धोना पड़ा। इस्लाम को इराकी राष्ट्रवाद के स्त्रोत के रूप में इस्तेमाल किया गया और धार्मिक रूढ़िवाद को आगे बढाते हुए औरतों पर अनेकों तरह के प्रतिबन्ध लगाए गए जिनमें हिजाब पहनना भी शामिल था । इज्जत के नाम पर औरतों को मारना बढ़ता गया औरतों और आदमियों में जनसंख्या असन्तुलन बढ़ने के साथ, इराक के शहरों में भी पिछले सालों की तुलना में बहुविवाह और अधिक स्वीकार्यऔर प्रचलित होता गया।बड़ी संख्या में गरीब, विधवा और एकल औरतें, रोजी रोटी कमाने के लिए वेश्यावृति अपनाने को मजबूर हो गई। आर्थिक प्रतिबन्धों की वजह से कुपोषण और अल्प पोषण बढ़ा (कुपोषित जनसंख्या में 1990 में 4-5 से 1994 में 23-4: की बढ़ोतरी हुई) और मातृ मृत्युदर गिरती गई (1990 में 100,000 के पीछे 117 से बढ़कर 1994 में 310 हो गई) । हाल ही के युद्ध के बाद इराक में तथाकथित लोकतान्त्रिक शासन बहाल करने की प्रक्रिया में 1959 के प्रगतिशील पारिवारिक कानून, जो कि औरतों के तलाक, गुजारा भत्ता, संरक्षण इत्यादि से सम्बन्धित अधिकारों को सुरक्षित करता था को समाप्त कर दिया गया और पारिवारिक मामलों में धार्मिक पीठों के नियन्त्रण को बढ़ावा दिया गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article227 — image 1",
+              "hi": "लेख 227 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -542,23 +559,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article227 — image 1",
-              "hi": "लेख 227 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

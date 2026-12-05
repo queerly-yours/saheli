@@ -23,6 +23,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article496 — image 1",
+            "hi": "लेख 496 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Queering the pitch."
@@ -33,6 +50,34 @@
       "content": {
         "en": "When same sex desire and love cannot be spoken. When those who dare are brutally silenced. When lesbian suicides show the desperation of women forced to follow rules of heterosexual marriage. When vicious attacks on hijras, gays and transgendered people go unpunished. When an archaic, repressive law like Sectio 377, IPC criminalises all but narrowly defined heterosexual sex…we speak out, so that the whispers may gain strength and turn into voices of protest."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article496 — image 2",
+            "hi": "लेख 496 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article496 — image 3",
+            "hi": "लेख 496 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -47,6 +92,34 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article496 — image 4",
+            "hi": "लेख 496 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article496 — image 5",
+            "hi": "लेख 496 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "There are many reasons to walk together..."
@@ -59,106 +132,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "- Alongside the struggle to secure recognition and better remuneration for 'Sathins' employed in the government's Women's Development Programme in Rajasthan;"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "- Against the oppression of communities fighting for their freedom in Northeast India, Kashmir, and other regions; and for the repeal of draconian laws such as the Armed Forces Special Powers Act (AFSPA) and POTA;"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "- Alongside the battle to secure justice and compensation for the victims of the toxic gas leak in Bhopal;"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "- Against the construction of large dams on rivers like the Narmada — undertaken in the name of \"development\" — which results in people being dispossessed of their forests, land, and homes."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Every struggle presents its own challenges; every battle demands a distinct strategy; and every journey leads to new destinations... thus, there are many reasons to walk together."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images editorial-figure",
       "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article496 — image 1",
-            "hi": "लेख 496 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article496 — image 2",
-            "hi": "लेख 496 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article496 — image 3",
-            "hi": "लेख 496 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article496 — image 4",
-            "hi": "लेख 496 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article496 — image 5",
-            "hi": "लेख 496 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
         {
           "type": "image",
           "url": "/6.jpg",
@@ -169,13 +145,7 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
+        },
         {
           "type": "image",
           "url": "/7.jpg",
@@ -186,7 +156,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "- Alongside the struggle to secure recognition and better remuneration for 'Sathins' employed in the government's Women's Development Programme in Rajasthan;"
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/8.jpg",
@@ -201,8 +183,20 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "- Against the oppression of communities fighting for their freedom in Northeast India, Kashmir, and other regions; and for the repeal of draconian laws such as the Armed Forces Special Powers Act (AFSPA) and POTA;"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "- Alongside the battle to secure justice and compensation for the victims of the toxic gas leak in Bhopal;"
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -214,7 +208,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "- Against the construction of large dams on rivers like the Narmada — undertaken in the name of \"development\" — which results in people being dispossessed of their forests, land, and homes."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/10.jpg",
@@ -227,6 +233,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Every struggle presents its own challenges; every battle demands a distinct strategy; and every journey leads to new destinations... thus, there are many reasons to walk together."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -236,6 +248,34 @@
         "content": {
           "hi": "कोई भी व्यक्ति 'बेआवाज़' नहीं होता; केवल वे लोग होते हैं जिन्हें हाशिए पर धकेला गया हो और जान-बूझकर दबाया गया हो। इस दृढ़ विश्वास के साथ कि हमारे संघर्ष आपस में गहराई से जुड़े हुए हैं, और हमारी मुक्ति सभी की मुक्ति में ही निहित है, हम कई समूहों के साथ मिलकर काम करते हैं, ताकि सीमाओं को चुनौती दे सकें और बदलाव की एक लहर ला सकें।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article496 — image 1",
+              "hi": "लेख 496 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article496 — image 2",
+              "hi": "लेख 496 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -250,6 +290,34 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article496 — image 3",
+              "hi": "लेख 496 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article496 — image 4",
+              "hi": "लेख 496 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "वैश्वीकरण के खिलाफ़ विश्व स्तर पर काम"
@@ -262,6 +330,34 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article496 — image 5",
+              "hi": "लेख 496 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article496 — image 6",
+              "hi": "लेख 496 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "साथ चलने के कारण हैं कई . . ."
@@ -272,6 +368,34 @@
         "content": {
           "hi": "1981 से आज तक हम ने देखा है कि ‘औरतों के मुद्दों’ की परिभाषा बदलती जा रही है.... और जैसे जैसे उसका दायरा बड़ा, हर कदम एक नई चुनौती बन गया. लेकिन शुरू से ही हमारी राजनैतिक समझ यह रही है कि औरतों की आजादी उन सब की आजादी से जुड़ी हुई है जिन का किसी ना किसी रूप में अमन हो रहा है. इस लिए इन सालों में हम ने लगातार विभिन्न संघर्षों के समर्थन में अपनी आवाज़ उठाई है:"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article496 — image 7",
+              "hi": "लेख 496 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article496 — image 8",
+              "hi": "लेख 496 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "list",
@@ -322,119 +446,7 @@
       },
       {
         "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article496 — image 1",
-              "hi": "लेख 496 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article496 — image 2",
-              "hi": "लेख 496 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article496 — image 3",
-              "hi": "लेख 496 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article496 — image 4",
-              "hi": "लेख 496 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article496 — image 5",
-              "hi": "लेख 496 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article496 — image 6",
-              "hi": "लेख 496 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article496 — image 7",
-              "hi": "लेख 496 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article496 — image 8",
-              "hi": "लेख 496 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images editorial-figure",
         "content": [
           {
             "type": "image",

@@ -58,6 +58,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article158 — image 1",
+            "hi": "लेख 158 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Membership issues: A full time dilemma",
@@ -92,6 +109,23 @@
         "en": "In fact for several years now, we’ve followed a very simple thumb-rule: any woman (yes, we are still a women’s-only group, even though men have always been among our supporters, and we are still trying to grapple with the question of the transgendered) can join in as ‘members’ after six months of volunteering with the group. At which point they get to have the key to the office, access to all our records and correspondence, and be part of all decision-making processes. (Though of course, they get the privilege of being in the heat and dust, and among the noise and rats in our office, right from the start!)",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article158 — image 2",
+            "hi": "लेख 158 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -166,6 +200,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article158 — image 3",
+            "hi": "लेख 158 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "You’re walking up the stairs to Saheli. You collect the mail from the post-box and as you enter, you’re tearing open the envelopes. “Dear Madam, (or even Dear Sir, sometimes!) Please find enclosed my bio-data… I would be grateful if you would kindly consider me an appropriate candidate for a job in your esteemed organisation… Yours, etc”",
@@ -216,6 +267,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article158 — image 4",
+            "hi": "लेख 158 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Which brings us to the crux of the issue: what then, separates Sahelis from the support group of Saheli? Where does the line lie that demarcated the difference between the two? Could we, in the many years that we have known and worked and stood by each other, have done something to bridge the gap? In this, as in many other things, there are no clear answers. Many of these supporters are men, who from the very beginning have known that Saheli is a space for women, which they support because of their own politics. Of the women, many have had primary affiliations with other groups – democratic rights, grassroot workers, displaced people etc – who also affirm our politics and our work. Others, have already had the experience of being in groups like Saheli (or even Saheli itself) and do not wish to sustain such an ‘organisational relationship’ any more – be it out of exhaustion, disillusionment, personal priorities like children or work compulsions… but yet, they wish to stay associated, wish to belong, in a manner of speaking.",
@@ -257,62 +325,6 @@
         "en": "It’s easy to wonder if with all the ‘questioning’ and ‘discussions’, ‘issues’ and ‘challenges’, why one continues to be a Saheli. Maybe despite it all (even the periodic exhaustion and occasional burn-out!), we are Sahelis because as Vani says, “One is a Saheli probably even before one hears of it or enters this place… it’s just a matter of finding what you seek – knowingly, or unknowingly.” Or maybe it’s because even after you leave, “Saheli still remains the moral and ethical benchmark by which I measure decisions I take until this day” as Elizabeth said recently. Or as Laxmi wrote, “I don’t think one can ever ‘leave’ Saheli. It’s an intrinsic part of one’s being. Saheli for me is a political vision, a dream, and one can never leave a dream…” For that may be the real power of our feminism, our convictions, of what we have built and what are we building… today and tomorrow. Maybe that’s why we are all, once a Saheli, always a Saheli!",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article158 — image 1",
-            "hi": "लेख 158 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article158 — image 2",
-            "hi": "लेख 158 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article158 — image 3",
-            "hi": "लेख 158 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article158 — image 4",
-            "hi": "लेख 158 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -410,6 +422,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article158 — image 1",
+              "hi": "लेख 158 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "तो फिर, हम इन ज़रूरतों और हुनरों का, ताकतों और सीमाओं का एक समूह की ज़रूरतों और नियमों/अनुशासन के साथ संतुलन कैसे बैठाये? हम ढाँचे और व्यवस्था की व्यवहारिक ज़रूरत का हमारे इकट्ठे होकर काम करने के तरीके में वैचारिक विश्वास से तालमेल कैसे बिठाए? या फिर इस मुश्किल सवाल का सामना कैसे करें कि क्या महिलाओं के अनायास ही एक साथ आने और एक समूह को चलाने, अभियान चलाने और संघर्षों को ज़िंदा रखने के बीच कोई अंदरूनी विरोधाभास है? लेकिन एक बार फिर वही सवाल है - किसी भी तरह की व्यवस्था की गैर-मौजूदगी में, हम निरंतरता, जवाबदेही या साँझा उत्तरदायित्व कैसे बना सकते हैं?"
@@ -492,6 +521,23 @@
         "content": {
           "hi": "असल में, कई सालों से हम एक बहुत ही आसान नियम का पालन करते आ रहे हैं: कोई भी महिला (हाँ, हम अभी भी सिर्फ़ महिलाओं का समूह हैं, भले ही पुरुष हमेशा से ही हमारे समूह के समर्थको में रहे है, और हम अभी भी किन्नर के सवाल से जूझने की कोशिश कर रहे हैं) छह महीने तक सहेली में समय देने के बाद 'सदस्य' के तौर पर शामिल हो सकती हैं। इस मौक़े पर पर उन्हें ऑफिस की चाबी मिल जाती है, हमारे सभी रिकॉर्ड्स और चिट्ठी पत्रों तक पहुँच  मिल जाती है, और वे सभी निर्णय लेने की प्रक्रियाओं का हिस्सा बन सकती हैं। (हालांकि बेशक, उन्हें गर्मी, धूल, शोर और हमारे ऑफिस के चूहों के बीच रहने का मौका उनके सहेली में पहले दिन से मिल जाता है।)"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article158 — image 2",
+              "hi": "लेख 158 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -622,6 +668,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article158 — image 3",
+              "hi": "लेख 158 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "आप ऑफिस में बैठे हैं, तभी कुछ औरतें अंदर आती हैं। वे भी शामिल होना चाहती हैं, किसी अध्ययन का हिस्सा बनना चाहती हैं, चाहती हैं कि वे किसी नाटक में शामिल हों, पोस्टर बनाएं, या हमारे साथ गाने गाएं। आप उनसे उनके रुचि के क्षेत्रों और हमारे वर्तमान के काम/ अभियानों के बारे में बात करते हैं और फिर कुछ साहित्य – न्यूज़लेटर्स, पोस्टर, रिपोर्ट, वग़ैरह उन्हें इस उम्मीद के साथ देते हैं कि इससे कुछ निकलकर आएगा। आप फ़ोन नंबर और ईमेल का लेन-देन करते हैं, और सहेली परंपरा के अनुसार (हाँ, हमारे पास वो भी है) आप उनका ब्यौरा डेली डायरी में लिख लेते हैं, ताकि हर कोई जान सके कि कौन अभी यहाँ पर आया था।"
@@ -726,6 +789,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article158 — image 4",
+              "hi": "लेख 158 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जो हमें मुद्दे की जड़ तक ले आता है: तो फिर, ‘सहेलियों’ को सहेली के समर्थन समूह से क्या चीज़ अलग करती है? वह रेखा कहाँ है जो दोनों के बीच के अंतर को दिखाती है? क्या हम, इतने सालों में जब से हम एक दूसरे को जानते हैं, साथ काम करते हैं और एक दूसरे के साथ खड़े होते हैं, इस अंतर को कम करने के लिए कुछ कर सकते थे? इसके, जैसा कि कई दूसरी बातों में होता है, कोई साफ़ जवाब नहीं है। इनमें से कई समर्थक पुरुष हैं, जो शुरू से ये जानते हैं कि सहेली महिलाओं के लिए एक जगह है, जिसे वे अपनी खुद की राजनीति की वजह से समर्थन देते हैं। महिलाओं में से कई का प्राथमिक जुड़ाव अन्य समहों के साथ है जो विभिन्न विषयों पर काम करते हैं– लोकतांत्रिक अधिकार, ज़मीनी कामगार, विस्थापित लोग वगैरह - जो हमारी राजनीति और हमारे काम को भी मानते हैं। दूसरों के पास पहले से ही सहेली जैसे (या खुद सहेली) समूह में होने का अनुभव है और वे ऐसे 'संगठनात्मक संबंध' को और बनाए रखना नहीं चाहते - चाहे वह थकावट के कारण हो, निराशा, बच्चों जैसी निजी प्राथमिकताओं या काम की मजबूरियां ... लेकिन फिर भी, वे जुड़े रहना चाहते हैं, एक तरह से कहें तो, अपनापन चाहते हैं।"
@@ -828,62 +908,6 @@
           "hi": "\"1982 के बाद से - मेरे लिए सहेली के साथ मेरी भागीदारी के अंत की तारीख लिखना मुश्किल है, क्योंकि मैं सहेली के साथ अपने रिश्ते को ऐसा नहीं मानती.... मुझे नहीं लगता कि मैंने सहेली को छोड़ा है बल्कि मैं एक छात्रा से एक वकील में स्नातक हुई हूँ और क्योंकि मैंने एक वकील के तौर पर प्रैक्टिस शुरू की थी, इसलिए मैं सहेली में समय और ऊर्जा नहीं लगा पाई। सहेली के साथ मेरा जुड़ाव निजी और राजनीतिक दोनों तरह का रहा है और एक नारीवादी के तौर पर मैं सहेली को नहीं छोड़ सकती। सहेली एक एक खास तरह की राजनीति है, जिसके लिए मैं प्रतिबद्ध हूं!' वृंदा, जून 2006"
         },
         "class": "fw-bold fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article158 — image 1",
-              "hi": "लेख 158 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article158 — image 2",
-              "hi": "लेख 158 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article158 — image 3",
-              "hi": "लेख 158 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article158 — image 4",
-              "hi": "लेख 158 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

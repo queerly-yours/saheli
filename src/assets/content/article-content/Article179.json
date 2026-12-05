@@ -35,6 +35,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article179 — image 1",
+            "hi": "लेख 179 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -57,10 +74,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article179 — image 2",
+            "hi": "लेख 179 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In between we took government funds for running a shelter but were not able to get any one to rent us an appropriate space. The government has refused to provide with space. There is no lack of lacunae in the government scheme. For example, the provisions for rent, food, etc., are all too low. A woman can stay in the shelter only for three months regardless of the situation she is in."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article179 — image 3",
+            "hi": "लेख 179 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -83,6 +134,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article179 — image 4",
+            "hi": "लेख 179 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -113,82 +181,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Campaigns, agitations, awareness raising: From the beginning, we have tried to maintain some balance between stress on individual women’s problems and issue-oriented work. These two aspects of our work are vitally linked. We begin many of our campaigns’ from individual instances. Wife battering, police inaction are examples of this. This is not the basis for all work. Our understanding and demands are rooted in reality, some work is grounded in the environment: E.P. drugs, NET-EN, sati, Muslim Women’s Act etc. The rest comes from our understanding of strategy and issues requiring sustained work and awareness raising. Many of these campaigns are being reported in this souvenir along with what we see as our perspective."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Challenges ahead: Many a times we are asked, ‘Are you really able to help women? How many have you helped?’ We never have an answer to these questions. We can see the results only when women respond to our calls for campaigns and when they bring new women along. We also see the results when they feel confident to sort out their own problems, or more so when they volunteer to help other women."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "But this is not enough. Our own volunteers have been in utter states of dejection with court cases running for 6-7 years. We can see women returning to violence even after being offered shelter and a job. For a long time we have felt that the very concept of help has to be changed drastically. We need to develop stronger links among women who need support. Since work and housing is scarce, Saheli cannot offer adequate solutions to individual women. We have to find answers in structural change."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article179 — image 1",
-            "hi": "लेख 179 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article179 — image 2",
-            "hi": "लेख 179 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article179 — image 3",
-            "hi": "लेख 179 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article179 — image 4",
-            "hi": "लेख 179 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -200,7 +194,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Campaigns, agitations, awareness raising: From the beginning, we have tried to maintain some balance between stress on individual women’s problems and issue-oriented work. These two aspects of our work are vitally linked. We begin many of our campaigns’ from individual instances. Wife battering, police inaction are examples of this. This is not the basis for all work. Our understanding and demands are rooted in reality, some work is grounded in the environment: E.P. drugs, NET-EN, sati, Muslim Women’s Act etc. The rest comes from our understanding of strategy and issues requiring sustained work and awareness raising. Many of these campaigns are being reported in this souvenir along with what we see as our perspective."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/6.jpg",
@@ -215,8 +221,14 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "Challenges ahead: Many a times we are asked, ‘Are you really able to help women? How many have you helped?’ We never have an answer to these questions. We can see the results only when women respond to our calls for campaigns and when they bring new women along. We also see the results when they feel confident to sort out their own problems, or more so when they volunteer to help other women."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -230,6 +242,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "But this is not enough. Our own volunteers have been in utter states of dejection with court cases running for 6-7 years. We can see women returning to violence even after being offered shelter and a job. For a long time we have felt that the very concept of help has to be changed drastically. We need to develop stronger links among women who need support. Since work and housing is scarce, Saheli cannot offer adequate solutions to individual women. We have to find answers in structural change."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -253,6 +271,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article179 — image 1",
+              "hi": "लेख 179 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "तबसे हमारे संगठन के कार्यकर्ताओं के साथ तो पुलिस जरा सम्हल कर पेश आती है। पर हाल ही में भारत बंद के दिन 15 मार्च 1988 को पुलिस ने एक महिला कार्यकर्ता को बेरहमी से पीटकर उसकी हड्डियाँ तोड़ दी। दिल्ली के सभी नारी संगठनों ने इसका विरोध किया। पर हम सबका मिलकर भी कोई प्रभाव नहीं पड़ा उलटे गृह मंत्री ने पुलिस की पाशविकता को उचित ठहराने की कोशिश की। यह कोई अनोखी बात नहीं है कि उच्च अधिकारी पुलिस दुर्व्यवहार के मामलों में कोई कार्यवाही नहीं करते, अपितु सब विरोध को अनसुना करके पुलिस अपराधों पर परदा डाल देते हैं।"
@@ -265,10 +300,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article179 — image 2",
+              "hi": "लेख 179 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "गरीब औरतों के साथ पुलिस का रवैया और भी बदतर है। यह बात कमलेश के केस में साफ जाहिर है। कमलेश जिस घर में रहती है उसके तथाकथित मालिक कमलेश से घर खाली करवाना चाह रहे थे। उसने इसके विरुद्ध न्यायालय से रोक लगवा ली थी। पुलिस को अपनी ओर करके पहले इन मकान मालिकों ने कमलेश से प्रलोभन देकर घर खाली करवाना चाहा, फिर पुलिस ने उसे गैर कानूनी ढंग से डराया धमकाया। इस पर भी जब कमलेश मकान खाली करने को राजी नहीं हुई तो कोर्ट की आज्ञा को ताक पर रखकर पुलिस व मकान मालिकों ने उसे व उसके बच्चों को पीटा। उसके खिलाफ झूठी शिकायत दर्ज करके उसे जबरदस्ती पुलिस हिरासत में बंद करा गया व उसके साथ शारीरिक दुर्व्यवहार किया गया। उसका 9 साल का बच्चा इस बेरहमी से पीटा गया था कि उसने कुछ दिनों बाद अस्पताल में दम तोड़ दिया। पुलिस ने उसकी झूठी पोस्ट मार्टम रिपोर्ट बनवाई, जिसमें मृत्यु का कारण निमोनिया लिखा गया है। पुलिस की ही अपराध शाखा ने अपनी रिपोर्ट में बच्चे की मौत को हत्या कहा पर उस पुलिस अफसर के खिलाफ कुछ करने के बजाय यह रिपोर्ट ही दबा दी गई। सहेली समेत कई संगठनों ने बार-बार ये तथ्य पुलिस कमिश्नर, उप राज्यपाल व गृह मंत्री के आगे रखे व न्याय की माँग की। पर इन बड़े अधिकारियों ने अपनी चुप्पी नहीं तोड़ी। अंत में हमें सर्वोच्च न्यायालय में अपील करनी पड़ी। पुलिस का इस निर्मम हत्या में स्पष्ट हाथ होने के बावजूद न तो पुलिस अफसर के खिलाफ प्रशासनिक कार्यवाही हो रही है न उसे अपराधी करार देकर फौजदारी मुकदमे में शामिल किया गया है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article179 — image 3",
+              "hi": "लेख 179 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -293,6 +362,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article179 — image 4",
+              "hi": "लेख 179 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दिल्ली पुलिस की आपत्कालीन सेवा सिर्फ अति विशिष्ट व्यक्तियों के लिए सीमित है। दूसरे लोग 100 नम्बर पर फोन करके इंतजार ही करते रहते हैं। अगर हम संकट की स्थिति से किसी औरत को निकालने के लिए पुलिस की मदद माँगते हैं तो अधिकांशतः साफ इंकार मिलता है, हाँलाकि सरकारी आदेश के अनुसार पुलिस को औरतों की संस्थाओं की मदद करनी चाहिए व मुश्किल में फँसी औरतों को निकालने में सहायता ही नहीं वाहन भी देने चाहिए।"
@@ -303,6 +389,23 @@
         "content": {
           "hi": "दहेज हत्या के मामले में पुलिस जो रास्ते अपनाती है उनसे उसकी सच्चाई पर शक होता है। आमतौर पर तहकीकात किए बगैर सबसे आसान रास्ता अपनाना चाहती है। मौत को हत्या बताने के बदले आत्महत्या अथवा दुर्घटना कहने की प्रवृत्ति रहती है। उदाहरण के तौर पर एक औरत की मृत्यु एक छोटे से घर के अकेले शौचालय में सुबह सात बजे के करीब हुई, घर के अन्य छः सदस्य उस वक्त बाहर जाने के लिए तैयार होने की गवाही दे रहे थे, पुलिस ने इसे आत्महत्या का मामला बताया। ऐसी बेतुकी बातें रिपोर्टों में आम दिखाई पड़ती हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article179 — image 5",
+              "hi": "लेख 179 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -329,6 +432,34 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article179 — image 6",
+              "hi": "लेख 179 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article179 — image 7",
+              "hi": "लेख 179 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "कुछ अच्छे अनुभवः"
@@ -345,107 +476,6 @@
         "content": {
           "hi": "पुलिस के सवाल पर हमें दो स्तर पर काम करने की आवश्यकता है। पहले तो हमें यह कोशिश करनी चाहिए कि पुलिस बर्बरता का कोई प्रकरण बगैर दोषियों को सजा दिए न खत्म हो। दूसरे हमें महिला अपराध शाखा की गतिविधियों पर नजर रखनी होगी। जिस संख्या में औरतें इस शाखा के पास पहुँच रही हैं, उससे स्पष्ट है कि पारिवारिक हिंसा में वृद्धि हो रही है। इसलिए इस शाखा के काम को ज्यादा चुस्त व औरतों के प्रति संवेदनशील बनाने की जरुरत है। इस काम को नारी संगठनों को हाथ में लेना होगा - व्यापक रूप से तो हम कुछ नहीं कर पाएंगे पर कुछ ईमानदार अफसरों के रवैये को हम जरुर बदल सकेंगे। भ्रष्टाचार व निष्क्रियता से निबटने के हमें अलग रास्ते खोजने होंगे।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article179 — image 1",
-              "hi": "लेख 179 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article179 — image 2",
-              "hi": "लेख 179 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article179 — image 3",
-              "hi": "लेख 179 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article179 — image 4",
-              "hi": "लेख 179 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article179 — image 5",
-              "hi": "लेख 179 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article179 — image 6",
-              "hi": "लेख 179 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article179 — image 7",
-              "hi": "लेख 179 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

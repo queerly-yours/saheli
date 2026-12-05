@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article521 — image 1",
+            "hi": "लेख 521 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The current situation is such that, on one side, stands the aggressive face of Hindutva; on the other are the minority and Dalit communities, who perceive their very existence to be under threat. Caught in the middle, women today are not only enduring every form of orthodoxy — bearing the burden of norms and ideals regarding clothing imposed by the self-appointed custodians of religion and society — but are also being further pushed back in their designated role as the 'bearers of tradition.' Furthermore, they are attacked in the name of 'community honor' - whether they are nuns in Bihar, Hindu women in Kashmir, Dalit women in Tamil Nadu, or Muslim women in Gujarat."
@@ -35,23 +52,6 @@
       "content": {
         "en": "The collusion of the state with religious forces, and society's silence on it, have left women — who demand equality — feeling disillusioned. These constitute grave challenges confronting our struggle against communalism."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article521 — image 1",
-            "hi": "लेख 521 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -67,6 +67,23 @@
         "content": {
           "hi": "1987 – देवराला में रूप कँवर की हत्या से यह बात साफ़ दिखी कि सती जैसी महिला विरोधी प्रथा को राज्य और धर्म के ठेकेदार बढावा देते हैं. सती के खिलाफ कानून होने के बावजूद इन सालों में सभी आरोपियों कों अदालत ने बरी कर दिया है. इस तरह की मिलीभगत के चलते यह कोई अचम्भे की बात नाही है कि महिला आन्दोलन के निरंतर संघर्ष के बावजूद आज  भी देश के कई हिस्सों में यह प्रथा प्रचलित है और मंदिरों में सती के महिममंदान का खूब व्यापार चल रहा है."
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article521 — image 1",
+              "hi": "लेख 521 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -85,23 +102,6 @@
         "content": {
           "hi": "धार्मिक ताकतों के साथ राज्य की मिलीभगत और इस पर समाज की चुप्पी ने समानता की मांग करती औरतों कों नाउम्मीद कर दिया है. सम्प्रदायवाद के खिलाफ हमारे संघर्ष के सामने ये गंभीर चुनौतियाँ हैं."
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article521 — image 1",
-              "hi": "लेख 521 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

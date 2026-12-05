@@ -1,17 +1,6 @@
 {
   "sections": [
     {
-      "type": "customYellowBox",
-      "items": [
-        {
-          "type": "paragraph",
-          "content": {
-            "en": "In early February, a mob stripped and beat up a 21 year old Tanzanian student in Bangalore, while the police looked on and did nothing. The incident took place after a resident of the area was run over by a car driven by a Sudanese man. The woman, who had absolutely nothing to do with the incident and was simply driving by with four of her friends, was dragged out of the vehicle along with her friends and the vehicle was set on fire. A person who tried to help her was also beaten up, and when she attempted to escape onto a bus, the passengers threw her out. The police, further, refused to file an FIR following the incident. This seems to have been part of a larger, concerted campaign against Africans in the area, since there were reports saying that attacks were being planned against African students studying in a nearby college. These acts of violence also often seem to be carried out with the involvement and sanction of local politicians. Several similar racist attacks on Africans have taken place in Bangalore over the last year - often with the police looking the other way and further harassing the victims of the attacks when they try to complain. The incident points to how both the state and civil society actors join hands in perpetrating humiliation and violence on historically marginalised communities, capitalising on prejudices prevalent against them, with certainty of impunity for their illegal and inhuman actions. It is through the continuation of such violence that these communities are compelled into silence."
-          }
-        }
-      ]
-    },
-    {
       "type": "imageCombo",
       "class": "newsletter-images newsletter-single",
       "content": [
@@ -27,21 +16,21 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "customYellowBox",
+      "items": [
+        {
+          "type": "paragraph",
+          "content": {
+            "en": "In early February, a mob stripped and beat up a 21 year old Tanzanian student in Bangalore, while the police looked on and did nothing. The incident took place after a resident of the area was run over by a car driven by a Sudanese man. The woman, who had absolutely nothing to do with the incident and was simply driving by with four of her friends, was dragged out of the vehicle along with her friends and the vehicle was set on fire. A person who tried to help her was also beaten up, and when she attempted to escape onto a bus, the passengers threw her out. The police, further, refused to file an FIR following the incident. This seems to have been part of a larger, concerted campaign against Africans in the area, since there were reports saying that attacks were being planned against African students studying in a nearby college. These acts of violence also often seem to be carried out with the involvement and sanction of local politicians. Several similar racist attacks on Africans have taken place in Bangalore over the last year - often with the police looking the other way and further harassing the victims of the attacks when they try to complain. The incident points to how both the state and civil society actors join hands in perpetrating humiliation and violence on historically marginalised communities, capitalising on prejudices prevalent against them, with certainty of impunity for their illegal and inhuman actions. It is through the continuation of such violence that these communities are compelled into silence."
+          }
+        }
+      ]
     }
   ],
   "sectionsByLanguage": {
     "hi": [
-      {
-        "type": "customYellowBox",
-        "items": [
-          {
-            "type": "paragraph",
-            "content": {
-              "hi": "30 जनवरी की रात को बेंगलुरू में एक 21 वर्षीय तंजानिया की महिला छात्रा के कपड़े फाड़ दिए गए और उसे पीटा गया। वहाँ पर मौजूद पुलिस और भीड़ चुपचाप यह सब देखती रही। यह सब उस घटना के बाद हुआ जिसमें एक सुडानी व्यक्ति द्वारा चलाई जा रही कार से उस इलाके का व्यक्ति कुचलकर मारा गया था। इस महिला का इस घटना से कोई लेना-देना नहीं था। वह केवल उस समय अपने चार दोस्तों के साथ अपनी कार में उस इलाके से गुजर रही थी। उसे और उसके दोस्तों को कार से घसीट कर बाहर निकाला गया और कार को आग लगा दी गई। एक व्यक्ति जिसने मदद करने की कोशिश की, उसे भी पीटा गया और जब उस महिला ने बचने के लिए एक बस में घुसना चाहा तो सवारियों ने उसे बाहर फेंक दिया। पुलिस ने इस घटना की रिपोर्ट दर्ज करने से मना कर दिया। ऐसा लगता है कि यह इस इलाके में अफ्रीकावासियों के खिलाफ पहले से चल रही मुहिम का ही हिस्सा था क्योंकि इससे पहले भी इस प्रकार की खबरें आई थी कि पास ही के एक कॉलेज में पढ़ने वाले अफ्रीकी छात्रों पर हमले की योजनाएं बनाई जा रही थीं। ये हिंसा की वारदातें अक्सर स्थानीय नेताओं की जानकारी और सहमति से होती है। पिछले साल भी बेंगलुरू में अफ्रीकी लोगों के ऊपर कई बार हमले हुए हैं जिसमें पुलिस ने कोई कार्यवाही नहीं की, बल्कि जब पीड़ितों ने शिकायत दर्ज करानी चाही तो उन्हीं को उत्पीड़ित किया गया। यह घटना इस बात को इंगित करती है कि राज्य एजेंसियां और समाज किस पर ऐतिहासिक रूप से हाशिए पर रह रहे समुदायों का अपमान और उन पर हिंसा करती है। इन समुदायों के खिलाफ समाज में व्याप्त पूर्वाग्रहों के चलते इन अमानवीय और गैरकानूनी गतिविधियों के लिए उन्हें दण्ड पाने का कोई डर नहीं रहता। इसी हिंसा के क्रम में औरतों पर खासतौर से यौनिक हिंसा की जाती है ताकि इन समुदायों की आवाज़ को बंद कर दिया जाए।"
-            }
-          }
-        ]
-      },
       {
         "type": "imageCombo",
         "class": "newsletter-images newsletter-single",
@@ -56,6 +45,17 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "customYellowBox",
+        "items": [
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "30 जनवरी की रात को बेंगलुरू में एक 21 वर्षीय तंजानिया की महिला छात्रा के कपड़े फाड़ दिए गए और उसे पीटा गया। वहाँ पर मौजूद पुलिस और भीड़ चुपचाप यह सब देखती रही। यह सब उस घटना के बाद हुआ जिसमें एक सुडानी व्यक्ति द्वारा चलाई जा रही कार से उस इलाके का व्यक्ति कुचलकर मारा गया था। इस महिला का इस घटना से कोई लेना-देना नहीं था। वह केवल उस समय अपने चार दोस्तों के साथ अपनी कार में उस इलाके से गुजर रही थी। उसे और उसके दोस्तों को कार से घसीट कर बाहर निकाला गया और कार को आग लगा दी गई। एक व्यक्ति जिसने मदद करने की कोशिश की, उसे भी पीटा गया और जब उस महिला ने बचने के लिए एक बस में घुसना चाहा तो सवारियों ने उसे बाहर फेंक दिया। पुलिस ने इस घटना की रिपोर्ट दर्ज करने से मना कर दिया। ऐसा लगता है कि यह इस इलाके में अफ्रीकावासियों के खिलाफ पहले से चल रही मुहिम का ही हिस्सा था क्योंकि इससे पहले भी इस प्रकार की खबरें आई थी कि पास ही के एक कॉलेज में पढ़ने वाले अफ्रीकी छात्रों पर हमले की योजनाएं बनाई जा रही थीं। ये हिंसा की वारदातें अक्सर स्थानीय नेताओं की जानकारी और सहमति से होती है। पिछले साल भी बेंगलुरू में अफ्रीकी लोगों के ऊपर कई बार हमले हुए हैं जिसमें पुलिस ने कोई कार्यवाही नहीं की, बल्कि जब पीड़ितों ने शिकायत दर्ज करानी चाही तो उन्हीं को उत्पीड़ित किया गया। यह घटना इस बात को इंगित करती है कि राज्य एजेंसियां और समाज किस पर ऐतिहासिक रूप से हाशिए पर रह रहे समुदायों का अपमान और उन पर हिंसा करती है। इन समुदायों के खिलाफ समाज में व्याप्त पूर्वाग्रहों के चलते इन अमानवीय और गैरकानूनी गतिविधियों के लिए उन्हें दण्ड पाने का कोई डर नहीं रहता। इसी हिंसा के क्रम में औरतों पर खासतौर से यौनिक हिंसा की जाती है ताकि इन समुदायों की आवाज़ को बंद कर दिया जाए।"
+            }
           }
         ]
       }

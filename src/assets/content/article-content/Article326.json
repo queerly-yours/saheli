@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article326 — image 1",
+            "hi": "लेख 326 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The following is the text of our joint leaflet that articulates our collective resolve."
@@ -35,6 +52,23 @@
       "content": {
         "en": "The Constitution of India guarantees all its citizens justice, liberty, equality and fraternity. As we work out the balance sheet of the year gone by, we ask: Have the elected representatives used their mandate to assure our basic rights and entitlements? Have they worked to ensure the dignity and integrity of all citizens irrespective of gender, caste, religion, class, dis/ability, region, sexuality and race? Have they done anything to reduce or eliminate the destructive politics that makes the most powerless - especially women and girls - vulnerable to patriarchal, casteist, communal and capitalist forces. On the contrary, what we see is an ominous gathering of divisive forces with regressive ideologies, armed with hatred that aims to fragment the society. These forces are destroying the lives and livelihoods of the most vulnerable communities including the poor, Dalits, Adivasis, Muslims, Queer and people with disabilities, while the powerful passively stand by and watch. It is extremely worrisome that India's richest 1% garnered as much as 73% of the total wealth generated in the country in 2017 (according to a new survey by international rights group Oxfam). This year's Union budget has cut its gender component from 0.69% to 0.65% of the GDP. While Nirbhaya fund remains largely unutilised, rape, rape culture and other manifestations of gender-based violence are increasing under the patronage of the current political dispensation whose own representatives blatantly continue to make misogynistic statements. Each passing day witnesses relentless attacks on the Constitution of India and its democratic and secular values."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article326 — image 2",
+            "hi": "लेख 326 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -267,34 +301,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article326 — image 1",
-            "hi": "लेख 326 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article326 — image 2",
-            "hi": "लेख 326 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -318,6 +324,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article326 — image 1",
+              "hi": "लेख 326 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "महिलाओं के समूहों का संयुक्त बयान"
@@ -336,9 +359,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article326 — image 2",
+              "hi": "लेख 326 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
-          "hi": "मिलकर हम मांगे !"
+          "hi": "मिलकर हम मांगे!"
         }
       },
       {
@@ -537,7 +577,7 @@
       {
         "type": "subHeading",
         "content": {
-          "hi": "मिलकर, हम विरोध करते हैं !"
+          "hi": "मिलकर, हम विरोध करते हैं!"
         }
       },
       {
@@ -593,34 +633,6 @@
         "content": {
           "hi": "हर्ष है! संघर्ष है"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article326 — image 1",
-              "hi": "लेख 326 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article326 — image 2",
-              "hi": "लेख 326 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

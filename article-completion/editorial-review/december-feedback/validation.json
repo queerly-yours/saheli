@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "jsonFilesParsed": 514,
+  "imageOnlyArticlesWithUnchangedBody": 273,
+  "article5WordVerifiedDemandCount": 8,
+  "article7VerseTextPreserved": true,
+  "imageReferencesPreservedExceptRequestedArticle3Removal": true,
+  "browserVerified": [
+    "Article5 bullets and closing prose",
+    "Article3 retained image references load",
+    "Article7 Hindi italic verse",
+    "Article4 all nine box headings purple and 18px",
+    "Hindi desktop title42px and subtitle22px"
+  ],
+  "mobilePreview": "Viewport override did not take effect; mobile visual verification remains pending",
+  "proofreading": "Not completed for collection; see queue",
+  "deployment": "Local only",
+  "productionBuild": "Passed; stylesheet warning 11.89 kB / 10 kB, below 12 kB error limit",
+  "headingCasingChecks": "Acronym, punctuation, hashtag and Hindi checks passed"
+}

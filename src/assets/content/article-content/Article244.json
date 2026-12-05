@@ -32,6 +32,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article244 — image 1",
+            "hi": "लेख 244 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The grave political situation in Burma and the difficulties and problems faced by the Burmese refugees, especially women, in India led many of these women to feel the need to forge linkages with Indian women's groups and civil society groups. To take this cause forward, various groups of Burmese women refugees across ethnic identities came together under the banner of Burmese Women from Delhi (BWD) on 28th March 2006. This coalition was aimed at promoting general awareness and consciousness regarding the situation in Burma, the plight of women in Burma and India, India's policy on Burma and to create linkages and connections with different women's organizations for support and campaign. More than 40 women participated, including 18 representatives of various Indian women's organizations and 20 Burmese women representing the different Burmese women's organizations. Saheli was also one of the participants and since then has developed close ties with the BWD, the result of which was the participation of ten Burmese women of the BWD in the 7th National Conference of Autonomous Women's Movements held at Calcutta in September 2006, at the conference, they held a workshop on the political situation in their homeland and the issues confronting them as refugees. At the conference, women's movements from all over India also stood in solidarity with their demand for the release of Daw Aung Sang Suu Kyi and the restoration of democracy in Burma."
@@ -54,6 +71,23 @@
       "content": {
         "en": "Limited health care and education of children were put forth as key issues by the women. Gynecological problems, blood pressure and anaemia are conditions often seen in the women, while the children suffer from malnutrition, vitamin deficiency, diarrhea, respiratory problems, and pneumonia. Siama Niang, a nurse working with WRWAB (Women’s Rights and Welfare Association of Burma), said, \"Most of us live in small single rooms with many people in it, so a lot of infections spread.\" She said that it is difficult to keep babies healthy because of this and also because the mothers do not get enough nutritionbefore or after child-birth, mostly owing to the lack of adequate resources. What makes the situation worse is the discrimination that they face when they go to government facilities like the Deen Dayal Upadhyay Hospital for treatment, the institution which has been given the primary responsibility to provide subsidized health care for these refugees."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article244 — image 2",
+            "hi": "लेख 244 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -80,6 +114,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article244 — image 3",
+            "hi": "लेख 244 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Shrimoyee Nandini, an independent lawyer, gave a rich and valuable overview of the legal rights that the Burmese, even as refugees, can access, such as Article 21 (Right to Life and Liberty), Article 22 (Right against Illegal Detention), Article 14 (Right to Equality) and Article 32 (Right to Approach the Supreme Court if any Fundamental Rights Are Violated). There is, however, a difference in where they can reside, work, etc., under the Foreigners Act, and Article 19 (Right to Reside Anywhere) is not applicable on them. The women refugees do have access to the judicial system in cases of rape (Section375/376), sexual harassment (Section 354 & 509) and domestic violence (Section 498 A). However, women more often do not file cases of domestic violence for fear of deportation of the perpetrator (who in many cases is a family member) if their refugee status has not come through."
@@ -96,6 +147,23 @@
       "content": {
         "en": "This was followed by other women’s groups talking about their line of work and offers to the Burmese women refugees to access their health, shelter and advocacy facilities. Sudha Tiwari from Shakti Shalini talked about the shelter in town that they run and offered to provide all the assistance possible with regard to shelter and legal aid. Next to speak was Elizabeth Vatsyayana from Aids Awareness Group (AAG), a group that continues to offer legal support to women in crisis and also works with the police in sensitizing them and facilitating the women’s cause. In an amusing yet caustic talk, Elizabethshared the frustrations of dealing with the police and its mechanisms on an everyday basis. Then Nandini Rao from Jagori spoke at length about their work related to counseling and providing support in case work. She also shared that the organization is in the process of preparing booklets outlining the basic laws in a simple, easy-to-understand language that women in general can use. She said that they could be translated and produced in Burmese as well. The presentations were followed by a discussion on various strategies that have been and can be implemented to deal with the issues presented."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article244 — image 4",
+            "hi": "लेख 244 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -120,62 +188,6 @@
       "content": {
         "en": "One realises by the end of such sharing with the Burmese women, that there is so much more to share, to understand, and to do together, to respond to the issues of the Burmese women and other refugee communities as progressive movements. More effective and focused follow up and solidarity is a critical need for all marginalised communities. Clearly, celebrating international Women's Day together, meeting to understand each other and joining each other’s events through the year are just the beginning."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article244 — image 1",
-            "hi": "लेख 244 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article244 — image 2",
-            "hi": "लेख 244 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article244 — image 3",
-            "hi": "लेख 244 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article244 — image 4",
-            "hi": "लेख 244 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -212,6 +224,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article244 — image 1",
+              "hi": "लेख 244 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "बर्मा की गंभीर राजनैतिक स्थिति और बर्मी शरणार्थियों के सामने प्रस्तुत कठिनाइयों और समस्याओं, खासतौर से बर्मी औरतों को पेश आ रही दिक्कतों के चलते इनमें बहुत सी औरतों को भारतीय महिला संगठनों और नागरी समूहों से संबंध स्थापित करने की जरूरत महसूस हुई। इस काम को आगे बढ़ाने के लिए बर्मी औरतों के कई समूह, जो विभिन्न बर्मी जातियों की महिलाओं के हैं, दिल्ली में 28 मार्च 2006 को 'दिल्ली की बर्मी महिलाएं’ (दि.ब.म.) के बैनर तले एकजुट हुए। इस संयुक्त मंच का मकसद है बर्मा की स्थिति, बर्मा और भारत में औरतों की स्थिति, बर्मा पर भारत की नीति के बारे में जागरूकता और जानकारी का प्रसार करना और विभिन्न महिला संगठनों के साथ, समर्थन और अभियान के लिए संबंध बनाना। इसमें 40 से अधिक औरतों ने भाग लिया, जिनमें विभिन्न भारतीय महिला संगठनों के 18 प्रतिनिधि और 20 विभिन्न बर्मी महिला संगठनों के 20 प्रतिनिधि शामिल थे। सहेली भी एक भागीदार थी और इसके बाद से उसने 'दिन' से निकट संबंध स्थापित किये हैं जिसके फलस्वरूप सितम्बर 2006 में कलकत्ता में हुए स्वायत्त महिला आंदोलनों के सातवें राष्ट्रीय सम्मेलन में 'दिबम' की दस बर्गी महिलाओं ने भाग लिया। सम्मेलन में उन्होंने अपनी मातृभूमि की मौजूदा राजनैतिक स्थिति और शरणार्थियों के रूप में अपने मुद्दों पर एक कार्यशाला आयोजित की। सम्मेलन में भारत भर के महिला आंदोलन आंग सान सूची की रिहाई और बर्मा में लोकतंत्र की बहाली की उनकी मांग के समर्थन में एकजुट खड़े हुए।"
@@ -234,6 +263,23 @@
         "content": {
           "hi": "महिलाओं ने बच्चों के लिए सीमित शिक्षा और स्वास्थ्य के मुद्दों को अहम बताया। महिलाओं में स्त्री रोग, उच्च रक्तचाप और एनीमिया अक्सर पाए जाते हैं जबकि बच्चे कुपोषण, विटामिन की कमी और निमोनिया से पीड़ित हैं। वीमेन्स राइट्स एंड वेल्फेयर एसोसिएशन ऑफ बर्मा (डब्ल्यु.आर. ए.बी.) की सदस्य और नर्स सियामा नियांग ने कहा, \"हममें ज्यादातर ऐसे हैं जो बहुत से लोग एक ही कमरे में रहते हैं। इसलिए संक्रमण काफी फैलते हैं। उन्होंने कहा कि इस कारण बच्चों को स्वस्थ रखना मुश्किल होता है और इसलिए भी कि मांओं को बच्चा जनने से पहले और बाद में पर्याप्त पोषण नहीं मिलता, ज्यादातर इसलिए कि उनके पास पर्याप्त साधन नहीं हैं। बदतर बात तो यह है कि दीनदयाल उपाध्याय अस्पताल जैसी सरकारी जगहों पर इलाज के लिए जाने पर उन्हें भेदभाव का सामना करना पड़ता है। इस अस्पताल को इन शरणार्थियों को रियायती इलाज मुहैया कराने की ज़िम्मेदारी सौंपी गयी है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article244 — image 2",
+              "hi": "लेख 244 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -260,6 +306,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article244 — image 3",
+              "hi": "लेख 244 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "एक और वकील, श्रीमोयी नंदिनी ने उन कानूनी अधिकारों का विस्तश्त और बहुत ही अच्छा खाका पेश किया जो बर्मी लोग शरणार्थियों की हैसियत से भी प्राप्त कर सकते हैं। जैसे कि धारा 21 (जीवन और स्वतंत्रता का अधिकार), धारा 22 (गैरकानूनी हिरासत के खिलाफ अधिकार) धारा 14 (समानता का अधिकार) और धारा 32 (मूलभूत अधिकारों के हनन की स्थिति में सीधे सर्वोच्च न्यायालय में जाने का अधिकार) के तहत कई अधिकार हैं। लेकिन वे कहां रह सकते हैं और काम कर सकते हैं आदि प्रश्नों पर विदेशी अधिनियम के तहत अलग प्रावधान हैं और धारा 19 ( कहीं भी रहने का अधिकार) उन्हें प्राप्त नहीं है। महिला शरणार्थियों को बलात्कार होने पर न्याय व्यवस्था तक पहुंच का अधिकार है ( धारा 375 / 376 ) | यौन उत्पीड़न (धारा 354 और 509) और घरेलू हिंसा (498 ए) के मामले में भी वे अदालत तक जा सकती हैं । लेकिन ज्यादातर मामलों में औरतें घरेलू हिंसा के मामले दर्ज नहीं कराती क्योंकि उन्हें डर रहता है कि हिंसा करने वाले को (जो अक्सर परिवार का ही सदस्य होता है) अगर शरणार्थी का दर्जा नहीं मिला है तो उसे वापिस भेज दिया जाएगा ।"
@@ -278,60 +341,9 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "स्वास्थ्य के मुद्दों पर चर्चा के दौरान, भागीदारों ने बर्मी शरणार्थियों द्वारा 1996 से जनकपुरी इलाके में एक क्लीनिक को चलाने में आने वाली चुनौतियों को विस्तार से बताया। जिसमें बर्मी डॉक्टर हफ्ते में तीन दिन बैठते थे। लेकिन किराये बढ़ गये और राष्ट्रीय स्वास्थ्य एवं शिक्षा समिति (एन.एच.आर.सी.) जो सलाना 50,000 रूपये की राशि देता है वह नाकाफी होने लगा है। इसलिए क्लिनिक लगभग बंद ही करना पड़ा है। फलस्वरूप इस बैठक में सुझाव आया कि सामुदायिक स्वास्थ्य और सामाजिक चिकित्सा का काम कर रहे लोग और संगठन एक जुट हो मुद्दों की पहचान करें और आगे बैठकें करें। जरूरी दवाओं और खाद्य पदार्थों की एक सूची बनाई जा सकती है ताकि बच्चों और गर्भवती महिलाओं का पोषण सुनिश्चित हो सके। यह सूची उन लोगों और संगठनों को दी जा सकती है जो मदद करना चाहते हैं।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हमने व्यापक राजनैतिक संदर्भ की भी चर्चा की, जिसमें बर्मी महिलाओं के संघर्ष को रखा जाना चाहिए। जैसा कि युरो-बर्मा कार्यालय की अचान मुगलेंग ने याद दिलाया कि बर्मा के शरणार्थियों के प्रति भारतीय राज्य की स्थिति दोधारी है। भारत ने कुछ बर्मी लोगों को राजनैतिक और आर्थिक शरण देने के बावजूद, बर्मा में सैनिक शासन के साथ सैन्य और आर्थिक संबंध बना रखे हैं, मूल रूप से चीन के खतरे के खिलाफ क्षेत्र में अपनी स्थिति को सुदृढ़ बनाने के लिए। दोनों सरकारें विद्रोही विरोधी कार्यवाहियों में मिलकर कार्य करती हैं। वैश्वीय स्तर पर बहुत से देश यह दोधारी खेल खेल रहे हैं, लोकतंत्र की बहाली के पक्ष में बात करते हैं लेकिन सैन्य शासन के साथ संबंध बनाये रख कर उसे वैधता भी प्रदान करते हैं। इस बढ़ती धारणा को कि जातीय (राष्ट्रीयताओं के बीच) मतभेद उस देश मे लोकतंत्र को टिकने नहीं देंगे एथिनक नैशनेलिटिज़ काउंसिल (ई.एन.ई.सी.) जैसी पहल कदमियों ने सफल चुनौती दी है !बर्मी औरतों के साथ इस आदान प्रदान के अंत तक यह महसूस होने लगा कि प्रगतिशील समुदायों के पास कितना कुछ है बांटने के लिए, समझने के लिए और मिल कर काम करने के लिए, बर्मी महिलाओं और अन्य शरणार्थी समुदायों के मुद्दों पर सभी हाशिए पर खड़े किये समुदायों के लिए यह आवश्यक है कि ज्यादा कारगर और केन्द्रित तरीके से गठबंधन बनाए जाए और आगे की कार्यवाहियों पर ध्यान दिया जाए। साफ है कि मिलकर अंतर्राष्ट्रीय महिला दिवस मनाना, एक दूसरे को समझने के लिए मिलना जुलना और पूरे साल एक दूसरे के कार्यक्रमों में शरीक होना इसकी बस शुरूआत ही है ।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article244 — image 1",
-              "hi": "लेख 244 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article244 — image 2",
-              "hi": "लेख 244 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article244 — image 3",
-              "hi": "लेख 244 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/4.jpg",
@@ -344,6 +356,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "स्वास्थ्य के मुद्दों पर चर्चा के दौरान, भागीदारों ने बर्मी शरणार्थियों द्वारा 1996 से जनकपुरी इलाके में एक क्लीनिक को चलाने में आने वाली चुनौतियों को विस्तार से बताया। जिसमें बर्मी डॉक्टर हफ्ते में तीन दिन बैठते थे। लेकिन किराये बढ़ गये और राष्ट्रीय स्वास्थ्य एवं शिक्षा समिति (एन.एच.आर.सी.) जो सलाना 50,000 रूपये की राशि देता है वह नाकाफी होने लगा है। इसलिए क्लिनिक लगभग बंद ही करना पड़ा है। फलस्वरूप इस बैठक में सुझाव आया कि सामुदायिक स्वास्थ्य और सामाजिक चिकित्सा का काम कर रहे लोग और संगठन एक जुट हो मुद्दों की पहचान करें और आगे बैठकें करें। जरूरी दवाओं और खाद्य पदार्थों की एक सूची बनाई जा सकती है ताकि बच्चों और गर्भवती महिलाओं का पोषण सुनिश्चित हो सके। यह सूची उन लोगों और संगठनों को दी जा सकती है जो मदद करना चाहते हैं।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमने व्यापक राजनैतिक संदर्भ की भी चर्चा की, जिसमें बर्मी महिलाओं के संघर्ष को रखा जाना चाहिए। जैसा कि युरो-बर्मा कार्यालय की अचान मुगलेंग ने याद दिलाया कि बर्मा के शरणार्थियों के प्रति भारतीय राज्य की स्थिति दोधारी है। भारत ने कुछ बर्मी लोगों को राजनैतिक और आर्थिक शरण देने के बावजूद, बर्मा में सैनिक शासन के साथ सैन्य और आर्थिक संबंध बना रखे हैं, मूल रूप से चीन के खतरे के खिलाफ क्षेत्र में अपनी स्थिति को सुदृढ़ बनाने के लिए। दोनों सरकारें विद्रोही विरोधी कार्यवाहियों में मिलकर कार्य करती हैं। वैश्वीय स्तर पर बहुत से देश यह दोधारी खेल खेल रहे हैं, लोकतंत्र की बहाली के पक्ष में बात करते हैं लेकिन सैन्य शासन के साथ संबंध बनाये रख कर उसे वैधता भी प्रदान करते हैं। इस बढ़ती धारणा को कि जातीय (राष्ट्रीयताओं के बीच) मतभेद उस देश मे लोकतंत्र को टिकने नहीं देंगे एथिनक नैशनेलिटिज़ काउंसिल (ई.एन.ई.सी.) जैसी पहल कदमियों ने सफल चुनौती दी है!बर्मी औरतों के साथ इस आदान प्रदान के अंत तक यह महसूस होने लगा कि प्रगतिशील समुदायों के पास कितना कुछ है बांटने के लिए, समझने के लिए और मिल कर काम करने के लिए, बर्मी महिलाओं और अन्य शरणार्थी समुदायों के मुद्दों पर सभी हाशिए पर खड़े किये समुदायों के लिए यह आवश्यक है कि ज्यादा कारगर और केन्द्रित तरीके से गठबंधन बनाए जाए और आगे की कार्यवाहियों पर ध्यान दिया जाए। साफ है कि मिलकर अंतर्राष्ट्रीय महिला दिवस मनाना, एक दूसरे को समझने के लिए मिलना जुलना और पूरे साल एक दूसरे के कार्यक्रमों में शरीक होना इसकी बस शुरूआत ही है ।"
+        }
       }
     ]
   }

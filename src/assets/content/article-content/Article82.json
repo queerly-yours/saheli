@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article82 — image 1",
+            "hi": "लेख 82 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We must also be alert to the fact that when the issue of U.C.C. is raised by communal parties of the majority Hindu community the Muslims being a minority community feel under attack, withdraw and the voice of reform within the community is completely silenced. The communalists demand for a U.C.C. is borne not out of sympathy for women but rather antipathy towards all Muslims. It is therefore necessary for women’s groups to make their position distinct from the communal parties, approach women of the minority community with sensitivity and to forge alliances on the issue of E.C.C.",
@@ -111,23 +128,6 @@
         "en": "We feel that a campaign for an Egalitarian Civil Code is an urgent and important one. As part of our effort we organised a discussion with some students of Janki Devi College and spoke about the discriminatory aspects of various personal laws. The response of the students was quite enthusiastic and they were keen to learn more about their rights or the lack of them. We shall be continuing the campaign by attempting dialogue with women, students and other groups. We are also preparing an information booklet and a poster exhibition. In our effort for justice and equity in law we are also trying to coordinate with other women’s groups, democratic rights groups and anti-communal forces, so as to make our campaign broad based.",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article82 — image 1",
-            "hi": "लेख 82 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -197,6 +197,23 @@
         "content": {
           "hi": "आज देश की राजनीति पर दक्षिणपंथी, साम्प्रदायिक और फांसीवादी दलों का प्रभाव बढ़ रहा है। पिछले कई वर्षों से चुनावी राजनीति धर्म के गणित से प्रभावित है। धार्मिक नेताओं का सामाजिक और राजनैतिक क्षेत्रों में प्रभाव और नियंत्रण बढ़ता जा रहा है। औरतों के लिए यह विशेष रूप से चिंता का विषय है, क्योंकि अनुभव यह बताता है कि जब भी धर्म गुरुओं के हाथ में सत्ता आई है, उसका पहला शिकार स्त्रियां और उनके अधिकार हुए हैं। धर्म का इस्तेमाल पुरुषों के औरतों पर नियंत्रण के वैधीकरण के लिए किया गया है। उदाहरण के लिए आनन्दपुर साहिब प्रस्ताव में यह कहा गया कि (1) लड़कियों को सम्पत्ति में हिस्सा नहीं मिलना चाहिए और (2) विधवा को अपने पति के भाई से विवाह करना चाहिए। ये दोनों ही प्रावधान औरतों को पारिवारिक सम्पत्ति से बेदखल करने और पुरुषों को सम्पत्ति पर पूर्ण नियंत्रण और एकाधिकार देने के लिए थे।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article82 — image 1",
+              "hi": "लेख 82 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -286,23 +303,6 @@
         "content": {
           "hi": "इन परिस्थितियों में समान कानून संहिता के लिए अभियान बहुत जरूरी है। इसलिए हमने जानकी देवी कालेज में छात्राओं और अध्यापकों के साथ में एक चर्चा आयोजित की। इस चर्चा के दौरान हमने उनसे निजी कानूनों के बारे में बताया और इन कानूनों के भेदभाव पूर्ण पक्षों पर बातचीत की। छात्राओं की प्रतिक्रिया बहुत ही उत्साहवर्द्धक थी। वे परिवार में अपने अधि कारों और अपनी दोयम स्थिति समझने के लिए बेहद इच्छुक थीं। इसी प्रकार की परिचर्चाएं हम अन्य कालेजों, छात्राओं, अध्यापकों और महिलाओं के बीच शुरू करना चाहते हैं। इस विषय पर हम एक पुस्तिका और प्रदर्शनी भी तैयार कर रहे हैं। कानून में समानता और न्याय के लिए संघर्ष में हम अन्य महिला संगठनों, जनाधि कार समूहों और साम्प्रदायिकता विरोधी ताकतों के साथ जुड़ कर अपने अभियान को और अधिक विस्तृत करने प्रयत्न कर रहे हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article82 — image 1",
-              "hi": "लेख 82 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

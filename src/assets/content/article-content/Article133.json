@@ -66,6 +66,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article133 — image 1",
+            "hi": "लेख 133 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We had a fairly clear idea about what we wanted to say, but weren't so sure about how to say it. But the fact was, we were even clearer about what we DID NOT want to show. For instance, we did not want to show sob stories of women as victims, or miserable, hopeless situations. Nor did we want to show pat solutions to the problem. We wanted to try to present the complexity, the subtlety, the nuances. We didn't want to show women as sexless creatures or outraged prudes straight out of hindi movies — the ‘Shut up! Eediot! Battameezl’ variety. But we did want to forcefully depict the violence, humiliation and terror brought upon by acts of sexual harassment."
@@ -123,6 +140,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article133 — image 2",
+            "hi": "लेख 133 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -235,6 +269,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article133 — image 3",
+            "hi": "लेख 133 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Reaching out to Women in Different Workplaces"
@@ -249,7 +300,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "The discussion was free-ﬂoating, with many of them recounting instances they had to deal with. The prisoner-like existence they led — restricted, in someone else's home, cut off from their community, family and friends, being locked up in the house purportedly for their own safety, denied of even basic food, leave aside choice tit-bits. A loss of liberty and a complete absence of privacy, they had no life of their own. In simple, hesitant sentences, they articulated the alienation and isolation they experienced. They also spoke about many subtle forms of harassment we had never thought about. For instance, one young woman recounted how the teenage son of the house where she was working came and slept on the sofa close to where she was sleeping. She perceived this as testing the water, and felt threatened by the possibility of molestation in the future. She decided not to tolerate it, and asked the Sangham to change her placement."
+        "en": "The discussion was free-floating, with many of them recounting instances they had to deal with. The prisoner-like existence they led — restricted, in someone else's home, cut off from their community, family and friends, being locked up in the house purportedly for their own safety, denied of even basic food, leave aside choice tit-bits. A loss of liberty and a complete absence of privacy, they had no life of their own. In simple, hesitant sentences, they articulated the alienation and isolation they experienced. They also spoke about many subtle forms of harassment we had never thought about. For instance, one young woman recounted how the teenage son of the house where she was working came and slept on the sofa close to where she was sleeping. She perceived this as testing the water, and felt threatened by the possibility of molestation in the future. She decided not to tolerate it, and asked the Sangham to change her placement."
       }
     },
     {
@@ -287,6 +338,23 @@
       "content": {
         "en": "The occasions where we were left with a feeling that the play had not clicked, were times of reflection. Intense post-mortems followed. Was it our acting, was it the noisy surroundings, was the issue not important? Or what?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article133 — image 4",
+            "hi": "लेख 133 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -343,6 +411,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article133 — image 5",
+            "hi": "लेख 133 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Another striking aspect of the reactions to our play was the difference between men’s and women's reactions. The ‘absence’ of male characters in the play was often commented upon. Mostly by men. ‘lt is not clear what is happening; the harassment will be more evident if you show a man, etc.’"
@@ -357,7 +442,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Another related point is - why is there this standard comment that women will ‘misuse’ such laws’? ls it movies? But there are hundreds of ﬁlms with women getting raped, and only one or two where the hero is falsely accused by a vamp. But, the point which came up is that men identify with heroes in ﬁlms, so if even one hero is maligned by a false case, men empathise deeply."
+        "en": "Another related point is - why is there this standard comment that women will ‘misuse’ such laws’? ls it movies? But there are hundreds of films with women getting raped, and only one or two where the hero is falsely accused by a vamp. But, the point which came up is that men identify with heroes in films, so if even one hero is maligned by a false case, men empathise deeply."
       }
     },
     {
@@ -387,7 +472,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "The discussion on redressal mechanisms and complaints committees was particularly complex. In many situations, it was purely abstract, since there was no semblance of a complaints committee. in others, the speciﬁc committee existing in the workplace limited the discussion to the working of that particular committee, rather than allowing the discussion to go into the utility of legal mechanisms in general. The issue of dealing with individual cases of sexual harassment was also difficult. The discussions often led to a quest for the mythical ‘perfect solution.‘"
+        "en": "The discussion on redressal mechanisms and complaints committees was particularly complex. In many situations, it was purely abstract, since there was no semblance of a complaints committee. in others, the specific committee existing in the workplace limited the discussion to the working of that particular committee, rather than allowing the discussion to go into the utility of legal mechanisms in general. The issue of dealing with individual cases of sexual harassment was also difficult. The discussions often led to a quest for the mythical ‘perfect solution.‘"
       }
     },
     {
@@ -401,79 +486,6 @@
       "content": {
         "en": "We felt that the play has potential to raise the issue with a diverse cross-section of people - from domestic workers to academics, nurses to factory workers. There is a possibility of working towards creating some kind of mechanism to deal with sexual harassment at the workplace."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article133 — image 1",
-            "hi": "लेख 133 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article133 — image 2",
-            "hi": "लेख 133 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article133 — image 3",
-            "hi": "लेख 133 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article133 — image 4",
-            "hi": "लेख 133 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article133 — image 5",
-            "hi": "लेख 133 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -527,6 +539,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article133 — image 1",
+              "hi": "लेख 133 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अपने अभ्यास सत्र के दौरान हमने नाटक के भागों को तैयार करने का प्रयास किया। सबसे कठिन था घिसी पीटी बातों को नाटक से दूर रखना। हमें यह भी स्पष्ट था कि हम अत्याचारी को या यौन अत्याचार की वास्तविक घटना को न दिखाएं ताकि नाटक सिनेमा के बलात्कार वाले दृश्यों जैसा उत्तेजित करने का माध्यम न बने और न ही यौन अत्याचार की परिभाषा ही हमारे द्वारा सीमित हो। परन्तु इसे साकार कैसे किया जाए यह दुविधा थी । रास्ता तब साफ हुआ जब घर में काम करने वाली औरत का दृश्य तैयार किया गया। एक सहेली का कहना था कि वह रौंगटे खड़े कर देने वाला था। लम्बी खामोशी। रूकी सांसें। भर्राए गले। उस छोटी सी काम वाली की लाचारी, उसका डर जब घर के 'अंकल' ने उस पर अत्याचार किया, एक अकेलापन और यह अंदेशा कि 'आंटी' कभी उसका विश्वास नहीं करेगी। महत्वपूर्ण था उस अत्याचारी पुरूष का न दिखना, मगर फिर भी उसकी मौजूदगी का बराबर एहसास होना। हम सबको पता था कि वह है। कामवाली को पता था कि वह है, उसका पीछा करते हुए, उसके ब्लाउज में झांकते हुए और उसे पकड़ते हुए। उसके बाद आये बाकी दृश्य- सेक्रेटरी का, नर्स का। हमने प्रयास किया कि ऐसे दृश्य तैयार करें जो जहां नाटक पेश हो रहा हो उस अनुसार उसमें डाले जा सकें- कॉलेज के विद्यार्थियों के लिए विद्यार्थी का दृश्य और मजदूर यूनियन के लिए फैक्टरी मजदूर का दृश्य।"
@@ -541,7 +570,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "एक और चुनौती थी यौन अत्याचार पर सुप्रीम कोर्ट के दिशानिर्देश दर्शाना! बिना उसे सभी सवालों के जवाब बना कर बल्कि एक फायदेमंद औज़ार बना कर। इसे कैसे किया जाए ? हम नाटक के माहौल को और खुद को भी व्यंग के द्वारा हल्का भी रखना चाहते थे। एक बहुत ही संजीदा मुद्दे का इस प्रकार पेश करना काफी चुनौती का काम था।"
+          "hi": "एक और चुनौती थी यौन अत्याचार पर सुप्रीम कोर्ट के दिशानिर्देश दर्शाना! बिना उसे सभी सवालों के जवाब बना कर बल्कि एक फायदेमंद औज़ार बना कर। इसे कैसे किया जाए? हम नाटक के माहौल को और खुद को भी व्यंग के द्वारा हल्का भी रखना चाहते थे। एक बहुत ही संजीदा मुद्दे का इस प्रकार पेश करना काफी चुनौती का काम था।"
         }
       },
       {
@@ -555,6 +584,23 @@
         "content": {
           "hi": "नाटक बन कर तैयार होने में करीब चार महीने लगे जो वास्तव में एक लम्बा समय नहीं था यदि हम 'सहेली' के स्वरूप को देखें। सहेली की सदस्याएं और बाहर से जुटी सभी औरतें नौकरियां कर रही थीं जिन्हें अपनी नौकरियों और 'सहेली' के दूसरे कामों से समय निकालना, पीठ दर्द, एड़ियों में और घुटनों में चोटें माहवारी से जुटी अनेक तरह की समस्याओं से जूझना था। अचानक ही जोश और फिर कुछ समय तक ऐसा ठहराव लगता था कि कुछ नहीं होगा। समय सीमाएं आई और गई, निमंत्रण आए, परन्तु नाटक अपने समय पर ही तैयार हुआ। मगर इंतज़ार का फल मीठा रहा । हमारे बीच में दबे हुए हुनर बाहर निकले और अपने बीच हमने पाए - गीतकार, संगीतकार, लेखक, वेषभूषा तैयार करने वाले और नर्तक। एक सहेली की दस वर्षीय बेटी ने भी नाटक के लिए कुछ बोल दिए। हमारे बीस मिनट के नाटक में थे रंग-बिरंगे कपड़े- हम उन खादी के एकरंगीय कुर्तों से जो हमेशा से ही नुक्कड नाटक की वेशभूषा रही है से अलग दिखना चाहते थे, और जोश भरे गाने। एक दोस्त द्वारा बजाया गया मेंडोलिन, रिहर्सल और पहली पेशकश के दौरान बहुत काम आया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article133 — image 2",
+              "hi": "लेख 133 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -679,6 +725,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article133 — image 3",
+              "hi": "लेख 133 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "बाद में चली चर्चाओं में कईयों ने अपनी आपबीती सुनाई। कैदियों सा जीवन, रोकटोक, पराया घर, अपने परिवार, दोस्त और समुदाय से दूर, घर में बन्द, पौष्टिक भोजन का भी न मिलना। आजादी का छिन जाना और अपनी कोई निजी जिन्दगी का न होना। हिचकिचाकर सीधे शब्दों में अपने अकेलेपन के अनुभव उन्होंने बताए। उन्होंने कई छोटे छोटे अत्याचार के किस्से भी सुनाए। एक ने बताया कि जिस घर में वह काम करती थी, उस घर का बेटा जहां वह सो रही थी, उसके पास के सोफे पर आकर सो गया। उसे खतरे का अंदेशा हुआ और लगा कि जैसे उसे परखा जा रहा हो कि क्या वह यौन अत्याचार बरदाश्त कर पाएगी। उसने निर्णय लिया कि वह यह नहीं सहेगी और उसने संगम की मदद से दूसरा काम ढूंढ लिया। आखिर में हमेशा की तरह वह कठिन सवाल  कि यौन अत्याचार के बारे में क्या करें फिर उभर कर आया। इससे निपटने के लिए रास्तों पर चर्चा हुई। कई सुझाव आएं जैसे कि यूनियन को मालिक से बात करनी चाहिए, मामला वहीं निपटाना चाहिए और कामवाली को उस जगह से हटा लेना चाहिए। एक सुझाव यह भी आया कि एक दूसरे की ख़बर रखी जानी चाहिए, सबको एक दूसरे को फोन करने की बारी-बारी जिम्मेदारी दी जाए और अगर मालिक कामवाली को फोन न दे तो समझो कि कुछ गड़बड़ है। उनके साथ सम्पर्क ने हम पर गहरी छाप छोड़ी। हम में से कुछ के लिए कामवालियों की इस नए जमाने की गुलामी को समझने का यह पहला अनुभव था। हालांकि इनके सम्पर्क में आना हमारी रोजमर्रा की जिन्दगी का हिस्सा है लेकिन इस चर्चा ने मानो हमारी आंखें खोल दीं। कईयों के मन में कामवालियों की यूनियन बनाने का बीज पनपने लगा।"
@@ -727,6 +790,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article133 — image 4",
+              "hi": "लेख 133 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हमें यह भी एहसास हुआ कि हमारा नाटक, नुक्कड़ों में नहीं किया जा सकता। उसके बाद हमने फैसला किया कि नाटक वहीं करेंगे जहां दर्शक नाटक देखने के लिए पहले से ही जमा हों, न कि हमें उन्हें बुलाना पड़े। अपनी सीमित शक्ति को पहचानते हुए हमने सोचा कि नाटक वहीं करें जहां बहस करने की संभावना हो और जो स्थानीय समूहों व संगठनों द्वारा आगे ले जाई जा सके या फिर शायद खुद हम वहां जा सकें किसी और समय।"
@@ -763,6 +843,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article133 — image 5",
+              "hi": "लेख 133 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "एक बार हम अपनी प्रस्तुति करने के बाद बैठे हुए थे और सोच रहे थे कि आदमी इस बात से क्यों परेशान होते हैं कि अत्याचारी को नहीं दिखाया जाता। एक तर्क यह हो सकता है कि अगर एक अत्याचारी होता तो पुरूष दर्शक अपने आप को उससे अलग मान कर ‘बुरा' करार दे सकते थे और अपने आप को समझा सकते थे कि वह मैं नहीं हूं। परन्तु आदमी की मौजूदगी का सिर्फ एहसास, जो कि डरावना, क्रूरतापूर्ण और असुरक्षित महसूस कराने वाला हो, उसे देख कर आदमी मजबूर हो जाते हैं, रूक कर सोचने के लिए कि उनमें से हरेक का प्रभाव अपने आसपास की औरतों पर क्या है। एक और जुड़ा हुआ सवाल- यह सवाल हमेशा क्यों उठता है कि औरतें इस कानून का नाजायज फायदा उठाएंगी? क्या यह फिल्मों की वजह से है? परन्तु कई सौ फिल्में हैं जिसमें औरतों पर होने वाले बलात्कार को दिखाया जाता है और ऐसे भी दृश्य दिखाये जाते हैं जहां खलनायिका नायक पर गलत इल्ज़ाम लगाती है। परन्तु यह बात निकल कर आयी कि आदमी अपने आप को हीरो के रूप में देखते हैं और एक भी हीरो बदनाम होता है तो आदमी उसी से सहानुभूति रखते हैं।"
@@ -783,7 +880,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "तो क्या हम जो करने चले थे, क्या हम कर सके ? पता नहीं, पर क्या कुछ प्रस्तुतियों के बाद हमारे चेहरे पर जो खुशी थी उसका कुछ मतलब था? सहेली के लिए क्या उसकी कुछ सार्थकता थी? इस समूचे प्रयास ने काम की जगह पर यौन अत्याचार के मुद्दे को आगे ले जाने में कितनी मदद की?"
+          "hi": "तो क्या हम जो करने चले थे, क्या हम कर सके? पता नहीं, पर क्या कुछ प्रस्तुतियों के बाद हमारे चेहरे पर जो खुशी थी उसका कुछ मतलब था? सहेली के लिए क्या उसकी कुछ सार्थकता थी? इस समूचे प्रयास ने काम की जगह पर यौन अत्याचार के मुद्दे को आगे ले जाने में कितनी मदद की?"
         }
       },
       {
@@ -821,79 +918,6 @@
         "content": {
           "hi": "(नोट: “माहौल बदलना है” का आलेख 30 रुपये सहयोग देकर प्राप्त किया जा सकता है। इसमें डाकखर्च भी शामिल है।)"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article133 — image 1",
-              "hi": "लेख 133 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article133 — image 2",
-              "hi": "लेख 133 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article133 — image 3",
-              "hi": "लेख 133 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article133 — image 4",
-              "hi": "लेख 133 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article133 — image 5",
-              "hi": "लेख 133 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

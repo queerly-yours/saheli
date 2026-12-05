@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article169 — image 1",
+            "hi": "लेख 169 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "It is not easy for us to deal with our dissatisfactions about the organisation and its work. Self-criticism ranges from lack of closer personal ties within the group to non-fulfilment of the political objectives of the organisation."
@@ -43,10 +60,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article169 — image 2",
+            "hi": "लेख 169 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "I feel strong bonds with Saheli mainly due to our non-hierarchical structure and self-supporting character of functioning. This has facilitated autonomy of work, constructive criticism, self criticism and integration of new volunteers. But the sustenance of this type of functioning has itself become a struggle. And this has affected our work too. Despite the fact that Saheli has responded to wide ranging issues, campaigns and supported the struggle of other movements, our direct interaction with women has decreased over the years. This is an area we need to respond to urgently. This has become all the more important because of communal and criminal forces, foreign money, privatisation and state and NGO co-option of women's issues and people's issues- creating divisions in various struggles. The women's movement is faced with serious challenges that we need to take up."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article169 — image 3",
+            "hi": "लेख 169 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -89,6 +140,23 @@
       "content": {
         "en": "reach out to mass organisations and make alliances which will help us stand firm against marginalisation. The women's movement faces co-option rather than suppression. We need to take stock and develop a clear strategy."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article169 — image 4",
+            "hi": "लेख 169 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -151,6 +219,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article169 — image 5",
+            "hi": "लेख 169 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Saheli was not, and it still is not, an organisation which took political questions lightly. There have been heated discussions over issues as wide-ranging as organisational structure, funding politics, government programmes and the role of law in the process of change. We also debated the need to continue with or stop individual support work - the debate continues. Apart from a basic understanding of feminist politics, the organisation remains very open to discussions both within the group and with other groups."
@@ -167,6 +252,23 @@
       "content": {
         "en": "Despite all this, Saheli endures. It remains a group that strives for change. And it this striving which, I always felt, keeps it going despite all those stressful moments which surfaced from time to time, and are the real test of a group. That is why perhaps, I remain in it - despite all the stress it involves. I live my hopes for change through it, and wish that I do not give up."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article169 — image 6",
+            "hi": "लेख 169 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -197,6 +299,23 @@
       "content": {
         "en": "Wherever I see myself today is largely due to Saheli. At the same time, maybe as an absolute opposite, the style of being 'constantly in a mess' leaves me very cross at times and very despondent. By and large, Saheli is a mass of contradictions and I do believe we need to identify our bottomline."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article169 — image 7",
+            "hi": "लेख 169 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -265,6 +384,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article169 — image 8",
+            "hi": "लेख 169 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "-Vineeta"
@@ -299,118 +435,6 @@
       "content": {
         "en": "identify my politics through Saheli. The organisation does not cramp me in any way- I have always felt accepted here from day one. Therefore, the limitations of Saheli seem secondary to me."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article169 — image 1",
-            "hi": "लेख 169 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article169 — image 2",
-            "hi": "लेख 169 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article169 — image 3",
-            "hi": "लेख 169 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article169 — image 4",
-            "hi": "लेख 169 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article169 — image 5",
-            "hi": "लेख 169 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article169 — image 6",
-            "hi": "लेख 169 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article169 — image 7",
-            "hi": "लेख 169 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article169 — image 8",
-            "hi": "लेख 169 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -432,6 +456,23 @@
         "content": {
           "hi": "हालांकि स्वास्थ्य, हिंसा व निजी कानूनों के क्षेत्र में हम निरंतर काम करने की कोशिश करते हैं, पर कई बार हमें यह काम छोड़कर तात्कालिक मुद्दों पर ध्यान देना पड़ता है। कौन से काम पर ज्यादा ध्यान दिया जाए यह प्राथमिकता प्रायः सदस्याओं की रूचि व उनकी मेहनत पर निर्भर करती है, और इस बात पर कि हम मिल- बांटकर कितना बोझ उठा सकते हैं। अलग-अलग समय की उपलब्धि, अलग-अलग कार्यकुशलता व रूचि रखने वाली सहेलियों के काम का समन्वय एक चुनौती है, जिसे सदस्याओं की वैयक्तिक जरूरतों को ध्यान में रखते हुए संवेदनशीलता के साथ निपटाना पड़ता है। पिछले चार सालों से हममें से किसी ने सहेली को अपना पूरा समय नहीं दिया है, अतः नए मुद्दों को उठाना व अपने काम को जारी रखना मुश्किल रहा है। नई सदस्याओं को जुड़ पाने में ज्यादा समय लगता है। उन्हें एक अस्त-व्यस्त ऑफिस व अस्पष्ट भूमिकाओं को झेलना पड़ता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article169 — image 1",
+              "hi": "लेख 169 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -456,6 +497,23 @@
         "content": {
           "hi": "मेरा सहेली के साथ बहुत ही गहरा रिश्ता है, क्योंकि यहां ऊंच-नीच का कोई चक्कर नहीं है व सब लोग अपना काम खुद करते हैं। यह माहौल काम में स्वायत्तता, रचनात्मक आलोचना व आत्म-आलोचना को सुनिश्चित करता है। और नए कार्यकर्ताओं को जुड़ने में मदद देता है, लेकिन काम के इस ढर्रे को जारी रख पाना अपने-आप में एक जद्दोजहद है और इसने हमारे काम पर भी असर डाला है। हालांकि सहेली विभिन्न प्रकार के मुद्दों पर प्रतिक्रियाएं व्यक्त करती रही है, अभियान चलती रही है और दूसरे आंदोलनों का समर्थन करती रही है, फिर भी महिलाओं के साथ हमारा सीधा संपर्क पिछले कई वर्षो से घटता गया है। इस दिशा में हमें फौरन कुछ न कुछ करना होगा। ऐसा करना इसलिए भी जरूरी बन गया है क्योंकि सांप्रदायिक व अपराधिक ताकतों, विदेशी पैसे और राज्य व गैर-सरकारी संगठनों द्वारा महिलाओं व अवाम के मुद्दों को अगवा कर लेने की कोशिशों के चलते विभिन्न संघर्षो के भीतर दरार पड़ने लगी है। नारी आंदोलन के सामने कई गंभीर चुनौतियां खड़ी हैं और हमें उनका मुकाबला करना होगा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article169 — image 2",
+              "hi": "लेख 169 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -503,6 +561,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article169 — image 3",
+              "hi": "लेख 169 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -570,6 +645,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article169 — image 4",
+              "hi": "लेख 169 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "सहेली ऐसा संगठन है जिसने राजनीतिक प्रश्नों को हमेशा गम्भीरता से लिया है। सांगठनिक ढांचा, अनुदान की राजनीति, सरकारी कार्यक्रम और बदलाव की प्रक्रिया में कानून की भूमिका जैसे व्यापक मुद्दों पर गर्मा-गर्म बहसें चलती रही हैं। हम इस मुद्दे पर भी बहस करते रहे हैं कि हम को मदद देने का काम जारी रखना चाहिए या नहीं यह बहस आज भी चालू है। नारीवादी राजनीति की बुनियादी सोच को छोड़ कर सहेली अन्य मुद्दों पर संगठन के भीतर और बाहर दूसरे संगठनों साथ खुले मन से बहस के लिए हमेशा तैयार रही है।"
@@ -586,6 +678,23 @@
         "content": {
           "hi": "इन सबके बावजूद सहेली जिन्दा है। न सिर्फ जिन्दा है बल्कि एक समूह के रूप में बदलाव के लिए प्रयत्नशील है। मैं हमेशा से यह मानती रही हूं कि यह प्रयत्न सहेली को इन तनाव के क्षणों में भी आगे बढ़ने की प्रेरणा देता रहता है। समय-समय पर उभरने वाले ये तनाव किसी समूह के लिए असल में इम्तिहान की घड़ियां हैं। शायद इसी वजह से मैं तमाम तनावों के बावजूद इसके साथ जुड़ी हुई हूं। बदलाव की मेरी उम्मीदें इसी पर टिकी हैं और मेरा विश्वास है कि मैं इसी तरह जुड़ी रहूंगी। सहेली होना अपने आप में किसी चुनौती से कम नहीं है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article169 — image 5",
+              "hi": "लेख 169 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -608,9 +717,26 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "मैं सहेली से उस समय जुड़ी थी जब हम मिलकर इसकी रचना कर रहे थे और शायद तब ही अलग होंऊगीं जब मैं अथवा सहेली रहे ही नहीं। आकर जो मैंने सीखा वह मेरे लिए एक अनोखा अनुभव रहा हिंदी में लेखन करने से लेकर मंच पर खड़े होकर भाषण देने तक। गाने स्टूडियो में टेप करने से लेकर ड्राइंग बनाने तक। शुरू किया इंजीनियर होने से पर १० साल में आयुर्विज्ञान संबंधी शोध करने ही न लगी बल्कि खुद अब डायफ्राम के प्रचलन में लगी हूं। दोस्तियां हुई अपने से २० वर्ष बड़ी औरतों से लेकर १७ वर्ष छोटी औरतों तक। खत्म हुए मेरे शिक्षा के पूर्वाग्रह जहां हम मान लेते थे कि रणनीति हमारे जैसे अफसर ही तय करेंगे बाकि तो हुक्म मानने के सिवा कुछ कर ही नहीं सकते थे। हां सहेली आकर मैंनें सभा में बोलना ही नहीं, दरी बिछाना भी सीखा है। पर जब मुझे अपने पर नहीं सहेली पर लिखना हो तो मेरी कलम रूक जाती है सहेली तो मेरी सांस में है कभी गर्मी का अंत दिखाती पुरवाई तो कभी धूल का अंधड़ !... बहुत बड़ा तो हम कुछ हासिल नहीं कर पाते पर छोटी-छोटी प्रशंसा अवश्य हमें कोशिश करते रहने का दम देती है। हमने चुना है एक कठिन रास्ता... सामूहिक निर्णय प्रक्रिया अपनाने का, कभी-कभी इससे नई ताकत मिलती है पर कभी-कभी हम मनमानी भी करते हैं। कभी-कभी खूब जोर-शोर से काम होता है और अपनी एकता का जबरदस्त अहसास होता है तो कभी-कभी 'सहेली' शब्द से ही विश्वास उठने लगता है। सहेली ने कभी स्पष्ट अपना कोई मेनिफेस्टो नहीं बनाया पर फिर भी हम सब यह जानते हैं कि हममें अपनी बात कहने का भरपूर साहस है, भले ही उसे कोई माने या न माने, भले ही बात समतावादी नागरिक संहिता की ही रही हो अथवा जनसंख्या नियंत्रण के विरोध की; हममें कंजूसी है अपने संगठन के पैसे खर्चने की; व हम सबका काम करने का तरीका है अस्त-व्यस्त सा। शायद यही पहचान है सहेली की।"
+          "hi": "मैं सहेली से उस समय जुड़ी थी जब हम मिलकर इसकी रचना कर रहे थे और शायद तब ही अलग होंऊगीं जब मैं अथवा सहेली रहे ही नहीं। आकर जो मैंने सीखा वह मेरे लिए एक अनोखा अनुभव रहा हिंदी में लेखन करने से लेकर मंच पर खड़े होकर भाषण देने तक। गाने स्टूडियो में टेप करने से लेकर ड्राइंग बनाने तक। शुरू किया इंजीनियर होने से पर १० साल में आयुर्विज्ञान संबंधी शोध करने ही न लगी बल्कि खुद अब डायफ्राम के प्रचलन में लगी हूं। दोस्तियां हुई अपने से २० वर्ष बड़ी औरतों से लेकर १७ वर्ष छोटी औरतों तक। खत्म हुए मेरे शिक्षा के पूर्वाग्रह जहां हम मान लेते थे कि रणनीति हमारे जैसे अफसर ही तय करेंगे बाकि तो हुक्म मानने के सिवा कुछ कर ही नहीं सकते थे। हां सहेली आकर मैंनें सभा में बोलना ही नहीं, दरी बिछाना भी सीखा है। पर जब मुझे अपने पर नहीं सहेली पर लिखना हो तो मेरी कलम रूक जाती है सहेली तो मेरी सांस में है कभी गर्मी का अंत दिखाती पुरवाई तो कभी धूल का अंधड़!... बहुत बड़ा तो हम कुछ हासिल नहीं कर पाते पर छोटी-छोटी प्रशंसा अवश्य हमें कोशिश करते रहने का दम देती है। हमने चुना है एक कठिन रास्ता... सामूहिक निर्णय प्रक्रिया अपनाने का, कभी-कभी इससे नई ताकत मिलती है पर कभी-कभी हम मनमानी भी करते हैं। कभी-कभी खूब जोर-शोर से काम होता है और अपनी एकता का जबरदस्त अहसास होता है तो कभी-कभी 'सहेली' शब्द से ही विश्वास उठने लगता है। सहेली ने कभी स्पष्ट अपना कोई मेनिफेस्टो नहीं बनाया पर फिर भी हम सब यह जानते हैं कि हममें अपनी बात कहने का भरपूर साहस है, भले ही उसे कोई माने या न माने, भले ही बात समतावादी नागरिक संहिता की ही रही हो अथवा जनसंख्या नियंत्रण के विरोध की; हममें कंजूसी है अपने संगठन के पैसे खर्चने की; व हम सबका काम करने का तरीका है अस्त-व्यस्त सा। शायद यही पहचान है सहेली की।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article169 — image 6",
+              "hi": "लेख 169 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -705,6 +831,23 @@
         "class": "fs-italic"
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article169 — image 7",
+              "hi": "लेख 169 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "विनीता"
@@ -729,6 +872,23 @@
           "hi": "मैं सहेली में हाल ही में आई हूं और मुझे लगता है कि मैंने यहां उतना समय नहीं दिया है जितना मैं देना चाहती हूं......मेरी नारीवादी राजनीति ने मुझे सहेली में आने के लिए प्रेरित किया, और मैं अपनी इस सोच पर अमल करना चाहती हूं। मुझे लगता है कि हमें ज्यादा संगठित रूप से काम करना चाहिए व वैयक्तिक रूप से अपनी जिम्मेदारी गम्भीरता से निभानी चाहिए। साथ ही सहेली के काम पर निरंतर चर्चा चलानी चाहिए। मैं इस कोशिश में जुड़ी रहूंगी।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article169 — image 8",
+              "hi": "लेख 169 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -798,118 +958,6 @@
         "content": {
           "hi": "सहेली समूह"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article169 — image 1",
-              "hi": "लेख 169 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article169 — image 2",
-              "hi": "लेख 169 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article169 — image 3",
-              "hi": "लेख 169 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article169 — image 4",
-              "hi": "लेख 169 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article169 — image 5",
-              "hi": "लेख 169 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article169 — image 6",
-              "hi": "लेख 169 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article169 — image 7",
-              "hi": "लेख 169 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article169 — image 8",
-              "hi": "लेख 169 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -96,6 +96,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article66 — image 1",
+            "hi": "लेख 66 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Citing a recent example of a semi-urban situation in Gurgaon near Delhi, Prem described how community pressure could be more overwhelming than the decisions of parents. A retired army officer who ran a school, acceded to his doctor daughter’s suggestion that she marry one of her classmates, a non-Brahmin man from the Bania community, since there were no compatible grooms within the community. However, once she got married to this doctor the entire village boycotted the family. The Jat Panchayat in this Jat dominated village supported the boycott (although none of the parties were Jat) because of a general disapproval of marriage outside the caste. The father is now facing a financial crunch because of the boycott of his school."
@@ -132,6 +149,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article66 — image 2",
+            "hi": "लेख 66 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "A point that came up in the course of the discussion was, “if the violence and social pressure on inter-caste marriage was removed, would marriage still be considered the only way for women to express sexual desire?” While discussing inter-caste marriage, it is also important to consider how marriage continues to be the only institution to legitimize the man-woman relationship. We need to be critically aware of the oppression within the institution of marriage itself. The relationship of marriage, conjugality and intimacy were discussed briefly."
@@ -166,34 +200,6 @@
       "content": {
         "en": "This meeting was only a small effort toward critically examining our social reality and the overwhelming challenges it poses for the women’s movement. The increasing impact of right wing ideology and practice, reinforcing culture, tradition and religion linked closely with the Hindutva agenda, is most threatening for both women and Dalits. The long felt need for women’s groups to work more closely with the Dalit Women’s Movement is most urgent today. Engaging directly with the crucial connections of caste and class on women’s lives, having discussions, and developing support networks with other movements can help in strengthening our ideas to work for a more liberated society."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article66 — image 1",
-            "hi": "लेख 66 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.png",
-          "alt": {
-            "en": "Article66 — image 2",
-            "hi": "लेख 66 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -241,6 +247,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article66 — image 1",
+              "hi": "लेख 66 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दिल्ली के पास गुड़गांव के अर्ध-शहरी माहौल में हाल ही की एक घटना का उदाहरण देते हुए, प्रेम ने बताया कि समुदाय का दबाव कैसे माता-पिता के निर्णय से भी ज़्यादा तकलीफदेह हो जाता है। एक सेवा निवृत्त सेना अधिकारी, जो एक स्कूल चलाता है, ने अपनी डॉक्टर लड़की को बनिया समुदाय के एक सहपाठी से विवाह करने की अनुमति दे दी क्योंकि अपने ब्राह्मण समुदाय में बराबर के लड़के सुलभ नहीं थे। लेकिन ज्योंही लड़की का विवाह उस बनिया डॉक्टर से हुआ, पूरे गाँव ने लड़की के परिवार का बहिष्कार कर दिया। जाटों से प्रभावी उस गाँव की जाट पंचायत ने बहिष्कार का समर्थन किया (जबकि दोनों परिवार जाट नहीं) क्योंकि जाति के बाहर विवाह उनको कबूल न था । स्कूल के बहिष्कार के कारण पिता को आर्थिक संकट का सामना करना पड़ रहा है।"
@@ -279,8 +302,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "चर्चा के दौरान एक सवाल यह भी उठा कि 'अंतरजातीय विवाह के खिलाफ हिंसा और सामाजिक दबाव की रोकथाम यदि संभव हो भी जाती है तो महिलाओं की यौन ज़रुरत इच्छापूर्ति के लिए तब भी क्या विवाह को ही एकमात्र जरिया माना जाएगा ? अंतरजातीय विवाह संबंधी मामलों का विश्लेषण करते समय यह भी ध्यान रखना ज़रूरी है कि अभी तक विवाह ही एक ऐसी संस्था है जो स्त्री-पुरुष संबंधों को वैधता प्रदान करती है। इसके अलावा, वैवाहिक संस्था के भीतर औरतों के उत्पीड़न को भी समझने की ज़रुरत है। चर्चा के दौरान विवाह, दांपत्य जीवन और रिश्तों की घनिष्ठता व उनके अंतर्संबंधों का भी जिक्र हुआ ।"
+          "hi": "चर्चा के दौरान एक सवाल यह भी उठा कि 'अंतरजातीय विवाह के खिलाफ हिंसा और सामाजिक दबाव की रोकथाम यदि संभव हो भी जाती है तो महिलाओं की यौन ज़रुरत इच्छापूर्ति के लिए तब भी क्या विवाह को ही एकमात्र जरिया माना जाएगा? अंतरजातीय विवाह संबंधी मामलों का विश्लेषण करते समय यह भी ध्यान रखना ज़रूरी है कि अभी तक विवाह ही एक ऐसी संस्था है जो स्त्री-पुरुष संबंधों को वैधता प्रदान करती है। इसके अलावा, वैवाहिक संस्था के भीतर औरतों के उत्पीड़न को भी समझने की ज़रुरत है। चर्चा के दौरान विवाह, दांपत्य जीवन और रिश्तों की घनिष्ठता व उनके अंतर्संबंधों का भी जिक्र हुआ ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article66 — image 2",
+              "hi": "लेख 66 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -318,34 +358,6 @@
         "content": {
           "hi": "यहां हम इतना ही कहेंगे कि अपने सामाजिक यथार्थ तथा उससे उत्पन्न चुनौतियों को पहचानने व समझने का यह एक छोटा सा प्रयास था। हमारा मानना है कि हिंदुत्व के एजेंडे तले संस्कृति के नाम पर रुढ़िवादी एवं धार्मिक प्रथाओं को प्रबल बनाने और उस एजेंडे को आक्रामक रूप से लागू करने वाली दक्षिणपंथी ताकतों की विचारधारा एवं उनका चलन, महिलाओं और दलितों दोनों के लिए खतरनाक है। दलित महिला आंदोलन के साथ मिलकर काम करने और उसे मजबूत बनाने की महिला संगठनों की चिरकालीन ज़रूरत को ठोस रूप देने की आज अत्यंत आवश्यकता है। महिलाओं के जीवन से संबंधित जाति एवं वर्ग के पेचीदा सवालों से जूझने मुद्दों पर चर्चा व विचार-विमर्श जारी रखने और अन्य जन आंदोलनों के साथ समर्थन व सहयोग के नेटवर्क विकसित करने के महत्व को नकारा नहीं जा सकता। इन्हीं के जरिए ही हम अपनी मंजिल की ओर बढ़ सकते हैं। और वह मंजिल है जाति, भेदभाव, उत्पीड़न व भय मुक्त समाज की स्थापना करना ।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article66 — image 1",
-              "hi": "लेख 66 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article66 — image 2",
-              "hi": "लेख 66 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

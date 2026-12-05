@@ -13,6 +13,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article423 — image 1",
+            "hi": "लेख 423 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We need to ensure that Indian women reject these injections which are being freely allowed into the country as a part of the growing subordination of the Indian Government to foreign multinationals."
@@ -23,6 +40,23 @@
       "content": {
         "en": "We request you to write to the Drugs Controller of India, Nirman Bhavan, New Delhi-110001 and to the Prime Minister asking them to ban these injections. Also write to seven women you know in order to warn them against these dangerous drugs."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article423 — image 2",
+            "hi": "लेख 423 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -41,34 +75,6 @@
       "content": {
         "en": "For further information contact Saheli, Under Defence colony Flyover, New Delhi-110024. The success of the campaign depends on women like you."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article423 — image 1",
-            "hi": "लेख 423 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article423 — image 2",
-            "hi": "लेख 423 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -86,10 +92,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article423 — image 1",
+              "hi": "लेख 423 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "परीक्षणों से यह भी पता चला है कि इनके इस्तेमाल से औरतों को कैंसर होने का खतरा भी बना रहता है। यदि इन सूइयों के इस्तेमाल के बावजूद औरत गर्भवती हो जाती है तो पैदा हुए बच्चे में जन्म जात विकृतियां हो सकती हैं, जोकि पैदा हुए लड़कों या लड़की के प्रजनन अंगों को प्रभावित कर सकती हैं। यह भी पाया गया है कि औरतों की प्रजनन क्षमता लौटने में अधिक समय लगता है और यहां तक कि प्रजनन क्षमता हमेशा के लिए समाप्त भी हो सकती है। इन दवाओं के असर लम्बे समय तक रहते हैं और इनका इस्तेमाल बन्द करने के बाद भी कई महीनों तक इनके कुप्रभाव बने रहते हैं, जिनका कोई असरदार उपचार भी उपलब्ध नहीं है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article423 — image 2",
+              "hi": "लेख 423 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -231,34 +271,6 @@
             "content": {
               "hi": "व्यवसाय"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article423 — image 1",
-              "hi": "लेख 423 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article423 — image 2",
-              "hi": "लेख 423 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

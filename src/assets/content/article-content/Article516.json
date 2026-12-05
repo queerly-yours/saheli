@@ -1115,6 +1115,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article516 — image 1",
+            "hi": "लेख 516 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Savita, hope you received my registration papers (Saheli regis) from Hyderabad. Hope to meet everyone soon."
@@ -2338,6 +2355,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article516 — image 2",
+            "hi": "लेख 516 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Gouri"
@@ -2680,7 +2714,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "This is a relevant piece of information vis-a-vis police assistance in getting possessions out of the husband's house. According to DCP(South) they have got into trouble in three different cases. while assisting the girl to pick up her possessions from the husband's house, while the husband has been absent. They have got into litigation and have been accused of being accomplices in theft with the wife. , in future we cannot expect any help from them without the husband or the in-laws present so that both parties can come to a mutual agreement as to what belongs to whom. What they can do to help (if the husband is missing) is to trace him out, get him to come to the house."
+        "en": "This is a relevant piece of information vis-a-vis police assistance in getting possessions out of the husband's house. According to DCP(South) they have got into trouble in three different cases. while assisting the girl to pick up her possessions from the husband's house, while the husband has been absent. They have got into litigation and have been accused of being accomplices in theft with the wife., in future we cannot expect any help from them without the husband or the in-laws present so that both parties can come to a mutual agreement as to what belongs to whom. What they can do to help (if the husband is missing) is to trace him out, get him to come to the house."
       }
     },
     {
@@ -3265,7 +3299,7 @@
     {
       "type": "subHeading",
       "content": {
-        "en": "Idris/Abha case was not admitted in the court. According to the Supreme Court the girl cannot  possibly be kept against her will !"
+        "en": "Idris/Abha case was not admitted in the court. According to the Supreme Court the girl cannot  possibly be kept against her will!"
       }
     },
     {
@@ -3489,34 +3523,6 @@
       "content": {
         "en": "Maya"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article516 — image 1",
-            "hi": "लेख 516 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article516 — image 2",
-            "hi": "लेख 516 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -4872,6 +4878,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article516 — image 1",
+              "hi": "लेख 516 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "सविता, उम्मीद है तुम्हें हैदराबाद से भेजे गए रजिस्ट्रेशन के कागज़ (सहेली रजिस्ट्रेशन) मिल गए होंगे। उम्मीद है कि मैं जल्द ही तुम सबसे मिलूँगी।"
@@ -6118,6 +6141,23 @@
           "hi": "यकीन नहीं होता कि सहेली में इतनी शांति हो सकती है। हमारी केस ग्रुप की मीटिंग हुई थी और अब मैं यहाँ अकेली ही सब कुछ संभाल रही हूँ। केसों को जिस तरह से निपटाया जा रहा है उससे सविता परेशान थी, और उसने सुझाव दिया कि हमें दहेज वापस पाने की कुछ रणनीतियों पर चर्चा करनी चाहिए। कृपया आप सभी इस मामले पर सोच-विचार करें।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article516 — image 2",
+              "hi": "लेख 516 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -7481,34 +7521,6 @@
         "content": {
           "hi": "माया"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article516 — image 1",
-              "hi": "लेख 516 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article516 — image 2",
-              "hi": "लेख 516 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

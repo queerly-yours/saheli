@@ -13,10 +13,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article387 — image 1",
+            "hi": "लेख 387 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "At a meeting held in her memory at our office, Nalini reminisced about her warmth and meticulousness in equal measure, while Gouri remembered her as a caring school teacher. Jaya Srivastava shared how Liz's calm demeanour was like a soothing balm on the frayed nerves and high emotions of the victims of the 1984 anti-Sikh riots at the Tilak Vihar rehabilitation camp, and Savita recounted the many ways in which Liz's support was priceless in her early days as a mother. And Sujata Madhok was pensive as she remembered the confidence with which she could still call upon Liz for help for anyone, even after all these years."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article387 — image 2",
+            "hi": "लेख 387 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -35,6 +69,23 @@
       "content": {
         "en": "In 2005, she wrote this to Saheli, \"According to me, the women's movement needs to evolve beyond the initial ‘Bra Burning' rabid activism. A certain amount of change has taken place but there is space for much more. Attitudes need to change and the old gender clichés need to be examined and new thoughts need to be generated. Basically a feeling of gender tolerance needs to be strengthened. Having said this, the male bastion needs to be further fractured and a new sense of gender equality needs to be promoted and strengthened.\""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article387 — image 3",
+            "hi": "लेख 387 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -71,51 +122,6 @@
       "content": {
         "en": "image 3: At the Saheli 25 year’s event."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article387 — image 1",
-            "hi": "लेख 387 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article387 — image 2",
-            "hi": "लेख 387 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article387 — image 3",
-            "hi": "लेख 387 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -133,6 +139,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article387 — image 1",
+              "hi": "लेख 387 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दफ्तर में लिज़ की याद में एक सभा हुई। एक तरफ जहां नलिनी ने लिज़ में स्नेह और सतर्कता एक साथ पनपने की बात की, वही दूसरी तरफ गौरी ने उसे एक प्यारी स्कूल टीचर के रूप में याद किया। जया श्रीवास्तव ने 1984 के सिक्खों के खिलाफ दंगों की बात कही जब तिलक विहार कैम्प में लिज़ के शांत स्वभाव ने दंगा पीड़ितों के उधड़े मन और तीव्र भावनाओं पर सुहावने मलहम का काम किया। मां बनने के पहले दिनों में लिज़ ने उसे सहारा दिया, ऐसा सविता ने बताया । सुजाता मधोक ने याद किया कि कैसे इतने सालों के बाद भी वह किस यकीन के साथ लिज़ को किसी की भी मदद के लिए बुला सकती थी ।"
@@ -145,6 +168,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article387 — image 2",
+              "hi": "लेख 387 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "खादी का कुर्ता और पैंट पहनने वाली, चार्ल्स सिगरेट हमेशा हाथ में रखने वाली और कान में ताज़ा लौंग पहनने वाली लिज कभी तच नहीं खाती थी। स्कूल टीचर के रूप में उसने कितने ही बदमाश बच्चों के गंदे टिफन संभाले थे कि उसे खुद लंच की इच्छा ही नहीं रह गई थी। लेकिन उसके दम ने कई उससे आधी उम्र की औरतों को शर्माने के लिए मजबूर कर दिया। अपने आप को बुद्धिजीवी न मानने वाली इस औरत को साफ-साफ पता था कि क्या महत्वपूर्ण है। उसने हमारे नारीवाद के सिद्धांतों को समझने के लिए खूब बहादुरी, से संघर्ष किया और उन्हें पुरुषों के साथ हुए खुद के अनुभवों को मिला कर समझा ।"
@@ -155,6 +195,23 @@
         "content": {
           "hi": "2005 में उसने सहेली को यह लिखा: “मेरे हिसाब से नारी आंदोलन को अपने पहले वाले 'ब्रा बरनिंग' उग्र एक्टिविज्म से उबरना होगा। कुछ बदलाव आएं हैं पर और बदलाव लाने के लिए बहुत जगह है। नजरिए को बदलना होगा और पुराने जेन्डर पूर्वाग्रहों को एक नए सिरे से जाँचना होगा और नए विचारों को पैदा करना होगा। यानि कि जेन्डर के प्रति सहनशीलता बढ़ानी होगी। लेकिन यह कहने के बाद भी मैं कहूंगी कि पुरुषों के गढ़ को और तोड़ने की ज़रूरत है और जेन्डर समानता की एक नई लहर को बढ़ावा देने और मजबूत बनाने की जरूरत है ।\""
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article387 — image 3",
+              "hi": "लेख 387 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -197,51 +254,6 @@
         "content": {
           "hi": "3सहेली की 25वीं साल गिराह पर"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article387 — image 1",
-              "hi": "लेख 387 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article387 — image 2",
-              "hi": "लेख 387 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article387 — image 3",
-              "hi": "लेख 387 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

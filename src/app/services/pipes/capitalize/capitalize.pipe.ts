@@ -9,7 +9,7 @@ export class CapitalizePipe implements PipeTransform {
   allupperCase = ['FAOW', 'AMU', 'NET-EN', 'UCC', 'UAPA', 'IIJ', 'IIJ.', 'DAVSS', 'AFSPA', 'NPR-CAA-NRC', 'WSS', 'KG', 'NGO', 'IAWS', 'EP', 'HPV', 'CAA-NRC-NPR'];
   sentenceEndPunctuations = ['.', '?', '!', '-']
 
-  transform(value: string | undefined, exceptionWords: string[] = []): unknown {
+  transform(value: string | undefined, exceptionWords: string[] = []): string {
     return this.transformvalue(value ?? '', exceptionWords);
   }
 
@@ -38,13 +38,17 @@ export class CapitalizePipe implements PipeTransform {
   }
 
   capitalizeValue(value: string) {
-    let capitalizedvalue = '';
-    if (value.charAt(0) === "'" || value.charAt(0) === '"' || value.charAt(0) === '*') {
-      capitalizedvalue = value.charAt(0) + value.charAt(1).toUpperCase() + value.slice(2).toLowerCase();
-    } else {
-      capitalizedvalue = value.charAt(0).toUpperCase() + value.slice(1).toLowerCase();
-    }
-    return capitalizedvalue;
+    if (value.startsWith('#')) return value;
+    const acronym = value.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, '');
+    const preserved = [...this.allupperCase, 'IWHM', 'NGOs', 'NGO', 'UN', 'CEDAW', 'BJP', 'CPI', 'CPM', 'AIIMS', 'LGBT', 'LGBTQ', 'LGBTQI', 'HIV', 'AIDS', 'RTI', 'PIL', 'IPC', 'PCPNDT', 'NFIW', 'AIDWA', 'NRC', 'CAA', 'NPR', 'IWD', 'WHO', 'ICMR', 'DNA', 'USA', 'UK', 'MP'];
+    const match = preserved.find(item => item.toLowerCase() === acronym.toLowerCase());
+    if (match) return value.replace(acronym, match);
+    // Quotes and brackets are prefixes, not the first letter of the word.
+    // Stop at numbers so ordinal titles such as "10th" remain unchanged.
+    return value.toLowerCase().replace(
+      /^([^\p{L}\p{N}]*)(\p{L})/u,
+      (_, prefix: string, letter: string) => prefix + letter.toUpperCase()
+    );
   }
 
 }

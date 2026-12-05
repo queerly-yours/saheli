@@ -61,6 +61,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article397 — image 1",
+            "hi": "लेख 397 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -88,6 +105,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article397 — image 2",
+            "hi": "लेख 397 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -148,6 +182,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article397 — image 3",
+            "hi": "लेख 397 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We decided to set up shop on a circular platform under some lamp posts. At our feet were our posters, which read \"In the year 2005, Delhi accounted for 94 dowry deaths of the 992 cases in India\"; \"In 2005, Delhi had the highest crime rate against women in the country\"; \"Of the 12 million girls born in India, 1 million are killed in the womb\"; and in front the signature cloth with markers spread out for all to see. Soon people started coming up and reading the posters, many taken aback by some of the statistics of violence, some walking away deep in conversation with each other, others walking away pretending that they hadn't heard or read anything or that these things didn't happen to 'people like us', yet others comparing violence in Delhi with violence in the county they belong to in England or the region in Rajasthan they work in. Many enthusiastically signed the cloth to show solidarity with Women's Day and the struggles."
@@ -165,51 +216,6 @@
       "content": {
         "en": "Encouraged by the response, we sang a few songs, and suddenly, some women from the crowd also joined the singing, people started thronging all around us, and the signatures came raining down! When there was hardly a bare inch left in the 10 ft cloth, we decided to call it a day. We gathered our stuff and strolled towards the food stalls to satisfy empty stomachs, just as our hearts and minds had been satisfied by the events of the day. Not just 'yet another International Women's Day', but a day to remember with satisfaction, strength and even a little hope."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article397 — image 1",
-            "hi": "लेख 397 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article397 — image 2",
-            "hi": "लेख 397 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article397 — image 3",
-            "hi": "लेख 397 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -245,6 +251,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article397 — image 1",
+              "hi": "लेख 397 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "मार्कस क्लब व ‘स्कोलैस्टिका' के सदस्यों ने कविताओं के अंश पढ़ कर सुनाए, जिस पर दर्शकों की प्रतिक्रियाएं आईं। सहेली की अक्षरा और वाणी ने 'वजाइना मोनोलोग्स', एक अंग्रेज़ी नाटक के कुछ अंश पढ़े जिसमें गुप्तांगों को चोट पहुंचाने से लेकर, डायन परंपरा, यौनिक संबंधों व यौनिक हिंसा के वक्तव्य शामिल थे।"
@@ -276,39 +299,9 @@
         }
       },
       {
-        "type": "pullQuote",
-        "layout": "left",
-        "content": {
-          "hi": "अचानक भीड़ में से भी महिलाओं ने गाना शुरू कर दिया। अब तो और भी लोग जमघट में शामिल होने लगे और हस्ताक्षरों की तो मानो बौछार लग गई!"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "लेकिन कार्यक्रम यहीं खत्म नहीं हुआ। हममें से कुछ सहेली के सदस्य, दक्षिण दिल्ली में दिल्ली सरकार द्वारा संचालित बाज़ार, दिल्ली हाट में गए ताकि हम और ज़्यादा लोगों तक पहुँच सकें, जो अक्सर हमारे आंदोलनों के आम स्थलों पर मुमकिन नहीं होता। तो हमने अपने बैनर और पोस्टर उठाए, हस्ताक्षर अभियान का कपड़ा और पैन भी और शाम के ढलते ढलते वहां जा पहुँचे। हम जैसे ही टिकट खिड़की की तरफ बढ़े, चौकीदार ने कहा \"मैडम, आज लेडीज़ के लिए मुफ्त है\" - दिल्ली सरकार की ओर से महिला दिवस पर औरतों के लिए तोहफा । तो हम खुशी-खुशी अंदर गए, और हममें से एक तो टिकट मुफ्त होने पर ज़्यादा ही खुश थी।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अंदर जा कर हमने एक गोल चबूतरे पर बिजली के एक खंभे के नीचे अपनी दुकान जमा ली। हमारे पैरों के नीचे, दीवार के किनारे हमारे पोस्टर ऐलान कर रहे थे - - \" 2005 में महिलाओं के विरुद्ध हिंसा के आंकड़ों में दिल्ली सबसे ऊपर थी\"; \"भारत में हर साल पैदा होने वाली 120 लाख लड़कियों में से 10 लाख की भ्रूण में ही हत्या कर दी जाती है\"; और उनके आगे हस्ताक्षर अभियान का कपड़ा जिसे सब पढ़ सकें और अपना हस्तसक्षर जोड़ सकें। जल्दी ही लोग आकर्षित होने लगे - काफी तो पोस्टरों पर लिखे हिंसा के आंकड़ों से विचलित थे थे- कुछ अपनी ही बातचीत करते चले जा रहे थे, कुछ इस सब को नज़रंदाज़ करते हुए, जैसे कि उन्होंने कुछ देखा/पढ़ा ही नहीं, या कि ये सोचते हुए कि 'यह सब हम जैसे लोगों के साथ नहीं होता’, और कुछ अपने-अपने शहरों, कस्बों या देशों से इन आंकड़ों की तुलना करते, जैसे कि लंदन या राजस्थान से आई कुछ महिलाएँ। काफी लोगों ने महिलाओं के संघर्षों व इस अभियान के साथ अपनी एकता जाहिर करते हुए कपड़े पर हस्ताक्षर किए। इस सहयोग से हमें भी जोश मिला और हमने कुछ गाने गाए - और अचानक भीड़ में से भी महिलाओं ने गाना शुरू कर दिया। अब तो और भी लोग जमघट में शामिल होने लगे और हस्ताक्षरों की तो मानो बौछार लग गई! और जब हमारे 10 फुट के कपड़े में 1 इंच जगह भी बाकी नहीं बची, तो हमने कपड़े के साथ अपना कार्यक्रम भी समेट लिया। और अब अपने खाली पेट की तृप्ति के लिए खाने के स्टालों की तरफ बढ़े। अब जब हमारे दिल व दिमाग दिन भर के कार्यक्रम से सराबोर हो चुके थे! एक और दिन का अंत हर दिन से अलग एक ऐसा दिन जो हमें सहयोग, उम्मीद व मज़बूती दे गया ।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article397 — image 1",
-              "hi": "लेख 397 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/2.jpg",
@@ -323,8 +316,21 @@
         ]
       },
       {
+        "type": "pullQuote",
+        "layout": "left",
+        "content": {
+          "hi": "अचानक भीड़ में से भी महिलाओं ने गाना शुरू कर दिया। अब तो और भी लोग जमघट में शामिल होने लगे और हस्ताक्षरों की तो मानो बौछार लग गई!"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लेकिन कार्यक्रम यहीं खत्म नहीं हुआ। हममें से कुछ सहेली के सदस्य, दक्षिण दिल्ली में दिल्ली सरकार द्वारा संचालित बाज़ार, दिल्ली हाट में गए ताकि हम और ज़्यादा लोगों तक पहुँच सकें, जो अक्सर हमारे आंदोलनों के आम स्थलों पर मुमकिन नहीं होता। तो हमने अपने बैनर और पोस्टर उठाए, हस्ताक्षर अभियान का कपड़ा और पैन भी और शाम के ढलते ढलते वहां जा पहुँचे। हम जैसे ही टिकट खिड़की की तरफ बढ़े, चौकीदार ने कहा \"मैडम, आज लेडीज़ के लिए मुफ्त है\" - दिल्ली सरकार की ओर से महिला दिवस पर औरतों के लिए तोहफा । तो हम खुशी-खुशी अंदर गए, और हममें से एक तो टिकट मुफ्त होने पर ज़्यादा ही खुश थी।"
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -338,6 +344,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "अंदर जा कर हमने एक गोल चबूतरे पर बिजली के एक खंभे के नीचे अपनी दुकान जमा ली। हमारे पैरों के नीचे, दीवार के किनारे हमारे पोस्टर ऐलान कर रहे थे - - \" 2005 में महिलाओं के विरुद्ध हिंसा के आंकड़ों में दिल्ली सबसे ऊपर थी\"; \"भारत में हर साल पैदा होने वाली 120 लाख लड़कियों में से 10 लाख की भ्रूण में ही हत्या कर दी जाती है\"; और उनके आगे हस्ताक्षर अभियान का कपड़ा जिसे सब पढ़ सकें और अपना हस्तसक्षर जोड़ सकें। जल्दी ही लोग आकर्षित होने लगे - काफी तो पोस्टरों पर लिखे हिंसा के आंकड़ों से विचलित थे थे- कुछ अपनी ही बातचीत करते चले जा रहे थे, कुछ इस सब को नज़रंदाज़ करते हुए, जैसे कि उन्होंने कुछ देखा/पढ़ा ही नहीं, या कि ये सोचते हुए कि 'यह सब हम जैसे लोगों के साथ नहीं होता’, और कुछ अपने-अपने शहरों, कस्बों या देशों से इन आंकड़ों की तुलना करते, जैसे कि लंदन या राजस्थान से आई कुछ महिलाएँ। काफी लोगों ने महिलाओं के संघर्षों व इस अभियान के साथ अपनी एकता जाहिर करते हुए कपड़े पर हस्ताक्षर किए। इस सहयोग से हमें भी जोश मिला और हमने कुछ गाने गाए - और अचानक भीड़ में से भी महिलाओं ने गाना शुरू कर दिया। अब तो और भी लोग जमघट में शामिल होने लगे और हस्ताक्षरों की तो मानो बौछार लग गई! और जब हमारे 10 फुट के कपड़े में 1 इंच जगह भी बाकी नहीं बची, तो हमने कपड़े के साथ अपना कार्यक्रम भी समेट लिया। और अब अपने खाली पेट की तृप्ति के लिए खाने के स्टालों की तरफ बढ़े। अब जब हमारे दिल व दिमाग दिन भर के कार्यक्रम से सराबोर हो चुके थे! एक और दिन का अंत हर दिन से अलग एक ऐसा दिन जो हमें सहयोग, उम्मीद व मज़बूती दे गया ।"
+        }
       }
     ]
   }

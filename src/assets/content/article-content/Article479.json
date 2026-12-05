@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article479 — image 1",
+            "hi": "लेख 479 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The economic policies being pursued by the government are contributing to an alarming increase of workers in this sector. On the one hand, extreme poverty in the villages is leading to migration to the cities and a desperate search for employment of any kind. On the other, mechanization and retrenchment of workers from the organized labour force is pushing people to swell the ranks of this sector. The newer industries contribute to this tide by increasingly adopting the putting-out system whereby assembly of parts or specific operations are performed by people outside the factory for extremely low wages. Needless to say, these factory owners do not have to bear any responsibility for these workers since they have no unions or legislation to protect them."
@@ -29,6 +46,23 @@
       "content": {
         "en": "The efforts so far made to alleviate the conditions of these workers have been piecemeal and scattered. Employers find it easy to circumvent any measures to protect workers by simply shifting work to a new location, be it another basti or another State. There are also enormous difficulties in unionizing these workers, especially on a national level."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article479 — image 2",
+            "hi": "लेख 479 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -76,34 +110,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article479 — image 1",
-            "hi": "लेख 479 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article479 — image 2",
-            "hi": "लेख 479 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -119,6 +125,23 @@
         "content": {
           "hi": "काम के अनगिनत रूप हैं - घर बैठे हम फुटकर सामान बेचने वालों, दूसरों के घरों में नौकरी करने वालों, कबाड़ी इत्यादि को देख सकते हैं। घर से बाहर निकलें तो छोटे चाय के ढाबे, सड़क पर काम करते मजदूर, भवन निर्माण में लगे मजदूर, बाजारों में सामान ढोते हुए हम्माल, रिक्शा ठेला खींचते लोग देख सकते हैं। किसी शहरी बस्ती में जाकर हम औरतों को माला पिरोते, बटन सीते, लिफाफे बनाते, देख सकते हैं। ये असंगठित क्षेत्र में हो रहे काम के कुछ उदाहरण हैं। विभिन्नताओं के बावजूद इस क्षेत्र के काम में बहुत सारी समानताएँ भी हैं- काम मिलने का कुछ भरोसा नहीं, कम आमदनी, निपुणता की खास आवश्यकता नहीं, लम्बा कठोर परिश्रम, काम के माहौल में खतरे व कानूनी संरक्षण न के बराबर। जो मजदूर दूसरों के लिए काम करते हैं उनका दलालों की एक कड़ी द्वारा कड़ा 'शोषण होता है जिससे उन्हें राहत दिलानी भी मुश्किल है। काम प्रायः उदरती काम (पीस वर्क) होता है। जो अपना धंधा चलाते हैं प्रायः साहूकारों से ऊंचे ब्याज पर थोड़े से पैसे ले लेते हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article479 — image 1",
+              "hi": "लेख 479 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -137,6 +160,23 @@
         "content": {
           "hi": "सरकारी नीतियों के कारण इस क्षेत्र में बढ़ोतरी हो रही है। एक ओर तो गाँवों में सम्पत्ति के केंन्द्रीकरण व कृषि के यंत्रीकरण से लोग कंगाल होकर शहरों की ओर भाग रहे हैं। दूसरी ओर संगठित क्षेत्र में बढ़ते हुए यंत्रीकरण के कारण मजदूर बेरोजगार हो रहे हैं। तीसरी ओर कारखानों का विघटन हो रहा है व काम कारखाने से निकल कर बस्तियों में आ रहा है, क्योंकि यहाँ यूनियन नहीं है, फैक्ट्री लगाने के खर्चे नहीं है, न ही दलालों की दीवार फाँद कर कोई निर्माताओं तक पहुँच ही पाता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article479 — image 2",
+              "hi": "लेख 479 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -203,7 +243,7 @@
           {
             "type": "subHeading",
             "content": {
-              "hi": "कानून किसके लिये ?"
+              "hi": "कानून किसके लिये?"
             }
           },
           {
@@ -252,34 +292,6 @@
             "content": {
               "hi": "ये देखते हुए हमें अखिल भारतीय स्तर पर नहीं बल्कि सिर्फ राज्य के स्तर पर कानून बनवाने की सोचनी चाहिए - वह भी उन राज्यों में जहाँ मजदूर कुछ हद तक संगठित हो चुके हैं।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article479 — image 1",
-              "hi": "लेख 479 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article479 — image 2",
-              "hi": "लेख 479 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

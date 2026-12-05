@@ -66,20 +66,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "The ensuing discussion, while exploring many myths and stereotypes about sexual harassment, also gave us an insight into the problems faced by the guards. They spoke of the difficulties in carrying out their job of checking identity cards to verify outsiders from students, and the hostility they face from students. They also spoke of situations such as rallies and demonstrations that take a violent turn, when the absence of female security guards compels them to deal with the women at the head of the crowd, and then get accused of 'manhandling'. Situations where there could have been genuine misunderstandings about what was deemed to be 'sexual harassment', but cost the concerned guard his job, were also brought up to highlight what they construed as unfair to their position. The faculty present clarified some of the procedural issues."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "All in all, it was an enriching experience, helping us to take our understanding further, and hopefully initiating a change of heart (and mind) among the guards, towards a more sensitised handling of sexual harassment on campus."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -93,6 +81,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "The ensuing discussion, while exploring many myths and stereotypes about sexual harassment, also gave us an insight into the problems faced by the guards. They spoke of the difficulties in carrying out their job of checking identity cards to verify outsiders from students, and the hostility they face from students. They also spoke of situations such as rallies and demonstrations that take a violent turn, when the absence of female security guards compels them to deal with the women at the head of the crowd, and then get accused of 'manhandling'. Situations where there could have been genuine misunderstandings about what was deemed to be 'sexual harassment', but cost the concerned guard his job, were also brought up to highlight what they construed as unfair to their position. The faculty present clarified some of the procedural issues."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "All in all, it was an enriching experience, helping us to take our understanding further, and hopefully initiating a change of heart (and mind) among the guards, towards a more sensitised handling of sexual harassment on campus."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -134,6 +134,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article402 — image 1",
+              "hi": "लेख 402 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इसके बाद हुई चर्चा में हमें इन सुरक्षा कर्मियों को अपनी ड्यूटी के दौरान आने वाली समस्याओं के बारे में जानने का मौका मिला। उन्होंने बताया कि कैसे पहचान पत्रों की जांच करवाने में विद्यार्थी उनका सहयोग नहीं करते। और कैसे कैम्पस में होने वाली रैलियों और प्रदर्शनों में महिलाओं को आगे चलाया जाता और महिला गार्ड्स न होने की स्थिति में जब उन्हें इन महिलाओं से जूझना पड़ता है तो उन्हीं पर बुरे बर्ताव का दोष मड़ दिया जाता है। और ऐसी स्थिति, जहाँ असल में यौन हिंसा हुई है या नहीं इस पर स्पष्टता न हो और फिर भी गार्ड को अपनी नौकरी से हाथ धोना पड़ा हो। उनका कहना था कि ऐसी स्थितियों में गार्ड की नौकरी जाना अनुचित है। कार्यशाला में मौजूद अध्यापकों ने ऐसे मामलों में उचित कार्यवाही के मुद्दों पर प्रकाश डाला।"
@@ -150,23 +167,6 @@
         "content": {
           "hi": "बातचीत         बहस         सवाल-जवाब"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article402 — image 1",
-              "hi": "लेख 402 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

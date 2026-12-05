@@ -25,6 +25,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article383 — image 1",
+            "hi": "लेख 383 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Soni Sori underwent treatment in AIIMS for 5 weeks. When she arrived, she was visibly ill, painfully thin and suffering from the mental and physical after effects of the custodial torture which had been allowed to fester all these days. Improper medical treatment and deliberate negligence on the part of the government agencies had left her suffering from grave secondary medical conditions, such as intermittent anal and vaginal bleeding, blisters on skin, difficulty in walking, etc. But by the end of her stay in AIIMS, Soni seemed to have improved in health and spirits thanks to regular medical care. We await the report of the hospital to the Supreme Court for details, which have been withheld so far."
@@ -41,23 +58,6 @@
       "content": {
         "en": "Clearly, there is to be no respite for Soni Sori. The actions of the state once again raise serious concerns about its intentions vis-a-vis her health and safety. Equally clearly, there is no choice for us but to keep up the campaign for justice for Soni. To continue to pressurise the state of Chhattisgarh to ensure it does not further put her life at risk. To raise the tempo of our campaign for the President (and the Home Ministry - both of whom have been met by delegations of eminent women pleading Soni's case) to withdraw the President's Gallantry Award conferred on the torturer of Soni Sori, SP Ankit Garg without any further delay! It is time for state violence and apathy against Soni Sori to end"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article383 — image 1",
-            "hi": "लेख 383 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -93,6 +93,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article383 — image 1",
+              "hi": "लेख 383 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "एम्स में सोनी सोरी का इलाज 5 हफ्ते तक चला जब वो वहाँ दाखिल हुई थी, बहुत कमजोर थी और बीमार, दिखती थी कई दिनों तक हिरासत में प्रताड़ना के मानसिक और शारीरिक जख्मो की पीड़ा झेलने का परिणाम जाहिर था सरकारी एजेंसियो द्वारा अनुचित चिकित्सा और जानबूझ के की गई, उपेक्षा की वजह से उन्हें दूसरे दर्जे की कई तकलीफें भी हो गई थी। जैसे गुर्दा और योनि से रुक-रुक कर खून बहना, त्वचा पर छाले, चलने में दिक्कत इत्यादि, लेकिन एम्स में मिली चिकित्सा और देखरेख के परिणामस्वरूप सोनी की तबीयत में सुधार आया। हालाकिं विस्तृत जानकारी के लिए हमें अस्पताल की ओर से सुप्रीम कोर्ट को जमा की गई रिपोर्ट जिसे अब तक सार्वजनिक नही किया गया, का इन्तजार है ।"
@@ -115,23 +132,6 @@
         "content": {
           "hi": "अपने अभियान की आवाज़ ऊँची कर उसे राष्ट्रपति के कानों तक पहुंचाना है (प्रतिष्ठित महिलाओं के मंडल सोनी का मामला राष्ट्रपति और गृह मंत्रालय के समक्ष पहले भी रख चुके है)। बिना किसी देरी के सोनी सोरी का प्रताड़ित करने वाले पुलिस अधीक्षक अंकित गर्ग को वीरता के लिऐ राष्ट्रपति की ओर से दिए गए पुरस्कार को वापस लेने की ओर संघर्ष करना है । अब सोनी सूरी पर सरकार की ओर से की जा रही हिंसा और उदासीनता के समाप्त होने का समय आ गया है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article383 — image 1",
-              "hi": "लेख 383 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

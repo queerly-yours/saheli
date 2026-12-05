@@ -72,6 +72,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article210 — image 1",
+            "hi": "लेख 210 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "While the women's movement cannot fail to be cognizant of this social reality, why is it that legislation and enforcement has been a significant part of the campaign? Probably because dealing with the providers of the technology shows more immediate results, and sends a message that the practice is simply not acceptable. Moreover, the medical profession and healthcare industry is less amenable to conscientisation and social awareness. It must be tackled through law enforcement and stringent dealing with violators."
@@ -113,23 +130,6 @@
       "content": {
         "en": "More worrisome is the fact that the risks are not fully known, and some studies show a correlation between repeated ultrasounds and miscarriage, low birth-weight babies and pre- term labour. Yet, as Bedi points out, no other procedure in the history of obstetrics has been accepted on such a large scale with so little evidence of effectiveness or safety. An estimated $ 1 billion are spent   every year in the US on routine ultrasounds, and it is a Rs 5 billion industry in India. Is it any wonder then that ‘diagnostic clinics’ are sprouting out of every garage and tin shed? Undoubtedly, the easy availability of technology is making it easier to translate son preference into elimination of females. An estimated 20 million females in this country have been eliminated following sex determination tests. But not a single doctor has been convicted. It is the providers of this technology who have to be held ethically as well as legally accountable. Immediately, before another 20 million females go missing."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article210 — image 1",
-            "hi": "लेख 210 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -190,6 +190,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article210 — image 1",
+              "hi": "लेख 210 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "क्या डाक्टर स्व-नियमन करेंगे?"
@@ -212,23 +229,6 @@
         "content": {
           "hi": "इस से ज़्यादा चिंता का विषय है इसके खतरों के बारे में सही जानकारी का न होना। कुछ अध्ययनों से पता चलता है कि बार बार अल्ट्रासाउंड और गर्भपात करवाने और जन्म के समय बच्चों के कम वजन और समय से पहले गर्भ के दर्द होने के मुद्दों में आपसी संबंध हैं। फिर भी जैसा कि बेदी का कहना है कि प्रसूति विज्ञान के इतिहास में बिना स्पष्ट प्रमाण के इस तकनीक को इतने बड़े पैमाने पर स्वीकृति मिलना अपने आप में एक मिसाल है। अनुमानतः संयुक्त राज्य अमेरिका अल्ट्रासाउंड पर हर वर्ष एक बिलियन [एक अरब] डालर खर्च किया जाता है और भारत में यह पांच बिलियन रुपयों का उद्योग है। कोई आश्चर्य की बात नहीं कि हर गैराज व शेड में अल्ट्रासाउंड क्लीनिक खुल रहे हैं। इसमें ज़रा भी शक नहीं कि यह तकनीक बेटे को तरजीह व बेटी के विलुप्त होने को बढ़ावा दे रही है। एक अनुमान के अनुसार देश में बीस मिलियन (200 लाख) लड़कियां लिंग जांच परीक्षण के कारण गायब हो चुकी हैं। लेकिन सजा एक भी डाक्टर को नही मिली। इससे पहले कि और 200 लाख लड़कियां गायब हो जाएं, इस तकनीक को मुहैया करवाने वालों को नैतिक और कानूनी रूप से ज़िम्मेदार ठहराया जाना अत्यंत आवश्यक है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article210 — image 1",
-              "hi": "लेख 210 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

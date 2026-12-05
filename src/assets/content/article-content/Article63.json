@@ -14,6 +14,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article63 — image 1",
+            "hi": "लेख 63 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We strongly object to the language and tenor of this judgement that seeks to police women instead of prevent or punish crimes against them. This is particularly ironic, given that the Union Home Minister, ‘Shivraj Patil told the Lok Sabha last week that about 75% of rapes happen within the family. Such morolism has been equally evident in the case of the rape and murder of British tourist, 15 year old Scarlette Eden Keeling, in Goa. State officials and the police have victimised the family with constant speculations on the ‘character’ of Scarlette and her mother, Fiona Mackeown. On one hand, have been threats to never allow the family to re-enter India, and on the other hand, bland reassurances regarding the ‘safety of all tourists’ in Goa. Clearly, the real concern is to protect the tourism industry at the cost of justice. it is only after immense pressure that the Chief Minister, Digamber Kamat has finally agreed to allow a CBI enquiry into the matter."
@@ -28,26 +45,9 @@
       "class": "fs-italic"
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "And so on that cool April evening, about 35 of us from several women's groups as well as individuals spread around Central Park distributing the leaflets, with placards hung around our necks, bearing slogans such as \"Stop Moral Policing. Stop Moral Judgements\"; \"Media Must Sensitise, Not Sensationalise\", \"Dakhyaanoosi Judge, Kursi Chodo\" and \"We Walk Together, To Be Able To WALK ALONE’. in the lush and vibrant surroundings of the Central Park, people lounging around after office hours with friends, family and lovers, received our leaflets and conversations with much appreciation and some questioning. They appreciated our songs of solidarity and strength, and took part in the candle-light vigil lending support to our protest."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article63 — image 1",
-            "hi": "लेख 63 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
         {
           "type": "image",
           "url": "/2.jpg",
@@ -60,6 +60,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "And so on that cool April evening, about 35 of us from several women's groups as well as individuals spread around Central Park distributing the leaflets, with placards hung around our necks, bearing slogans such as \"Stop Moral Policing. Stop Moral Judgements\"; \"Media Must Sensitise, Not Sensationalise\", \"Dakhyaanoosi Judge, Kursi Chodo\" and \"We Walk Together, To Be Able To WALK ALONE’. in the lush and vibrant surroundings of the Central Park, people lounging around after office hours with friends, family and lovers, received our leaflets and conversations with much appreciation and some questioning. They appreciated our songs of solidarity and strength, and took part in the candle-light vigil lending support to our protest."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -77,6 +83,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article63 — image 1",
+              "hi": "लेख 63 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस आदेश में उपयुक्त भाषा और उसके आशय का हम कड़ा विरोध करते हैं क्योंकि इसमें महिलाओं के विरुद्ध हिंसा रोकने के बजाए महिलाओं पर ही निगरानी रखने पर जोर दिया गया है। खासकर, जहां एक सप्ताह पहले ही गृह मंत्री शिवराज पाटिल ने लोक सभा में बताया कि 75 प्रतिशत बलात्कार के मामले परिवार के अंदर ही होते हैं। ऐसी ही कठौर नैतिकता गोआ में 15 वर्षीय ब्रिटेन निवासी स्कारलैट एडेन कीलिंग के बलात्कार के बाद हत्या के मामले में भी सामने आई थी। राज्य कर्मचारियों और पुलिस ने स्कारलेट और उसकी माँ फिओना मैक्योन के 'चरित्र' पर सवाल उठाते हुए प्रताड़ितों को ही कटघरे में खड़ा कर दिया। एक ओर उनके परिवार को देश में दोबारा कभी न आने की धमकियाँ और दूसरी ओर गोआ में सभी पर्यटकों की सुरक्षा के खोखले आश्वासन । स्पष्ट है कि यहाँ न्याय को ताक पे रखते हुए केवल क्षेत्र में पर्यटन और उससे पैसा कमाने के अवसरों को बचाना ही मुख्य मुद्दा है। हर तरफ से लगातार दबाव बनने के बाद ही मुख्यमंत्री, दिगंबर कामत ने सी.बी.आई. जाँच के आदेश दिए ।"
@@ -89,26 +112,9 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "तो अप्रैल की उस ठंडक भरी शाम को हम लगभग 40 लोग, जिनमें हमारे सहयोगी व विभिन्न महिला समूहों से लोग शामिल थे, इकट्ठे हुए। अपने गले में \"दकियानूसी जज, कुर्सी छोड़ो, \"मीडिया मस्ट सैन्सिटाइज़ नॉट सेन्सेशनलाईज़\"; \"माँ बाप करें पहरेदारी, तो पुलिस की क्या है जिम्मेदारी\" जैसे नारों की तख्तियां टांगकर हमने सैन्ट्रल पार्क में पर्चे बाँटे । सैन्ट्रल पार्क की हरियाली और जगमग में आफिस के बाद अपने दोस्तों, परिवारों और प्रेमियों के साथ आराम कर रहे लोगों ने हमारे पर्यो को प्रोत्साहन और कुछ सवालों के साथ स्वीकार किया। उन्होंने हमारे संघर्ष व साथ के गीतों की प्रशंसा करते हुए शाम को मशाल प्रदर्शन में भाग लेकर अपना सहयोग दिया।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article63 — image 1",
-              "hi": "लेख 63 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/2.jpg",
@@ -121,6 +127,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "तो अप्रैल की उस ठंडक भरी शाम को हम लगभग 40 लोग, जिनमें हमारे सहयोगी व विभिन्न महिला समूहों से लोग शामिल थे, इकट्ठे हुए। अपने गले में \"दकियानूसी जज, कुर्सी छोड़ो, \"मीडिया मस्ट सैन्सिटाइज़ नॉट सेन्सेशनलाईज़\"; \"माँ बाप करें पहरेदारी, तो पुलिस की क्या है जिम्मेदारी\" जैसे नारों की तख्तियां टांगकर हमने सैन्ट्रल पार्क में पर्चे बाँटे । सैन्ट्रल पार्क की हरियाली और जगमग में आफिस के बाद अपने दोस्तों, परिवारों और प्रेमियों के साथ आराम कर रहे लोगों ने हमारे पर्यो को प्रोत्साहन और कुछ सवालों के साथ स्वीकार किया। उन्होंने हमारे संघर्ष व साथ के गीतों की प्रशंसा करते हुए शाम को मशाल प्रदर्शन में भाग लेकर अपना सहयोग दिया।"
+        }
       }
     ]
   }

@@ -29,6 +29,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article18 — image 1",
+            "hi": "लेख 18 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "At the protest, members from different organisations made strong arguments against AFSPA. It was asserted that the incidences of violations under AFSPA were too many to be recorded and have remained unchecked for too long. The gathering also cited the Justice Verma Committee on sexual violence which took serious note of the impact of AFSPA on women, and recommended its repeal. Along with speeches, a play and several songs were also performed. Our demands included the withdrawal of the armed forces from these areas; that army personnel guilty of torture, rape and other forms of violence be brought to justice and that the JVC guidelines relating to sexual offences in conflict areas be implemented – all long standing demands against a draconian Act that has been in force too long. But the real question is, will we ever be able to write an obituary of the AFSPA?",
@@ -45,23 +62,6 @@
             "en": "On 30th March 2014, a march was organised in Delhi by the ‘Save Sharmila Solidarity Campaign’ with many groups and individuals, including Voices Against 377. In this pre-election moment, the message directed at all political parties was unequivocal:\n\n “...claims and promises are largely centred around development, secularism and corruption. It is being believed that with these issues, you all will be able to woo all sections of the population. However, the truth is that you have missed out on millions of people, residing in the AFSPA imposed states, for whom these promises hold no meaning. Their voices, their concerns have been ignored for decades....”",
             "hi": "30 मार्च 2014 को दिल्ली में 'सेव शर्मिला सॉलिडैरिटी कैम्पेन' द्वारा वॉयसिस अगेन्स्ट 377 सहित कई समूहों और व्यक्तियों के साथ मिलकर एक मोर्चे का आयोजन किया गया। इस पूर्व चुनाव समय पर सभी राजनीतिक दलों के लिए संदेश स्पष्ट थाः\n\n “... दावे और वादे ज़्यादातर विकास, धर्मनिरपेक्षता और भ्रष्टाचार के इर्द-गिर्द केंद्रित होते हैं। यह माना जा रहा है कि इन मुद्दों के साथ आप आबादी के सभी वर्गों को लुभाने में सक्षम होंगें। लेकिन सच तो यह है कि आपने एएफएसपीए - थोपे गए राज्यों में रहने वाले लाखों लोगों को भुला दिया जिनके लिए ऐसे वादे कोई मायने नहीं रखते। उनकी आवाजें, उनकी चिंताओं को दशकों से नज़रअंदाज़ किया जा रहा है.....\""
           }
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article18 — image 1",
-            "hi": "लेख 18 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
         }
       ]
     }
@@ -91,6 +91,23 @@
         "content": {
           "hi": "यह तो सरासर ढकोसला है, एक तरफ निरस्तीकरण का सुझाव देना और साथ साथ उन सब बुराइयों को किसी दूसरे रास्ते अपना लेना। और वह रास्ता भी कौन सा जो कि पहले से ही विवादग्रस्त है। उपर से उस बर्बर कानून को एक सीमित क्षेत्र से बढ़ाकर पूरे देश में लागू कर देना इससे तो सैनिक बलों को नागरिकों पर ज्यादती करने का बढ़ावा ही मिलेगा। जो लोग मनोरमा के बलात्कार व हत्या के जिम्मेदार हैं उनको सज़ा दिलवाने की बात तो कोई कर नहीं रहा। उसको न्याय दिलाने की संभावना दूर-दूर तक दिखाई नहीं देती।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article18 — image 1",
+              "hi": "लेख 18 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -132,23 +149,6 @@
         "content": {
           "hi": "(सशस्त्र बल (विशेषाधिकार) अधिनियम के खिलाफ आंदोलन पर और जानकारी के लिए देखिए सहेली पत्रिका जनवरी - अप्रैल 2005)"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article18 — image 1",
-              "hi": "लेख 18 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

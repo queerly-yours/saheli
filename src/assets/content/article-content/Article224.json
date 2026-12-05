@@ -9,7 +9,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "The Night is Ours !!"
+        "en": "The Night is Ours!!"
       }
     },
     {
@@ -73,10 +73,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article224 — image 1",
+            "hi": "लेख 224 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In most areas in North campus, there are no streetlights at all. And those that are there, don't work. The absence of streetlights has an inherent relationship with vulnerability and insecurity of women who study and teach in North Campus. After dark, the lanes and bus stops become completely deserted and one doesn’t know who lurks in the dark corners. Since the campus is not a 'closed- campus’, anybody can drive by in cars or on motorcycles and create trouble for the women, without even being identified. Even the car plate number can't be read in the dark and the girl's mouth is shut, forever. The libraries and laboratories remain open till late in evening, but students find it difficult to avail of these facilities, because of the fear of having to go back home alone in dark. Worst hit are the students of law faculty, who have evening classes. Moreover, there are about 11-13 hostels in the area and women students living here, as it is, feel insecure, living away from their homes, and nights only make it worse. And yet, the approach of the administration remains shockingly casual."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article224 — image 2",
+            "hi": "लेख 224 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -121,6 +155,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article224 — image 3",
+            "hi": "लेख 224 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -136,7 +187,7 @@
             "type": "paragraph",
             "class": "fs-italic",
             "content": {
-              "en": "Pitra-Satta se, AZAADI ! Shoshann se, AZAADI I Darr se, AZAADI ! Le Ke Rahenge, AZAADI ! \""
+              "en": "Pitra-Satta se, AZAADI! Shoshann se, AZAADI I Darr se, AZAADI! Le Ke Rahenge, AZAADI! \""
             }
           },
           {
@@ -148,6 +199,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article224 — image 4",
+            "hi": "लेख 224 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -172,6 +240,23 @@
       "content": {
         "en": "The shadow of the Gujarat violence loomed large. The prospect of war was imminent. Another year of confronting countless incidents of violence against women, of living with the increasing impact of globalisation, reducing livelihood options and food security, and continuing the struggle for reservation for women."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article224 — image 5",
+            "hi": "लेख 224 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -249,6 +334,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article224 — newsletter illustration 6",
+            "hi": "लेख 224 — पत्रिका का चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -331,96 +433,6 @@
       "content": {
         "en": "*Brought out by Ankur, Centre for Women’s Development Studies, EKTARA, FORCES, Janwadi Mahila Samiti (AIDWA), Joint Women’s Programme, Mahila Dakshita Samiti, National Federation of Women, Nurses’ Union (RML), Sabla Sangh, Saheli, Sama, Stri Adhikar Sangathan, YMCA of India, Action India, Akhil Bharatiya Pragatisheel Mahila Association."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article224 — image 1",
-            "hi": "लेख 224 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article224 — image 2",
-            "hi": "लेख 224 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article224 — image 3",
-            "hi": "लेख 224 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article224 — image 4",
-            "hi": "लेख 224 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article224 — image 5",
-            "hi": "लेख 224 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article224 — newsletter illustration 6",
-            "hi": "लेख 224 — पत्रिका का चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -527,10 +539,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article224 — image 1",
+              "hi": "लेख 224 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "उत्तरी कैंपस के अधिकतर इलाकों की सड़कों पर ट्यूब लाईट/बल्ब बिल्कुल नहीं है। और जो हैं, वे काम नहीं करतीं। सड़कों पर रोशनी के अभाव का उत्तरी कैंपस में पढ़ने व पढ़ाने वाली महिलाओं की असुरक्षा से सीधा संबंध है। शाम ढलने पर, गलियाँ और बस स्टाप बिल्कुल वीरान हो जाते हैं और अंधेरे कूचों में कौन छिपा है, इसका आभास नहीं हो पाता। चूँकि कैंपस प्रवेश निषिद्ध इलाका नहीं है, कोई भी व्यक्ति गाड़ी या मोटरसाइकिल पर सवार गुज़रते हुए महिलाओं को परेशान कर सकता है। अंधेरा होने के कारण व्यक्ति को पहचानना मुश्किल होता है। यहां तक कि गाड़ी का नंबर पढ़ पाना भी संभव नहीं होता और पहचान न कर पाने की स्थिति में महिला को हमेशा के लिए चुप्पी साधनी पड़ती है। यद्यपि पुस्तकालय और प्रयोगशालाएँ देर रात तक खुली रहती हैं, लेकिन अंधेरे में अकेले घर लौटने के डर से छात्राएँ उनका सही उपयोग नहीं कर पातीं। सबसे ज़्यादा मुसीबत लॉ फैकल्टी की छात्राओं को उठानी पड़ती है क्योंकि उनकी कक्षाएँ अक्सर शाम के समय होती हैं। इसके अलावा उस इलाके के लगभग ११ - १३ आवास गृहों में रहने वाली छात्राएँ अपने घरों से दूर वैसे ही असुरक्षा की भावना में रहती हैं। उस पर रात्रि का अंधेरापन उनकी स्थिति को और भी संवेदनशील बना देता है। इस सब के बावजूद इस समस्या के प्रति प्रशासन का रवैया बहुत ही उदासीन है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article224 — image 2",
+              "hi": "लेख 224 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -545,21 +591,55 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article224 — image 3",
+              "hi": "लेख 224 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "उम्मीद और आज़ादी की शमा हाथ में लिए सभी गाते बजाते, बैनर उठाए, भीड़ को अपने पोस्टर पढ़ने पर मजबूर करते हुए, पितृसत्ता को ललकारने वाले नारे लगाते हुए एक हिंसा मुक्त वातावरण बनाने के जुनून में बढ़ते चले गए। पी जी वूमेन्स होस्टल से शुरु होकर जुलूस पटेल चेस्ट संस्थान गुज़रता हुआ वापिस छात्र मार्ग पर समाप्त हुआ। इस प्रकाशपुंज से ये नारे गूंज रहे थे : पितृसत्ता से, आज़ादी ! शोषण से, आज़ादी ! डर से आज़ादी ! ले के रहेंगे, आजादी !'"
+          "hi": "उम्मीद और आज़ादी की शमा हाथ में लिए सभी गाते बजाते, बैनर उठाए, भीड़ को अपने पोस्टर पढ़ने पर मजबूर करते हुए, पितृसत्ता को ललकारने वाले नारे लगाते हुए एक हिंसा मुक्त वातावरण बनाने के जुनून में बढ़ते चले गए। पी जी वूमेन्स होस्टल से शुरु होकर जुलूस पटेल चेस्ट संस्थान गुज़रता हुआ वापिस छात्र मार्ग पर समाप्त हुआ। इस प्रकाशपुंज से ये नारे गूंज रहे थे : पितृसत्ता से, आज़ादी! शोषण से, आज़ादी! डर से आज़ादी! ले के रहेंगे, आजादी!'"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article224 — image 4",
+              "hi": "लेख 224 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "इस कार्यक्रम की तैयारी के लिए करीब २० महिलाओं ने १ मार्च को सहेली दफ्तर में गीतों, पोस्टरों, नारों एवं कविताओं के माध्यम से अपनी रचनात्मकता का परिचय दिया। ऐसे पोस्टर बनाए गए जिसमें स्त्री को हर पल भय - मुक्त करने के संकल्प की झलक दिखाई दी। कुछ सीधा प्रहार करने वाले पोस्टर भी थे जैसे कि : 'बस! अब और नहीं!' शोषण, अत्याचार, सांप्रदायिकता और यौनिक उत्पीड़न विरोधी गीतों का अभ्यास भी बड़े उत्साह से किया गया।"
         }
       },
       {
         "type": "paragraph",
         "content": {
-          "hi": "इस कार्यक्रम की तैयारी के लिए करीब २० महिलाओं ने १ मार्च को सहेली दफ्तर में गीतों, पोस्टरों, नारों एवं कविताओं के माध्यम से अपनी रचनात्मकता का परिचय दिया। ऐसे पोस्टर बनाए गए जिसमें स्त्री को हर पल भय - मुक्त करने के संकल्प की झलक दिखाई दी। कुछ सीधा प्रहार करने वाले पोस्टर भी थे जैसे कि : 'बस ! अब और नहीं !' शोषण, अत्याचार, सांप्रदायिकता और यौनिक उत्पीड़न विरोधी गीतों का अभ्यास भी बड़े उत्साह से किया गया।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "टिप्पणी : इस सशक्त कार्यक्रम के अंत में एक विडम्बना का सामना करना पड़ा जब ठीक ७.३० बजे पी जी वूमेन्स होस्टल की छात्राएं अपने तथाकथित सुरक्षित पिंजरों में लौटने को मजबूर हुईं। लेकिन जब लौटते समय कुछ छात्राओं ने बड़े जोश में कहा 'अगले साल हम लौटने की जल्दी नहीं करेंगी’, तो उसमें एक ललकार की झलक नज़र आई उन लोगों को ललकार जो हमारी निडरता और आज़ादी से खौफ खाते हैं !"
+          "hi": "टिप्पणी : इस सशक्त कार्यक्रम के अंत में एक विडम्बना का सामना करना पड़ा जब ठीक ७.३० बजे पी जी वूमेन्स होस्टल की छात्राएं अपने तथाकथित सुरक्षित पिंजरों में लौटने को मजबूर हुईं। लेकिन जब लौटते समय कुछ छात्राओं ने बड़े जोश में कहा 'अगले साल हम लौटने की जल्दी नहीं करेंगी’, तो उसमें एक ललकार की झलक नज़र आई उन लोगों को ललकार जो हमारी निडरता और आज़ादी से खौफ खाते हैं!"
         }
       },
       {
@@ -580,6 +660,23 @@
         "content": {
           "hi": "गुजरात में हुई हिंसा का असर अभी तक था। युद्ध होने के आसार साफ नज़र आ रहे थे। एक और साल, औरतों के खिलाफ हिंसा के अन्तहीन मामलों का वैश्वीकरण के बढ़ते हुए प्रभावों का, भोजन और जीने के विकल्पों में लगातार कमी का, और महिलाओं के लिए आरक्षण के लिए संघर्ष का।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article224 — image 5",
+              "hi": "लेख 224 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -604,6 +701,23 @@
         "content": {
           "hi": "'हम हिन्दुस्तान की महिलाएं देश में अमन और साम्प्रदायिक सद्भाव के लिए अपनी आवाज़ बुलन्द करते हैं। हम गुजरात में हुए नरसंहार की निंदा करते हैं। यह बर्बरता धर्म के नाम पर अल्पसंख्यकों, खासकर मुसलमानों के खिलाफ संघ गिरोह ने की, जिसमें महिलाओं को विशेषकर निशाना बनाया गया। उनका बलात्कार किया और हत्या की। बच्चों और गर्भवती महिलाओं तक को नहीं छोड़ा गया। और सरकार, जिसकी जिम्मेवारी होती है जीने के हक की रक्षा करना, उस ने ही हत्यारों का साथ दिया। धर्म को वोट बटोरने का ज़रिया बनाया। हम धर्म को राजनीति से अलग करने की मांग करते हैं। हमारी यह भी मांग है कि अपराधियों को सज़ा दी जाए ताकि कानून और शासन के प्रति लोगों का विश्वास दुबारा बन सके।’"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article224 — newsletter illustration 6",
+              "hi": "लेख 224 — पत्रिका का चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -641,96 +755,6 @@
           "hi": "अंकुर, सेंटर फॉर वीमेनस डेवलपमेंट स्टडीज, एकत्र, फोर्सेज, जनवादी महिला समिति (एडवा), जॉइंट विमेंस प्रोग्राम, महिला दक्षता समिति, नेशनल फेडरेशन फॉर इंडियन वीमेन, नर्सेज यूनियन (एम्स), सबला संघ, सहेली, स्त्री अधिकार संगठन, वाई डब्लू सी ऐ ऑफ़ इंडिया, एक्शन इंडिया, अखिल भारतीय प्रगतिशील महिला एसोसिएशन द्वारा निकला गया ।"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article224 — image 1",
-              "hi": "लेख 224 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article224 — image 2",
-              "hi": "लेख 224 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article224 — image 3",
-              "hi": "लेख 224 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article224 — image 4",
-              "hi": "लेख 224 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article224 — image 5",
-              "hi": "लेख 224 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article224 — newsletter illustration 6",
-              "hi": "लेख 224 — पत्रिका का चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

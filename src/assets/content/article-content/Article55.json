@@ -50,6 +50,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article55 — image 1",
+            "hi": "लेख 55 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In India, not only is a large part of the population at risk due to living in conditions of poverty, but there is no population-based screening facility. Pap smears are available only in tertiary health facilities, and then too the quality of smears is poor. These very conditions are what make international agencies believe that the vaccine will be a boon for countries like India. Which brings us to the next crucial question: where will the money for cervical cancer vaccines come from? The three shots required of these vaccines cost nearly Rs 10,000 per young woman, as compared to less than Rs 20/- that the government spends on reproductive health per capita. If every girl 10-14 years old were to be vaccinated, the expense would amount to two and a half times the current union budget on health. Not to mention that the vaccine is not sufficient as a standalone, but has to be given in a full context of regular screening and treatment which are an urgent requirement of the day, but for which there is no plan. The picture that then emerges is that substantial numbers of young girls will suffer side effects of the vaccines through their youth without guarantee of being protected against the cancer."
@@ -72,6 +89,23 @@
       "content": {
         "en": "The ongoing PATH-ICMR study and the earlier trial done by Merck violate several existing measures to protect the rights of the child in matters of medical research. Firstly, the trials can be carried out only in respect of diseases that the children can acquire during childhood; secondly poor and disadvantaged people cannot be used as subjects of trials for therapeutics aimed at the well off; trials on children can be conducted only after the drug has been tried out on adults; and lastly, the consent of children able to express themselves and their guardians has to be taken before they are enrolled for research. Yet, Merck did a trial on girls, with Gardasil in India, even before their trial with adults. Also, the study in Khammam on 16,000 girls is tantamount to both ‘neglect’ and ‘physical abuse’ by the agencies, as defined under the WHO guidelines on child abuse. Many child rights organizations are unanimous about the unethical nature of the ICMR-PATH study and the need to put an end to it. They object to a two year study being done on 10 year olds which would be over before they really needed protection against HPV."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article55 — image 2",
+            "hi": "लेख 55 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -110,34 +144,6 @@
       "content": {
         "en": "It is evident that the campaign against HPV vaccines must be fought on many fronts: against unethical studies, against illegal promotion, against experimental use of Indian girls for the purpose of corporate profit, and above all, against the callousness of the government in allowing it all to happen."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article55 — image 1",
-            "hi": "लेख 55 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article55 — image 2",
-            "hi": "लेख 55 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -207,6 +213,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article55 — image 1",
+              "hi": "लेख 55 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "भारतीय औरतों को ज्यादा खतरा उनकी गरीबी के कारण है । जाँच की व्यवस्था भी नहीं है । पैप स्मीअर भी सिर्फ बड़े अस्पतालों में ही हो सकता है और उसकी गुणवत्ता भी सही नहीं है । और इसी कमजोरी से विभिन्न अंतरराष्ट्रीय संस्थाएँ अपनी अजीब सी रणनीति बना रही हैं कि जाँच व्यवस्था की जरूरत को ही टीका बड़ी हद तक पूरा कर देगा। इस तरह के हल से हमारे सामने अगला सवाल खड़ा होता है - टीके पर खर्च होगा कैसे। आज की कीमत पर तीन सूइयों की कीमत रु.10,000 प्रति लड़की पड़ेगी - इसकी तुलना प्रजनन स्वास्थ्य पर प्रति औरत किए जाने वाले सलाना 20 रु. से करनी होगी। अगर 10-14 वर्ष की हर लड़की को ये टीके लगाए जाएँगे तो उस पर होने वाला कुल खर्च राष्ट्रीय स्वास्थ्य बजट का ढाई गुना होगा । टीका अपने आप में बचाव का पूरा उपाय है भी नहीं अतः जाँच और इलाज की व्यवस्था तो करनी ही होगी। साथ ही जाँच की जरूरत तो आज है जिसकी कोई योजना ही नहीं है। टीके का असर देखना अभी बाकी है और अगर यह असरकारक है भी तो स्वास्थ्य पर असर दिखने में तीस साल लग जाएँगे। दूसरे शब्दों में टीका लगाने से उसके विपरीत असर तो लड़कियाँ अभी झेलेंगी - जबकि कैंसर से बचाव की गांरटी अब तक स्थापित ही नहीं हुई है ।"
@@ -229,6 +252,23 @@
         "content": {
           "hi": "फिलहाल चल रहे पाथ आईसीएमआर के अध्ययन तथा मर्क द्वारा लाइसेंस पाने के लिए किया गया परीक्षण दोनों ही चिकित्सकीय शोध के आयामों के जरिए स्थापित बाल अधिकारों को उल्लघन करते हैं। पहली यह कि बच्चों पर उन्हीं टीकों की शोध होनी चाहिए जो बचपन में होने वाली बिमारियों से उनका बचाव कर सकते हैं। दूसरी यह कि गरीब व वंचित. लोगों पर उन औषधियों का परीक्षण नहीं किया जा सकता जो सम्पन्न लोगों के लिए बनाई गई हों। बच्चों पर परीक्षण करने से पहले वयस्कों पर परीक्षण होना चाहिए। और अंत में अपनी रजामंदी दे सकने वाले बच्चों और उनके पालकों की सहमति लेने के बाद ही उन्हें परीक्षण में शामिल किया जा सकता है । पर इन मानकों के विपरीत मर्क ने भारत में सीधे बच्चों पर परीक्षण किया । और खम्मम में 16000 लड़कियों पर जो अध्ययन किया है वह बाल दुर्व्यवहार के विश्व स्वास्थ्य संगठन के दिशा निर्देशों का उल्लघंन करता है क्योंकि यह उनके स्वास्थ्य की अनदेखी के साथ-साथ उनके शरीर पर भी दुर्व्यवहार है। कई बाल अधिकार संगठनों का मानना है कि पाथ - आईसीएमआर का यह अध्ययन पूरी तरह अनैतिक है व इसे तुरंत रोका जाना चाहिए। यह अध्ययन सिर्फ दो साल का है जिससे 10 वर्ष की बालिकाओं को शामिल किया गया है और इन बालिकाओं को एचपीवी से बचाव की जरूरत होने से बहुत पहले खत्म हो जाएगा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article55 — image 2",
+              "hi": "लेख 55 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "pullQuote",
@@ -279,34 +319,6 @@
         "content": {
           "hi": "यह स्पष्ट है कि एचपीवी टीके विरोधी अभियान को कई स्तरों पर चलाना होगा प्रोत्साहन, कार्पोरेट हित में बालिकाओं पर की जा रही ज्यादती और सबसे बढ़कर पूरे मामले में सरकार की संवेदनहीनता पर ध्यान देना होगा ।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article55 — image 1",
-              "hi": "लेख 55 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article55 — image 2",
-              "hi": "लेख 55 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

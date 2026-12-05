@@ -102,6 +102,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article398 — image 1",
+            "hi": "लेख 398 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Of course, everyone present knew about the rape of a Saathin called Bhanwari Devi by upper caste men, and the protracted legal and social battle she has had to fight ever since. But it came as a surprise to many that the Vishakha Guidelines (issued by the Supreme Court in response to a writ petition filed by several women's groups) that aim to prevent and penalise sexual harassment in the workplace and offer some protection to all of us in our colleges and workspaces are a direct fall out of Bhanwari's case. We talked about the provisions of the guidelines, their scope, implications and limitations... about the new law against Sexual Harassment at the Workplace on the anvil, and the importance of creating a safe, non-threatening working environment for women."
@@ -124,6 +141,23 @@
       "content": {
         "en": "From tradition to technology, as the spectrum of violence we were discussing grew, the discussion led directly to sex selection, sex selective abortions, skewed sex ratios and the current hype over 10 million missing girls. We shared the struggle it has taken to get sex selection recognised as a crime, to push for a law that would prevent it, the efforts involved in getting the law (when it finally arrived) implemented and the irony of how more than a decade later, the first arrests under this law have been of women, and only one doctor stands convicted of the crime! (See Saheli Newsletter Jan-Apr 2003)."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article398 — image 2",
+            "hi": "लेख 398 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -198,6 +232,23 @@
       "content": {
         "en": "As we (Uma, Akshara, Nidhi and Vani) entered a large shooting studio where about sixty people were seated, the signs of the tension were palpable. Hushed conversations, low mumblings, shifting and shuffling. We couldn't help notice that the participants were clearly divided into two sections in the seating arrangements they had chosen: the men on one side, the women and a few male 'supporters' on the other side. The participants fell into a hush on seeing four of us women walk in to conduct the workshop, our ages spanning almost four decades! Reluctantly, they moved closer to the dias and we began. The beginning of an experience none of us will forget easily."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article398 — image 3",
+            "hi": "लेख 398 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -347,6 +398,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article398 — image 4",
+            "hi": "लेख 398 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "So contrary interests were at play all through the workshop. The victims and other women who articulated several problems on the campus (besides the particular case) trying to understand how they could use the law to protect themselves/seek justice even as the men who had either been party to/supportive of the crimes/harassment of the women were trying to systematically disrupt the discussion, undermine the seriousness of the issue, and assess their own culpability in the case!"
@@ -404,62 +472,6 @@
       "content": {
         "en": "Debates on the value of legal strategies are as old as the movement itself. Yet it is from the women at the second workshop who courageously broke the silence on 'their' case and threw open so many issues for discussion that we draw inspiration. They know what it means to have a law that stands behind them, and they know they are going to do everything they can to use it. They are the true winners of the day."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article398 — image 1",
-            "hi": "लेख 398 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article398 — image 2",
-            "hi": "लेख 398 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article398 — image 3",
-            "hi": "लेख 398 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article398 — image 4",
-            "hi": "लेख 398 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -507,6 +519,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article398 — image 1",
+              "hi": "लेख 398 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इसके बाद हमने कार्यस्थल पर यौनिक हिंसा का मुद्दा उठाया। यह उनके लिए तत्कालीन एवं नज़दीकी सरोकार था। भंवरी देवी नामक साथिन का उच्च जाति के लोगों द्वारा बलात्कार के बारे में वहां मौजूद सभी लोगों को मालूम था और यह भी कि वह अभी भी इसके खिलाफ सामाजिक व कानूनी लड़ाई लड़ रही है। लेकिन यह जानकर कि सुप्रीम कोर्ट द्वारा जारी विशाखा मार्गदर्शिका भंवरी देवी के केस का सीधा नतीजा था जिसे महिला समूहों द्वारा रिट पेटीशन के फलस्वरूप जारी किया गया था, और जिसका उद्देश्य कार्यस्थल पर यौनिक उत्पीड़न रोकना था, बहुतों को आश्चर्य हुआ। हमने मार्गदर्शिका के प्रावधानों, दायरे, लागू करने व उनकी सीमाओं पर भी बात की। हमने बताया कि अब यौनिक उत्पीड़न पर कानून भी बनने जा रहा है और यह भी कि महिलाओं के लिए एक सुरक्षित, भय व दबावरहित कार्यस्थल वातावरण की कितनी जरूरत है।"
@@ -543,9 +572,26 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article398 — image 2",
+              "hi": "लेख 398 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "लेकिन इन सवालों के पीछे एक निरंतर सरोकार यह था \"महिलाओं द्वारा इन कानूनों का गलत इस्तेमाल, यह एक सवाल जो मुख्यधारा सोच में इतने गहरे में पैठ चुका है कि वह महिलाएं भी, जो महिलाओं पर की गई हिंसा के विभिन्न आयामों और दायरों को भली-भांति समझती हैं, वे भी अपने को इस अपराध बोध से मुक्त नहीं कर पा रही हैं कि महिलाओं को सुरक्षा व न्याय दिलाने के लिए बने कानूनों के लक्ष्य में पुरुष हैं क्योंकि हिंसा भी वही करते हैं। कहीं इसको लेकर बेचैनी है। कहीं यह स्वयं दिखती है और कभी इस कक्षा जैसे राजनैतिक दृष्टि से सही लगने वाले शब्दों में कुछ नियंत्रण के साथ यह सवाल पूरे माहौल में टंगा सा लगता है कि क्या महिलाओं के लिए जो न्याय है वह दुनिया के लिए अन्याय ?"
+          "hi": "लेकिन इन सवालों के पीछे एक निरंतर सरोकार यह था \"महिलाओं द्वारा इन कानूनों का गलत इस्तेमाल, यह एक सवाल जो मुख्यधारा सोच में इतने गहरे में पैठ चुका है कि वह महिलाएं भी, जो महिलाओं पर की गई हिंसा के विभिन्न आयामों और दायरों को भली-भांति समझती हैं, वे भी अपने को इस अपराध बोध से मुक्त नहीं कर पा रही हैं कि महिलाओं को सुरक्षा व न्याय दिलाने के लिए बने कानूनों के लक्ष्य में पुरुष हैं क्योंकि हिंसा भी वही करते हैं। कहीं इसको लेकर बेचैनी है। कहीं यह स्वयं दिखती है और कभी इस कक्षा जैसे राजनैतिक दृष्टि से सही लगने वाले शब्दों में कुछ नियंत्रण के साथ यह सवाल पूरे माहौल में टंगा सा लगता है कि क्या महिलाओं के लिए जो न्याय है वह दुनिया के लिए अन्याय?"
         }
       },
       {
@@ -573,6 +619,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article398 — image 3",
+              "hi": "लेख 398 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "फिर हमने एक गेंद का खेल खेलने को कहा। यह कार्यशाला का एक अभ्यास था जिसमें जिस भागीदार / वक्ता की ओर गेंद फेंका जाता है, उन्हें कोई भी यौनिक उत्पीड़न के मामले के बारे में बताना होता है, जिसे उन्होंने स्वयं देखा या सुना हो या फिर अनुभव किया हो। शुरू में कुछ लोगों ने खेल के प्रति बड़ी अनिच्छा ज़ाहिर की। कुछ पुरुष भागीदारों ने कहा \"हम वयस्क लोग हैं; यह मत सोचिए कि हमें कार्यशाला के बारे में कुछ मालुम नहीं है।\" हमने शांत भाव से उनको कहा कि \"हमारी खुशी के लिए ही खेल लीजिए। हमने काफ़ी नम्रता, लेकिन जोर देते हुए कहा कि कृपया हमें कार्यशाला योजनानुसार चलाने दीजिए। जल्दी ही कई कहानियां सामने आईं - सड़क पर उत्पीड़न, कार्यस्थल पर यौनिक उत्पीड़न, आफिस में अपमानित किया जाना, गुस्सा व परेशानियों की स्थितियां । सामने बैठी एक महिला ने कहा, \"मैम मैं चाहूंगी कि गेंद मेरी ओर फेंका जाए।\" और उसने बड़ी बहादुरी और स्पष्ट शब्दों में उस केस के सभी बिंदुओं के बारे में बताया जिसके बारे में हमने सुना था। कहना न होगा हम सब अचम्भे में आ गए। हमने इसकी आशा बिल्कुल नहीं की थी कि उत्पीड़ित व प्रताड़ित महिलाएं इतने वैमनस्य के माहौल में बहादुरी से अपनी बात रखेंगी। उत्पीड़न के तरीकों से लेकर प्रशासन की प्रतिक्रिया, शिकायत समिति की भूमिका, साथी कर्मचारियों की गवाही, यौनिक उत्पीड़न के खिलाफ़ पूर्व जांच समिति के जांच परिणाम, जारी की गई चेतावनियों - सभी बिंदुओं के बारे में उन्होंने विस्तार से हमें बताया ।"
@@ -591,6 +654,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article398 — image 4",
+              "hi": "लेख 398 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पूरी कार्यशाला में सर्वथा विपरीत हित देखे जा सकते थे। हादसे की शिकार महिलाएं व कुछ अन्य महिलाएं जिन्होंने खुलकर परिसर संबंधी समस्याओं के बारे में बताया। वे गंभीरता से समझना चाह रही थीं कि वे कानून को किस प्रकार अपनी सुरक्षा के लिए इस्तेमाल कर सकती हैं। लेकिन पुरुष, जो स्वयं अपराधों में भागीदार थे या महिलाओं के प्रति अपराध/उत्पीड़न का समर्थन कर रहे थे, वे चर्चा में लगातार रूकावट डाल रहे थे। मुद्दों की गंभीरता को हल्का बनाने की कोशिश कर रहे थे और केस में अपने दोषों का आंकलन कर रहे थे।"
@@ -599,7 +679,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "और इन दो ध्रुवीय स्थितियों के बीच हम थे। पुरुषों को कोई खास चिंता नहीं थी क्या सही है क्या गलत, बल्कि यह कि क्या सामाजिक व नैतिक दृष्टि से स्वीकृत हैं। बलात्कार कानून और उसको लागू करने में कितनी छूट संभव है। शिकायत समिति के सीमित अधिकार व नौकरी के नियम उन्हें क्या सुरक्षा दिलवा सकते हैं ?"
+          "hi": "और इन दो ध्रुवीय स्थितियों के बीच हम थे। पुरुषों को कोई खास चिंता नहीं थी क्या सही है क्या गलत, बल्कि यह कि क्या सामाजिक व नैतिक दृष्टि से स्वीकृत हैं। बलात्कार कानून और उसको लागू करने में कितनी छूट संभव है। शिकायत समिति के सीमित अधिकार व नौकरी के नियम उन्हें क्या सुरक्षा दिलवा सकते हैं?"
         }
       },
       {
@@ -639,62 +719,6 @@
         "content": {
           "hi": "भागीदार दो खेमों में बाटे हुए थे - एक तरफ पुरुष बैठे थे तो दूसरी तरफ महिलाएं व कुछ पुरुष समर्थक"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article398 — image 1",
-              "hi": "लेख 398 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article398 — image 2",
-              "hi": "लेख 398 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article398 — image 3",
-              "hi": "लेख 398 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article398 — image 4",
-              "hi": "लेख 398 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

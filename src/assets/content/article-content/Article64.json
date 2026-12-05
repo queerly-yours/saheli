@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article64 — image 1",
+            "hi": "लेख 64 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "We unequivocally condemn this state-sponsored terror against the rights of the working classes at the altar of foreign direct investments. The present tragedy is a trial for the political and civic institutions of our country to stand up and unflinchingly resist the corporatisation of the state with full vigour to repose the mandate entrusted to them. It is time for the working class and people at large to unite and assert in one voice that we will not surrender our right to form trade unions, collective bargaining and related rights. These rights, now recognized by the Constitution, have been secured after decades of struggle and immense sacrifice of workers. The violent repression and the tyranny of the state and the capital has never been able to subjugate the voices of the workers. We uphold the struggle of the Honda workers in Gurgaon and of the entire working class everywhere."
@@ -50,23 +67,6 @@
         "en": "Weeks later, all that the Haryana police has done is ‘send the police officers responsible for the catastrophe on leave’, but a judicial enquiry is under way. Meanwhile, all the workers (except contractual labour) have been taken back to work by Honda, albeit with an undertaking to not raise issues for a whole year. But the incident raises serious questions about how, in a globalised economy, the state and the forces of capital openly collude to suppress worker’s rights. Clearly, the challenge to voice workers’ issues still remains."
       },
       "class": "fs-italic"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article64 — image 1",
-            "hi": "लेख 64 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -89,6 +89,23 @@
         "content": {
           "hi": "सरमायदारों की बेताबी इस कदर बढ़ गई है कि वह इन सुधारों के बगैर ही मज़दूरों के यूनियन बनाने के हक हड़ताल पर जाने का हक और न्यायलय में सुनवाई के हकों पर हमला कर रहे हैं। गुड़गांव जैसी घटनाओं से साफ है कि राज्य सत्ता भी मजदूरों के मौलिक अधिकारों पर हो रहे हमलों में शामिल है। मज़दूर वर्ग के संगठित होने की हर कोशिश को नाकाम करने के लिए राज्य तमाम इंतजाम कर रहा है। गुड़गांव की घटनाओं के संदर्भ में जापानी राजदूत यासूकोने इनोकी ने यह बयान दिया है कि 'इससे हिन्दोस्तान में विदेशी पूंजी निवेश पर विपरीत असर होगा, और इससे जापानी मैनेजमेंट पर भी सवाल उठता है'। गौरतलब है कि होन्डा कंपनी ने इस हादसे को भड़काने के लिए जिम्मेदार अपने अफसरों पर कोई कार्यवाही करने से इंकार किया है। इसकी भर्त्सना की जानी चाहिये। इस सारे हादसे में हिन्दोस्तानी सरकार की भूमिका सबसे शर्मनाक रही है, जिसने विदेशी पूंजी के हित में हिन्दोस्तानी लोगों के हकों को दांव पर लगा दिया है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article64 — image 1",
+              "hi": "लेख 64 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -142,23 +159,6 @@
         "content": {
           "hi": "इस हादसे से कई हफ़्ते गुजर जाने के बाद भी, हरयाणा पुलिस इस बर्बरता के लिए जिम्मेदार अफसरों को सिर्फ 'छुट्टी' पर ही भेज पाई | हालांकि न्यायिक जांच के आदेश दे दिए गए हैं। इस बीच, सभी मज़दूरों, अस्थायी मज़दूरों के अलावा, को काम पर वापस ले लिया गया है। अलबत्ता इस वायदे की बिनाह पर कि वे एक साल तक और कोई मुद्दा नहीं उठाएंगे। लेकिन यह हादसा राज्य व पूँजीवादियों की गैर जिम्मेदारी की ओर गंभीर सवाल उठाता है, कि वैश्वीकृत अर्थव्यवस्था के आज के दौर में कैसे ये दोनों ताकतें एकजुट हो कर खुलेआम मज़दूर अधिकारों का हनन करती हैं। स्पष्ट है कि मज़दूरों की आवाज़ की सुनवाई का रास्ता अभी भी चुनौतियों व मुश्किलों से भरपूर है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article64 — image 1",
-              "hi": "लेख 64 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

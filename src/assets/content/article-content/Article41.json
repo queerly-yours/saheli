@@ -69,6 +69,23 @@
       "class": "fs-italic"
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article41 — image 1",
+            "hi": "लेख 41 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "» Definition of workplace needs to be thoroughly thought through in order to include all categories of working women."
@@ -425,23 +442,6 @@
           }
         ]
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article41 — image 1",
-            "hi": "लेख 41 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -476,6 +476,23 @@
         "content": {
           "hi": "कार्यस्थल पर यौन उत्पीड़न संबंधी मुद्दे पर कानून बनाते समय इस बात पर विचार करना जरूरी है कि ऐसे कानून को संविधान के किस अनुच्छेद के तहत लागू किया जाएगा। आयोग के प्रस्तावित विधेयक में उसके एक भी उद्देश्य का उल्लेख नहीं किया गया। जबकि आपने देखा होगा कि सर्वोच्च न्यायालय के संबंधित आदेश का एक बड़ा भाग इस प्रयोजन को पूरा करता है। महिलाओं के लिए काम करने के समान अधिकार और उनके 'कोई भी व्यवसाय या पेशा अपनाने या कोई भी नौकरी, उद्योग या व्यापार करने के मौलिक अधिकार के मायनों पर जोर देते हुए सर्वोच्च न्यायालय ने संविधान के अनुच्छेद 14 (समानता का अधिकार) और अनुच्छेद 21 (जीवन का अधिकार) को ही नहीं बल्कि अनुच्छेद 19 (1) (9) को भी अपने आदेश का आधार बनाया। कार्यस्थल पर यौन उत्पीड़न को (सर्वोच्च न्यायालय के आदेश में) उस मौलिक अधिकार का हनन माना गया। यही नहीं, सर्वोच्च न्यायालय ने अपने फैसले में लैंगिक समानता के संवैधानिक संरक्षण का स्पष्ट उल्लेख करते हुए कार्यस्थल को भी उसके दायरे में शामिल करने की बात कही। हमें डर है कि सर्वोच्च न्यायालय ने जिस 'वैधानिक शून्यता' या 'विशिष्ट कानूनों के अभाव’ का जिक्र किया था उसकी पूर्ति ऐसे किसी भी कानून से नहीं हो पाएगी जो कामकाजी महिलाओं के और सभी महिलाओं के सुरक्षित वातावरण में काम करने के मौलिक अधिकारों की ओर ध्यान दिए बिना जल्दबाजी में बनाया गया हो। विधेयक के संबंध में हमारी चिंता के कुछ कारण संक्षेप में इस प्रकार हैं:"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article41 — image 1",
+              "hi": "लेख 41 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "list",
@@ -872,23 +889,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article41 — image 1",
-              "hi": "लेख 41 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

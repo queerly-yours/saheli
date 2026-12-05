@@ -35,7 +35,7 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Ashima recalls, ‘It was early 1981 when I faced the first big challenge of my life. My marriage had crumbled, I had no job, and all that I could call my own including my clothes, personal effects and money in a joint bank account were out of reach. I also didn’t have anyone to turn to for advice and comfort except my parents. That is when my father took me to meet his youngest brother and sister-in-law, Gouri Chowdhury. That was on 4 August 1981, just a few days before Saheli was formally inaugurated. It was the day I met a bunch of young women who listened keenly to this very unhappy, confused and stressed out female. Their empathy and patience had a huge effect on me: this was the comfort zone which I had been searching for. Among the few who stood out for me was Kalpana. Somehow I was convinced that I had found my pillars of strength. During the period that followed – of a new job, receiving divorce summons in the office, finances in doldrums, making daily trips to Saheli office in Nizamuddin after work, the going got tougher. There were many moments when I would burst into tears. One day Kalpana took me outside the Saheli office and hugged me till I stopped crying. Since then she was always there when I needed advice and guidance, and her home was where I went to relax and spend some happy times. Of course, I got a lot of strength from other Saheli members too – together they helped me rebuild my tattered life.",
+        "en": "Ashima recalls, ‘It was early 1981 when I faced the first big challenge of my life. My marriage had crumbled, I had no job, and all that I could call my own including my clothes, personal effects and money in a joint bank account were out of reach. I also didn’t have anyone to turn to for advice and comfort except my parents. That is when my father took me to meet his youngest brother and sister-in-law, Gouri Chowdhury. That was on 4 August 1981, just a few days before Saheli was formally inaugurated. It was the day I met a bunch of young women who listened keenly to this very unhappy, confused and stressed out female. Their empathy and patience had a huge effect on me: this was the comfort zone which I had been searching for. Among the few who stood out for me was Kalpana. Somehow, I was convinced that I had found my pillars of strength. During the period that followed – of a new job, receiving divorce summons in the office, finances in doldrums, making daily trips to Saheli office in Nizamuddin after work, the going got tougher. There were many moments when I would burst into tears. One day Kalpana took me outside the Saheli office and hugged me till I stopped crying. Since then she was always there when I needed advice and guidance, and her home was where I went to relax and spend some happy times. Of course, I got a lot of strength from other Saheli members too – together they helped me rebuild my tattered life.",
         "hi": ""
       }
     },
@@ -59,6 +59,24 @@
         "en": "‘I always saw Kalpana as very confident, courageous, intelligent, and sharp in her Left and feminist politics,”says\n            Sadhna. “Once she was convinced of something, she would lose no time in going ahead with it even if it invited\n            criticism or made some people unhappy. In the first Saheli publication titled, The First Four Years, Kalpana writes,\n            ’I come because I belong. It is not always love and warmth, it is fights and bickering as well. It is not always the\n            work I think I should be doing – but then I belong HERE, with all other Sahelis, so I come... One breathes Saheli\n            and sometimes it is breath of fresh air and at others... small rewards keep you growing and keep your faith in\n            “try and try again”. There are times of stress and distrust, times of peak activity and discovering togetherness...\n            Something we share is the courage to swim together against the tide – whether it is on the Egalitarian Civil Code\n            or opposing population control, the penny pinching in our work and the chaos in which we function.’ Decades\n            later Kalpana’s words ring true for most of us – through all the emotional bursts, highs and lows of being a Saheli.",
         "hi": ""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "An early International Women’s Day, 8 March rally.",
+          "creditUrl": "",
+          "creditType": "text",
+          "class": "h-200"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -119,9 +137,27 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.png",
+          "alt": {
+            "en": "",
+            "hi": ""
+          },
+          "credit": "An anti HPV vaccine press conference, 28 December, 2009.",
+          "creditUrl": "",
+          "creditType": "text",
+          "class": "h-200"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "Besides Saheli, Kalpana was involved in the conceptualisation and setting\n            up of several other feminist initiatives. ‘Paridhi’asought to research and\n            manufacture diaphragms as part of a larger feminist search for effective\n            barrier methods of contraception that would be healthy, safe and in the\n            control of women themselves. She set up ‘Manasi’with a group of health\n            activists and doctors to provide health care from traditional healing systems\n            as well as allopathy. She was also a trained Reiki master who used the practice\n            to heal others, as well as on herself, once she contracted the immensely\n            debilitating ALS (amyotrophic lateral sclerosis, one type ofmotor neuron\n            disease) which eventually took her away.",
+        "en": "Besides Saheli, Kalpana was involved in the conceptualisation and setting\n            up of several other feminist initiatives. ‘Paridhi’ sought to research and\n            manufacture diaphragms as part of a larger feminist search for effective\n            barrier methods of contraception that would be healthy, safe and in the\n            control of women themselves. She set up ‘Manasi’with a group of health\n            activists and doctors to provide health care from traditional healing systems\n            as well as allopathy. She was also a trained Reiki master who used the practice\n            to heal others, as well as on herself, once she contracted the immensely\n            debilitating ALS (amyotrophic lateral sclerosis, one type ofmotor neuron\n            disease) which eventually took her away.",
         "hi": ""
       }
     },
@@ -159,35 +195,6 @@
         "en": "Zindabad Kalpana. It’s hard to think of you in the past tense, but your work and its\n            legacy lives on. They really don’t make them like you any more.",
         "hi": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "content": [
-        {
-          "type": "image",
-          "url": "/4.png",
-          "alt": {
-            "en": "",
-            "hi": ""
-          },
-          "credit": "An early International Women’s Day, 8 March rally.",
-          "creditUrl": "",
-          "creditType": "text",
-          "class": "h-200"
-        },
-        {
-          "type": "image",
-          "url": "/5.png",
-          "alt": {
-            "en": "",
-            "hi": ""
-          },
-          "credit": "An anti HPV vaccine press conference, 28 December, 2009.",
-          "creditUrl": "",
-          "creditType": "text",
-          "class": "h-200"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -211,6 +218,24 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.png",
+            "alt": {
+              "en": "",
+              "hi": ""
+            },
+            "credit": "An early International Women’s Day, 8 March rally.",
+            "creditUrl": "",
+            "creditType": "text",
+            "class": "h-200"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पैसे की तंगी, काम के बाद रोज़ निजामुद्दीन में सहेली के ऑफिस जाना, सब कुछ संभालना बहुत मुश्किल होने लगा। मैं कई बार फूट कर रो पड़ती थी। एक दिन कल्पना मुझे सहेली ऑफिस के बाहर ले गई, और मुझे तब तक झप्पी में जकड़े रही, जब तक कि मैंने रोना बंद नहीं कर दिया। तब से लेकर आज तक, वो हमेशा मेरे साथ थी, जब भी मुझे सलाह चाहिए होती, या मार्गदर्शन की ज़रूरत होती, मैं उसके घर आराम करने और कुछ खुशी के पल बिताने जाती थी। मुझे सहेली के और सदस्यों से भी बहुत ताकत मिली-उन सब ने मिलकर मेरी जिंदगी के बिखरे हुए टुकड़ों को समेटने में मेरी बहुत मदद की।'"
@@ -229,6 +254,24 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.png",
+            "alt": {
+              "en": "",
+              "hi": ""
+            },
+            "credit": "An anti HPV vaccine press conference, 28 December, 2009.",
+            "creditUrl": "",
+            "creditType": "text",
+            "class": "h-200"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "\"मैंने कल्पना को हमेशा एक आत्म-विश्वास से भरी, हिम्मतवाली, बुद्धिमान, और वामपंथी तथा नारीवादी राजनीति में स्पष्ट महिला के रूप में देखा,” साधना बताती है। “एक बार उसने ठान लिया, तो वो उसे करने में कोई देर नहीं करती थी, फिर चाहें उसके लिए उसे लोगों की आलोचना का ही सामना क्यों न करना पड़े, या लोग उससे नाराज़ ही क्यों न हो जाएं। सहेली के पहले प्रकाशन, पहले चार वर्ष में कल्पना ने लिखा, 'मैं आई, क्योंकि मैं यहीं की हूँ। हमेशा सिर्फ प्यार और अपनापन ही नहीं, झगड़े और बहसें भी जरूरी होती हैं। यह नहीं कि मुझे लगता है मुझे यह काम करना चाहिए-लेकिन मैं तो यहीं की हूँ, सब सहेलियों के साथ, इसलिए मैं यहाँ आती हूँ... हमारी तो साँसों में सहेली बसा है और फिर कभी कभी यहाँ आकरे ताज़गी महसूस होती है और कभी... छोटी छोटी सफलताएँ आपको चलाए रखती हैं और आपको विश्वास दिलाती रहती हैं कि \"कोशिश करते रहो\"। कभी कभी तनाव और अविश्वास का समय भी आता है, फिर एकदम हलचल भरा समय और एक-दूसरे के साथ जुड़कर काम करने का समय... एक चीज़ जो हम सब में हैं, वह है लहर के खिलाफ खड़े रहने का विश्वास-चाहें वह समानाधिकार नागरिक संहिता हो या जनसंख्या नियंत्रण का विरोध, पाई पाई बचा कर काम करना या हमारे काम करने के अस्त व्यस्त तरीके।' आज इतने दशकों के बाद भी कल्पना के यह शब्द हमारी वास्तविकता बयां करते हैं सहेली से जुड़े होने के भावनाओं से भरे पल, सफलताएँ और तकलीफ़े।"
@@ -245,6 +288,23 @@
         "content": {
           "hi": "साधना कहती है, 'कल्पना को समझ थी कि एक छोटी संस्था के रूप में, हमें अपनी सोच को आगे ले जाने के लिए रणनीति बनानी होगी, कामकाजी औरतों के संघर्षों से जुड़ाव बनाना होगा, और ऐडवा, एनएफआईडब्लू जैसे जन संगठनों के साथ मिलकर काम करना होगा, विस्थापन विरोधी आंदोलनों का हिस्सा बनना होगा। वास्तव में, सहेली के 25 वर्ष पूरे होने के समारोह में, उसने बहुत भावुक होकर कहा था कि महानगरों के महिला समूहों को छोटे शहरों के महिला समूहों के साथ जुड़ाव बनाने चाहिए। उसका मानना था कि सरकारी संस्थाओं को ज़िम्मेदार ठहराना ज़रूरी है। 'जब तक हम व्यापक स्तर पर औरतों को संगठित नहीं कर पा रहे, तब तक हमें सतर्क संस्थाओं के रूप में काम करना चाहिए, जो निगरानी रखें कि यह संस्थान/ताकतें शोषित लोगों की सुरक्षा कर रही हैं, न कि उनका दमन। हमें खुद को और मज़बूत करना होगा अपनी सामूहिक शक्ति बढ़ानी होगी।' इसलिए यह आश्चर्य की बात नहीं थी कि वह ड्रग्स कन्ट्रोलर ऑफ इंडिया के ऑफिस में खतरनाक लंबे परिणाम वाले गर्भ निरोधकों के खिलाफ़ आयोजित धरने का"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article309 — image 1",
+              "hi": "लेख 309 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -271,6 +331,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article309 — image 2",
+              "hi": "लेख 309 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "मुझे जनसंख्या नियंत्रण के मुद्दे पर ज़्यादा अनुभव नहीं था, लेकिन कल्पना ने मुझे उसे समझने में मदद की। मेरी कमियों के बावजूद, उसने मुझे सहेली के महिला स्वास्थ्य और गर्भ निरोधकों पर लिखे गए प्राथमिकी (जिसे हम प्यार से लाल किताब कहते हैं!) पर दोबारा काम करने को कहा। सहेली के महिला प्रजनन स्वास्थ्य के मुद्दे पर काम से मुझे गर्भ निरोधन और महिला स्वास्थ्य पर नारीवादी दृष्टिकोण बनाने में मदद मिली, और किसी मेडिकल कॉलेज में स्वास्थ्य के मुद्दे पढ़ाए जाने में उनके सामाजिक और आर्थिक पहलुओं की कमी की ओर मेरी आँखें खुलीं।'"
@@ -293,6 +370,23 @@
         "content": {
           "hi": "'एक बात जो मुझे कल्पना के बारे में कभी समझ नहीं आई वो थी उसकी वैकल्पिक दवाओं के प्रति बढ़ती निर्भरता, जैसे कि रेकी। एक ऐसा व्यक्ति जो हर तरह की वैज्ञानिक जानकारी इकट्ठा करके औरतों पर खतरनाक गर्भ निरोधक थोपे जाने का विरोध करती थी, वो खुद ऐसे उपचार पर कैसे विश्वास कर सकती थी, जिनके कोई प्रमाण नहीं हैं?' विनीता का कहना है। '2000 के दशक की शुरुआत में, जब मैंने सहेली आना शुरू किया, तब कल्पना वो नाम था, जिसे आप सहेली के 'पहले चार वर्ष' किताब में पढ़ते थे। मेरे सहेली के साथ लंबे सफर में, कल्पना एक ऐतिहासिक हस्ती थी, जिसके वक्तव्य कहीं किसी स्मारिका में या किसी न्यूज़लेटर में पढ़ने को मिलते थे। जब मेरा सहेली के साथ काम गहरा होता गया, मैं मानने लगी थी कि कल्पना एक अवधारणा थी, एक नारीवादी सिद्धांत। जब आप ऐसे व्यक्ति से आमने-सामने मिलते हैं, आप वही करते हैं जो आम तौर पर युवा नारीवादी करते आए हैं और अभी भी करते हैं-उनको चुनौती देना, उनके तरीकों को चुनौती देना... यह होना स्वाभाविक है। 20 सालों के बाद, आज मुझे लगता है कि काश ऐसा न हआ होता,' दीप्ति कहती है। लेकिन कल्पना के साथ आपके मतभेद के कारण आपका रिश्ता न तो बनता था, न बिगड़ता था। उसमें इन मतभेदों से ऊपर उठकर आप तक पहुँचने की क्षमता थी; वो झगड़े भरी सहेली की बैठक से उठकर, फिर भी आपको घर पर पार्टी के लिए आमंत्रित कर लेती थी, कि सब मिलकर हंस सकें, और हाँ, झगड़ा तो वहाँ भी जारी ही रहता! जैसे कि सविता कहती है, 'उसके साथ रिश्ता राजनैतिक और पारिवारिक, दोनों स्तरों पर था।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.png",
+            "alt": {
+              "en": "Article309 — image 3",
+              "hi": "लेख 309 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -445,80 +539,6 @@
             }
           ]
         }
-      },
-      {
-        "type": "imageCombo",
-        "content": [
-          {
-            "type": "image",
-            "url": "/4.png",
-            "alt": {
-              "en": "",
-              "hi": ""
-            },
-            "credit": "An early International Women’s Day, 8 March rally.",
-            "creditUrl": "",
-            "creditType": "text",
-            "class": "h-200"
-          },
-          {
-            "type": "image",
-            "url": "/5.png",
-            "alt": {
-              "en": "",
-              "hi": ""
-            },
-            "credit": "An anti HPV vaccine press conference, 28 December, 2009.",
-            "creditUrl": "",
-            "creditType": "text",
-            "class": "h-200"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article309 — image 1",
-              "hi": "लेख 309 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article309 — image 2",
-              "hi": "लेख 309 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.png",
-            "alt": {
-              "en": "Article309 — image 3",
-              "hi": "लेख 309 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

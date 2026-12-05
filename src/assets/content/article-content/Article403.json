@@ -158,6 +158,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.png",
+            "alt": {
+              "en": "Article403 — image 1",
+              "hi": "लेख 403 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "शिक्षण विधियों को विकसित करना"
@@ -194,6 +211,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article403 — image 2",
+              "hi": "लेख 403 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हममें से कुछ लोग वर्ष के शुरू में काफी चिन्ता और घबराहट के साथ वर्धा पहुंचे। कुछ तो इसलिए क्योंकि पढ़ाना हिन्दी में था और कुछ इसलिए क्योंकि कक्षा में पढ़ाने का मतलब शिक्षण देने से था जिसे हमे हमारे दिल्ली के आफिस के माहौल से अलग विश्वविद्यालय के माहौल में अपनाना था।"
@@ -216,34 +250,6 @@
         "content": {
           "hi": "प्रशासनिक समस्याओं के कारण इस विश्वविद्यालय के महिला अध्ययन कोर्स का भाग्य अधर में लटका है। यदि यह बन्द होता है और प्रयोग पनपने की वक्त मिलने से पहले ही खत्म हो जाता है तो यह एक दुर्भाग्य ही होगा और भारत में महिला अध्ययन को एक नुकसान।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.png",
-            "alt": {
-              "en": "Article403 — image 1",
-              "hi": "लेख 403 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article403 — image 2",
-              "hi": "लेख 403 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

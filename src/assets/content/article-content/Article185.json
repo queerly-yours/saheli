@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article185 — image 1",
+            "hi": "लेख 185 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Further, the AFSPA gives armed forces personnel near total immunity for their actions. It clearly establishes that no prosecution, suit or other legal proceeding can be brought against any personnel acting under the Act without the permission of the Central Government. Thus, excluding the possibility of enquiry or investigation into the legality of their actions or redressal for excesses committed by them, and failing to provide any safeguards against violations of the peoples’ rights."
@@ -126,23 +143,6 @@
       "content": {
         "en": "A meeting was held in New Delhi on 29th and 30th July 2004 to Demand the repeal of the Armed Forces Special Powers Act."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article185 — image 1",
-            "hi": "लेख 185 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -170,6 +170,23 @@
         "content": {
           "hi": "एक बार लागू होने के बाद ए.एफ.एस.पी.ए. आर्मी के लोगों को बेलगाम अनियंत्रित अधिकार देता है। उस एक्ट के तहत यहां तक कि नॉन-कमिशंड  ऑफिसर को भी यह अधिकार है कि वह किसी को भी मार सकता है, मात्र इस धारणा के आधार पर कि जनव्यवस्था को बरकरार रखने के लिये यह जरूरी हैं। यह कानून आर्मी के लोगों को यह अधिकार भी देता है कि सिर्फ अपराध होने के संदेह के आधार पर बगैर वारंट किसी भी व्यक्ति की तलाशी ले सकते है, गिरफ्तार कर सकते है या गिरफ्तार करने के लिये किसी भी हद तक दबाव डाल सकते है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article185 — image 1",
+              "hi": "लेख 185 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -256,23 +273,6 @@
         "content": {
           "hi": "29-30 जुलाई को नई दिल्ली में एक बैठक आयोजित की गई जहां आमर्ड फोर्सिस स्पेशल पावर्स एक्ट को खत्म करने की मांग रखी है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article185 — image 1",
-              "hi": "लेख 185 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

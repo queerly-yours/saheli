@@ -1,0 +1,1027 @@
+﻿article,language,status,wordAvailable,pdfAvailable,textUnits,exactMatches,typographyOnly,unresolvedUnits,numericUnits,headerDifferences,corrections
+Article1,en,Unresolved source differences,True,True,11,0,0,11,0,1,0
+Article1,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,1,0
+Article2,en,Unresolved source differences,False,True,8,0,4,4,0,1,0
+Article2,hi,Unresolved source differences,True,False,10,7,0,3,0,2,3
+Article3,en,Unresolved source differences,True,True,11,1,8,2,0,0,2
+Article3,hi,Unresolved source differences,True,False,10,9,0,1,0,1,0
+Article4,en,Unresolved source differences,False,True,105,82,5,18,0,2,1
+Article4,hi,Unresolved source differences,True,False,106,102,0,4,0,0,3
+Article5,en,Unresolved source differences,True,True,505,466,8,31,0,2,0
+Article5,hi,Unresolved source differences,True,False,504,471,0,33,0,0,0
+Article6,en,Unresolved source differences,False,True,25,6,3,16,0,2,0
+Article6,hi,Unresolved source differences,True,False,39,36,0,3,0,1,3
+Article7,en,Unresolved source differences,False,True,97,14,21,62,0,2,0
+Article7,hi,Unresolved source differences,True,False,89,83,0,6,0,1,6
+Article8,en,Unresolved source differences,False,True,134,25,24,85,0,2,0
+Article8,hi,Unresolved source differences,True,False,114,92,0,22,0,1,18
+Article9,en,Unresolved source differences,False,True,38,23,1,14,0,0,25
+Article9,hi,Unresolved source differences,True,False,36,35,0,1,0,0,1
+Article10,en,Unresolved source differences,True,True,13,0,1,12,0,1,0
+Article10,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,0,0
+Article11,en,Unresolved source differences,False,True,12,1,1,10,0,1,0
+Article11,hi,Unresolved source differences,True,False,37,34,0,3,0,1,3
+Article12,en,Unresolved source differences,False,True,73,2,1,34,36,0,0
+Article12,hi,Unresolved source differences,True,False,74,37,0,1,36,1,0
+Article13,en,Unresolved source differences,False,True,111,98,2,11,0,1,0
+Article13,hi,Unresolved source differences,True,False,113,102,0,11,0,1,11
+Article14,en,Source unavailable in this language,False,False,19,0,0,19,0,1,0
+Article14,hi,Word text matched; editorial sign-off pending,True,False,34,34,0,0,0,0,0
+Article15,en,Unresolved source differences,False,True,24,5,4,14,0,1,0
+Article15,hi,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,0,0
+Article16,en,Unresolved source differences,False,True,8,2,1,5,0,0,0
+Article16,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,0,0
+Article17,en,Unresolved source differences,False,True,9,0,0,9,0,1,0
+Article17,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,1,0
+Article18,en,Unresolved source differences,False,True,6,0,0,6,0,1,0
+Article18,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,0,0
+Article19,en,Unresolved source differences,False,True,6,4,1,1,0,1,0
+Article19,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article20,en,Text matched; PDF visual review pending,False,True,6,6,0,0,0,1,0
+Article20,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,2,0
+Article21,en,Unresolved source differences,False,True,8,1,0,7,0,1,0
+Article21,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,1,0
+Article22,en,Unresolved source differences,False,True,13,12,0,1,0,2,0
+Article22,hi,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,1,0
+Article23,en,Unresolved source differences,False,True,29,2,1,26,0,1,0
+Article23,hi,Word text matched; editorial sign-off pending,True,False,26,26,0,0,0,0,0
+Article24,en,Unresolved source differences,False,True,45,11,5,29,0,2,0
+Article24,hi,Unresolved source differences,True,False,26,25,0,1,0,0,0
+Article25,en,Unresolved source differences,False,True,15,0,1,14,0,2,0
+Article25,hi,Word text matched; editorial sign-off pending,True,False,19,19,0,0,0,1,0
+Article26,en,Unresolved source differences,False,True,19,1,1,17,0,1,0
+Article26,hi,Unresolved source differences,True,False,20,19,0,1,0,0,1
+Article27,en,Unresolved source differences,False,True,63,6,3,54,0,1,0
+Article27,hi,Word text matched; editorial sign-off pending,True,False,38,37,0,0,0,2,0
+Article28,en,Unresolved source differences,False,True,21,3,2,16,0,0,0
+Article28,hi,Word text matched; editorial sign-off pending,True,False,21,21,0,0,0,0,0
+Article29,en,Unresolved source differences,False,True,63,46,7,10,0,1,1
+Article29,hi,Unresolved source differences,True,False,67,64,0,3,0,1,2
+Article30,en,Unresolved source differences,False,True,20,1,4,15,0,0,0
+Article30,hi,Unresolved source differences,True,False,21,17,0,4,0,0,3
+Article31,en,Unresolved source differences,False,True,10,2,2,6,0,1,0
+Article31,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article32,en,Unresolved source differences,False,True,29,2,8,19,0,1,0
+Article32,hi,Unresolved source differences,True,False,31,29,0,2,0,1,2
+Article33,en,Unresolved source differences,False,True,4,0,1,3,0,0,0
+Article33,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article34,en,Unresolved source differences,False,True,18,0,0,18,0,1,0
+Article34,hi,Word text matched; editorial sign-off pending,True,False,18,18,0,0,0,1,0
+Article35,en,Unresolved source differences,False,True,7,2,0,5,0,1,0
+Article35,hi,Source unavailable in this language,False,False,7,0,0,7,0,2,0
+Article36,en,Unresolved source differences,False,True,34,5,6,23,0,2,0
+Article36,hi,Unresolved source differences,True,False,27,22,4,1,0,0,1
+Article37,en,Source unavailable in this language,False,False,18,0,0,18,0,1,0
+Article37,hi,Word text matched; editorial sign-off pending,True,False,18,18,0,0,0,0,0
+Article38,en,Unresolved source differences,False,True,5,0,1,4,0,2,0
+Article38,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article39,en,Unresolved source differences,True,True,9,0,1,8,0,1,0
+Article39,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,1,0
+Article40,en,Unresolved source differences,True,True,8,1,0,7,0,2,0
+Article40,hi,Unresolved source differences,True,False,7,6,0,1,0,1,1
+Article41,en,Unresolved source differences,False,True,23,3,5,15,0,0,0
+Article41,hi,Unresolved source differences,True,False,21,20,0,1,0,0,0
+Article42,en,Unresolved source differences,False,True,22,0,7,15,0,1,0
+Article42,hi,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,0,0
+Article43,en,Unresolved source differences,True,True,41,11,1,29,0,0,12
+Article43,hi,Word text matched; editorial sign-off pending,True,False,35,35,0,0,0,0,0
+Article44,en,Unresolved source differences,False,True,12,1,0,11,0,1,1
+Article44,hi,Unresolved source differences,True,False,29,14,0,15,0,0,15
+Article45,en,Unresolved source differences,False,True,57,9,11,36,0,0,0
+Article45,hi,Unresolved source differences,True,False,63,61,0,1,0,2,1
+Article46,en,Unresolved source differences,True,True,68,25,14,29,0,0,13
+Article46,hi,Unresolved source differences,True,False,67,66,0,1,0,0,0
+Article47,en,Unresolved source differences,True,True,5,0,2,3,0,0,1
+Article47,hi,Unresolved source differences,True,False,15,14,0,1,0,0,0
+Article48,en,Unresolved source differences,True,True,21,6,3,12,0,1,2
+Article48,hi,Word text matched; editorial sign-off pending,True,False,25,25,0,0,0,2,0
+Article49,en,Unresolved source differences,False,True,5,0,0,5,0,1,3
+Article49,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,1,0
+Article50,en,Unresolved source differences,True,True,46,5,0,41,0,0,0
+Article50,hi,Unresolved source differences,True,False,43,37,0,6,0,1,0
+Article51,en,Unresolved source differences,False,True,42,1,1,40,0,0,1
+Article51,hi,Unresolved source differences,True,False,35,34,0,1,0,1,1
+Article52,en,Unresolved source differences,False,True,34,13,4,17,0,1,0
+Article52,hi,Unresolved source differences,True,False,31,30,0,1,0,1,1
+Article53,en,Unresolved source differences,False,True,24,2,0,22,0,2,1
+Article53,hi,Unresolved source differences,True,False,23,21,0,2,0,2,2
+Article54,en,Unresolved source differences,False,True,5,0,0,5,0,1,0
+Article54,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,2,0
+Article55,en,Unresolved source differences,False,True,18,6,4,8,0,2,0
+Article55,hi,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,1,0
+Article56,en,Unresolved source differences,False,True,80,58,10,12,0,0,1
+Article56,hi,Unresolved source differences,True,False,85,81,0,4,0,1,2
+Article57,en,Unresolved source differences,False,True,14,3,0,11,0,1,4
+Article57,hi,Unresolved source differences,True,False,15,14,0,1,0,0,0
+Article58,en,Unresolved source differences,False,True,14,0,1,13,0,0,0
+Article58,hi,Word text matched; editorial sign-off pending,True,False,14,13,0,0,0,0,0
+Article59,en,Unresolved source differences,False,True,28,0,6,22,0,1,0
+Article59,hi,Word text matched; editorial sign-off pending,True,False,29,29,0,0,0,0,0
+Article60,en,Unresolved source differences,False,True,29,0,2,27,0,2,0
+Article60,hi,Unresolved source differences,True,False,48,42,0,1,5,0,0
+Article61,en,Unresolved source differences,False,True,12,0,0,12,0,0,3
+Article61,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article62,en,Unresolved source differences,False,True,37,19,3,14,0,2,1
+Article62,hi,Prose matched; numeric/table review pending,True,True,18,17,0,0,1,0,0
+Article63,en,Unresolved source differences,False,True,5,0,0,5,0,0,0
+Article63,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article64,en,Unresolved source differences,False,True,7,0,3,4,0,0,0
+Article64,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,0,0
+Article65,en,Unresolved source differences,False,True,36,2,2,32,0,2,0
+Article65,hi,Word text matched; editorial sign-off pending,True,False,39,39,0,0,0,1,0
+Article66,en,Unresolved source differences,False,True,20,0,3,17,0,2,0
+Article66,hi,Unresolved source differences,True,False,20,19,0,1,0,1,1
+Article67,en,Unresolved source differences,False,True,26,14,6,6,0,1,2
+Article67,hi,Unresolved source differences,True,False,32,30,1,1,0,1,1
+Article68,en,Unresolved source differences,False,True,7,0,6,1,0,2,0
+Article68,hi,Word text matched; editorial sign-off pending,True,False,7,7,0,0,0,0,0
+Article69,en,Unresolved source differences,False,True,13,4,3,6,0,1,0
+Article69,hi,Unresolved source differences,True,False,15,13,0,2,0,0,1
+Article70,en,Unresolved source differences,False,True,5,1,3,1,0,1,1
+Article70,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,1,0
+Article71,en,Unresolved source differences,False,True,44,2,4,38,0,1,0
+Article71,hi,Word text matched; editorial sign-off pending,True,False,48,48,0,0,0,0,0
+Article72,en,Unresolved source differences,False,True,13,3,0,10,0,1,0
+Article72,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article73,en,Unresolved source differences,False,True,7,0,3,4,0,0,0
+Article73,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article74,en,Unresolved source differences,False,True,4,0,3,1,0,1,0
+Article74,hi,Unresolved source differences,True,False,4,0,0,4,0,1,0
+Article75,en,Unresolved source differences,False,True,10,2,1,7,0,1,0
+Article75,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,0,0
+Article76,en,Unresolved source differences,False,True,24,2,3,19,0,0,0
+Article76,hi,Unresolved source differences,True,False,29,27,0,2,0,0,2
+Article77,en,Unresolved source differences,False,True,13,3,2,8,0,1,0
+Article77,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,1,0
+Article78,en,Unresolved source differences,False,True,58,11,9,38,0,0,0
+Article78,hi,Unresolved source differences,True,False,53,52,0,1,0,0,0
+Article79,en,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,0,0
+Article79,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,0,0
+Article80,en,Unresolved source differences,False,True,18,3,0,15,0,1,0
+Article80,hi,Unresolved source differences,True,False,17,14,0,3,0,1,3
+Article81,en,Unresolved source differences,False,True,8,0,0,8,0,1,0
+Article81,hi,Word text matched; editorial sign-off pending,True,False,6,6,0,0,0,0,0
+Article82,en,Unresolved source differences,True,True,16,2,3,11,0,0,0
+Article82,hi,Word text matched; editorial sign-off pending,True,False,24,24,0,0,0,1,0
+Article83,en,Unresolved source differences,False,True,19,3,1,15,0,0,0
+Article83,hi,Unresolved source differences,True,False,20,16,0,4,0,0,4
+Article84,en,Unresolved source differences,False,True,24,20,1,3,0,2,0
+Article84,hi,Unresolved source differences,True,False,23,22,0,1,0,0,1
+Article85,en,Unresolved source differences,False,True,29,3,5,21,0,0,0
+Article85,hi,Word text matched; editorial sign-off pending,True,False,28,28,0,0,0,0,0
+Article86,en,Unresolved source differences,False,True,9,0,1,8,0,1,0
+Article86,hi,Unresolved source differences,True,False,8,7,0,1,0,1,1
+Article87,en,Unresolved source differences,False,True,28,2,0,26,0,1,0
+Article87,hi,Unresolved source differences,True,False,32,30,0,2,0,0,1
+Article88,en,Source unavailable in this language,False,False,39,0,0,39,0,2,0
+Article88,hi,Unresolved source differences,True,False,19,1,0,18,0,1,0
+Article89,en,Unresolved source differences,False,True,10,0,0,10,0,0,0
+Article89,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,0,0
+Article90,en,Unresolved source differences,False,True,32,28,0,4,0,1,0
+Article90,hi,Unresolved source differences,True,False,30,29,0,1,0,2,1
+Article91,en,Unresolved source differences,False,True,116,18,0,98,0,2,0
+Article91,hi,Unresolved source differences,True,False,48,47,0,1,0,2,1
+Article92,en,Unresolved source differences,False,True,74,36,11,27,0,0,0
+Article92,hi,Word text matched; editorial sign-off pending,True,False,65,62,3,0,0,1,0
+Article93,en,Unresolved source differences,False,True,22,14,3,5,0,1,0
+Article93,hi,Word text matched; editorial sign-off pending,True,False,21,21,0,0,0,0,0
+Article94,en,Unresolved source differences,False,True,76,9,7,60,0,2,7
+Article94,hi,Unresolved source differences,True,False,55,49,0,6,0,0,2
+Article95,en,Unresolved source differences,False,True,12,0,6,6,0,2,0
+Article95,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,2,0
+Article96,en,Unresolved source differences,False,True,16,0,2,14,0,2,0
+Article96,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,0,0
+Article97,en,Unresolved source differences,False,True,5,0,0,5,0,0,0
+Article97,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article98,en,Unresolved source differences,False,True,54,24,5,25,0,1,1
+Article98,hi,Unresolved source differences,True,False,42,40,0,2,0,0,2
+Article99,en,Unresolved source differences,False,True,20,15,2,3,0,1,0
+Article99,hi,Unresolved source differences,True,False,18,17,0,1,0,0,1
+Article100,en,Unresolved source differences,False,True,5,0,0,5,0,1,0
+Article100,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article101,en,Unresolved source differences,False,True,10,0,0,10,0,2,1
+Article101,hi,Unresolved source differences,True,False,15,10,0,5,0,0,5
+Article102,en,Unresolved source differences,False,True,41,7,9,25,0,2,0
+Article102,hi,Unresolved source differences,True,False,54,52,0,2,0,0,2
+Article103,en,Unresolved source differences,False,True,12,1,0,11,0,1,0
+Article103,hi,Word text matched; editorial sign-off pending,True,False,27,27,0,0,0,0,0
+Article104,en,Unresolved source differences,False,True,10,4,0,6,0,0,0
+Article104,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,1,0
+Article105,en,Unresolved source differences,False,True,42,9,12,21,0,1,0
+Article105,hi,Word text matched; editorial sign-off pending,True,False,37,37,0,0,0,2,0
+Article106,en,Unresolved source differences,False,True,35,10,2,23,0,1,0
+Article106,hi,Word text matched; editorial sign-off pending,True,False,30,30,0,0,0,1,0
+Article107,en,Unresolved source differences,False,True,132,27,10,95,0,1,0
+Article107,hi,Unresolved source differences,True,False,132,131,0,1,0,1,1
+Article108,en,Unresolved source differences,False,True,13,0,2,11,0,1,0
+Article108,hi,Unresolved source differences,True,False,13,12,0,1,0,1,1
+Article109,en,Unresolved source differences,False,True,38,6,3,29,0,1,0
+Article109,hi,Unresolved source differences,True,False,77,76,0,1,0,0,0
+Article110,en,Source unavailable in this language,False,False,206,0,0,205,1,2,0
+Article110,hi,Unresolved source differences,True,False,171,160,0,6,5,0,0
+Article111,en,Unresolved source differences,False,True,12,0,1,11,0,0,0
+Article111,hi,Word text matched; editorial sign-off pending,True,False,24,24,0,0,0,2,0
+Article112,en,Unresolved source differences,False,True,11,2,1,8,0,0,0
+Article112,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,2,0
+Article113,en,Unresolved source differences,False,True,44,32,6,6,0,2,0
+Article113,hi,Word text matched; editorial sign-off pending,True,False,40,40,0,0,0,2,0
+Article114,en,Source unavailable in this language,False,False,71,0,0,71,0,2,0
+Article114,hi,Unresolved source differences,True,False,65,9,0,56,0,1,0
+Article115,en,Unresolved source differences,False,True,72,2,8,62,0,0,0
+Article115,hi,Unresolved source differences,True,False,63,62,0,1,0,0,1
+Article116,en,Unresolved source differences,False,True,10,2,6,2,0,0,0
+Article116,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,1,0
+Article117,en,Unresolved source differences,False,True,72,6,17,49,0,0,0
+Article117,hi,Unresolved source differences,True,False,66,65,0,1,0,1,1
+Article118,en,Unresolved source differences,False,True,28,0,0,28,0,1,0
+Article118,hi,Unresolved source differences,True,False,33,29,0,4,0,1,3
+Article119,en,Unresolved source differences,False,True,36,31,2,3,0,1,1
+Article119,hi,Unresolved source differences,True,False,36,35,0,1,0,0,0
+Article120,en,Unresolved source differences,False,True,16,1,6,9,0,1,0
+Article120,hi,Unresolved source differences,True,False,26,24,0,2,0,1,0
+Article121,en,Unresolved source differences,False,True,11,3,2,6,0,2,0
+Article121,hi,Unresolved source differences,True,False,11,10,0,1,0,1,1
+Article122,en,Unresolved source differences,False,True,50,23,4,23,0,2,0
+Article122,hi,Word text matched; editorial sign-off pending,True,False,35,35,0,0,0,0,0
+Article123,en,Unresolved source differences,False,True,10,1,2,7,0,2,0
+Article123,hi,Unresolved source differences,True,False,10,9,0,1,0,1,1
+Article124,en,Unresolved source differences,False,True,11,0,1,10,0,2,1
+Article124,hi,Unresolved source differences,True,False,12,10,0,2,0,1,2
+Article125,en,Unresolved source differences,False,True,6,1,0,5,0,2,0
+Article125,hi,Unresolved source differences,True,False,6,5,0,1,0,0,1
+Article126,en,Source unavailable in this language,False,False,30,0,0,30,0,2,0
+Article126,hi,Word text matched; editorial sign-off pending,True,False,22,22,0,0,0,0,0
+Article127,en,Unresolved source differences,False,True,42,12,8,22,0,2,2
+Article127,hi,Prose matched; numeric/table review pending,True,False,90,66,0,0,24,2,0
+Article128,en,Source unavailable in this language,False,False,77,0,0,77,0,2,0
+Article128,hi,Source unavailable in this language,False,False,65,0,0,65,0,1,0
+Article129,en,Unresolved source differences,False,True,15,2,6,7,0,0,0
+Article129,hi,Unresolved source differences,True,False,15,14,0,1,0,1,1
+Article130,en,Unresolved source differences,False,True,45,12,12,21,0,1,1
+Article130,hi,Word text matched; editorial sign-off pending,True,False,46,46,0,0,0,0,0
+Article131,en,Unresolved source differences,False,True,35,5,1,29,0,1,0
+Article131,hi,Unresolved source differences,True,False,78,74,0,4,0,0,1
+Article132,en,Unresolved source differences,False,True,16,1,0,15,0,1,0
+Article132,hi,Word text matched; editorial sign-off pending,True,False,24,24,0,0,0,0,0
+Article133,en,Unresolved source differences,False,True,59,7,5,47,0,2,3
+Article133,hi,Unresolved source differences,True,False,57,55,0,2,0,2,2
+Article134,en,Unresolved source differences,False,True,30,8,4,17,0,2,0
+Article134,hi,Word text matched; editorial sign-off pending,True,False,23,23,0,0,0,2,0
+Article135,en,Unresolved source differences,False,True,15,1,1,13,0,2,2
+Article135,hi,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,1,0
+Article136,en,Unresolved source differences,False,True,8,1,1,6,0,0,0
+Article136,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article137,en,Unresolved source differences,False,True,25,1,7,17,0,2,0
+Article137,hi,Unresolved source differences,True,False,38,34,0,4,0,1,3
+Article138,en,Unresolved source differences,False,True,6,0,2,4,0,2,0
+Article138,hi,Unresolved source differences,True,False,6,0,0,6,0,1,0
+Article139,en,Unresolved source differences,False,True,11,2,4,5,0,1,0
+Article139,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article140,en,Unresolved source differences,False,True,41,37,0,4,0,1,0
+Article140,hi,Word text matched; editorial sign-off pending,True,False,41,41,0,0,0,2,0
+Article141,en,Unresolved source differences,False,True,15,3,5,7,0,1,0
+Article141,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,1,0
+Article142,en,Unresolved source differences,False,True,13,2,4,7,0,1,0
+Article142,hi,Unresolved source differences,True,False,20,19,0,1,0,2,1
+Article143,en,Source unavailable in this language,False,False,43,0,0,39,4,2,0
+Article143,hi,Source unavailable in this language,False,False,37,0,0,37,0,1,0
+Article144,en,Unresolved source differences,False,True,29,2,0,27,0,1,1
+Article144,hi,Word text matched; editorial sign-off pending,True,False,25,25,0,0,0,1,0
+Article145,en,Unresolved source differences,False,True,16,2,3,11,0,1,0
+Article145,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article146,en,Unresolved source differences,False,True,52,12,10,28,0,2,0
+Article146,hi,Word text matched; editorial sign-off pending,True,False,48,48,0,0,0,2,0
+Article147,en,Unresolved source differences,False,True,51,9,9,33,0,1,0
+Article147,hi,Word text matched; editorial sign-off pending,True,False,51,51,0,0,0,0,0
+Article148,en,Unresolved source differences,False,True,17,2,0,15,0,0,0
+Article148,hi,Unresolved source differences,True,False,23,21,0,2,0,0,0
+Article149,en,Unresolved source differences,False,True,15,1,1,13,0,2,0
+Article149,hi,Unresolved source differences,True,False,15,0,0,15,0,1,0
+Article150,en,Unresolved source differences,False,True,73,40,19,14,0,0,1
+Article150,hi,Source unavailable in this language,False,False,60,0,0,60,0,2,3
+Article151,en,Unresolved source differences,False,True,44,5,6,33,0,2,0
+Article151,hi,Unresolved source differences,True,False,44,39,0,5,0,0,1
+Article152,en,Unresolved source differences,False,True,5,2,1,2,0,1,0
+Article152,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,1,0
+Article153,en,Source unavailable in this language,False,False,21,0,0,21,0,1,0
+Article153,hi,Unresolved source differences,True,False,20,0,0,20,0,1,0
+Article154,en,Unresolved source differences,False,True,28,3,1,24,0,2,0
+Article154,hi,Unresolved source differences,True,False,40,38,0,2,0,1,2
+Article155,en,Unresolved source differences,False,True,20,2,4,14,0,0,1
+Article155,hi,Word text matched; editorial sign-off pending,True,False,16,16,0,0,0,0,0
+Article156,en,Unresolved source differences,False,True,5,0,1,4,0,0,0
+Article156,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article157,en,Unresolved source differences,False,True,13,2,1,10,0,2,0
+Article157,hi,Unresolved source differences,True,False,21,20,0,1,0,0,1
+Article158,en,Unresolved source differences,False,True,36,5,3,28,0,1,0
+Article158,hi,Word text matched; editorial sign-off pending,True,False,72,72,0,0,0,0,0
+Article159,en,Source unavailable in this language,False,False,227,0,0,227,0,2,0
+Article159,hi,Unresolved source differences,True,False,225,1,0,224,0,1,0
+Article160,en,Unresolved source differences,False,True,7,2,2,3,0,0,0
+Article160,hi,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,1,0
+Article161,en,Unresolved source differences,False,True,15,2,1,12,0,1,0
+Article161,hi,Word text matched; editorial sign-off pending,True,False,17,17,0,0,0,2,0
+Article162,en,Unresolved source differences,False,True,41,10,6,25,0,0,6
+Article162,hi,Unresolved source differences,True,False,40,39,0,1,0,2,1
+Article163,en,Unresolved source differences,False,True,11,0,0,11,0,1,0
+Article163,hi,Word text matched; editorial sign-off pending,True,False,18,18,0,0,0,0,0
+Article164,en,Unresolved source differences,False,True,29,1,2,26,0,1,0
+Article164,hi,Unresolved source differences,True,False,33,32,0,1,0,0,0
+Article165,en,Unresolved source differences,False,True,22,11,2,9,0,0,0
+Article165,hi,Word text matched; editorial sign-off pending,True,False,31,31,0,0,0,1,0
+Article166,en,Unresolved source differences,False,True,13,1,0,12,0,1,0
+Article166,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article167,en,Unresolved source differences,False,True,139,14,2,123,0,0,0
+Article167,hi,Unresolved source differences,True,False,147,134,0,13,0,1,0
+Article168,en,Unresolved source differences,False,True,163,31,27,105,0,2,0
+Article168,hi,Unresolved source differences,True,False,226,219,3,4,0,0,0
+Article169,en,Source unavailable in this language,False,False,50,0,0,50,0,2,0
+Article169,hi,Unresolved source differences,True,False,58,57,0,1,0,0,1
+Article170,en,Unresolved source differences,False,True,37,12,6,19,0,0,0
+Article170,hi,Word text matched; editorial sign-off pending,True,False,44,44,0,0,0,1,0
+Article171,en,Unresolved source differences,False,True,90,16,12,62,0,1,0
+Article171,hi,Unresolved source differences,True,False,136,135,0,1,0,0,0
+Article172,en,Unresolved source differences,False,True,15,0,2,13,0,1,0
+Article172,hi,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,0,0
+Article173,en,Unresolved source differences,False,True,40,4,4,32,0,1,0
+Article173,hi,Unresolved source differences,True,False,30,26,0,4,0,1,4
+Article174,en,Unresolved source differences,False,True,19,4,3,12,0,0,0
+Article174,hi,Word text matched; editorial sign-off pending,True,False,17,17,0,0,0,1,0
+Article175,en,Source unavailable in this language,False,False,64,0,0,62,2,2,0
+Article175,hi,Unresolved source differences,True,False,66,65,0,1,0,0,0
+Article176,en,Unresolved source differences,False,True,43,4,6,33,0,1,0
+Article176,hi,Unresolved source differences,True,False,44,43,0,1,0,1,1
+Article177,en,Unresolved source differences,False,True,13,3,1,9,0,1,0
+Article177,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article178,en,Unresolved source differences,False,True,26,11,1,14,0,1,1
+Article178,hi,Unresolved source differences,True,False,26,25,0,1,0,0,0
+Article179,en,Unresolved source differences,False,True,11,0,0,11,0,1,0
+Article179,hi,Word text matched; editorial sign-off pending,True,False,16,16,0,0,0,0,0
+Article180,en,Unresolved source differences,False,True,12,3,0,9,0,0,1
+Article180,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,0,0
+Article181,en,Unresolved source differences,False,True,8,0,0,8,0,1,0
+Article181,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article182,en,Unresolved source differences,False,True,11,0,0,11,0,0,0
+Article182,hi,Unresolved source differences,True,False,7,6,0,1,0,1,1
+Article183,en,Unresolved source differences,False,True,54,1,6,47,0,1,7
+Article183,hi,Unresolved source differences,True,False,56,54,0,2,0,1,2
+Article184,en,Unresolved source differences,False,True,5,0,0,5,0,2,0
+Article184,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article185,en,Unresolved source differences,False,True,20,0,1,19,0,2,0
+Article185,hi,Word text matched; editorial sign-off pending,True,False,17,17,0,0,0,0,0
+Article186,en,Unresolved source differences,False,True,5,0,0,5,0,2,1
+Article186,hi,Unresolved source differences,True,False,8,7,0,1,0,0,1
+Article187,en,Unresolved source differences,False,True,6,0,1,5,0,1,0
+Article187,hi,Unresolved source differences,True,False,19,18,0,1,0,1,1
+Article188,en,Unresolved source differences,False,True,8,0,0,8,0,1,0
+Article188,hi,Word text matched; editorial sign-off pending,True,False,7,7,0,0,0,0,0
+Article189,en,Unresolved source differences,False,True,8,0,0,8,0,0,0
+Article189,hi,Source unavailable in this language,False,False,14,0,0,14,0,1,1
+Article190,en,Unresolved source differences,False,True,6,0,0,6,0,1,0
+Article190,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,1,0
+Article191,en,Unresolved source differences,False,True,13,10,0,3,0,0,0
+Article191,hi,Unresolved source differences,True,False,12,11,0,1,0,0,1
+Article192,en,Unresolved source differences,False,True,4,0,0,4,0,0,0
+Article192,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article193,en,Unresolved source differences,False,True,17,0,0,17,0,0,0
+Article193,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,1,0
+Article194,en,Unresolved source differences,False,True,8,1,0,7,0,2,0
+Article194,hi,Unresolved source differences,True,False,8,0,0,8,0,1,0
+Article195,en,Unresolved source differences,False,True,14,2,1,11,0,0,0
+Article195,hi,Word text matched; editorial sign-off pending,True,False,14,14,0,0,0,0,0
+Article196,en,Unresolved source differences,False,True,17,0,3,14,0,1,0
+Article196,hi,Unresolved source differences,True,False,16,13,0,3,0,2,3
+Article197,en,Source unavailable in this language,False,False,105,0,0,105,0,2,0
+Article197,hi,Word text matched; editorial sign-off pending,True,False,99,99,0,0,0,0,0
+Article198,en,Unresolved source differences,False,True,7,0,0,7,0,2,0
+Article198,hi,Word text matched; editorial sign-off pending,True,False,7,7,0,0,0,0,0
+Article199,en,Unresolved source differences,False,True,16,6,9,1,0,0,0
+Article199,hi,Unresolved source differences,True,False,15,11,0,4,0,1,4
+Article200,en,Unresolved source differences,False,True,47,10,2,35,0,0,0
+Article200,hi,Unresolved source differences,True,False,38,35,0,3,0,1,1
+Article201,en,Unresolved source differences,False,True,15,0,5,10,0,1,0
+Article201,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article202,en,Unresolved source differences,False,True,71,5,16,50,0,2,0
+Article202,hi,Unresolved source differences,True,False,69,68,0,1,0,0,1
+Article203,en,Unresolved source differences,False,True,6,0,0,6,0,2,0
+Article203,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,2,0
+Article204,en,Unresolved source differences,False,True,12,3,0,9,0,1,0
+Article204,hi,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,1,0
+Article205,en,Unresolved source differences,False,True,10,0,0,10,0,1,0
+Article205,hi,Word text matched; editorial sign-off pending,True,False,16,16,0,0,0,0,0
+Article206,en,Unresolved source differences,False,True,27,1,2,24,0,1,0
+Article206,hi,Word text matched; editorial sign-off pending,True,False,25,25,0,0,0,0,0
+Article207,en,Source unavailable in this language,False,False,23,0,0,23,0,2,0
+Article207,hi,Unresolved source differences,True,False,19,0,0,19,0,1,0
+Article208,en,Unresolved source differences,False,True,8,1,0,7,0,0,0
+Article208,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,0,0
+Article209,en,Unresolved source differences,True,True,25,6,2,17,0,1,7
+Article209,hi,Word text matched; editorial sign-off pending,True,False,17,17,0,0,0,0,0
+Article210,en,Unresolved source differences,False,True,15,0,1,14,0,1,0
+Article210,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article211,en,Unresolved source differences,False,True,14,1,2,11,0,1,0
+Article211,hi,Unresolved source differences,True,False,53,47,0,6,0,1,1
+Article212,en,Unresolved source differences,False,True,29,1,5,23,0,2,1
+Article212,hi,Unresolved source differences,True,False,30,27,0,3,0,1,0
+Article213,en,Unresolved source differences,False,True,65,47,0,16,0,0,2
+Article213,hi,Word text matched; editorial sign-off pending,True,False,26,26,0,0,0,1,0
+Article214,en,Unresolved source differences,False,True,39,3,2,34,0,1,0
+Article214,hi,Word text matched; editorial sign-off pending,True,False,39,39,0,0,0,2,0
+Article215,en,Unresolved source differences,False,True,11,6,4,1,0,1,0
+Article215,hi,Unresolved source differences,True,False,24,23,0,1,0,1,1
+Article216,en,Unresolved source differences,False,True,18,1,1,16,0,2,4
+Article216,hi,Unresolved source differences,True,False,18,12,0,6,0,1,6
+Article217,en,Unresolved source differences,False,True,7,6,0,1,0,0,0
+Article217,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,2,0
+Article218,en,Unresolved source differences,False,True,40,16,14,10,0,0,0
+Article218,hi,Word text matched; editorial sign-off pending,True,False,34,34,0,0,0,0,0
+Article219,en,Unresolved source differences,False,True,3,0,0,3,0,1,0
+Article219,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article220,en,Unresolved source differences,False,True,6,0,0,6,0,1,0
+Article220,hi,Word text matched; editorial sign-off pending,True,False,6,6,0,0,0,2,0
+Article221,en,Unresolved source differences,False,True,11,4,0,7,0,1,0
+Article221,hi,Unresolved source differences,True,False,8,6,0,2,0,2,2
+Article222,en,Unresolved source differences,False,True,15,1,2,12,0,1,0
+Article222,hi,Word text matched; editorial sign-off pending,True,False,30,30,0,0,0,1,0
+Article223,en,Source unavailable in this language,False,False,167,0,0,167,0,2,0
+Article223,hi,Source unavailable in this language,False,False,149,0,0,149,0,1,0
+Article224,en,Unresolved source differences,False,True,32,4,4,24,0,1,2
+Article224,hi,Unresolved source differences,True,False,34,31,0,3,0,0,3
+Article225,en,Unresolved source differences,False,True,33,1,3,29,0,1,0
+Article225,hi,Unresolved source differences,True,False,53,51,0,2,0,1,2
+Article226,en,Unresolved source differences,False,True,42,11,4,27,0,1,1
+Article226,hi,Unresolved source differences,True,False,41,40,0,1,0,2,1
+Article227,en,Unresolved source differences,False,True,45,9,5,31,0,1,2
+Article227,hi,Word text matched; editorial sign-off pending,True,False,43,43,0,0,0,1,0
+Article228,en,Source unavailable in this language,False,False,47,0,0,47,0,1,0
+Article228,hi,Word text matched; editorial sign-off pending,True,False,44,44,0,0,0,0,0
+Article229,en,Unresolved source differences,False,True,38,6,0,32,0,0,2
+Article229,hi,Unresolved source differences,True,False,31,29,0,2,0,1,2
+Article230,en,Source unavailable in this language,False,False,70,0,0,68,0,2,0
+Article230,hi,Unresolved source differences,True,False,64,7,0,57,0,1,0
+Article231,en,Unresolved source differences,False,True,6,1,1,4,0,0,0
+Article231,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,1,0
+Article232,en,Unresolved source differences,False,True,36,5,12,18,0,1,0
+Article232,hi,Source unavailable in this language,False,False,43,0,0,29,14,2,1
+Article233,en,Unresolved source differences,False,True,25,2,2,21,0,1,1
+Article233,hi,Unresolved source differences,True,False,29,14,0,15,0,2,15
+Article234,en,Unresolved source differences,False,True,19,0,1,18,0,0,0
+Article234,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,0,0
+Article235,en,Unresolved source differences,False,True,21,0,0,21,0,0,0
+Article235,hi,Word text matched; editorial sign-off pending,True,False,26,26,0,0,0,0,0
+Article236,en,Source unavailable in this language,False,False,9,0,0,8,0,2,0
+Article236,hi,Source unavailable in this language,False,False,4,0,0,4,0,2,0
+Article237,en,Unresolved source differences,True,True,25,5,6,14,0,0,10
+Article237,hi,Word text matched; editorial sign-off pending,True,False,23,23,0,0,0,0,0
+Article238,en,Unresolved source differences,False,True,17,2,3,12,0,2,0
+Article238,hi,Word text matched; editorial sign-off pending,True,False,18,18,0,0,0,2,0
+Article239,en,Unresolved source differences,False,True,11,2,0,9,0,0,0
+Article239,hi,Source unavailable in this language,False,False,11,0,0,11,0,1,0
+Article240,en,Unresolved source differences,False,True,9,0,1,8,0,0,0
+Article240,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,0,0
+Article241,en,Unresolved source differences,False,True,7,0,2,4,0,1,0
+Article241,hi,Source unavailable in this language,False,False,6,0,0,6,0,2,0
+Article242,en,Unresolved source differences,False,True,24,8,1,15,0,1,0
+Article242,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article243,en,Unresolved source differences,False,True,31,2,3,26,0,0,0
+Article243,hi,Word text matched; editorial sign-off pending,True,False,24,24,0,0,0,0,0
+Article244,en,Unresolved source differences,False,True,20,1,2,17,0,1,0
+Article244,hi,Unresolved source differences,True,False,18,17,0,1,0,0,1
+Article245,en,Unresolved source differences,True,False,55,10,11,34,0,0,5
+Article245,hi,Word text matched; editorial sign-off pending,True,False,55,55,0,0,0,0,0
+Article246,en,Source unavailable in this language,False,False,13,0,0,13,0,1,3
+Article246,hi,Source unavailable in this language,False,False,21,0,0,21,0,1,1
+Article247,en,Unresolved source differences,False,True,26,1,1,24,0,2,0
+Article247,hi,Word text matched; editorial sign-off pending,True,False,29,29,0,0,0,1,0
+Article248,en,Unresolved source differences,False,True,33,5,5,23,0,2,0
+Article248,hi,Word text matched; editorial sign-off pending,True,False,27,27,0,0,0,0,0
+Article249,en,Unresolved source differences,False,True,102,13,7,82,0,2,0
+Article249,hi,Unresolved source differences,True,False,102,52,49,1,0,1,0
+Article250,en,Unresolved source differences,False,True,22,1,4,17,0,1,0
+Article250,hi,Unresolved source differences,True,False,83,77,0,5,0,2,0
+Article251,en,Source unavailable in this language,False,False,18,0,0,18,0,2,0
+Article251,hi,Unresolved source differences,True,False,83,77,0,5,0,2,0
+Article252,en,Unresolved source differences,False,True,42,6,6,30,0,1,0
+Article252,hi,Unresolved source differences,True,False,76,36,0,8,32,0,1
+Article253,en,Unresolved source differences,False,True,97,41,6,50,0,0,0
+Article253,hi,Word text matched; editorial sign-off pending,True,False,89,89,0,0,0,2,0
+Article254,en,Unresolved source differences,False,True,60,18,6,36,0,1,5
+Article254,hi,Unresolved source differences,True,False,56,45,0,11,0,1,11
+Article255,en,Unresolved source differences,False,True,10,5,2,3,0,1,0
+Article255,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,1,0
+Article256,en,Unresolved source differences,False,True,124,9,29,86,0,1,0
+Article256,hi,Unresolved source differences,True,False,122,109,6,7,0,2,4
+Article257,en,Unresolved source differences,False,True,34,13,2,19,0,2,0
+Article257,hi,Unresolved source differences,True,False,53,47,0,6,0,1,1
+Article258,en,Unresolved source differences,False,True,51,11,1,39,0,0,0
+Article258,hi,Unresolved source differences,True,False,52,46,0,6,0,1,6
+Article259,en,Unresolved source differences,False,True,38,29,5,4,0,2,0
+Article259,hi,Unresolved source differences,True,False,42,37,0,5,0,1,5
+Article260,en,Unresolved source differences,False,True,5,0,1,4,0,2,0
+Article260,hi,Source unavailable in this language,False,False,6,0,0,6,0,2,0
+Article261,en,Unresolved source differences,False,True,113,3,32,72,0,1,0
+Article261,hi,Word text matched; editorial sign-off pending,True,False,91,90,0,0,0,1,0
+Article262,en,Unresolved source differences,False,True,55,8,10,37,0,0,0
+Article262,hi,Unresolved source differences,True,False,63,61,0,1,0,2,1
+Article263,en,Unresolved source differences,False,True,50,36,4,10,0,0,0
+Article263,hi,Word text matched; editorial sign-off pending,True,False,68,68,0,0,0,0,0
+Article264,en,Unresolved source differences,False,True,50,7,3,40,0,2,14
+Article264,hi,Word text matched; editorial sign-off pending,True,False,44,44,0,0,0,1,0
+Article265,en,Unresolved source differences,False,True,48,40,2,6,0,0,2
+Article265,hi,Word text matched; editorial sign-off pending,True,False,45,45,0,0,0,1,0
+Article266,en,Unresolved source differences,True,True,12,3,3,6,0,0,4
+Article266,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,1,0
+Article267,en,Source unavailable in this language,False,False,27,0,0,27,0,1,0
+Article267,hi,Source unavailable in this language,False,False,88,0,0,38,50,1,0
+Article268,en,Unresolved source differences,False,True,79,9,18,52,0,1,0
+Article268,hi,Unresolved source differences,True,False,120,117,0,3,0,0,2
+Article269,en,Unresolved source differences,False,True,12,2,1,9,0,1,0
+Article269,hi,Unresolved source differences,True,False,10,9,0,1,0,1,1
+Article270,en,Unresolved source differences,False,True,24,4,2,12,6,1,0
+Article270,hi,Prose matched; numeric/table review pending,True,False,28,23,0,0,5,1,0
+Article271,en,Unresolved source differences,False,True,11,0,0,11,0,2,0
+Article271,hi,Unresolved source differences,True,False,6,5,0,1,0,0,1
+Article272,en,Unresolved source differences,False,True,19,5,6,8,0,1,0
+Article272,hi,Word text matched; editorial sign-off pending,True,False,19,19,0,0,0,1,0
+Article273,en,Unresolved source differences,False,True,16,0,0,16,0,2,0
+Article273,hi,Unresolved source differences,True,False,13,11,0,2,0,2,0
+Article274,en,Source unavailable in this language,False,False,10,0,0,10,0,1,0
+Article274,hi,Source unavailable in this language,False,False,10,0,0,10,0,1,0
+Article275,en,Unresolved source differences,False,True,4,3,0,1,0,0,0
+Article275,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,1,0
+Article276,en,Unresolved source differences,False,True,13,0,6,7,0,1,0
+Article276,hi,Unresolved source differences,True,False,13,5,0,8,0,2,1
+Article277,en,Source unavailable in this language,False,False,13,0,0,12,0,2,0
+Article277,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,2,0
+Article278,en,Unresolved source differences,False,True,67,15,3,49,0,1,0
+Article278,hi,Unresolved source differences,True,False,71,64,0,2,5,1,2
+Article279,en,Unresolved source differences,False,True,39,24,4,11,0,1,0
+Article279,hi,Word text matched; editorial sign-off pending,True,False,42,42,0,0,0,0,0
+Article280,en,Source unavailable in this language,False,False,25,0,0,24,1,2,0
+Article280,hi,Unresolved source differences,True,False,24,0,0,24,0,1,0
+Article281,en,Unresolved source differences,False,True,42,2,4,36,0,1,0
+Article281,hi,Word text matched; editorial sign-off pending,True,False,41,41,0,0,0,1,0
+Article282,en,Unresolved source differences,False,True,27,3,0,24,0,1,0
+Article282,hi,Unresolved source differences,True,False,27,0,0,27,0,1,0
+Article283,en,Unresolved source differences,False,True,18,2,1,15,0,2,0
+Article283,hi,Word text matched; editorial sign-off pending,True,False,18,18,0,0,0,0,0
+Article284,en,Unresolved source differences,False,True,34,9,5,20,0,1,1
+Article284,hi,Word text matched; editorial sign-off pending,True,False,48,48,0,0,0,1,0
+Article285,en,Unresolved source differences,False,True,14,1,0,13,0,2,0
+Article285,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,1,0
+Article286,en,Unresolved source differences,False,True,21,1,1,19,0,1,0
+Article286,hi,Word text matched; editorial sign-off pending,True,False,18,18,0,0,0,2,0
+Article287,en,Unresolved source differences,False,True,10,1,0,9,0,2,0
+Article287,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,2,0
+Article288,en,Unresolved source differences,True,False,62,17,9,36,0,0,7
+Article288,hi,Word text matched; editorial sign-off pending,True,False,61,61,0,0,0,0,0
+Article289,en,Unresolved source differences,False,True,15,0,0,15,0,2,1
+Article289,hi,Unresolved source differences,True,False,67,66,0,1,0,0,0
+Article290,en,Unresolved source differences,False,True,14,1,1,12,0,1,0
+Article290,hi,Source unavailable in this language,False,False,14,0,0,14,0,2,0
+Article291,en,Unresolved source differences,False,True,15,2,5,8,0,0,0
+Article291,hi,Word text matched; editorial sign-off pending,True,False,14,14,0,0,0,0,0
+Article292,en,Unresolved source differences,False,True,6,0,0,6,0,1,0
+Article292,hi,Word text matched; editorial sign-off pending,True,False,6,6,0,0,0,0,0
+Article293,en,Unresolved source differences,False,True,3,0,0,3,0,0,0
+Article293,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,0,0
+Article294,en,Unresolved source differences,False,True,9,1,0,8,0,1,0
+Article294,hi,Unresolved source differences,True,False,8,6,0,2,0,0,2
+Article295,en,Unresolved source differences,False,True,316,265,0,51,0,2,0
+Article295,hi,Unresolved source differences,True,False,321,0,0,321,0,1,0
+Article296,en,Unresolved source differences,False,True,47,2,9,36,0,2,0
+Article296,hi,Source unavailable in this language,False,False,47,0,0,47,0,2,0
+Article297,en,Unresolved source differences,False,True,12,4,1,7,0,1,2
+Article297,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article298,en,Unresolved source differences,False,True,20,14,1,5,0,1,0
+Article298,hi,Unresolved source differences,True,False,21,18,0,3,0,1,3
+Article299,en,Unresolved source differences,True,True,96,45,18,32,1,0,0
+Article299,hi,Unresolved source differences,False,True,143,0,0,136,7,2,1
+Article300,en,Unresolved source differences,True,True,31,16,6,9,0,1,0
+Article300,hi,Unresolved source differences,False,True,18,1,0,15,2,2,0
+Article301,en,Word text matched; editorial sign-off pending,True,True,43,43,0,0,0,1,0
+Article301,hi,Prose matched; numeric/table review pending,True,True,44,40,0,0,4,0,0
+Article302,en,Word text matched; editorial sign-off pending,True,True,17,17,0,0,0,0,0
+Article302,hi,Prose matched; numeric/table review pending,True,True,18,17,0,0,1,0,0
+Article303,en,Unresolved source differences,True,True,69,67,0,2,0,1,0
+Article303,hi,Unresolved source differences,True,True,74,68,0,1,5,0,0
+Article304,en,Word text matched; editorial sign-off pending,True,True,74,74,0,0,0,1,0
+Article304,hi,Unresolved source differences,True,True,82,74,0,2,6,0,2
+Article305,en,Word text matched; editorial sign-off pending,True,True,36,35,0,0,0,2,0
+Article305,hi,Prose matched; numeric/table review pending,True,True,37,33,0,0,4,1,0
+Article306,en,Word text matched; editorial sign-off pending,True,True,14,14,0,0,0,1,0
+Article306,hi,Word text matched; editorial sign-off pending,True,True,9,9,0,0,0,0,0
+Article307,en,Unresolved source differences,True,True,23,22,0,1,0,1,0
+Article307,hi,Unresolved source differences,True,True,22,19,0,1,2,0,1
+Article308,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,1,0
+Article308,hi,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,0,0
+Article309,en,Unresolved source differences,True,True,17,4,5,8,0,0,2
+Article309,hi,Prose matched; numeric/table review pending,True,True,29,27,0,0,2,0,0
+Article310,en,Unresolved source differences,True,True,4,1,1,2,0,0,0
+Article310,hi,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,0,0
+Article311,en,Unresolved source differences,True,True,4,0,0,4,0,1,0
+Article311,hi,Prose matched; numeric/table review pending,True,True,4,3,0,0,1,0,0
+Article312,en,Unresolved source differences,True,True,7,6,0,1,0,0,0
+Article312,hi,Unresolved source differences,True,True,5,3,0,1,1,1,0
+Article313,en,Unresolved source differences,True,True,49,47,0,2,0,1,0
+Article313,hi,Unresolved source differences,True,False,31,30,0,1,0,1,1
+Article314,en,Word text matched; editorial sign-off pending,True,True,12,12,0,0,0,1,0
+Article314,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,0,0
+Article315,en,Unresolved source differences,True,True,22,20,0,2,0,0,0
+Article315,hi,Word text matched; editorial sign-off pending,True,False,14,13,0,0,0,0,0
+Article316,en,Word text matched; editorial sign-off pending,True,True,6,6,0,0,0,0,0
+Article316,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article317,en,Prose matched; numeric/table review pending,True,True,98,81,0,0,17,0,0
+Article317,hi,Unresolved source differences,True,False,57,53,0,3,0,0,3
+Article318,en,Word text matched; editorial sign-off pending,True,True,33,33,0,0,0,0,0
+Article318,hi,Unresolved source differences,True,False,33,31,0,2,0,0,1
+Article319,en,Word text matched; editorial sign-off pending,True,True,9,9,0,0,0,1,0
+Article319,hi,Unresolved source differences,True,False,8,7,0,1,0,0,1
+Article320,en,Word text matched; editorial sign-off pending,True,True,61,61,0,0,0,1,0
+Article320,hi,Word text matched; editorial sign-off pending,True,False,54,54,0,0,0,0,0
+Article321,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,1,0
+Article321,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,0,0
+Article322,en,Word text matched; editorial sign-off pending,True,True,10,10,0,0,0,0,0
+Article322,hi,Unresolved source differences,True,False,7,6,0,1,0,0,0
+Article323,en,Word text matched; editorial sign-off pending,True,True,14,14,0,0,0,1,0
+Article323,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article324,en,Word text matched; editorial sign-off pending,True,True,8,8,0,0,0,1,0
+Article324,hi,Unresolved source differences,True,False,8,7,0,1,0,0,1
+Article325,en,Word text matched; editorial sign-off pending,True,True,14,14,0,0,0,0,0
+Article325,hi,Unresolved source differences,True,False,12,11,0,1,0,0,1
+Article326,en,Word text matched; editorial sign-off pending,True,True,42,42,0,0,0,1,0
+Article326,hi,Unresolved source differences,True,False,46,44,0,2,0,1,2
+Article327,en,Unresolved source differences,True,True,28,23,0,5,0,2,0
+Article327,hi,Unresolved source differences,True,False,20,13,0,7,0,1,7
+Article328,en,Word text matched; editorial sign-off pending,True,True,18,18,0,0,0,1,0
+Article328,hi,Word text matched; editorial sign-off pending,True,False,17,17,0,0,0,0,0
+Article329,en,Word text matched; editorial sign-off pending,True,True,23,23,0,0,0,0,0
+Article329,hi,Word text matched; editorial sign-off pending,True,False,24,23,0,0,0,0,0
+Article330,en,Word text matched; editorial sign-off pending,True,True,19,19,0,0,0,1,0
+Article330,hi,Unresolved source differences,True,False,15,14,0,1,0,0,1
+Article331,en,Word text matched; editorial sign-off pending,True,True,31,31,0,0,0,1,0
+Article331,hi,Unresolved source differences,True,False,23,22,0,1,0,1,1
+Article332,en,Unresolved source differences,True,True,7,6,0,1,0,0,0
+Article332,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article333,en,Word text matched; editorial sign-off pending,True,True,5,5,0,0,0,0,0
+Article333,hi,Word text matched; editorial sign-off pending,True,False,6,6,0,0,0,0,0
+Article334,en,Word text matched; editorial sign-off pending,True,True,23,23,0,0,0,0,0
+Article334,hi,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,0,0
+Article335,en,Word text matched; editorial sign-off pending,True,True,40,40,0,0,0,1,0
+Article335,hi,Unresolved source differences,True,False,39,38,0,1,0,0,0
+Article336,en,Unresolved source differences,True,True,28,24,0,4,0,0,0
+Article336,hi,Unresolved source differences,True,False,28,24,0,4,0,0,3
+Article337,en,Word text matched; editorial sign-off pending,True,True,55,55,0,0,0,0,0
+Article337,hi,Unresolved source differences,True,False,53,50,0,3,0,0,3
+Article338,en,Word text matched; editorial sign-off pending,True,True,1,1,0,0,0,1,0
+Article338,hi,Word text matched; editorial sign-off pending,True,False,1,1,0,0,0,0,0
+Article339,en,Word text matched; editorial sign-off pending,True,True,2,2,0,0,0,0,0
+Article339,hi,Word text matched; editorial sign-off pending,True,False,2,2,0,0,0,1,0
+Article340,en,Word text matched; editorial sign-off pending,True,True,9,9,0,0,0,0,0
+Article340,hi,Word text matched; editorial sign-off pending,True,False,7,7,0,0,0,0,0
+Article341,en,Word text matched; editorial sign-off pending,True,True,13,13,0,0,0,1,0
+Article341,hi,Unresolved source differences,True,False,11,10,0,1,0,0,1
+Article342,en,Word text matched; editorial sign-off pending,True,True,14,14,0,0,0,0,0
+Article342,hi,Unresolved source differences,True,False,19,18,0,1,0,0,1
+Article343,en,Unresolved source differences,True,True,29,28,0,1,0,0,0
+Article343,hi,Unresolved source differences,True,False,30,29,0,1,0,0,0
+Article344,en,Word text matched; editorial sign-off pending,True,True,19,19,0,0,0,2,0
+Article344,hi,Word text matched; editorial sign-off pending,True,False,18,18,0,0,0,0,0
+Article345,en,Word text matched; editorial sign-off pending,True,True,12,12,0,0,0,1,0
+Article345,hi,Word text matched; editorial sign-off pending,True,False,14,14,0,0,0,0,0
+Article346,en,Word text matched; editorial sign-off pending,True,True,5,5,0,0,0,2,0
+Article346,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article347,en,Word text matched; editorial sign-off pending,True,True,20,20,0,0,0,0,0
+Article347,hi,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,0,0
+Article348,en,Unresolved source differences,True,True,2,1,0,1,0,1,1
+Article348,hi,Unresolved source differences,True,False,3,2,0,1,0,0,1
+Article349,en,Word text matched; editorial sign-off pending,True,True,8,8,0,0,0,1,0
+Article349,hi,Word text matched; editorial sign-off pending,True,False,6,6,0,0,0,0,0
+Article350,en,Unresolved source differences,True,True,18,17,0,1,0,0,0
+Article350,hi,Word text matched; editorial sign-off pending,True,False,19,19,0,0,0,0,0
+Article351,en,Word text matched; editorial sign-off pending,True,True,5,5,0,0,0,1,0
+Article351,hi,Unresolved source differences,True,False,5,4,0,1,0,1,1
+Article352,en,Word text matched; editorial sign-off pending,True,True,1,1,0,0,0,1,0
+Article352,hi,Word text matched; editorial sign-off pending,True,False,1,1,0,0,0,0,0
+Article353,en,Word text matched; editorial sign-off pending,True,True,1,1,0,0,0,0,0
+Article353,hi,Word text matched; editorial sign-off pending,True,False,1,1,0,0,0,0,0
+Article354,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,1,0
+Article354,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,1,0
+Article355,en,Word text matched; editorial sign-off pending,True,True,33,33,0,0,0,0,0
+Article355,hi,Word text matched; editorial sign-off pending,True,False,28,28,0,0,0,1,0
+Article356,en,Word text matched; editorial sign-off pending,True,True,2,2,0,0,0,1,0
+Article356,hi,Unresolved source differences,True,False,2,1,0,1,0,1,1
+Article357,en,Word text matched; editorial sign-off pending,True,True,4,4,0,0,0,0,0
+Article357,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article358,en,Word text matched; editorial sign-off pending,True,True,5,5,0,0,0,0,0
+Article358,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article359,en,Word text matched; editorial sign-off pending,True,True,63,63,0,0,0,2,0
+Article359,hi,Unresolved source differences,True,False,55,44,5,6,0,1,6
+Article360,en,Unresolved source differences,True,True,6,5,0,1,0,0,0
+Article360,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article361,en,Word text matched; editorial sign-off pending,True,True,22,22,0,0,0,0,0
+Article361,hi,Unresolved source differences,True,False,22,15,4,3,0,0,3
+Article509,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,0,0
+Article509,hi,Unresolved source differences,True,False,3,2,0,1,0,0,1
+Article510,en,Word text matched; editorial sign-off pending,True,True,9,9,0,0,0,0,0
+Article510,hi,Unresolved source differences,True,False,6,5,0,1,0,0,1
+Article362,en,Unresolved source differences,True,True,64,54,0,10,0,2,0
+Article362,hi,Unresolved source differences,True,False,60,59,0,1,0,0,1
+Article363,en,Unresolved source differences,True,True,26,23,0,3,0,0,1
+Article363,hi,Unresolved source differences,True,False,21,18,0,3,0,0,3
+Article511,en,Word text matched; editorial sign-off pending,True,True,6,6,0,0,0,0,0
+Article511,hi,Word text matched; editorial sign-off pending,True,False,6,6,0,0,0,0,0
+Article364,en,Word text matched; editorial sign-off pending,True,True,10,10,0,0,0,2,0
+Article364,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,0,0
+Article365,en,Word text matched; editorial sign-off pending,True,True,20,20,0,0,0,1,0
+Article365,hi,Word text matched; editorial sign-off pending,True,False,17,17,0,0,0,0,0
+Article366,en,Unresolved source differences,True,True,134,126,0,8,0,0,0
+Article366,hi,Unresolved source differences,True,False,92,85,0,7,0,0,5
+Article367,en,Word text matched; editorial sign-off pending,True,True,14,14,0,0,0,1,0
+Article367,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,0,0
+Article368,en,Unresolved source differences,True,True,69,68,0,1,0,0,0
+Article368,hi,Unresolved source differences,True,False,66,62,0,4,0,0,4
+Article369,en,Word text matched; editorial sign-off pending,True,True,6,6,0,0,0,1,0
+Article369,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article370,en,Word text matched; editorial sign-off pending,True,True,16,16,0,0,0,2,0
+Article370,hi,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,0,0
+Article371,en,Word text matched; editorial sign-off pending,True,True,21,21,0,0,0,0,0
+Article371,hi,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,0,0
+Article372,en,Word text matched; editorial sign-off pending,True,True,27,27,0,0,0,0,0
+Article372,hi,Word text matched; editorial sign-off pending,True,False,24,24,0,0,0,0,0
+Article373,en,Word text matched; editorial sign-off pending,True,True,21,21,0,0,0,0,0
+Article373,hi,Word text matched; editorial sign-off pending,True,False,24,24,0,0,0,0,0
+Article374,en,Word text matched; editorial sign-off pending,True,True,6,6,0,0,0,0,0
+Article374,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article375,en,Word text matched; editorial sign-off pending,True,True,10,10,0,0,0,0,0
+Article375,hi,Unresolved source differences,True,False,7,6,0,1,0,0,0
+Article376,en,Word text matched; editorial sign-off pending,True,True,18,18,0,0,0,1,0
+Article376,hi,Word text matched; editorial sign-off pending,True,False,19,19,0,0,0,1,0
+Article377,en,Word text matched; editorial sign-off pending,True,True,31,31,0,0,0,0,0
+Article377,hi,Unresolved source differences,True,False,36,27,0,9,0,0,9
+Article378,en,Word text matched; editorial sign-off pending,True,True,32,32,0,0,0,0,0
+Article378,hi,Unresolved source differences,True,False,35,33,0,2,0,0,2
+Article379,en,Word text matched; editorial sign-off pending,True,True,45,45,0,0,0,0,0
+Article379,hi,Word text matched; editorial sign-off pending,True,False,45,45,0,0,0,0,0
+Article380,en,Word text matched; editorial sign-off pending,True,True,26,25,1,0,0,0,0
+Article380,hi,Unresolved source differences,True,False,28,26,0,2,0,0,2
+Article381,en,Unresolved source differences,True,True,9,8,0,1,0,0,0
+Article381,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,0,0
+Article382,en,Unresolved source differences,True,True,22,21,0,1,0,0,0
+Article382,hi,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,0,0
+Article383,en,Word text matched; editorial sign-off pending,True,True,7,7,0,0,0,2,0
+Article383,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,1,0
+Article384,en,Word text matched; editorial sign-off pending,True,True,29,29,0,0,0,1,0
+Article384,hi,Unresolved source differences,True,False,31,28,0,3,0,0,3
+Article385,en,Word text matched; editorial sign-off pending,True,True,13,13,0,0,0,0,0
+Article385,hi,Word text matched; editorial sign-off pending,True,False,68,68,0,0,0,0,0
+Article386,en,Word text matched; editorial sign-off pending,True,True,33,33,0,0,0,0,0
+Article386,hi,Word text matched; editorial sign-off pending,True,False,33,33,0,0,0,0,0
+Article387,en,Word text matched; editorial sign-off pending,True,True,12,12,0,0,0,1,0
+Article387,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article388,en,Word text matched; editorial sign-off pending,True,True,6,6,0,0,0,1,0
+Article388,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article389,en,Word text matched; editorial sign-off pending,True,True,7,7,0,0,0,1,0
+Article389,hi,Unresolved source differences,True,False,7,6,0,1,0,0,1
+Article390,en,Word text matched; editorial sign-off pending,True,True,2,2,0,0,0,1,0
+Article390,hi,Word text matched; editorial sign-off pending,True,False,6,6,0,0,0,0,0
+Article391,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,1,0
+Article391,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,0,0
+Article392,en,Word text matched; editorial sign-off pending,True,True,15,15,0,0,0,0,0
+Article392,hi,Word text matched; editorial sign-off pending,True,False,14,14,0,0,0,0,0
+Article393,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,0,0
+Article393,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,0,0
+Article394,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,1,0
+Article394,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article395,en,Unresolved source differences,True,True,12,11,0,1,0,0,0
+Article395,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,0,0
+Article396,en,Unresolved source differences,True,True,3,2,0,1,0,0,0
+Article396,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,0,0
+Article397,en,Unresolved source differences,True,True,12,10,0,2,0,0,0
+Article397,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article398,en,Word text matched; editorial sign-off pending,True,True,31,31,0,0,0,2,0
+Article398,hi,Unresolved source differences,True,False,29,27,0,2,0,0,2
+Article399,en,Unresolved source differences,True,True,24,23,0,1,0,1,0
+Article399,hi,Word text matched; editorial sign-off pending,True,False,23,23,0,0,0,0,0
+Article400,en,Word text matched; editorial sign-off pending,True,True,12,12,0,0,0,0,0
+Article400,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article401,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,0,0
+Article401,hi,Unresolved source differences,True,False,3,2,0,1,0,0,1
+Article402,en,Word text matched; editorial sign-off pending,True,True,9,9,0,0,0,2,0
+Article402,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,0,0
+Article403,en,Word text matched; editorial sign-off pending,True,True,13,13,0,0,0,0,0
+Article403,hi,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,0,0
+Article404,en,Word text matched; editorial sign-off pending,True,True,16,16,0,0,0,0,0
+Article404,hi,Unresolved source differences,True,False,16,12,0,4,0,0,4
+Article405,en,Word text matched; editorial sign-off pending,True,True,15,15,0,0,0,2,0
+Article405,hi,Word text matched; editorial sign-off pending,True,False,16,16,0,0,0,1,0
+Article406,en,Word text matched; editorial sign-off pending,True,True,6,6,0,0,0,1,0
+Article406,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article407,en,Word text matched; editorial sign-off pending,True,True,22,22,0,0,0,0,0
+Article407,hi,Word text matched; editorial sign-off pending,True,False,19,19,0,0,0,0,0
+Article408,en,Word text matched; editorial sign-off pending,True,True,10,10,0,0,0,1,0
+Article408,hi,Unresolved source differences,True,False,15,3,0,12,0,0,1
+Article409,en,Word text matched; editorial sign-off pending,True,True,8,8,0,0,0,0,0
+Article409,hi,Unresolved source differences,True,False,8,4,0,4,0,0,1
+Article410,en,Unresolved source differences,True,True,25,23,0,1,0,2,0
+Article410,hi,Unresolved source differences,True,False,12,6,0,6,0,0,3
+Article411,en,Word text matched; editorial sign-off pending,True,True,20,20,0,0,0,1,0
+Article411,hi,Unresolved source differences,True,False,10,9,0,1,0,1,1
+Article413,en,Word text matched; editorial sign-off pending,True,True,12,12,0,0,0,0,0
+Article413,hi,Prose matched; numeric/table review pending,True,False,33,25,0,0,8,0,0
+Article414,en,Word text matched; editorial sign-off pending,True,True,11,11,0,0,0,0,0
+Article414,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,0,0
+Article415,en,Source unavailable in this language,False,False,4,0,0,4,0,2,0
+Article415,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article416,en,Word text matched; editorial sign-off pending,True,True,10,10,0,0,0,1,0
+Article416,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,0,0
+Article417,en,Source unavailable in this language,False,False,16,0,0,16,0,1,0
+Article417,hi,Unresolved source differences,True,False,16,0,0,16,0,1,0
+Article418,en,Word text matched; editorial sign-off pending,True,True,23,23,0,0,0,1,0
+Article418,hi,Unresolved source differences,True,False,23,22,0,1,0,0,1
+Article419,en,Word text matched; editorial sign-off pending,True,True,16,16,0,0,0,0,0
+Article419,hi,Unresolved source differences,True,False,17,16,0,1,0,0,1
+Article420,en,Word text matched; editorial sign-off pending,True,True,15,15,0,0,0,0,0
+Article420,hi,Unresolved source differences,True,False,20,19,0,1,0,1,1
+Article421,en,Word text matched; editorial sign-off pending,True,True,16,16,0,0,0,1,0
+Article421,hi,Unresolved source differences,True,False,34,32,0,2,0,0,0
+Article422,en,Word text matched; editorial sign-off pending,True,True,14,14,0,0,0,0,0
+Article422,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article423,en,Unresolved source differences,True,True,7,5,0,2,0,0,0
+Article423,hi,Word text matched; editorial sign-off pending,True,False,26,26,0,0,0,1,0
+Article424,en,Unresolved source differences,True,True,13,10,1,2,0,2,0
+Article424,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article425,en,Unresolved source differences,True,True,16,11,3,2,0,0,1
+Article425,hi,Word text matched; editorial sign-off pending,True,False,16,16,0,0,0,0,0
+Article426,en,Word text matched; editorial sign-off pending,True,True,33,33,0,0,0,0,0
+Article426,hi,Word text matched; editorial sign-off pending,True,False,24,24,0,0,0,0,0
+Article427,en,Prose matched; numeric/table review pending,True,True,61,44,0,0,17,0,0
+Article427,hi,Word text matched; editorial sign-off pending,True,False,7,7,0,0,0,1,0
+Article428,en,Unresolved source differences,True,True,12,11,0,1,0,2,0
+Article428,hi,Unresolved source differences,True,False,14,12,0,2,0,2,0
+Article429,en,Word text matched; editorial sign-off pending,True,True,3,3,0,0,0,1,0
+Article429,hi,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,0,0
+Article430,en,Word text matched; editorial sign-off pending,True,True,21,21,0,0,0,0,0
+Article430,hi,Word text matched; editorial sign-off pending,True,False,21,21,0,0,0,0,0
+Article431,en,Word text matched; editorial sign-off pending,True,True,13,13,0,0,0,0,0
+Article431,hi,Word text matched; editorial sign-off pending,True,False,14,14,0,0,0,0,0
+Article432,en,Word text matched; editorial sign-off pending,True,True,7,7,0,0,0,1,0
+Article432,hi,Unresolved source differences,True,False,24,7,0,17,0,0,0
+Article433,en,Word text matched; editorial sign-off pending,True,True,28,28,0,0,0,1,0
+Article433,hi,Word text matched; editorial sign-off pending,True,False,27,27,0,0,0,1,0
+Article434,en,Word text matched; editorial sign-off pending,True,True,15,15,0,0,0,1,0
+Article434,hi,Unresolved source differences,True,False,15,0,0,15,0,1,0
+Article435,en,Unresolved source differences,True,True,75,74,0,1,0,0,0
+Article435,hi,Unresolved source differences,True,False,65,63,0,2,0,0,2
+Article436,en,Word text matched; editorial sign-off pending,True,True,30,30,0,0,0,0,0
+Article436,hi,Unresolved source differences,True,False,30,29,0,1,0,1,0
+Article437,en,Word text matched; editorial sign-off pending,True,True,9,9,0,0,0,2,0
+Article437,hi,Word text matched; editorial sign-off pending,True,False,10,10,0,0,0,2,0
+Article438,en,Word text matched; editorial sign-off pending,True,True,15,15,0,0,0,0,0
+Article438,hi,Word text matched; editorial sign-off pending,True,False,26,26,0,0,0,0,0
+Article439,en,Unresolved source differences,True,True,17,15,0,2,0,1,1
+Article439,hi,Unresolved source differences,True,False,18,16,0,2,0,1,2
+Article440,en,Word text matched; editorial sign-off pending,True,True,18,18,0,0,0,1,0
+Article440,hi,Word text matched; editorial sign-off pending,True,False,16,16,0,0,0,0,0
+Article441,en,Word text matched; editorial sign-off pending,True,True,43,43,0,0,0,0,0
+Article441,hi,Word text matched; editorial sign-off pending,True,False,31,31,0,0,0,1,0
+Article442,en,Unresolved source differences,True,True,20,9,1,10,0,0,0
+Article442,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,0,0
+Article443,en,Word text matched; editorial sign-off pending,True,True,46,46,0,0,0,1,0
+Article443,hi,Word text matched; editorial sign-off pending,True,False,45,45,0,0,0,0,0
+Article444,en,Word text matched; editorial sign-off pending,True,True,5,5,0,0,0,1,0
+Article444,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,1,0
+Article445,en,Word text matched; editorial sign-off pending,True,True,26,26,0,0,0,1,0
+Article445,hi,Unresolved source differences,True,False,20,19,0,1,0,0,1
+Article447,en,Word text matched; editorial sign-off pending,True,True,26,26,0,0,0,0,0
+Article447,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article448,en,Word text matched; editorial sign-off pending,True,True,22,22,0,0,0,2,0
+Article448,hi,Word text matched; editorial sign-off pending,True,False,21,21,0,0,0,0,0
+Article449,en,Word text matched; editorial sign-off pending,True,True,11,10,1,0,0,1,0
+Article449,hi,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article450,en,Word text matched; editorial sign-off pending,True,True,10,10,0,0,0,1,0
+Article450,hi,Word text matched; editorial sign-off pending,True,False,11,11,0,0,0,0,0
+Article451,en,Word text matched; editorial sign-off pending,True,True,29,29,0,0,0,0,0
+Article451,hi,Unresolved source differences,True,False,17,16,0,1,0,0,1
+Article452,en,Source unavailable in this language,False,False,316,0,0,316,0,2,0
+Article452,hi,Source unavailable in this language,False,False,321,0,0,321,0,1,0
+Article453,en,Word text matched; editorial sign-off pending,True,True,65,65,0,0,0,1,0
+Article453,hi,Unresolved source differences,True,False,63,62,0,1,0,0,0
+Article454,en,Source unavailable in this language,False,False,34,0,0,34,0,1,0
+Article454,hi,Source unavailable in this language,False,False,34,0,0,34,0,1,0
+Article455,en,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,1,0
+Article455,hi,Word text matched; editorial sign-off pending,True,False,15,15,0,0,0,0,0
+Article456,en,Word text matched; editorial sign-off pending,True,False,18,18,0,0,0,1,0
+Article456,hi,Unresolved source differences,True,False,19,18,0,1,0,0,0
+Article457,en,Word text matched; editorial sign-off pending,True,False,3,3,0,0,0,1,0
+Article457,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article458,en,Word text matched; editorial sign-off pending,True,False,16,16,0,0,0,0,0
+Article458,hi,Word text matched; editorial sign-off pending,True,False,16,16,0,0,0,0,0
+Article459,en,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,2,0
+Article459,hi,Source unavailable in this language,False,False,9,0,0,9,0,1,0
+Article460,en,Unresolved source differences,True,False,9,8,0,1,0,2,0
+Article460,hi,Source unavailable in this language,False,False,9,0,0,9,0,1,0
+Article461,en,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,1,0
+Article461,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,0,0
+Article462,en,Unresolved source differences,True,False,9,8,0,1,0,1,0
+Article462,hi,Word text matched; editorial sign-off pending,True,False,7,7,0,0,0,0,0
+Article463,en,Word text matched; editorial sign-off pending,True,False,12,12,0,0,0,0,0
+Article463,hi,Word text matched; editorial sign-off pending,True,False,13,13,0,0,0,0,0
+Article464,en,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article464,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article465,en,Prose matched; numeric/table review pending,True,False,42,35,0,0,6,0,0
+Article465,hi,Prose matched; numeric/table review pending,True,False,36,29,0,0,6,0,0
+Article466,en,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,0,0
+Article466,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,0,0
+Article467,en,Prose matched; numeric/table review pending,True,False,48,47,0,0,1,0,0
+Article467,hi,Word text matched; editorial sign-off pending,True,False,17,17,0,0,0,0,0
+Article468,en,Unresolved source differences,True,False,32,30,0,1,1,1,0
+Article468,hi,Source unavailable in this language,False,False,29,0,0,29,0,1,0
+Article469,en,Word text matched; editorial sign-off pending,True,False,58,58,0,0,0,1,0
+Article469,hi,Word text matched; editorial sign-off pending,True,False,59,59,0,0,0,0,0
+Article470,en,Word text matched; editorial sign-off pending,True,False,24,24,0,0,0,2,0
+Article470,hi,Word text matched; editorial sign-off pending,True,False,25,25,0,0,0,0,0
+Article471,en,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,1,0
+Article471,hi,Word text matched; editorial sign-off pending,True,False,20,20,0,0,0,0,0
+Article472,en,Source unavailable in this language,False,False,12,0,0,12,0,2,0
+Article472,hi,Source unavailable in this language,False,False,12,0,0,12,0,1,0
+Article473,en,Word text matched; editorial sign-off pending,True,True,27,27,0,0,0,1,0
+Article473,hi,Unresolved source differences,True,False,78,74,0,4,0,0,1
+Article474,en,Unresolved source differences,True,True,46,40,0,6,0,0,0
+Article474,hi,Unresolved source differences,True,False,48,42,0,1,5,1,0
+Article475,en,Word text matched; editorial sign-off pending,True,True,27,27,0,0,0,1,0
+Article475,hi,Unresolved source differences,True,False,31,30,0,1,0,0,1
+Article476,en,Source unavailable in this language,False,False,23,0,0,23,0,1,0
+Article476,hi,Source unavailable in this language,False,False,23,0,0,23,0,1,0
+Article477,en,Source unavailable in this language,False,False,9,0,0,9,0,1,0
+Article477,hi,Source unavailable in this language,False,False,16,0,0,16,0,1,0
+Article478,en,Word text matched; editorial sign-off pending,True,True,19,19,0,0,0,0,0
+Article478,hi,Word text matched; editorial sign-off pending,True,False,26,26,0,0,0,0,0
+Article479,en,Word text matched; editorial sign-off pending,True,True,12,12,0,0,0,0,0
+Article479,hi,Unresolved source differences,True,False,21,20,0,1,0,0,1
+Article480,en,Word text matched; editorial sign-off pending,True,True,13,13,0,0,0,0,0
+Article480,hi,Word text matched; editorial sign-off pending,True,False,8,8,0,0,0,0,0
+Article482,en,Word text matched; editorial sign-off pending,True,True,7,7,0,0,0,0,0
+Article482,hi,Source unavailable in this language,False,False,7,0,0,7,0,1,0
+Article483,en,Source unavailable in this language,False,False,14,0,0,14,0,1,0
+Article483,hi,Source unavailable in this language,False,False,15,0,0,15,0,1,0
+Article484,en,Word text matched; editorial sign-off pending,True,True,15,15,0,0,0,1,0
+Article484,hi,Source unavailable in this language,False,False,18,0,0,18,0,1,0
+Article485,en,Word text matched; editorial sign-off pending,True,True,21,21,0,0,0,0,0
+Article485,hi,Source unavailable in this language,False,False,27,0,0,27,0,1,0
+Article486,en,Word text matched; editorial sign-off pending,True,True,16,16,0,0,0,1,0
+Article486,hi,Source unavailable in this language,False,False,24,0,0,24,0,1,0
+Article488,en,Unresolved source differences,True,True,32,27,0,5,0,0,0
+Article488,hi,Source unavailable in this language,False,False,32,0,0,32,0,1,0
+Article490,en,Word text matched; editorial sign-off pending,True,False,43,43,0,0,0,0,0
+Article490,hi,Unresolved source differences,True,False,20,18,0,2,0,0,0
+Article491,en,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,1,0
+Article491,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0
+Article492,en,Word text matched; editorial sign-off pending,True,True,7,7,0,0,0,1,0
+Article492,hi,Word text matched; editorial sign-off pending,True,False,7,7,0,0,0,2,0
+Article493,en,Unresolved source differences,True,True,11,7,0,1,3,0,0
+Article493,hi,Prose matched; numeric/table review pending,True,False,8,5,0,0,3,0,0
+Article494,en,Word text matched; editorial sign-off pending,True,True,1,1,0,0,0,1,0
+Article494,hi,Word text matched; editorial sign-off pending,True,False,4,4,0,0,0,0,0
+Article495,en,Word text matched; editorial sign-off pending,True,True,8,8,0,0,0,0,0
+Article495,hi,Source unavailable in this language,False,False,8,0,0,8,0,1,0
+Article496,en,Word text matched; editorial sign-off pending,True,True,12,12,0,0,0,1,0
+Article496,hi,Word text matched; editorial sign-off pending,True,False,14,14,0,0,0,0,0
+Article497,en,Source unavailable in this language,False,False,17,0,0,17,0,2,0
+Article497,hi,Source unavailable in this language,False,False,16,0,0,13,3,1,0
+Article498,en,Unresolved source differences,True,True,43,27,0,16,0,1,0
+Article498,hi,Unresolved source differences,True,False,54,53,0,1,0,0,1
+Article499,en,Unresolved source differences,True,True,111,69,4,38,0,1,3
+Article499,hi,Unresolved source differences,True,False,124,115,0,2,7,0,2
+Article500,en,Unresolved source differences,True,True,81,59,0,21,0,1,0
+Article500,hi,Unresolved source differences,True,False,91,84,0,4,3,0,3
+Article501,en,Unresolved source differences,True,True,64,25,1,38,0,1,2
+Article501,hi,Unresolved source differences,True,False,78,67,0,5,6,0,3
+Article502,en,Unresolved source differences,True,True,103,75,0,28,0,2,0
+Article502,hi,Unresolved source differences,True,False,153,137,0,12,4,0,0
+Article507,en,Source unavailable in this language,False,False,7,0,0,7,0,1,0
+Article507,hi,Source unavailable in this language,False,False,25,0,0,25,0,1,0
+Article508,en,Source unavailable in this language,False,False,15,0,0,15,0,1,0
+Article508,hi,Source unavailable in this language,False,False,15,0,0,15,0,1,0
+Article512,en,Unresolved source differences,False,True,167,103,4,60,0,2,0
+Article512,hi,Unresolved source differences,True,False,149,2,0,147,0,1,0
+Article513,en,Unresolved source differences,True,True,26,0,0,26,0,1,0
+Article513,hi,Unresolved source differences,True,False,86,33,0,3,50,0,0
+Article514,en,Word text matched; editorial sign-off pending,True,True,14,14,0,0,0,0,0
+Article514,hi,Word text matched; editorial sign-off pending,True,False,14,14,0,0,0,0,0
+Article412,en,Word text matched; editorial sign-off pending,True,True,23,23,0,0,0,0,0
+Article412,hi,Word text matched; editorial sign-off pending,True,False,25,25,0,0,0,0,0
+Article515,en,Word text matched; editorial sign-off pending,True,False,2,2,0,0,0,0,0
+Article515,hi,Word text matched; editorial sign-off pending,True,False,1,1,0,0,0,0,0
+Article516,en,Unresolved source differences,True,False,567,403,0,42,122,0,1
+Article516,hi,Unresolved source differences,True,False,570,442,0,5,123,0,0
+Article517,en,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,1,0
+Article517,hi,Word text matched; editorial sign-off pending,True,False,9,9,0,0,0,0,0
+Article518,en,Unresolved source differences,True,False,57,31,0,1,25,0,0
+Article518,hi,Prose matched; numeric/table review pending,True,False,57,32,0,0,25,0,0
+Article519,en,Word text matched; editorial sign-off pending,True,True,23,23,0,0,0,0,0
+Article519,hi,Source unavailable in this language,False,False,23,0,0,23,0,1,0
+Article520,en,Word text matched; editorial sign-off pending,True,True,9,9,0,0,0,1,0
+Article520,hi,Source unavailable in this language,False,False,16,0,0,16,0,1,0
+Article521,en,Word text matched; editorial sign-off pending,True,True,6,6,0,0,0,0,0
+Article521,hi,Word text matched; editorial sign-off pending,True,False,5,5,0,0,0,0,0

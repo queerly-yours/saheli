@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article78 — image 1",
+            "hi": "लेख 78 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "The Existing Positions Were Summed Up As:"
@@ -141,6 +158,23 @@
       "content": {
         "en": "Shabana Kazi, General Secretary of VAMP, the collective of women in prostitution, Sangli began her talk by saying, \"I am a sex worker. Earlier we used to work in Sangram on AIDS awareness and prostitutes’ rights. Then we decided to have our own organization - VAMP.\""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.png",
+          "alt": {
+            "en": "Article78 — image 2",
+            "hi": "लेख 78 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -274,6 +308,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article78 — image 3",
+            "hi": "लेख 78 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "In this complex situation, she raised some pertinent questions like where is the voice of the women. And are we going to have some kind of a policy which actually talks about them? She also stressed that what they would like to see is an encouragement of empowering strategies that adopt the perspective of the rights of the people in prostitution and sex work and which place such persons at the center of any analysis, irrespective of the site of work."
@@ -314,6 +365,23 @@
       "content": {
         "en": "On the problem of speaking on someone else’s behalf, Asha Ramesh from Christian Aid, Delhi, felt the need to have more sex workers present in discussions like the present one. She was also of the view that it would be incorrect to compare ourselves with sex workers who had chosen their profession because of their circumstances. \"I am associated with a group of women in prostitution, the Vijaya Mahila Sangha in Bangalore. There we have a complex situation - some women work from 9 to 5 and go back home to a household situation. Some say they don’t mind being active in the Sangha since they want protection, their rights, and to be treated as workers. Other women express fears of becoming \"exposed\" since they belong to a household. The question is how many such women have that choice. Even we who belong to women's movement, can we honestly say we have no problems, if our children also choose this as an occupation?\""
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article78 — image 4",
+            "hi": "लेख 78 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -399,6 +467,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article78 — image 5",
+            "hi": "लेख 78 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -488,6 +573,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article78 — image 6",
+            "hi": "लेख 78 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "WORK, SEX WORK AND MIGRATION"
@@ -528,6 +630,23 @@
       "content": {
         "en": "Kalyani from Jagori raised some questions about the eviction of sex workers from Goa — where will they go? What will they eat? What will they do? Commenting on this Meena said that the demolition of about 150 brothels in Baina, Goa and the people being returned to their state of origin, was passed as a law in 2003. Because it was mostly sex workers in Baina, nobody questioned anything. The morality justifying the move was very strong, she pointed out, since these women had been in Baina for 40- 50 years and all of them were evicted in one go with tremendous violence."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article78 — image 7",
+            "hi": "लेख 78 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -571,107 +690,6 @@
       "content": {
         "en": "At a practical level, Meena suggested that like the network that emerged in Mumbai, following the dialogue on women in prostitution in Delhi, a network could be formed of those who attended the meeting and who want to keep in touch. And what better name could there be: \"A Loose Network of Loose Women,\" she quipped!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article78 — image 1",
-            "hi": "लेख 78 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.png",
-          "alt": {
-            "en": "Article78 — image 2",
-            "hi": "लेख 78 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article78 — image 3",
-            "hi": "लेख 78 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article78 — image 4",
-            "hi": "लेख 78 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article78 — image 5",
-            "hi": "लेख 78 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article78 — image 6",
-            "hi": "लेख 78 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article78 — image 7",
-            "hi": "लेख 78 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -735,6 +753,23 @@
         "content": {
           "hi": "दूसरी तरफ 60 तथा 70 के दशक में हुए विश्व व्यापी वेश्या अधिकार अभियानों में वेश्याओं के अधिकारों की बात उठाई गई। इसकी अगुआई में थी मार्गो सेंट जेम्स जो कि 'कोयोटे' नामक संस्था की संस्थापक थी। 'कोयोटे' का आव्हान था कि लोग अपनी पुरानी और थकी व रूढ़ीवादी मानसिकता को उतार फेंकें। उनके साथ थीं हेलेन बकिंघम जिन्होने ‘प्लान’ नाम की संस्था को जन्म दिया। इनका मत था कि 1975 में प्रचलित वेश्याओं पर लागू होने वाला कानून ही बकवास था। इनके विचार में बहुत सी व्यस्क महिलाऐं स्वेच्छा से वेश्या-वृति अपनाती हैं और उनके लिये यह एक व्यावहारिक विकल्प हो सकता है। इस विचार के प्रस्तावक यौन संबंधों से कमाई करने का निर्णय किसी भी दूसरी मजदूरी के समकक्ष मानते है। 1986 में दूसरे विश्व वेश्या सम्मेलन में, जो कि ब्रसेल्स की यूरोपियन पार्लियामेन्ट बिल्डिंग में हुआ, वेश्या अधिकार अभियान खुलकर सामने आया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article78 — image 1",
+              "hi": "लेख 78 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -856,6 +891,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.png",
+            "alt": {
+              "en": "Article78 — image 2",
+              "hi": "लेख 78 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "शबाना काजी जो कि ‘वेश्या अन्याय मुक्ति परिषद’ की सचिव हैं, उन्होंने अपना परिचय ही इस तरह दिया, “मैं एक यौन कर्मी हूँ| पहले हम संग्राम संस्था के साथ एड्स के बारे में जानकारी देने का काम करते थे। फिर हमने अपना संगठन बनाने का निर्णय लिया”। इन्होंने बताया कि अपनी संस्था बनाने बहुत जरूरी है। इससे समस्याओं से जूझना आसान हो जाता है। पहले पुलिस के साथ ही मुश्किल होती थी। वेश्याओं पर पुलिस वालों को ही संतुष्ट रखने का दबाव सबसे अधिक रहता था और इन्हें कंडोम का इस्तेमाल करने के लिये प्रेरित करना सबसे कठिन। और गुंडे तो न केवल काम का पैसा दिये बिना गायब हो जाते थे बल्कि जो भी गहना हो या पैसा हो, वह भी छीन लेते। लेकिन जब से ये महिलाएं संगठित हुई है तो बाहर वाले हर व्यक्ति से वे अपने हक की बात मनवा सकती हैं। वे संगठन की शक्ति को महसूस कर सकती हैं और उसके फायदे इन्हें साफ दिखते है। शबाना का कहना है कि पुलिस वाले (और समाज भी) अक्सर इनको इन्सान ही नहीं मानते। वे कहते हैं कि तुम्हारा क्या अधिकार है, तुम नागरिक तो क्या तुम तो औरत भी नहीं हो। लेकिन वेश्याएं भी तो उसी समाज से है जिस से वे आदमी जो उनके पास आते हैं। तो फिर दर्जा और हैसियत वेश्या का भी उतना ही होना चाहिये जितना कि उनके पास जाने वाले पुरूषों का।"
@@ -864,8 +916,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "… यह मानती हैं कि बहुत सी लड़कियां काफी कम उम्र से ही वेश्यावृत्ति में लग जाती हैं पर उनकी संस्था इस बात पर जोर देती है कि १८ साल से कम उम्र की लडकियां यह काम न करें। इनका कहना है कि वे कोई नए कानून नहीं चाहतीं। कानून बनाने से जो लोग साधारण नौकरियां या व्यापार करते हैं, जिनका जीवन व्यवस्थित होता है, उन्हें फायदा भले ही हो, लेकिन यौन कर्मियों की सामाजिक स्थिति इतनी मुश्किल होती है कि हर नया कानून इन पर और ज्यादतियां करने के लिये ही इस्तेमाल होता है न कि उनकी मदद या उनके हक दिलाने के लियें। यौन कर्मियों के लिये लाइसेंस आदि लागू करने की वह खिलाफत करती है। इस तरह से तो वे और पुलिस के शिकंजे में फंस जाएंगी और परेशानियां तो बढ़ेंगी ही। 'संग्राम', सांगली की मीना शेशु ने अपने जीवन की कहानी बताई और यह भी कि किस तरह से इस मुद्दे से जुड़ीं। उन्होंनें कहा : 'जब हमने महिलाओं के साथ एच आई वी एड्स पर काम शुरू किया तो हमारी समझ भी पुरानी लीक पर ही थी। जैसे कि मैं समझती थी कि वेश्यावृत्ति गैरकानूनी है, जबकि सच यह है कि कानूनी तौर पर वेश्यावृत्ति के खिलाफ कोई मनाही नहीं है। हमारा और हमारी तरह के दूसरे लोग जो इस विषय पर काम कर रहे थे उनका लक्ष्य मुख्यतः पुरूषों को एड्स से बचाना, और इस तरह घरेलू महिलाओं की सुरक्षा करना ही था। लेकिन इस अभियान के दौरान जब हमने यौन कर्मियों के साथ काम किया तो हमें सेक्स और वेश्यावृत्ति के बारे में अपनी दोहरी मानसिकता का एहसास हुआ। इस अनुभव ने \"उत्पीड़न\", \"दबाव\", \"मूल्यों\", \"चरित्र\", \"गैरकानूनी\" आदि शब्दों के बारे में हमारी समझ को अंदर तक झिंझोड़ दिया। इस सफर के दौरान हमारे विचार और विश्वासों की नींव पर इतने प्रश्न चिन्ह लगे और हमें अपनी ही सोच को बदलना पड़ा। नए अनुभवों के साथ बार-बार महिलाओं के संबंध में इस्तेमाल की जाने वाली हमारी भाषा ही बदल गई। वेश्या , कुलटा, पतिता तो हमेशा से \"गिरी\" औरतों के लिये उपयोग में आने वाले शब्द हैं। और इनमें एक भाव है जो कि तकलीफदेह है क्योंकि उसमें एक सामाजिक मूल्यात्मकता है और एक दोष मढ़ने की भावना है। एक समय तो हमें लगा कि हमारे खुद के अंदर इस समस्या की जड़ बहुत गहरी हैं। तो हमने एक कोशिश की, कि इन शब्दों के साथ जुड़ी सोच को ही सुधारा जाए। समाज में एक जो भावनात्मक अलगाव है जिसमें वेश्या के लिये कोई जगह नहीं है पहले उसी पर चोट करनी होगी। मानो वेश्या औरत शब्द से जुड़ने के लायक नहीं है और स्त्रीत्व के नाम पर धब्बा है।"
+          "hi": "… यह मानती हैं कि बहुत सी लड़कियां काफी कम उम्र से ही वेश्यावृत्ति में लग जाती हैं पर उनकी संस्था इस बात पर जोर देती है कि १८ साल से कम उम्र की लडकियां यह काम न करें। इनका कहना है कि वे कोई नए कानून नहीं चाहतीं। कानून बनाने से जो लोग साधारण नौकरियां या व्यापार करते हैं, जिनका जीवन व्यवस्थित होता है, उन्हें फायदा भले ही हो, लेकिन यौन कर्मियों की सामाजिक स्थिति इतनी मुश्किल होती है कि हर नया कानून इन पर और ज्यादतियां करने के लिये ही इस्तेमाल होता है न कि उनकी मदद या उनके हक दिलाने के लियें। यौन कर्मियों के लिये लाइसेंस आदि लागू करने की वह खिलाफत करती है। इस तरह से तो वे और पुलिस के शिकंजे में फंस जाएंगी और परेशानियां तो बढ़ेंगी ही। 'संग्राम', सांगली की मीना शेशु ने अपने जीवन की कहानी बताई और यह भी कि किस तरह से इस मुद्दे से जुड़ीं। उन्होंनें कहा : 'जब हमने महिलाओं के साथ एच आई वी एड्स पर काम शुरू किया तो हमारी समझ भी पुरानी लीक पर ही थी। जैसे कि मैं समझती थी कि वेश्यावृत्ति गैरकानूनी है, जबकि सच यह है कि कानूनी तौर पर वेश्यावृत्ति के खिलाफ कोई मनाही नहीं है। हमारा और हमारी तरह के दूसरे लोग जो इस विषय पर काम कर रहे थे उनका लक्ष्य मुख्यतः पुरूषों को एड्स से बचाना, और इस तरह घरेलू महिलाओं की सुरक्षा करना ही था। लेकिन इस अभियान के दौरान जब हमने यौन कर्मियों के साथ काम किया तो हमें सेक्स और वेश्यावृत्ति के बारे में अपनी दोहरी मानसिकता का एहसास हुआ। इस अनुभव ने \"उत्पीड़न\", \"दबाव\", \"मूल्यों\", \"चरित्र\", \"गैरकानूनी\" आदि शब्दों के बारे में हमारी समझ को अंदर तक झिंझोड़ दिया। इस सफर के दौरान हमारे विचार और विश्वासों की नींव पर इतने प्रश्न चिन्ह लगे और हमें अपनी ही सोच को बदलना पड़ा। नए अनुभवों के साथ बार-बार महिलाओं के संबंध में इस्तेमाल की जाने वाली हमारी भाषा ही बदल गई। वेश्या, कुलटा, पतिता तो हमेशा से \"गिरी\" औरतों के लिये उपयोग में आने वाले शब्द हैं। और इनमें एक भाव है जो कि तकलीफदेह है क्योंकि उसमें एक सामाजिक मूल्यात्मकता है और एक दोष मढ़ने की भावना है। एक समय तो हमें लगा कि हमारे खुद के अंदर इस समस्या की जड़ बहुत गहरी हैं। तो हमने एक कोशिश की, कि इन शब्दों के साथ जुड़ी सोच को ही सुधारा जाए। समाज में एक जो भावनात्मक अलगाव है जिसमें वेश्या के लिये कोई जगह नहीं है पहले उसी पर चोट करनी होगी। मानो वेश्या औरत शब्द से जुड़ने के लायक नहीं है और स्त्रीत्व के नाम पर धब्बा है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article78 — image 3",
+              "hi": "लेख 78 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -917,6 +986,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article78 — image 4",
+              "hi": "लेख 78 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "'क्रिश्चियन एड', दिल्ली की आशा शर्मा का कहना था कि किसी दूसरे की लड़ाई लड़ने में या उनकी बात औरों को बताने में एहतियात बरतनी चाहिये, क्योंकि आधी अधूरी समझ के साथ काम करने में खतरा तो है ही। इसीलिये उनका विचार था कि ऐसी चर्चाओं में यौन कर्मियों की भागीदारी बहुत अहम् है। उनका यह भी मत था कि हम अपनी बराबरी उन लोगों से नहीं कर सकते जो किसी मजबूरी की वजह से यौन कर्मी बने। वे बंगलौर की 'विजया महिला संघ' से जुड़ी हैं। यह संस्था भी उन महिलाओं से जुड़ी है जो कि वेश्यावृत्ति में संलग्न है। उनका कहना है: 'कुछ ऐसी महिलाएं भी हैं जो नौ बजे से पांच बजे तक काम करती है और फिर अपने घर जाती हैं। लेकिन हमारी स्थिति में और दूसरी मुश्किलें भी है। वे संघ के साथ जुड़े रहना चाहती है और गतिविधियों में भाग लेती है, क्योंकि उन्हें संघ का संरक्षण चाहिये। इसके अलावा वे अपने हक भी चाहती है और किसी भी काम काजी महिला की तरह उन्हें भी समाज बराबरी का दर्जा दे, वे यह चाहती हैं। लेकिन ऐसी महिलाएं भी हैं जिन्हें सामने नहीं आना है, क्योंकि वे घरों से आती है और समाज में खुलकर यह काम नहीं कर सकती। लेकिन प्रश्न यह है कि कितनी महिलाओं के पास अपना काम चुनने का मौका सच में होता है? हम लोग जो महिला अभियानों से जुड़े भी रहे हैं और अपनी सोच को खुला मानते हैं, क्या हम दिल से कह सकते हैं कि अगर हमारे बच्चे यह काम करना चाहें तो हमें मंजूर होगा?\""
@@ -951,6 +1037,23 @@
         "content": {
           "hi": "वेश्यावृत्ति के संदर्भ में सेक्स को एक कारोबार के रूप में देखने की समझ सामाजिक स्तर पर बड़े पैमाने में व्याप्त है। लेकिन समझने की बात यह है कि इस सोच के पीछे कारण क्या है। क्या यह इसलिए है कि सेक्स से पैसा बनाया जाता है या इसलिए कि इस धन्धे में औरतों के एक से ज्यादा सेक्स पार्टनर होते हैं? इसी से जुड़ा यह सवाल है कि क्या सेक्स काम को किसी भी अन्य व्यवसाय जैसे देखा जा सकता है? इन में क्या फर्क है और क्या समानताएं हैं। देह व्यापार और वेश्यावृत्ति के मुद्दों पर काम करने वाले समूह, 'जागोरी' की मंजिमा ने बहस को आगे बढ़ाते हुए कहा कि वे वेश्यावृत्ति को एक काम के रूप में देखते हैं और साथ ही इसे शादी की तरह पितृसत्ता की एक संस्था के रूप में भी देखते हैं। उसका कहना था कि शादी और वेश्या-वृत्ति के बीच की रेखाऐं धुंधली हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article78 — image 5",
+              "hi": "लेख 78 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -995,6 +1098,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article78 — image 6",
+              "hi": "लेख 78 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "pullQuote",
         "layout": "left",
         "content": {
@@ -1032,6 +1152,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article78 — image 7",
+              "hi": "लेख 78 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "गोआ के बदेखली के मामले के संदर्भ में, राकेश, जो कि पेशे से वकील है, ने कहा कि हमें आश्रय के अधिकार पर भी बात करनी होगी। उन लोगों को कहां भेजा जाए जो सालों साल से एक जगह पर रह रहे हों? और क्यों?  कौन राज्य के बाहर के हैं और कौन \"अन्दर\" के, यह सब इस बहस में शामिल होगा। लायर्स कलैक्टिव की लीना ने आगे जोड़ते हुए कहा, 'हम न्यायालयों के स्तर पर कई बार हारते रहे हैं। इसलिए यह कहना काफी नही है कि हम समर्थन करेंगे। इस समर्थन को सक्रिय कार्यवाही में बदलना होगा।'"
@@ -1060,107 +1197,6 @@
         "content": {
           "hi": "व्यावहारिक स्तर पर मीना का सुझाव था कि जिस प्रकार मुम्बई में एक नेटवर्क बना, उसी तरह इस बैठक के बाद, इसमें शामिल होने वाले संगठन और व्यक्ति जो कि मुद्दे पर होने वाले काम से जुड़ना चाहते है, दिल्ली में भी ऐसा ही एक नेटवर्क बना सकते है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article78 — image 1",
-              "hi": "लेख 78 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.png",
-            "alt": {
-              "en": "Article78 — image 2",
-              "hi": "लेख 78 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article78 — image 3",
-              "hi": "लेख 78 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article78 — image 4",
-              "hi": "लेख 78 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article78 — image 5",
-              "hi": "लेख 78 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article78 — image 6",
-              "hi": "लेख 78 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article78 — image 7",
-              "hi": "लेख 78 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

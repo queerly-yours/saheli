@@ -50,6 +50,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article222 — image 1",
+            "hi": "लेख 222 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "pullQuote",
       "layout": "left",
       "content": {
@@ -92,23 +109,6 @@
       "content": {
         "en": "Thus, the even if it is assumed that a visible increase in the number of crimes against women may be due to; better reporting, trauma of many more victims of sexual violence never sees the light of the day."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article222 — image 1",
-            "hi": "लेख 222 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -177,6 +177,23 @@
         "content": {
           "hi": "दूसरे, हालांकि महिलाओं पर होने वाली सभी प्रकार की हिंसा पर चुप्पी टूटी है लेकिन महिलाओं पर होने वाली लैंगिक हिंसा के मुद्दे को केवल बलात्कार या लैंगिक उत्पीड़न के व्यक्तिगत मामलों के माध्यम से ही समझा जाता रहा है।औरतों की जिन्दगियों के अनुभव इन व्यक्तिगत मामलों से कहीं बृहत और जटिल हैं।औरतें कितनी ही प्रकार से लैंगिक हिंसा का शिकार होती हैं और अगर कभी नहीं भी होती तो लगातार इसकी संभावना के डर में जीती हैं। सामान्य परिस्थितियों यानि जब किसी प्रकार के दंगे न हो या युद्ध न हो, या जब औरत घर में ही हो, में भी वह लैंगिक हिंसा का शिकार हो सकती है। घरेलू हिंसा पर एक बिल विचाराधीन है, जिसका उद्देश्य इस प्रकार की हिंसा को सामने लाना और महिलाओं को कानून के माध्यम से हिंसा से निबटने में मदद देना है। भारतीय कानूनों और हमारे समाज में शादी के अन्दर होने वाले बलात्कार को किसी प्रकार की मान्यता नहीं है। पुरुषों द्वारा परिवार की महिलाओं और बच्चियों पर की गई लैंगिक हिंसा के मामले रोशनी में तो आए हैं लेकिन उस पर खुल कर बात होना बाकी है। ऐसे मामलों में या तो घर की इज्जत या फिर इस हिंसा की शिकार लड़की की इज्जत को बचाने के लिए सामाजिक दबाव बना रहा है। दूसरी तरफ दंगों और युद्ध की स्थितियों में दूसरे या शत्रु की औरत पर लैंगिक हिंसा का सोच समझ कर इस्तेमाल कर दुश्मन से बदला लेने या उसे या उसके माध्यम से पूरी बिरादरी, जाति या राष्ट्र को अपमानित करने को भी सामाजिक सहमति प्राप्त है। दो साल पहले गुजरात में मुस्लिम समुदाय की औरतों पर हुई लैंगिक हिंसा इसका एक उदाहरण हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article222 — image 1",
+              "hi": "लेख 222 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -301,23 +318,6 @@
             "content": {
               "hi": "('साक्षी' द्वारा 2001 में किए गए एक अध्ययन पर आधारित)"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article222 — image 1",
-              "hi": "लेख 222 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

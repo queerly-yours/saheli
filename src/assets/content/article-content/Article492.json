@@ -13,38 +13,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Increasing communalisation has resulted in highly tense relationships between communities and some of the most communal carnages since partition. For women already in the stranglehold of religious laws controlling marriage, divorce, custody and inheritance, the assault on minorities has forced a retreat back into the community."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "When the notion of the State itself transformed over the past two decades – a different ‘withering away’ than that imagined by Marx – we responded to increasing corporate globalisation by scrutinising the ways in which the market, ably assisted by the State, affected women’s lives, by pushing hazardous contraceptives or beauty contests that promoted the cosmetic industry and a narrow ‘global’ standard of beauty."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "A key arena of contestation remains legislation, with constant efforts to make laws and their implementation more relevant to women’s lives. Equally challenging have been issues relating to representation of women in media, and our journey to understand gender afresh, with movements of gay, lesbian, transgendered and trans-sexual people successfully overturning rigid notions of sexual identity and posing exciting challenges to feminism."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "As growing militarisation and war driven by commercial interests threaten to tear the world apart, these polarised times pose new challenges every day. One that we meet jointly with other women’s groups, democratic rights groups, lesbian, gay, dalit and Adivasi movements – within and outside the country, strengthening resistance and forging unity across borders. The significance of autonomous politics today and solidarity with those daring to swim against the current, gives us the strength to go on. For there is no other way…."
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "There are so many reasons to go on…"
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -56,7 +26,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Increasing communalisation has resulted in highly tense relationships between communities and some of the most communal carnages since partition. For women already in the stranglehold of religious laws controlling marriage, divorce, custody and inheritance, the assault on minorities has forced a retreat back into the community."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/2.jpg",
@@ -71,8 +53,14 @@
       ]
     },
     {
+      "type": "paragraph",
+      "content": {
+        "en": "When the notion of the State itself transformed over the past two decades – a different ‘withering away’ than that imagined by Marx – we responded to increasing corporate globalisation by scrutinising the ways in which the market, ably assisted by the State, affected women’s lives, by pushing hazardous contraceptives or beauty contests that promoted the cosmetic industry and a narrow ‘global’ standard of beauty."
+      }
+    },
+    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -84,7 +72,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "A key arena of contestation remains legislation, with constant efforts to make laws and their implementation more relevant to women’s lives. Equally challenging have been issues relating to representation of women in media, and our journey to understand gender afresh, with movements of gay, lesbian, transgendered and trans-sexual people successfully overturning rigid notions of sexual identity and posing exciting challenges to feminism."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/4.jpg",
@@ -97,6 +97,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "As growing militarisation and war driven by commercial interests threaten to tear the world apart, these polarised times pose new challenges every day. One that we meet jointly with other women’s groups, democratic rights groups, lesbian, gay, dalit and Adivasi movements – within and outside the country, strengthening resistance and forging unity across borders. The significance of autonomous politics today and solidarity with those daring to swim against the current, gives us the strength to go on. For there is no other way…."
+      }
+    },
+    {
+      "type": "subHeading",
+      "content": {
+        "en": "There are so many reasons to go on…"
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -114,38 +126,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "बढती हुई साम्प्रदायिकता के कारण समुदायों के बीच की दूरी और बढ गई और विभाजन के बाद कई अत्यंत सांप्रदायिक जन संहार हुए हैं. औरतें पहले से ही ऐसे धार्मिक कानूनों के अधीन हैं जो शादी, तलाक, पाल्क्त्व और उत्तराधिकार कों नियंत्रित करते हैं. अल्पसंखकों पर हिंसा की वजह से समुदाय में और सीमित होने के लिए मजबूर कार दी गयी हैं."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "पिछले दो दशकों में जब राज्य की धारणाओं में वैश्वीकरण की वजह से बदलाव आया, तोह हमारी छान बीन से यह जाहिर हुआ कि राज्य की मदद से बाज़ार औरतों के जीवन पर कैसे प्रभाव डालता है – खतरनाक गर्भनिरोधकों को बढावा दे कर, सौन्दर्य प्रतियोगिताओं के माध्यम से प्रसाधन सामग्री के प्रयोग कों बढावा दे कर और सुन्दरता को एक सीमित परिभाषा दे कर."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हमारी कोशिशों के बावजूद कि कानून को औरतों के लिए सांगत और प्रभावकारी बनाया जाए, कानून हमेशा एक विवाद का विषय रहा है. और भी कई मुद्दे हमारे लिए चुनौतीपूर्ण रहे हैं, जैसे मीडिया में औरतों का चित्रण. समलैंगिक आंदोलनों के साथ, जिन्होंने लैंगिक पहचान की धारना को बदल के रख दिया है, जेंडर कों नए रूप से समझने का प्रयास."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बढते हुए सैन्यीकरण और युद्ध, व्यापारिक लाभ के लिए संसार कों विभाजित कर रहे हैं और हर रोज नए सवाल पेश कर रहे हैं. इन चुनौतियों से हम अन्य नारी समूहों, लोकतान्त्रिक अधिकारों के समूहों, लेस्बियन, गे, दलित और आदिवासी आंदोलनों के साथ मिल कर जूझ रहे हैं. सिर्फ देश में ही नहीं बल्कि सीमाओं के पार भी हम ने अपने प्रतिरोधों और एकता कों मजबूत करने के प्रयास किये हैं. संस्थानीकरण के इस दौर में स्वायत्त राजनीति में हमारा विश्वास बड़ा है और धरा के विरुद्ध तैरने की हिम्मत रखने वाले समूहों के साथ काम हमें आगे बदने की ताकत देता है...."
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "क्योंकि मंजिलें और भी हैं......"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -157,7 +139,19 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बढती हुई साम्प्रदायिकता के कारण समुदायों के बीच की दूरी और बढ गई और विभाजन के बाद कई अत्यंत सांप्रदायिक जन संहार हुए हैं. औरतें पहले से ही ऐसे धार्मिक कानूनों के अधीन हैं जो शादी, तलाक, पाल्क्त्व और उत्तराधिकार कों नियंत्रित करते हैं. अल्पसंखकों पर हिंसा की वजह से समुदाय में और सीमित होने के लिए मजबूर कार दी गयी हैं."
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
           {
             "type": "image",
             "url": "/2.jpg",
@@ -172,8 +166,14 @@
         ]
       },
       {
+        "type": "paragraph",
+        "content": {
+          "hi": "पिछले दो दशकों में जब राज्य की धारणाओं में वैश्वीकरण की वजह से बदलाव आया, तोह हमारी छान बीन से यह जाहिर हुआ कि राज्य की मदद से बाज़ार औरतों के जीवन पर कैसे प्रभाव डालता है – खतरनाक गर्भनिरोधकों को बढावा दे कर, सौन्दर्य प्रतियोगिताओं के माध्यम से प्रसाधन सामग्री के प्रयोग कों बढावा दे कर और सुन्दरता को एक सीमित परिभाषा दे कर."
+        }
+      },
+      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -185,7 +185,25 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "हमारी कोशिशों के बावजूद कि कानून को औरतों के लिए सांगत और प्रभावकारी बनाया जाए, कानून हमेशा एक विवाद का विषय रहा है. और भी कई मुद्दे हमारे लिए चुनौतीपूर्ण रहे हैं, जैसे मीडिया में औरतों का चित्रण. समलैंगिक आंदोलनों के साथ, जिन्होंने लैंगिक पहचान की धारना को बदल के रख दिया है, जेंडर कों नए रूप से समझने का प्रयास."
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "बढते हुए सैन्यीकरण और युद्ध, व्यापारिक लाभ के लिए संसार कों विभाजित कर रहे हैं और हर रोज नए सवाल पेश कर रहे हैं. इन चुनौतियों से हम अन्य नारी समूहों, लोकतान्त्रिक अधिकारों के समूहों, लेस्बियन, गे, दलित और आदिवासी आंदोलनों के साथ मिल कर जूझ रहे हैं. सिर्फ देश में ही नहीं बल्कि सीमाओं के पार भी हम ने अपने प्रतिरोधों और एकता कों मजबूत करने के प्रयास किये हैं. संस्थानीकरण के इस दौर में स्वायत्त राजनीति में हमारा विश्वास बड़ा है और धरा के विरुद्ध तैरने की हिम्मत रखने वाले समूहों के साथ काम हमें आगे बदने की ताकत देता है...."
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
           {
             "type": "image",
             "url": "/4.jpg",
@@ -198,6 +216,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "subHeading",
+        "content": {
+          "hi": "क्योंकि मंजिलें और भी हैं......"
+        }
       }
     ]
   }

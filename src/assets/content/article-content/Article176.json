@@ -140,6 +140,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article176 — image 1",
+            "hi": "लेख 176 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The implications of such moves are directly seen in the watering down of the provisions for mandatory informed consent in the ‘Ethical Guidelines on Biomedical Research Involving Human Subjects' released by the Indian Council of Medical Research [ICMR] or the ‘ICMR Code’, 2000. Following this prescription, the ICMR Code, in its section on “International Collaboration/Assistance in Bio-Medical/Health research” does not provide adequate safeguards against exploitation of research subjects from a developing country. For instance, by talking about “best possible nationally available care”, the Code allows for by-passing international standards, which will work against research subjects."
@@ -368,23 +385,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article176 — image 1",
-            "hi": "लेख 176 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -422,7 +422,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "डेपो प्रोवेरा संबंधित बिक्री उपरांत अध्ययन में नैतिक चिकित्सा अनुसंधान संबंधी अंतर्राष्ट्रीय दिशानिर्देशों का भी उल्लंघन किया गया। अध्ययन में स्तन पान कराने वाली महिलाओं को शामिल किया गया जो काउंसिल फॉर इंटरनेशनल आर्गेनाईजेशंस आफ मेडिकल साइंसेस (सी आई ओ एम एस) की आचार संहिता के विरूद्ध था ! यही नहीं, उन्होंने इन महिलाओं के स्वास्थ्य को भी खतरे में डाल दिया क्योंकि स्तन-पान के दौरान डेपो प्रोवेरा का टीका लगाने का एक संभावित दुष्प्रभाव है हड्डियों  का खोखला होना।"
+          "hi": "डेपो प्रोवेरा संबंधित बिक्री उपरांत अध्ययन में नैतिक चिकित्सा अनुसंधान संबंधी अंतर्राष्ट्रीय दिशानिर्देशों का भी उल्लंघन किया गया। अध्ययन में स्तन पान कराने वाली महिलाओं को शामिल किया गया जो काउंसिल फॉर इंटरनेशनल आर्गेनाईजेशंस आफ मेडिकल साइंसेस (सी आई ओ एम एस) की आचार संहिता के विरूद्ध था! यही नहीं, उन्होंने इन महिलाओं के स्वास्थ्य को भी खतरे में डाल दिया क्योंकि स्तन-पान के दौरान डेपो प्रोवेरा का टीका लगाने का एक संभावित दुष्प्रभाव है हड्डियों  का खोखला होना।"
         }
       },
       {
@@ -496,6 +496,23 @@
         "content": {
           "hi": "सार्वजनिक अंतर्राष्ट्रीय नैतिक आचार संहिता में इस तरह के संशोधन करने के प्रयास विश्व के जन स्वास्थ्य संगठनों के लिए गंभीर चिंता का मुद्दा है। पिछले दिनों हेलसिंकी डेकलेरेशन में संशोधन करने का दबाव कुछ हद तक विकासशील देशों में चिकित्सा संबंधी शोध कार्य को आसान बनाने का ही प्रयास था। पहला प्रस्तावित संशोधन था “प्रतिनिधि स्वीकृति\" का, जिससे मानव परीक्षणों के लिए अनिवार्य व्यक्तिगत सूचित स्वीकृति की ज़रूरत को हटाकर सरकारी अथवा किसी पदस्थ गैर सरकारी संगठन की अनुमति ही पर्याप्त रहे। दूसरा प्रस्तावित संशोधन परीक्षणाधीन व्यक्तियों के स्वास्थ्य की देख-भाल के लिए 'श्रेष्ठ- प्रमाणित देख-भाल ' के बजाए मात्र 'देश में उपलब्ध उत्तम देख-भाल ' के प्रावधान का था।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article176 — image 1",
+              "hi": "लेख 176 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -655,23 +672,6 @@
             "content": {
               "hi": "मौजूदा प्रारूप से यह वात स्पष्ट उभर कर नही आती कि कृत्रिम प्रजनन तकनीकों के दिशानिर्देश अपने आप में एक अलग दस्तावेज़ होगा या वे 'एथिकल गाइडलान्स फार दि बायोमेडिकल रिसर्च आन ह्यूमन सबजेक्ट्स' या आई सी एम आर की आचार संहिता का हिस्सा होंगे। यदि एक अलग दस्तावेज़ की बात है तो इनमें परीक्षणाधीन व्यक्तियों के संरक्षण के प्रावधानों पर ज़ोर देने की आवश्यकता है। इसकी ज़रूरत व्यावसायिक संदर्भ में बनती है जहां परीक्षणों के परिणामों के साथ निर्माताओं - शोधकर्ताओं के मुनाफा कमाने के निहित स्वार्थ जुड़े हुए हैं। इसलिए स्वतंत्र निकायों की जिम्मेवारी बनती है कि वे दिशानिर्देशों का परिपालन सुनिश्चित करें और किसी भी प्रकार के उल्लंघन को प्रकट करें ताकि अपराधियों के खिलाफ कार्रवाई की जा सके। अत: अच्छी तरह सोच-समझ कर, दूरदर्शि ता के साथ दीर्घकालीन परिप्रेक्ष्य को ध्यान में रखकर बनाए गए स्पष्ट दिशानिर्देशों का होना एक परम आवश्यकता है।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article176 — image 1",
-              "hi": "लेख 176 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

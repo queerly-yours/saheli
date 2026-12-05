@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article385 — image 1",
+            "hi": "लेख 385 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The team learned that the three girls, Jasmani, Magdali and Juiliyani were from three different surrounding villages. They were living in Khunti town in rented accommodation (dera in local parlance) and attending school there; all were in class eight. Two of them - Juiliyani and Jasmani - stayed together, while the third Magdali stayed with her younger brother. They were minors as per the school records. On 29th October the girls had gone to Sarvada village, and then stayed with one Paulose in Eeti village, brother-in-law of Magdali Soy. They were picked up the following day by the police."
@@ -47,6 +64,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article385 — image 2",
+            "hi": "लेख 385 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "The people's version from the village visit"
@@ -57,6 +91,23 @@
       "content": {
         "en": "According to Karuna, wife of Paulose Purti, Paulose was chopping wood in the school nearby when he was taken away by the police. The team met the members of the house from where the girls were picked up. It was the house of three brothers, Isaac Samad, Paulose Samad, and Marshal Samad, who said that the girls had been brought by Paulose Purti and had been staying with them. They also said that they were working in the fields, and had heard some firing. Soon after the police arrived in the village to pick up the girls. The police also started beating up the men because they could not tell the names of the girls. The police were asking for Paulose, and as one of them bore the name Paulose, he was beaten up. They were then taken to the thana along with the girls and Paulose Purti. One of them was beaten up at the police station but the three were let off the next day. They also reported that at the time a relative of theirs, who was participating in the tournament, was staying with them. His bag and the purses of the men of the house were also taken away by the police as were some of their implements like spades, axes, etc. On talking to other people, it was confirmed that the police had seized things from many people's houses that were missing from the police seizure report. No proper panchanama or seizure list was made."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article385 — newsletter illustration 3",
+            "hi": "लेख 385 — पत्रिका का चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -93,51 +144,6 @@
       "content": {
         "en": "The team found that at the time of arrest Juiliyani was very ill and had to be admitted to the hospital in the evening of her arrest with malarial fever. According to the records (inpatient register) she is recorded as being thirteen and half years old. The nurses said that she was very scared and also said that she had no physical injuries. She gave them her age and told them that she was a student of St Mary's school."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article385 — image 1",
-            "hi": "लेख 385 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article385 — image 2",
-            "hi": "लेख 385 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article385 — newsletter illustration 3",
-            "hi": "लेख 385 — पत्रिका का चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -183,6 +189,23 @@
         "content": {
           "hi": "पुलिस अधीक्षक ने बताया कि 30 तारीख को सुबह यह जानकारी मिली कि इलाके में (पंघु थाना) नक्सलवादी आ गए हैं व उनका कुछ बड़ी हिंसक कार्यवाही का इरादा है। सुबह 10.30 बजे पुलिस वहाँ पहुँची ईटी व पंगूरा गाँवों के बीच के जंगल में मुठभेड़ हुई पुलिस ने 53 राउण्ड चलाए व नक्सलियों ने 100 से अधिक। वारदात की जगह पर कई चीजें मिली जिनमें कारतूस, विस्फोटक व एक बैग शामिल था और इन लड़कियों समेत 4 नक्सलियों को भी पुलिस ने वहीं पकड़ा। पुलिस गिरफ्तार लोगों से पूछताछ कर रही है ।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article385 — image 1",
+              "hi": "लेख 385 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -243,6 +266,23 @@
         "content": {
           "hi": "जाँच दल 18 नवंबर को खुंटी गया। लड़कियाँ अभी भी जेल में थीं। दल उनके स्कूलों में गया व वहाँ उनकी टीचरों से मिला। टीचरों के अनुसार तीनों नियमित रूप से स्कूल आती थीं और कभी भी लंबे समय के लिए गायब नहीं हुईं। उनके व्यवहार से कभी ऐसा नहीं लगा कि स्कूल के अलावा वे किन्हीं गतिविधियों से जुड़ी हुई थीं। टीचरों ने कहा कि जसमनी का ऐसी वारदातों में लिप्त होना अविश्वसनीय ही लग रहा था क्योंकि वह मंदबुद्धि थी। टीचरों को गिरफ्तारी की खबर संचार माध्यमों से मिली थी। स्कूल ने उनकी मदद के लिए कोई पहल नहीं की थी। उन्होंने यह भी बताया कि जाँच दल के आने से कुछ ही देर पहले पुलिस स्कूल आई थी (गिरफ्तारी के पूरे 3 सप्ताह गुजर जाने के बाद) व स्कूल के रिकॉर्ड की फोटोकॉपी ले गई थी।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article385 — image 2",
+              "hi": "लेख 385 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -495,6 +535,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article385 — newsletter illustration 3",
+              "hi": "लेख 385 — पत्रिका का चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "14 दिसंबर 2010 को डब्ल्यू एस एस के प्रतिनिधि राष्ट्रीय बाल अधिकार संरक्षण आयोग की अध्यक्षा से मिलीं, उन्हें मामले से अवगत कराया व अपनी शिकायत दर्ज की। इस शिकायत के आधार पर आयोग ने खुंटी के कलेक्टर व अन्य अफसरों को पत्र लिखा ।"
@@ -565,51 +622,6 @@
         "content": {
           "hi": "पुलिस की मनमानी और गैर-कानूनी गतिविधियों के शिकार मासूमों की इस कथा का तो अंत बुरा नहीं हुआ पर व्यापक रूप से ऐसे केस हर ग्रीन हंट वाले राज्य से सुनाई दे रहे हैं। इसके बाद भी डबल्यू एस एस ने अन्य शिकायतें बाल अधिकार आयोग के समक्ष रखी हैं।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article385 — image 1",
-              "hi": "लेख 385 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article385 — image 2",
-              "hi": "लेख 385 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article385 — newsletter illustration 3",
-              "hi": "लेख 385 — पत्रिका का चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

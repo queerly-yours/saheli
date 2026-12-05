@@ -43,6 +43,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article161 — image 1",
+            "hi": "लेख 161 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "At the same time, some groups of sex-workers are also demanding legalisation of prostitution that not only involves taking the subject outside the realm of criminal law, but advocates regulation of sex-work through zoning and licensing laws. This demand had been raised at the historic First National Conference of Sex-Workers by Durbar Mahila Samanvaya Committee, held in Calcutta in November 1997. The conference focussed on the fact that the marginal and stigmatised position of sex-workers in society, increases their vulnerability to human and labour rights violations and demanded that existing labour, occupational and other safety laws be extended to sex-workers as well."
@@ -89,23 +106,6 @@
       "content": {
         "en": "Although no consensus emerged on a single course of action, many felt the need for more clarification on various issues involved and more such discussions. But it was clear that the question of prostitution challenges us on many counts. Even while we continue to debate the issue, the discussion in Saheli on that hot summer afternoon made it abundantly apparent how essential it is for all of us to try and understand the lives, needs and struggles of sex-workers. We must acknowledge that demands for decriminalisation and/or legalisation are coming from the sex-workers’ movement and give them due weightage. We must collectively assert our solidarity with the struggles of women in prostitution to the same rights as any other citizen. From the right to safety and security to the right to work; from the right to health to the right to education; from the right to freedom of movement to the right to privacy."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article161 — image 1",
-            "hi": "लेख 161 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -157,6 +157,23 @@
         "content": {
           "hi": "लेकिन पिछले कुछ वर्षों में स्त्री (और पुरूष) वेश्याओं के संगठनों का उदय हुआ है जिन्होंने वेश्यावृत्ति के उन्मूलन और पुर्नस्थापन से हट कर दूसरी प्रकार के हलों पर जोर दिया है। उन्होंने, यौनिकता और यौनिक व्यवहारों की सामाजिक संरचना व वर्ग, लिंग और यौनिकता के आपसी जुड़ावों के मूलभूत सवालों को उठाया है। इस तरह से उन्होंने सेक्स वर्कर्स को झेलने पड़ते भौतिक वंचन और सामाजिक कलंक की समस्याओं की तरफ ध्यान केंद्रित कराया है और इन मुद्दों पर नए तरीके से सोचने की जरूरत पर जोर दिया है। सेक्स वर्करों के आन्दोलन ने वेश्यावृत्ति पर होने वाली बहस के नैतिकता के साथ उलझाव को चुनौती दी है। उन्होंने 'सेक्स वर्क को काम\" की मान्यता देने की मांग की है और इसमें लगे लोगों को व्यावसायिक समूह करार देने पर बल दिया है। उनका कहना है कि सेक्स मजदूरों को दूसरे मजदूरों की तरह श्रम सम्बन्धी अधिकार, स्वास्थ्य और सुरक्षा नियमन सम्बन्धी सुविधाएं उपलब्ध होनी चाहिए। उन्होंने इस बात पर भी जोर दिया है कि इस व्यवसाय में लगी औरतों के दमन को पितृसत्तात्मक विचारधाराओं और सामाजिक मूल्यों के साथ जोड़ कर देखना चाहिए, क्योंकि ये दमन को बढ़ाते हैं। इसलिए काम के दर्जे और भौतिक स्थितियों में सुधार की जरूरत के साथ यह भी ज़रूरी है कि इन मूल्यों और विचारधाराओं का मुकाबला और विरोध किया जाए। इस विचार से सहमति रखने वालों का मानना है कि अपनी इच्छा से सेक्स विक्रय का काम करना, अन्य तरह के श्रम को बेचने के बराबर है। वे ऐच्छिक सेक्स काम और उससे जुड़ी गतिविधियों के पूर्ण विअपराधीकरण का लक्ष्य रखते हैं। उनका तर्क है कि जब तक समाज सेक्स वर्करों को नकारात्मक दृष्टि यानि कि उन शक्तिशाली और प्रभुत्वपूर्ण विचारधाराओं जो कि नैतिक मूल्यों को प्रभावित करती हैं से, देखना बन्द नहीं करेगे तब तक उनके साथ मानव जैसा, यानि कि ऐसे प्राणियों की तरह जो समान और न्यायपूर्ण अधिकारों और स्वतंत्रताओं के लायक है, जिनकी सामाजिक व भावनात्मक जरूरतें हैं और जिन्हें अपनी इच्छाओं और जरूरतों को जाहिर करने का पूरा अधिकार है, व्यवहार नहीं किया जाएगा और तभी वे अपने उत्पीड़न में कभी पुलिस और ठेकेदारों द्वारा किए जाने वाले शोषण व दमन से छुटकारा पा सकेंगी।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article161 — image 1",
+              "hi": "लेख 161 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -211,23 +228,6 @@
         "content": {
           "hi": "हालांकि किसी एक काम करने के तरीके पर सहमति नहीं बन पाई, अधिकतर लोगों का मानना था कि इन विभिन्न मुद्दों पर और परिचर्चाओं के द्वारा स्पष्टता हासिल करना जरूरी है। लेकिन यह साफ था कि वेश्यावृत्ति का मुद्दा हमारे लिए कई स्तरों पर चुनौतियों से भरा है। इस मुद्दे पर बहस के दौरान हम सबने यह महसूस किया कि हम सबके लिए सेक्स वर्करों की जिन्दगियों, जरूरतों और संघर्षो के बारे में और अधिक जानकारी हासिल करना कितना जरूरी है। हमें यह समझना होगा कि विअपराधीकरण और वैधीकरण की मांगें सेक्स वर्करों के आन्दोलन से आ रही हैं और उन्हें महत्व दिया जाना जरूरी है। हमें वेश्यावृत्ति से जुड़ी औरतों के संघर्षो के साथ एकजुटता जाहिर करनी चाहिए -- सुरक्षा और संरक्षण से काम के अधिकार तक, स्वास्थ्य के अधिकार से शिक्षा के अधिकार तक, और आने जाने की स्वतंत्रता के अधिकार से निजता के अधिकार तक।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article161 — image 1",
-              "hi": "लेख 161 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

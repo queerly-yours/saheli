@@ -296,6 +296,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article296 — image 1",
+            "hi": "लेख 296 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Articulating some of the questions before her party now that the CPI-ML (Liberation) is no longer underground, she said that one important debate is: How far to go on the Parliamentary path? Can it be used in favour of the women’s question? Speaking on the issue of the ever-increasing massacres and blood baths in Bihar, Kumudini declared that it is not a question of violence versus non-violence. It is an issue of caste oppression."
@@ -640,6 +657,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article296 — image 2",
+            "hi": "लेख 296 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -1035,34 +1069,6 @@
       "content": {
         "en": "Due to shortage of time, many important issues could not be discussed - NGO-isation within the movement, the role of funding, caste and communal politics, the use of legislation in the movement etc. Yet, the meeting concluded on a somewhat positive note. The fact that an atmosphere had been created to frankly talk about the dilemmas facing us, was itself a source of strength. The possibilities of collaborating on issues despite differences in focus and perspective were also heartening. Fighting isolation, and making links with progressive trends is the only way to fight the onslaught of reactionary forces and State pressures."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article296 — image 1",
-            "hi": "लेख 296 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article296 — image 2",
-            "hi": "लेख 296 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1150,6 +1156,23 @@
         "content": {
           "hi": "1994 में बनी एसोसिएशन वाम विचारधारा और नारीवाद दोनों से प्रभावित थी। स्वायत्त महिला आंदोलन से संवाद तब भी जारी था। कुमुदिनी ने कहा कि संवाद के लिए दोनों एक-दूसरे को एकरूप इकाई न मानें तो अधिक मदद मिलेगी। अब तक संबंधों में परस्पर आलोचना प्रमुख रही है; इससे आगे बढ़ना आवश्यक है। स्थायी ठप्पे लगाने के बजाय खुला रवैया संवाद और गठबंधन बढ़ाएगा।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article296 — image 1",
+              "hi": "लेख 296 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1254,6 +1277,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article296 — image 2",
+              "hi": "लेख 296 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "दूसरा प्रश्न है कि महिला समस्याओं को कैसे देखें। क्या दमन केवल नारीवादी दृष्टि से हल होगा? शायद पितृसत्ता के साथ सामाजिक-आर्थिक परिस्थितियों और शासन व्यवस्थाओं का विश्लेषण भी उतना महत्वपूर्ण है। जेंडर बनाम वर्ग या जाति बनाम वर्ग का विभाजन बनाना सही तरीका नहीं। इनके परस्पर संबंध ध्यान में रखकर ही जटिलता समझी जा सकती है।"
@@ -1348,34 +1388,6 @@
         "content": {
           "hi": "समय की कमी से आंदोलन का गैरसरकारी संगठनों में बदलना, वित्तपोषण की भूमिका, जाति-सांप्रदायिक राजनीति और कानून के इस्तेमाल जैसे कई मुद्दे नहीं चर्चा में आ सके। फिर भी बैठक कुछ सकारात्मक भाव के साथ समाप्त हुई। दुविधाओं पर खुलकर बात करने का वातावरण बनना ही ताकत का स्रोत था। ध्यान और दृष्टिकोण के मतभेदों के बावजूद साथ काम करने की संभावना उत्साहजनक थी। अलगाव से लड़ना और प्रगतिशील धाराओं से संबंध बनाना ही प्रतिक्रियावादी ताकतों तथा राजकीय दबावों का सामना करने का रास्ता है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article296 — image 1",
-              "hi": "लेख 296 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article296 — image 2",
-              "hi": "लेख 296 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

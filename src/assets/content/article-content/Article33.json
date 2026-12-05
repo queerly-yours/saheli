@@ -13,20 +13,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Ironically, even as hundreds of activists at the Jagori conference were engaged in various aspects of the building inclusive cities, New Delhi was again witness to many horrid cases of gangrape and sexual assaults. On 23rd November, 2010, a 30-year-old woman from Mizoram was coming back from her office and was picked up by four drunken men near Dhaula Kuan. She was gang-raped for over 40 minutes in a moving vehicle. Immediately, women’s groups, child rights groups, sexual rights groups, lesbian, gay, bisexual, transgender and queer rights groups and other progressive groups, academicians and concerned individuals, issued a public statement condemning the recent incidents of sexual assault on women especially from North East India pointing also to the failure of the Delhi government to ensure safety of women."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Yet in the days that followed, while the Delhi Police made a media circus of the first arrests, the Delhi government was ominously silent. To build pressure on the administration and compel it to take action, a delegation of women’s groups and groups from the North-East met the Chief Minister, Ms Sheila Dikshit. This finally initiated a series of meetings and discussions on steps needed to address the increasing insecurity of women in the city, the failure of law agencies to address the issue, etc. Since then a series of meetings with the Chief Minister, Delhi Commission for Women, Dept for Women and Child Development, the Police Commissioner, Joint Commissioner, Crime against Women’s Cell, and soon have been held and some action seems to be in the offing. However, there remains much cause for concern because unless we keep up the pressure, this Dhaula Kuan case will again lapse from public memory and action just like the other infamous case of 2005. And yet again the guilty will go free."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -38,7 +26,19 @@
           "credit": "",
           "creditUrl": "",
           "creditType": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Ironically, even as hundreds of activists at the Jagori conference were engaged in various aspects of the building inclusive cities, New Delhi was again witness to many horrid cases of gangrape and sexual assaults. On 23rd November, 2010, a 30-year-old woman from Mizoram was coming back from her office and was picked up by four drunken men near Dhaula Kuan. She was gang-raped for over 40 minutes in a moving vehicle. Immediately, women’s groups, child rights groups, sexual rights groups, lesbian, gay, bisexual, transgender and queer rights groups and other progressive groups, academicians and concerned individuals, issued a public statement condemning the recent incidents of sexual assault on women especially from North East India pointing also to the failure of the Delhi government to ensure safety of women."
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
         {
           "type": "image",
           "url": "/2.jpg",
@@ -51,6 +51,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Yet in the days that followed, while the Delhi Police made a media circus of the first arrests, the Delhi government was ominously silent. To build pressure on the administration and compel it to take action, a delegation of women’s groups and groups from the North-East met the Chief Minister, Ms Sheila Dikshit. This finally initiated a series of meetings and discussions on steps needed to address the increasing insecurity of women in the city, the failure of law agencies to address the issue, etc. Since then a series of meetings with the Chief Minister, Delhi Commission for Women, Dept for Women and Child Development, the Police Commissioner, Joint Commissioner, Crime against Women’s Cell, and soon have been held and some action seems to be in the offing. However, there remains much cause for concern because unless we keep up the pressure, this Dhaula Kuan case will again lapse from public memory and action just like the other infamous case of 2005. And yet again the guilty will go free."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -68,20 +74,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "व्यंग्यात्मक बात यह रही कि जहां एक ओर इस संगोष्ठी में सैकड़ों कार्यकर्ता सम्मिलित शहरों के निर्माण के विभिन्न पहलुओं पर चर्चा में जुटे थे, उन्हीं दिनों नई दिल्ली में एक बार फिर सामूहिक बलात्कार तथा यौन हिंसा के कई मामलों के लिए खबरों में छाई रही | 23 नवंबर 2010 को मीज़ोरम की एक 30 वर्षीय औरत जब अपने आफिस से वापस आ रही थी तो उसे नशे में धुत्त चार आदमियों ने धौला कुआं के पास से उठा लिया। उसके साथ चलती गाड़ी में 40 मिनट तक सामूहिक बलात्कार किया गया। इस घटना के तुरंत बाद महिला समूह, बाल अधिकार समूह, यौनिकता अधिकार समूह, एल. जी. बी. टी. अधिकार समूह तथा अन्य प्रगतिशील समूहों, शिक्षकों तथा चिन्तित व्यक्तियों ने एक सार्वजनिक वक्तव्य जारी किया जिसमें उन्होंने, विशेषकर पूर्वोत्तर भारत के इलाकों में हुए औरतों पर यौन हिंसा के मामलों और दिल्ली सरकार की ऐसे मामलों में निष्क्रियता की निंदा की।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "लेकिन फिर भी, आने वाले दिनों में, जहां दिल्ली पुलिस ने पहली गिरफ्तारियों का नाटक तो रचा, दिल्ली सरकार तब भी अपनी मनहूस चुप्पी साधे रही। प्रशासन पर दबाव बनाने व उसे चुप्पी तोड़ने पर मजबूर करने के लिए, महिला संगठनों तथा पूर्वोत्तर राज्यों के प्रतिनिधियों का एक समूह दिल्ली मुख्य मंत्री सुश्री शीला दीक्षित से मिला। इससे अंततः कई बैठकों का सिलसिला शुरु हुआ, जिनमें शहर में औरतों की सुरक्षा, इस मुद्दे का हल निकालने में कानून व्यवस्था की विफलता आदि कई विषयों पर विस्तृत चर्चाएं हुईं। उसके बाद से दिल्ली मुख्य मंत्री, दिल्ली महिला आयोग, महिला एवं बाल कल्याण विभाग, दिल्ली पुलिस आयुक्त, सह-आयुक्त, महिलाओं के विरुद्ध अपराध (रोकथाम) इकाई आदि के साथ भी कई बैठकें हुईं हैं और उम्मीद है कि इस मुद्दे पर जल्द ही कोई पुख्ता कदम उठाया जाएगा। लेकिन हम अभी भी चिंतित हैं क्योंकि अगर हमारा दबाव नहीं होगा तो 2005 के मामले की तरह ही धौला कुआं पर हुआ यह मामला भी लोगों के दिमाग से निकल जाएगा और इस पर कोई कार्यवाही नहीं होगी। और एक बार फिर अपराधी बच निकलेंगे।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -93,7 +87,19 @@
             "credit": "",
             "creditUrl": "",
             "creditType": "text"
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "व्यंग्यात्मक बात यह रही कि जहां एक ओर इस संगोष्ठी में सैकड़ों कार्यकर्ता सम्मिलित शहरों के निर्माण के विभिन्न पहलुओं पर चर्चा में जुटे थे, उन्हीं दिनों नई दिल्ली में एक बार फिर सामूहिक बलात्कार तथा यौन हिंसा के कई मामलों के लिए खबरों में छाई रही | 23 नवंबर 2010 को मीज़ोरम की एक 30 वर्षीय औरत जब अपने आफिस से वापस आ रही थी तो उसे नशे में धुत्त चार आदमियों ने धौला कुआं के पास से उठा लिया। उसके साथ चलती गाड़ी में 40 मिनट तक सामूहिक बलात्कार किया गया। इस घटना के तुरंत बाद महिला समूह, बाल अधिकार समूह, यौनिकता अधिकार समूह, एल. जी. बी. टी. अधिकार समूह तथा अन्य प्रगतिशील समूहों, शिक्षकों तथा चिन्तित व्यक्तियों ने एक सार्वजनिक वक्तव्य जारी किया जिसमें उन्होंने, विशेषकर पूर्वोत्तर भारत के इलाकों में हुए औरतों पर यौन हिंसा के मामलों और दिल्ली सरकार की ऐसे मामलों में निष्क्रियता की निंदा की।"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
           {
             "type": "image",
             "url": "/2.jpg",
@@ -106,6 +112,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "लेकिन फिर भी, आने वाले दिनों में, जहां दिल्ली पुलिस ने पहली गिरफ्तारियों का नाटक तो रचा, दिल्ली सरकार तब भी अपनी मनहूस चुप्पी साधे रही। प्रशासन पर दबाव बनाने व उसे चुप्पी तोड़ने पर मजबूर करने के लिए, महिला संगठनों तथा पूर्वोत्तर राज्यों के प्रतिनिधियों का एक समूह दिल्ली मुख्य मंत्री सुश्री शीला दीक्षित से मिला। इससे अंततः कई बैठकों का सिलसिला शुरु हुआ, जिनमें शहर में औरतों की सुरक्षा, इस मुद्दे का हल निकालने में कानून व्यवस्था की विफलता आदि कई विषयों पर विस्तृत चर्चाएं हुईं। उसके बाद से दिल्ली मुख्य मंत्री, दिल्ली महिला आयोग, महिला एवं बाल कल्याण विभाग, दिल्ली पुलिस आयुक्त, सह-आयुक्त, महिलाओं के विरुद्ध अपराध (रोकथाम) इकाई आदि के साथ भी कई बैठकें हुईं हैं और उम्मीद है कि इस मुद्दे पर जल्द ही कोई पुख्ता कदम उठाया जाएगा। लेकिन हम अभी भी चिंतित हैं क्योंकि अगर हमारा दबाव नहीं होगा तो 2005 के मामले की तरह ही धौला कुआं पर हुआ यह मामला भी लोगों के दिमाग से निकल जाएगा और इस पर कोई कार्यवाही नहीं होगी। और एक बार फिर अपराधी बच निकलेंगे।"
+        }
       }
     ]
   }

@@ -13,6 +13,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article231 — image 1",
+            "hi": "लेख 231 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Their demands unmet, the protesters launched their second indefinite hunger strike on 1st July and were given an unofficial assurance that the favorable report submitted by the Group of Ministers would soon be acted upon. Not wanting to give up the agitation, a relay hunger strike was started on 9th July, with 800 people from 10 different countries joining in by fasting for a day or longer. In the meantime, during the 172 days of protest in Delhi, nearly 6000 faxes were sent to the PMO, and supporters of the struggle demonstrated outside Indian embassies all over the world."
@@ -32,26 +49,9 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "(i) Plan of Action for rehabilitation of Bhopal Gas Victims, (ii) Declaration of the remaining 20 wards of Bhopal as ‘gas affected’, (iii) Continuation of Medical Research by ICMR that had been discontinued since 1994  (iv) Rejection of offer of Sh. Ratan Tata to set up Site Remediation Fund to clean UCIL Plant site, (v) Cancellation of Registration of four pesticides of Dow Chemicals, including Dursban (vi)  Environmental Remediation of the Former UCIL Plant site at Bhopal  (vii) Review of approval of FTC between Reliance and Dow Global Technologies lnc. and finally, the long standing demand for the Extradition of Warren Anderson, former CEO of Union Carbide Corporation."
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article231 — image 1",
-            "hi": "लेख 231 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
         {
           "type": "image",
           "url": "/2.jpg",
@@ -64,6 +64,12 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "(i) Plan of Action for rehabilitation of Bhopal Gas Victims, (ii) Declaration of the remaining 20 wards of Bhopal as ‘gas affected’, (iii) Continuation of Medical Research by ICMR that had been discontinued since 1994  (iv) Rejection of offer of Sh. Ratan Tata to set up Site Remediation Fund to clean UCIL Plant site, (v) Cancellation of Registration of four pesticides of Dow Chemicals, including Dursban (vi)  Environmental Remediation of the Former UCIL Plant site at Bhopal  (vii) Review of approval of FTC between Reliance and Dow Global Technologies lnc. and finally, the long standing demand for the Extradition of Warren Anderson, former CEO of Union Carbide Corporation."
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -81,6 +87,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article231 — image 1",
+              "hi": "लेख 231 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "मांगे पूरी न होने पर विरोधियों ने 1 जुलाई को दूसरा आमरण अनशन शुरू किया और उन्हें यह अनौपचारिक आश्वासन दिया गया कि मंत्रियों के समूह ने जो उनके पक्ष में रपट दी है उस पर जल्दी ही अमल किया जाएगा। आंदोलन बंद न करना चाहते हुए. उन्होंने 9 जुलाई को क्रमिक भूख हड़ताल शुरू की। दस विभिन्न देशों के 800 लोगों ने इसमें भाग लिया जिन्होंने बारी-बारी एक दिन या उससे ज्यादा भूख हड़ताल की। इस बीच दिल्ली में हुए 172 दिनों के विरोध के दौरान प्रधानमंत्री कार्यालय को लगभग 6000 फैक्स भेजे गये और दुनिया भर के भारतीय उच्चायोगों के सामने विरोध प्रदर्शन हुए।"
@@ -94,19 +117,8 @@
       },
       {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article231 — image 1",
-              "hi": "लेख 231 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/2.jpg",

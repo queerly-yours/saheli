@@ -7,6 +7,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article417 — image 1",
+            "hi": "लेख 417 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "list",
       "style": "number",
       "class": "",
@@ -106,23 +123,6 @@
       },
       "start": 1,
       "markerType": "decimal"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article417 — image 1",
-            "hi": "लेख 417 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -132,6 +132,23 @@
         "content": {
           "hi": "आपसे बेहतर संपर्क बनाए रखने और अपनी पतों की सूची का विस्तार करने के लिए हम आपके विचार जानना चाहते हैं। निम्नलिखित प्रश्नों का उत्तर हम तक पहुँचाने के लिए हम आपके आभारी होंगे। कृपया उपयुक्त उत्तर पर गोलाकार बनाएँ और विस्तार से कुछ कहने के लिए एक अन्य पृष्ठ का उपयोग करें। धन्यवाद।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article417 — image 1",
+              "hi": "लेख 417 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "list",
@@ -233,23 +250,6 @@
         },
         "start": 1,
         "markerType": "decimal"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article417 — image 1",
-              "hi": "लेख 417 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

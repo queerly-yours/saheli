@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article123 — image 1",
+            "hi": "लेख 123 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "One euphoria did not last long! At the end of each Saturday, we thought we were getting somewhere, and got all excited about a concept we had seemingly evolved. However, the next Saturday, when we tried to take it further, we felt stuck again. One of the problems was that the same set of women could not be present for each practice session. The more serious problem was the lack of a script, however sketchy, to give some idea of the context in which something was being tried out and then what it was leading up to. After much effort and literally getting tied up in knots, we managed to arrive at some thought flow, some idea of how the play will proceed."
@@ -29,6 +46,23 @@
       "content": {
         "en": "However, several weeks went by, with the play getting no further due to various other things we needed to attend to. The overwhelming feeling in the group was hum keh kya rahe hain?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article123 — image 2",
+            "hi": "लेख 123 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -49,48 +83,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "One piece of creativity sparked another. Playing with words, in English and Hindi, we arrived at the title KAUN JAAT?, and then we managed to write closing piece, which lifts individual experiences into the frightening reality of the collective."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "A fresh worry emerged! Should we end on a negative note or somehow address the ways in which women have broken fresh grounds, as in overturning caste panchayat decisions? This uncertainty kept us from trying out our play on a couple of occasions, until finally, we decided to do a trial run at a conference in Jadavpur, and then for a programme associated with International Women’s Day. Even though we were reading out the monologues at these performances, the response we got was very encouraging, so we have now learnt our lines, and are ready to perform extempore!"
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article123 — image 1",
-            "hi": "लेख 123 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article123 — image 2",
-            "hi": "लेख 123 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -104,6 +98,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "One piece of creativity sparked another. Playing with words, in English and Hindi, we arrived at the title KAUN JAAT?, and then we managed to write closing piece, which lifts individual experiences into the frightening reality of the collective."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "A fresh worry emerged! Should we end on a negative note or somehow address the ways in which women have broken fresh grounds, as in overturning caste panchayat decisions? This uncertainty kept us from trying out our play on a couple of occasions, until finally, we decided to do a trial run at a conference in Jadavpur, and then for a programme associated with International Women’s Day. Even though we were reading out the monologues at these performances, the response we got was very encouraging, so we have now learnt our lines, and are ready to perform extempore!"
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -127,6 +133,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article123 — image 1",
+              "hi": "लेख 123 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "खैर, यह सुख-बोध ज्यादा समय तक नहीं रहा। हर शनिवार के अंत में लगता था कि हम मंजिल से ज़्यादा दूर नहीं और किसी धारणा या विचार को विकसित होते देख खुश होतीं। लेकिन अगले अभ्यास के समय जब हम उन विचारों को आगे ले जाने की कोशिश करते तो अटक जाते । एक समस्या थी कि प्रत्येक अभ्यास में भागीदार बदल जातीं । उससे बड़ी चिंता का कारण था किसी भी प्रकार की कोई हस्तलिपि (स्क्रिप्ट) का न होना जिससे पता चल सके कि हमारे प्रयास संदर्भ की सही दिशा में हैं भी या नहीं। काफी कोशिश के बाद और उलझनों से घूम-फिर कर हमारी समझ कुछ साफ हुई और हम तय कर पाए कि नाटक को आगे कैसे बढ़ाना है ।"
@@ -135,8 +158,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "फिर भी कई हफ्ते बीत गए और नाटक का काम बीच में ही अटक गया। इसका मुख्य कारण था अन्य जरूरी कार्यों की ओर ध्यान देना । परंतु नाटक को लेकर बार-बार हमारे सामने यही सवाल उठता कि हम कह क्या रहे हैं ?"
+          "hi": "फिर भी कई हफ्ते बीत गए और नाटक का काम बीच में ही अटक गया। इसका मुख्य कारण था अन्य जरूरी कार्यों की ओर ध्यान देना । परंतु नाटक को लेकर बार-बार हमारे सामने यही सवाल उठता कि हम कह क्या रहे हैं?"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article123 — image 2",
+              "hi": "लेख 123 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -157,48 +197,8 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "एक सृजनात्मक कृति से दुसरी को सहारा मिला । अंग्रेजी और हिंदी के शब्दों को टटोलते हुए हमने नाटक का शीर्षक \"कौन जात?\" तय किया । और इसके बाद नाटक के अंतिम हिस्से में व्यक्तिगत अनुभवों के ज़रिए भयानक सामूहिक सच्चाई को उजागर करने का प्रयास किया गया।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "एक नई चिंता उभरी। नाटक का अंत कया नकारात्मक पहलू पर किया जाए या महिलाओं के लकीर से हटकर कुछ करने के उदाहरण देते हुए अंत करें जैसे कि जाति पंचायत के निर्णयों को बदलने की हिम्मत करना? किसी नतीजे पर न पहुंच पाने के कारण नाटक प्रस्तुत करने में हिचक हुई और हमने ऐसे दो अवसर गंवाए। आखिर हमने सोचा कि नाटक को पेश कर परखा जाए। इस तरह हमने पहले जादवपुर कांफ्रैंस में और बाद में अंर्तराष्ट्रीय महिला दिवस संबंधी कार्यक्रम में यह नाटक प्रस्तुत किया। इन दोनों अवसरों पर एकालापों को पढ़ने के बावजूद लोगों की प्रतिक्रिया से हमारा हौसला बढ़ा। अब हमें अपनी पंक्तियां याद हों गई हैं और लिखित पन्नों की सहायता के बिना हम नाटक प्रस्तुत करने के लिए तैयार हैं।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article123 — image 1",
-              "hi": "लेख 123 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article123 — image 2",
-              "hi": "लेख 123 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
           {
             "type": "image",
@@ -212,6 +212,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक सृजनात्मक कृति से दुसरी को सहारा मिला । अंग्रेजी और हिंदी के शब्दों को टटोलते हुए हमने नाटक का शीर्षक \"कौन जात?\" तय किया । और इसके बाद नाटक के अंतिम हिस्से में व्यक्तिगत अनुभवों के ज़रिए भयानक सामूहिक सच्चाई को उजागर करने का प्रयास किया गया।"
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "एक नई चिंता उभरी। नाटक का अंत कया नकारात्मक पहलू पर किया जाए या महिलाओं के लकीर से हटकर कुछ करने के उदाहरण देते हुए अंत करें जैसे कि जाति पंचायत के निर्णयों को बदलने की हिम्मत करना? किसी नतीजे पर न पहुंच पाने के कारण नाटक प्रस्तुत करने में हिचक हुई और हमने ऐसे दो अवसर गंवाए। आखिर हमने सोचा कि नाटक को पेश कर परखा जाए। इस तरह हमने पहले जादवपुर कांफ्रैंस में और बाद में अंर्तराष्ट्रीय महिला दिवस संबंधी कार्यक्रम में यह नाटक प्रस्तुत किया। इन दोनों अवसरों पर एकालापों को पढ़ने के बावजूद लोगों की प्रतिक्रिया से हमारा हौसला बढ़ा। अब हमें अपनी पंक्तियां याद हों गई हैं और लिखित पन्नों की सहायता के बिना हम नाटक प्रस्तुत करने के लिए तैयार हैं।"
+        }
       }
     ]
   }

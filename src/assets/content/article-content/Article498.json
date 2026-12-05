@@ -13,6 +13,34 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article498 — image 1",
+            "hi": "लेख 498 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article498 — image 2",
+            "hi": "लेख 498 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "The inaugural session was addressed by:"
@@ -51,10 +79,66 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article498 — image 3",
+            "hi": "लेख 498 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article498 — image 4",
+            "hi": "लेख 498 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Sudesh Vaid as ‘a great link between Saheli and PUDR as she tried to bring feminist perspective to PUDR’s work and democratic rights perspective to feminist politics.’ And along the way, ‘both our organisations have complemented each other’s work for decades, but recent changes in the membership of both our groups has brought some distance between us which we must bridge afresh’. Deepika recalled several campaigns and struggles in which PUDR and Saheli have worked together. For instance, the PC- PNDT (Pre-Conception and Pre-Natal Diagnostic Techniques) Act 1994, and in engaging with the Uniform Civil Code debates in 1990s, though of late there have not been enough conversations on these. Both organisations also worked together on the issue of arbitrary factory closures in and around Delhi, as a part of the Delhi Janwadi Adhikar Manch. ‘Working along with Saheli has helped us develop an understanding on sexual violence beyond custodial rape. It also brought changes in our thinking on other issues e.g., to understand the issues around Section 377,’ Deepika recalled. At the same time, she also flagged issues of concern such as the widespread demand for capital punishment that emerged after December 2012 – an issue on which further work and understanding is needed. Caste based violence is another issue that requires more understanding and work. PUDR and Saheli also worked together after the pogrom against Muslims in Gujarat 2002, on the issue of custodial rapes and more recently, on the challenges faced by Soni Sori, an adivasi activist from Chhattisgarh. A sharp critique of the State and (mis)use of State power has"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article498 — image 5",
+            "hi": "लेख 498 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article498 — image 6",
+            "hi": "लेख 498 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -70,10 +154,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article498 — image 7",
+            "hi": "लेख 498 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Sundari of the People’s Movement Against Nuclear Energy (PMANE), Tamil Nadu had come to the meeting with Mildret Raj. She started by appreciating the fact that friends were translating the proceedings simultaneously not just for non-Hindi/English speakers but also for them into Tamil, so they were excited to be able to participate in the meeting wholeheartedly. (A sad but honest comment on many of our activist meetings, including feminist gatherings, despite our efforts to ensure enough translations for everyone!). Anyway, Sundari said that it’s rare for her to be at a meeting outside Tamil Nadu where she can understand everything, and so, she hopes to connect with everyone in the room, and the issues they face."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article498 — image 8",
+            "hi": "लेख 498 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -82,10 +200,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article498 — image 9",
+            "hi": "लेख 498 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "But of course, the Indian government was unmoved by the events at Fukushima or the struggle of the local community against the plant. On 10-11 September 2012, the police unleashed gross atrocities on the protestors. Sundari told us, ‘We were tear-gassed, we were shot at, and many of our activists received grievous injuries. Many of us were jailed. They have filed 25 cases of sedition and anti-national activity on me, including being accused of abducting a Collector. We were beaten in jail and pressurised to sign some papers, but I absolutely refused. After two days, we were produced in court and sent to a jail in Tiruchirappalli. There we met so many women prisoners, some of whom were serving life sentences. I was shocked to see them and the pathetic situation in the jails. I have only studied upto Class 8, but I demanded to know why these cases have been filed against on me. I was told that I protested against something that was being built for national development. I could not stop laughing. I said this is our area why have others come here? The government should have asked us whether we agree before they planned something here – this is our home.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article498 — image 10",
+            "hi": "लेख 498 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -100,10 +252,44 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/11.jpg",
+          "alt": {
+            "en": "Article498 — image 11",
+            "hi": "लेख 498 — चित्र 11"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Returning to issues regarding the PMANE movement, Sundari talked about the State constantly questioning where their funds come from. ‘They accuse us of getting funds from the United States. But we don’t need funds from America, in fact, PMANE does not take any institutional funding. We go to the villagers, collect donations and we give receipts for every donation made. We maintain proper accounts. Although our people are poor, they still contribute because our place is like a ticking bomb. It can burst anytime. The government says that we are misguided, they say we are illiterate and bring scientists like APJ Abdul Kalam (erstwhile President of India and a nuclear scientist) to tell us that this plant is for the security of the country, and that it is completely safe. If it is indeed so safe, why don’t they build it near the Parliament or the Prime Minister’s house?’ she said with a straight face, as the gathering burst out laughing."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/12.jpg",
+          "alt": {
+            "en": "Article498 — image 12",
+            "hi": "लेख 498 — चित्र 12"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -112,10 +298,55 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/13.jpg",
+          "alt": {
+            "en": "Article498 — image 13",
+            "hi": "लेख 498 — चित्र 13"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/14.jpg",
+          "alt": {
+            "en": "Article498 — image 14",
+            "hi": "लेख 498 — चित्र 14"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Shreya from Zehen started her presentation rather tentatively by wondering why Zehen was included in the panel. ‘What can we talk to raise the level of discourse here? So many seniors are here. This room is full of history and we are just five years old!’ Then she won many hearts in the room by saying, ‘Zehen is in love with the word ‘feminism’ – our entry point is feminism, but we “"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/15.jpg",
+          "alt": {
+            "en": "Article498 — image 15",
+            "hi": "लेख 498 — चित्र 15"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -137,16 +368,78 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/16.jpg",
+          "alt": {
+            "en": "Article498 — image 16",
+            "hi": "लेख 498 — चित्र 16"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Elaborating further on the lack of sensitivity of the privileged, Shreya spoke about the dangers of the rise of right wing which she felt is not being understood completely by ‘our upper caste, upper/middle class Hindu friends who are unable to see beyond the rhetoric and promise of “development”. When the Supreme Court overruled the judgment on Section 377, it was a huge shock. But the silver lining was that many people were coming together from all over the world to assert that it was wrong to prosecute people on the basis of sexual orientation. Of course, many people who had “come out” before this ruling were privileged in terms of caste, class, education, etc., and these were visible sections of the LGBT community.’ But all that meant was that there is so much more work to be done to decriminalise and destigmatise same sex relations in society, and widen the safety net for others to be able to come out and live their lives in fullness.’"
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/17.jpg",
+          "alt": {
+            "en": "Article498 — image 17",
+            "hi": "लेख 498 — चित्र 17"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Returning to reflections on the group itself, Shreya said, ‘For us at Zehen, it was a very fortunate thing that we knew so many feminists who were associated with autonomous collectives. So there was always the context and model of non-funded feminist collectives to consider. Yet the decision to remain autonomous emerged from an internal process of discussions and talking, lots of talking. How does it give us space? How does it further our politics? How may it limit us? We are clear we never want any funder to dictate our discussions, the issues we work on, or set agenda for us. We recognise that there is always pressure about getting work done within autonomous collectives, so we try to ensure it does not affect our group negatively. We want to create a space where there is no judgment, because we do not come together on the basis of a specific identity. We come from different backgrounds, and are trying to learn from each other. The important objective is to make a space in which all of us can say anything we want to, without hesitation.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/18.jpg",
+          "alt": {
+            "en": "Article498 — image 18",
+            "hi": "लेख 498 — चित्र 18"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/19.jpg",
+          "alt": {
+            "en": "Article498 — image 19",
+            "hi": "लेख 498 — चित्र 19"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -173,6 +466,34 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/20.jpg",
+          "alt": {
+            "en": "Article498 — image 20",
+            "hi": "लेख 498 — चित्र 20"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/21.jpg",
+          "alt": {
+            "en": "Article498 — image 21",
+            "hi": "लेख 498 — चित्र 21"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Then Chayanika invited the audience to join the conversation."
@@ -191,6 +512,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/22.jpg",
+          "alt": {
+            "en": "Article498 — image 22",
+            "hi": "लेख 498 — चित्र 22"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Given the mixed audience, there were several questions on the nature of the autonomous women’s groups (AWGs) - limitations, outreach, how and in what ways they have changed or not, and how they need to connect with livelihood issues and mass based struggles. What is the change in perspective among AWGs and to what extent have they been able to expand themselves – in terms of the groups themselves and their reach?"
@@ -201,6 +539,23 @@
       "content": {
         "en": "Anjali Deshpande, a feminist activist and journalist, asked whether after 35-37 years, AWGs still see themselves as a pressure group or is there a change in that perspective. She pointed out that the AWGs have smaller bases whereas the party based organisations have expanded a lot."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/23.jpg",
+          "alt": {
+            "en": "Article498 — image 23",
+            "hi": "लेख 498 — चित्र 23"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -215,10 +570,55 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/24.jpg",
+          "alt": {
+            "en": "Article498 — image 24",
+            "hi": "लेख 498 — चित्र 24"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Concluding the session Sadhna from Saheli said, ‘We will return to some of these questions over the next day and a half’ and asked the speakers to respond to questions and comments from the floor. Many of the speakers stated that many of the questions are linked and complex. Deepika admitted that she feels that PUDR is a class-based organisation because ‘most PUDR functionaries have stable jobs so they give time on a voluntary basis. There are no full timers, so there are limitations. But we still want to continue as a non-funded organisation. The limitations of outreach we try to expand by connecting with other struggles and organisations – like in 2007, the Coordination of Democratic Rights Organisation (CDRO) was established and many organisations like PUDR became a part of it’. Sundari also addressed the question of reach and intersectionality by saying that while they are a grassroots organisation, they ‘make an effort to forge alliances with people’s organisations and movements who are fighting State repression in their own contexts. Our capacities are limited, and there is no possibility of us working as full timers because we also have to feed ourselves. Earlier our struggles were not supported by anyone, it was only later that we got some help from a few NGOs - who in turn were also subjected to immense pressure by the State. An important learning was that while we came out to struggle for our own well being and to put an end to our problems, that journey exposed us to the problems of others, and taught us so much. So I feel that today in the movement we are here for ourselves and each other.’ Could it have been said any better?"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/25.jpg",
+          "alt": {
+            "en": "Article498 — image 25",
+            "hi": "लेख 498 — चित्र 25"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/26.jpg",
+          "alt": {
+            "en": "Article498 — image 26",
+            "hi": "लेख 498 — चित्र 26"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -257,384 +657,8 @@
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "Expectedly, everyone was talking at the same time. A little skip here, a little dance there – the room had truly erupted with joy, the kind you feel upon meeting fellow activists after years."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "As a side action (literally), people were reading the many posters we had put up along the wall! Hanging from rope and held with tape and clothes clips were posters about Saheli – our office/s over times, scenes from our campaigns, reproductions of our posters, snapshots of our (of course the poster was titled, ‘We’re such naatakbaaz’!) etc… interspersed with posters, banners, placards and so much more from friends who had come in from all over the country!"
-      }
-    },
-    {
       "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article498 — image 1",
-            "hi": "लेख 498 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article498 — image 2",
-            "hi": "लेख 498 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article498 — image 3",
-            "hi": "लेख 498 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article498 — image 4",
-            "hi": "लेख 498 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article498 — image 5",
-            "hi": "लेख 498 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article498 — image 6",
-            "hi": "लेख 498 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article498 — image 7",
-            "hi": "लेख 498 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article498 — image 8",
-            "hi": "लेख 498 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article498 — image 9",
-            "hi": "लेख 498 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/10.jpg",
-          "alt": {
-            "en": "Article498 — image 10",
-            "hi": "लेख 498 — चित्र 10"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/11.jpg",
-          "alt": {
-            "en": "Article498 — image 11",
-            "hi": "लेख 498 — चित्र 11"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/12.jpg",
-          "alt": {
-            "en": "Article498 — image 12",
-            "hi": "लेख 498 — चित्र 12"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/13.jpg",
-          "alt": {
-            "en": "Article498 — image 13",
-            "hi": "लेख 498 — चित्र 13"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/14.jpg",
-          "alt": {
-            "en": "Article498 — image 14",
-            "hi": "लेख 498 — चित्र 14"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/15.jpg",
-          "alt": {
-            "en": "Article498 — image 15",
-            "hi": "लेख 498 — चित्र 15"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/16.jpg",
-          "alt": {
-            "en": "Article498 — image 16",
-            "hi": "लेख 498 — चित्र 16"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/17.jpg",
-          "alt": {
-            "en": "Article498 — image 17",
-            "hi": "लेख 498 — चित्र 17"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/18.jpg",
-          "alt": {
-            "en": "Article498 — image 18",
-            "hi": "लेख 498 — चित्र 18"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/19.jpg",
-          "alt": {
-            "en": "Article498 — image 19",
-            "hi": "लेख 498 — चित्र 19"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/20.jpg",
-          "alt": {
-            "en": "Article498 — image 20",
-            "hi": "लेख 498 — चित्र 20"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/21.jpg",
-          "alt": {
-            "en": "Article498 — image 21",
-            "hi": "लेख 498 — चित्र 21"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/22.jpg",
-          "alt": {
-            "en": "Article498 — image 22",
-            "hi": "लेख 498 — चित्र 22"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/23.jpg",
-          "alt": {
-            "en": "Article498 — image 23",
-            "hi": "लेख 498 — चित्र 23"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/24.jpg",
-          "alt": {
-            "en": "Article498 — image 24",
-            "hi": "लेख 498 — चित्र 24"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/25.jpg",
-          "alt": {
-            "en": "Article498 — image 25",
-            "hi": "लेख 498 — चित्र 25"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/26.jpg",
-          "alt": {
-            "en": "Article498 — image 26",
-            "hi": "लेख 498 — चित्र 26"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
+      "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
         {
           "type": "image",
@@ -648,6 +672,18 @@
           "creditType": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "Expectedly, everyone was talking at the same time. A little skip here, a little dance there – the room had truly erupted with joy, the kind you feel upon meeting fellow activists after years."
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "en": "As a side action (literally), people were reading the many posters we had put up along the wall! Hanging from rope and held with tape and clothes clips were posters about Saheli – our office/s over times, scenes from our campaigns, reproductions of our posters, snapshots of our (of course the poster was titled, ‘We’re such naatakbaaz’!) etc… interspersed with posters, banners, placards and so much more from friends who had come in from all over the country!"
+      }
     }
   ],
   "sectionsByLanguage": {
@@ -669,6 +705,23 @@
         "content": {
           "hi": "आज के दिन कई प्रगतिशील सामाजिक राजनीतिक आंदोलनों के लिए काम का वातावरण बेहद धुव्रीकृत और भयावह हो गया है, जहां कार्यकर्ताओं, आंदोलनों और गैर-सरकारी संगठनों पर आक्रमण और निगरानी बढ़ती जा रही है। यह हमें 1975 के आपातकाल के समय की याद दिलाता है जब कई स्वायत्त सामाजिक और राजनीतिक आंदोलन खड़े हुए, जो कि प्रशासन से जुड़े मुद्दे उठा रहे थे और सरकार के खिलाफ उठने वाली आवाज़ों को दबाया जा रहा था। इस सत्र के पीछे सोच थी कि हम नये और पुराने स्वायत्त राजनीतिक संगठनों पर अपनी समझ बढ़ाएं, जो कि महिला अधिकारों, नागरिक और लोकतांत्रिक अधिकारों के मुद्दों पर काम करते आए हैं, जो राजकीय दमन की स्थिति में भी स्वायत्त रह पाए, जिन्होंने सैन्यीकृत संघर्ष के क्षेत्रों में 'पहचान' और राष्ट्रीयता के जटिल मुद्दों का सामना किया, या ऐसी 'विकासशील परियोजनाओं' का विरोध किया जिन्हें राजकीय सत्ता का समर्थन प्राप्त था। वर्तमान समय, जब ज़मीन, लोगों और संसाधनों पर सरकार की मिलीभगत के साथ कॉर्पोरेट हमला किया जा रहा है, में ज़रूरी हो जाता है कि इस चर्चा में ऐसे उत्कृष्ट स्वायत्त आंदोलनों को भी शामिल किया जाए जिन्होंने लोगों पर कॉर्पोरेट हमले के खिलाफ न्याय का संघर्ष लड़ा, जैसे कि भोपाल गैस त्रासदी।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article498 — image 1",
+              "hi": "लेख 498 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -726,6 +779,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article498 — image 2",
+              "hi": "लेख 498 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -761,10 +831,66 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article498 — image 3",
+              "hi": "लेख 498 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
-          "hi": "कई दशकों के पी.यू.डी.आर. और सहेली के लंबे रिश्ते के बारे में बात करते हुए, उन्होंने दोनों संस्थाओं के बीच समानताओं के बारे में बताया। दोनों ही गैर - वित्तपोषित और स्वायत्त हैं। दोनों का ही 1970 के दशक के अंत से सामाजिक और राजनीतिक आंदोलनों का साझा इतिहास है और दोनों राजकीय ज़्यादतियों के खिलाफ खुल कर बोलते हैं। इसे याद करते हुए, दीपिका ने सुदेश वैद को याद किया, जिन्हें उन्होंने 'सहेली और पी.यू.डी.आर. के बीच एक महत्वपूर्ण कड़ी बताया, जिन्होंने पी.यू.डी.आर. के काम में नारीवादी नज़रिया और नारीवादी राजनीति में लोकतांत्रिक अधिकारों का दृष्टिकोण लाने का प्रयास किया।' और इस रास्ते में, 'इन दोनों संस्थाओं ने दशकों से एक-दूसरे के काम में पूरक की भूमिका निभाई है, लेकिन हाल में दोनों ही समूहों की सदस्यता में बदलाव होने के कारण हम दोनों के बीच कुछ फासला आ गया है, जिसे खत्म करने का प्रयास हमें नये सिरे से करना चाहिए'। दीपिका ने कई अभियानों और संघर्षों का ज़िक्र किया जिनमें पी.यू.डी.आर. और सहेली ने मिलकर काम किया। उदाहरण के लिए, पी.सी. - पी.एन.डी.टी. अधिनियम 1994, 1990 के दशक में समान नागरिक संहिता की चर्चाएं, हालांकि हाल के वर्षों में इन मुद्दों पर पर्याप्त विमर्श नहीं हुए हैं। दोनों संस्थाओं ने, दिल्ली जनवादी अधिकार मंच के अंतर्गत, दिल्ली और आसपास के क्षेत्रों में मनमाने तरीके से फैक्ट्रियां बंद किए जाने के मुद्दे पर भी साथ में काम किया। 'सहेली के साथ काम करने से हमें हिरासत में बलात्कार के अतिरिक्त अन्य यौनिक हिंसा को समझने में मदद मिली। इससे अन्य मुद्दों पर हमारी समझ में भी परिवर्तन आया जैसे कि, धारा 377 से जुड़े मुद्दे, दीपिका ने बताया। साथ ही उन्होंने कुछ चिंतित करने वाले मुद्दों को भी रेखांकित किया जैसे कि दिसंबर 2012 के बाद उठी मृत्यु दंड की सज़ा की मांग एक ऐसा मुद्दा जिस पर और अधिक काम और समझ बनाने की ज़रूरत है। जाति आधारित हिंसा एक और मुद्दा है जिस पर समझ बढ़ाकर काम करने की ज़रूरत है। पी.यू.डी.आर. और सहेली ने गुजरात में 2002 में हुए मुस्लिम नरसंहार के बाद भी साथ में काम किया, हिरासत में बलात्कार, और हाल में सोनी सोरी के सामने राजकीय चुनौतियों के मामले में भी। सरकार और सरकारी सत्ता के (दुर) उपयोग की कड़ी आलोचना दोनों ही संस्थाओं के काम का एक अभिन्न अंग रही है। अंत में, दीपिका ने कहा कि 1990 के दशक में, जब उनमें से कुछ लोग पी.यू. डी.आर. से जुड़े, तो वे अक्सर सोचते थे कि उन्हें पी.यू.डी.आर. में जुड़ना चाहिए या सहेली में इस तरह से सहयोगी काम का यह सफ़र हमेशा से एक ताकत रहा है, जिसे आगे और भी मजबूत बनाने की ज़रूरत है। उन्होंने अपनी बात का मज़ाक के साथ अंत करते हुए कहा कि 'पी.यू.डी.आर. के लोग बहुत बेसुरे हैं इसलिए वे हमेशा इंतजार करते हैं कि सहेलियां आएंगी और बैठकों और आंदोलनों में गीत गायेंगी।' यह सुनकर स्वाभाविक है कि हॉल में बैठे सभी लोग हंस पड़े क्योंकि सभी जानते हैं कि हम सहेलियां सुर और ताल से ज़्यादा, अपने दिल और जोश से गाते हैं !"
+          "hi": "कई दशकों के पी.यू.डी.आर. और सहेली के लंबे रिश्ते के बारे में बात करते हुए, उन्होंने दोनों संस्थाओं के बीच समानताओं के बारे में बताया। दोनों ही गैर - वित्तपोषित और स्वायत्त हैं। दोनों का ही 1970 के दशक के अंत से सामाजिक और राजनीतिक आंदोलनों का साझा इतिहास है और दोनों राजकीय ज़्यादतियों के खिलाफ खुल कर बोलते हैं। इसे याद करते हुए, दीपिका ने सुदेश वैद को याद किया, जिन्हें उन्होंने 'सहेली और पी.यू.डी.आर. के बीच एक महत्वपूर्ण कड़ी बताया, जिन्होंने पी.यू.डी.आर. के काम में नारीवादी नज़रिया और नारीवादी राजनीति में लोकतांत्रिक अधिकारों का दृष्टिकोण लाने का प्रयास किया।' और इस रास्ते में, 'इन दोनों संस्थाओं ने दशकों से एक-दूसरे के काम में पूरक की भूमिका निभाई है, लेकिन हाल में दोनों ही समूहों की सदस्यता में बदलाव होने के कारण हम दोनों के बीच कुछ फासला आ गया है, जिसे खत्म करने का प्रयास हमें नये सिरे से करना चाहिए'। दीपिका ने कई अभियानों और संघर्षों का ज़िक्र किया जिनमें पी.यू.डी.आर. और सहेली ने मिलकर काम किया। उदाहरण के लिए, पी.सी. - पी.एन.डी.टी. अधिनियम 1994, 1990 के दशक में समान नागरिक संहिता की चर्चाएं, हालांकि हाल के वर्षों में इन मुद्दों पर पर्याप्त विमर्श नहीं हुए हैं। दोनों संस्थाओं ने, दिल्ली जनवादी अधिकार मंच के अंतर्गत, दिल्ली और आसपास के क्षेत्रों में मनमाने तरीके से फैक्ट्रियां बंद किए जाने के मुद्दे पर भी साथ में काम किया। 'सहेली के साथ काम करने से हमें हिरासत में बलात्कार के अतिरिक्त अन्य यौनिक हिंसा को समझने में मदद मिली। इससे अन्य मुद्दों पर हमारी समझ में भी परिवर्तन आया जैसे कि, धारा 377 से जुड़े मुद्दे, दीपिका ने बताया। साथ ही उन्होंने कुछ चिंतित करने वाले मुद्दों को भी रेखांकित किया जैसे कि दिसंबर 2012 के बाद उठी मृत्यु दंड की सज़ा की मांग एक ऐसा मुद्दा जिस पर और अधिक काम और समझ बनाने की ज़रूरत है। जाति आधारित हिंसा एक और मुद्दा है जिस पर समझ बढ़ाकर काम करने की ज़रूरत है। पी.यू.डी.आर. और सहेली ने गुजरात में 2002 में हुए मुस्लिम नरसंहार के बाद भी साथ में काम किया, हिरासत में बलात्कार, और हाल में सोनी सोरी के सामने राजकीय चुनौतियों के मामले में भी। सरकार और सरकारी सत्ता के (दुर) उपयोग की कड़ी आलोचना दोनों ही संस्थाओं के काम का एक अभिन्न अंग रही है। अंत में, दीपिका ने कहा कि 1990 के दशक में, जब उनमें से कुछ लोग पी.यू. डी.आर. से जुड़े, तो वे अक्सर सोचते थे कि उन्हें पी.यू.डी.आर. में जुड़ना चाहिए या सहेली में इस तरह से सहयोगी काम का यह सफ़र हमेशा से एक ताकत रहा है, जिसे आगे और भी मजबूत बनाने की ज़रूरत है। उन्होंने अपनी बात का मज़ाक के साथ अंत करते हुए कहा कि 'पी.यू.डी.आर. के लोग बहुत बेसुरे हैं इसलिए वे हमेशा इंतजार करते हैं कि सहेलियां आएंगी और बैठकों और आंदोलनों में गीत गायेंगी।' यह सुनकर स्वाभाविक है कि हॉल में बैठे सभी लोग हंस पड़े क्योंकि सभी जानते हैं कि हम सहेलियां सुर और ताल से ज़्यादा, अपने दिल और जोश से गाते हैं!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article498 — image 4",
+              "hi": "लेख 498 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article498 — image 5",
+              "hi": "लेख 498 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article498 — image 6",
+              "hi": "लेख 498 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -789,10 +915,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article498 — image 7",
+              "hi": "लेख 498 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "करवाने का प्रयास करते हैं!)। खैर, सुंदरी ने कहा कि ऐसा बहुत कम होता है कि तमिलनाडु के बाहर आयोजित बैठकों में वो सब कुछ समझ पाएं, इसलिए उन्हें उम्मीद है कि वे इस कमरे में बैठे सभी लोगों के साथ जुड़ाव बना पायेंगी, और समझ पायेंगी कि उनके क्या मुद्दे हैं। \nसुंदरी ने कूदनकुलम में नूक्लीअर प्लांट के खिलाफ पिछले पांच वर्षों के उनके संघर्ष के कई किस्से बताए। उन्होंने कहा कि शुरू में उन्हें समझ नहीं आता था कि नूक्लीअर प्लांट के वास्तविक नुकसान क्या होंगे, लेकिन जैसे-जैसे वे आंदोलन में और गहराई से जुड़ती चली गईं, उन्हें समझ में आया कि वो असल में कितना खतरनाक है। वास्तव में जब मार्च 2011 में फुकुशिमा में नूक्लीअर मंदी हुई, तब उन्होंने समाचारों में विनाश होता देखा, और उससे उन्हें समझ में आया कि नूक्लीअर पॉवर प्लांट के क्या खतरे हो सकते हैं, सिर्फ वर्तमान में ही नहीं, बल्कि भविष्य में भी।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article498 — image 8",
+              "hi": "लेख 498 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "pullQuote",
@@ -808,10 +968,55 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article498 — image 9",
+              "hi": "लेख 498 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अंततः सुंदरी को जेल में 98 दिन रहने के बाद ज़मानत मिली, जिसके साथ निर्देश था कि उन्हें अगले 60 दिन तक, हर रोज़ तीन पुलिस स्टेशनों में हस्ताक्षर करने जाना होगा! उनको छोड़ने के बाद भी उन्हें प्रताड़ित किया जाता रहा। उन्होंने याद किया कि कैसे जेल में उन्हें प्रताड़ित और शर्मिंदा किया जाता था, जिसमें चिकित्सा जांच के लिए उन्हें समूहों में नंगा खड़ा किया जाता था। जेल में उनके साथ जो उत्पीड़न किया गया और यातनाएं दी गईं, उससे उन्हें समझ में आया कि महिला कैदियों को किस प्रकार की तकलीफों का सामना करना पड़ता है, जिसका वर्णन उन्होंने तमिल में लिखी किताब अनफेटर्ड स्ट्रगल (सिरई पाडल पोरट्टम) में किया है। उन्होंने ज़ोर देकर कहा कि महिला अधिकार कार्यकर्ता होने के नाते हमें भारत के जेलों में औरतों की स्थिति में सुधार के लिए काम करना बेहद ज़रूरी है। उन्होंने आजीवन कारावास को क्रूर बताते हुए कहा कि हमें इसके खिलाफ काम करना चाहिए, और यह भी कि जेल असल में सुधार की जगह होनी चाहिए; वहां किसी को भी पांच वर्ष से अधिक नहीं रखा जाना चाहिए। उन्होंने समाज से आह्वान किया कि वे सोचें कि इतनी सारी औरतें जेलों में क्यों हैं, और ज़िम्मेदारी लें कि समाज में ऐसी स्थितियां क्यों पैदा हुईं कि उन्हें जेल जाना पड़ा, और इसके लिए सुधारात्मक कदम उठाए जाएं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/10.jpg",
+            "alt": {
+              "en": "Article498 — image 10",
+              "hi": "लेख 498 — चित्र 10"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/11.jpg",
+            "alt": {
+              "en": "Article498 — image 11",
+              "hi": "लेख 498 — चित्र 11"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -826,10 +1031,55 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/12.jpg",
+            "alt": {
+              "en": "Article498 — image 12",
+              "hi": "लेख 498 — चित्र 12"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "उन्होंने प्राकृतिक आपदाओं के समय में सरकार द्वारा कोई ज़िम्मेदारी न लिए जाने के बारे में बात की जैसे कि 2004 में तमिलनाडु में आए सूनामी, जिसने पूरे तमिलनाडु के तट का विनाश कर दिया। ' तो फिर हम कैसे विश्वास करें कि सरकार नूक्लीअर प्लांट के कारण आने वाली आपदा का सामना करेगी?' उन्होंने सवाल किया। कूदनकुलम नूक्लीअर प्लांट के खिलाफ उनका संघर्ष 1,873 दिनों तक चला। कुछ खाने को नहीं था, लेकिन फिर भी इतनी औरतों ने संघर्ष में भाग लिया कि सरकार भी हम से डरती थी। मेरा औरतों के कुछ भी कर पाने की क्षमता पर अटूट विश्वास बन गया है। औरतों के साथ काम करने ने मेरे अंदर निडरता को जगा दिया है और एक साथ मिलकर हम न मोदी, न पुलिस न ही किसी और से डरते हैं। इस समाज की असली भगवान औरतें हैं लेकिन समाज कहता है कि हम कुछ मंदिरों में नहीं जा सकते या कुछ प्रकार की मछली नहीं खा सकते क्योंकि हम अशुद्ध हैं। 'हमें इन सब चीज़ों के खिलाफ लड़ना होगा', उन्होंने कहा, जिसमें उन्होंने सरकार, समाज की शक्ति और पक्षपात को एक ही आसान वाक्य में पिरो दिया! सुंदरी ने अपनी बात का अंत करते हुए ज़ोर देते हुए कहा कि ऐसी और बैठकों की ज़रूरत है क्योंकि उनके और मिल्दरेट जैसे लोगों को हमेशा ऐसे मौके या जगहें नहीं मिलतीं जहां वे अपने अनुभव और राजनीतिक सोच बांट सकें। साथ ही उन्होंने कहा कि उनके खिलाफ इतने सारे मुकदमे होने के कारण वो बेरोज़गार हैं, जिसका मतलब है कि उन्हें ऐसी बैठकों में आने के लिए वित्तीय सहयोग की ज़रूरत पड़ती है। लेकिन वे जब तक ज़िंदा हैं, तब तक इस काम के प्रति वचनबद्ध हैं। जैसे ही सुंदरी ने बोलना बंद किया पूरा हॉल तालियों से गूंज उठा!"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/13.jpg",
+            "alt": {
+              "en": "Article498 — image 13",
+              "hi": "लेख 498 — चित्र 13"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/14.jpg",
+            "alt": {
+              "en": "Article498 — image 14",
+              "hi": "लेख 498 — चित्र 14"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -854,10 +1104,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/15.jpg",
+            "alt": {
+              "en": "Article498 — image 15",
+              "hi": "लेख 498 — चित्र 15"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हालांकि शब्दकोशों में ज़हन का मतलब बताया गया है सूझबूझ, विवेक, बुद्धिमत्ता, समझ, याद्दाश्त और / या मन, लेकिन श्रेया का कहना था कि हम समूह के रूप में, 'ज़हन के मतलब पर सांझी समझ नहीं बना पाए हैं। बस हमें पता है कि यह हमें पसंद है। शुरू में, हम एक समाचारपत्र निकालते थे, और फिर हमने तय किया कि एक समूह के रूप में ऐसी जगह बनाई जाए जहां नारीवाद में कदम रखने वाले युवा इकट्ठा हो सकें। निस्संदेह, असली नारीवाद तरीके की तरह ही, ज़हन में भी चर्चाएं हमारे काम का हमेशा ही एक महत्वपूर्ण हिस्सा रही हैं। हमने अपने काम पर प्रतिक्रियाएं जानने के लिए पर्चे छापे और पर्चों के माध्यम से हमने लोगों से बात की। हमें कभी भी यह नहीं लगा कि 'अंतर्खंडीयता' और 'नारीवाद' दो अलग शब्द हैं। अंतर्खंडीयता हमारे नारीवाद, हमारे काम और हमारे गठबंधनों का एक अभिन्न अंग है। हम जो भी करते हैं उसमें आत्मबोध और आलोचनात्मक सोच पर ज़ोर देते हैं। कभी-कभी हमें लगता है कि अंतर्खंडीयता की स्थिति में भी विशेषाधिकार होता है, क्योंकि कई मामलों में किसी व्यक्ति की पहचान भी उस पर होने वाले अत्याचार का मुख्य स्त्रोत बन जाती है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/16.jpg",
+            "alt": {
+              "en": "Article498 — image 16",
+              "hi": "लेख 498 — चित्र 16"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -866,10 +1150,55 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/17.jpg",
+            "alt": {
+              "en": "Article498 — image 17",
+              "hi": "लेख 498 — चित्र 17"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अपने समूह के बारे में बात ज़ारी रखते हुए श्रेया ने कहा, 'ज़हन में हम बहुत भाग्यशाली थे कि हम इतने सारे नारीवादियों को जानते थे जो कि स्वायत्त समूहों से जुड़े हुए थे। तो हमारे पास हमेशा गैर - वित्त पोषित नारीवादी समूहों का संदर्भ और प्रारूप मौजूद था, जिसके आधार पर हम निर्णय ले सकते थे। लेकिन इस सब के बावजूद, स्वायत्त रहने का हमारा निर्णय आंतरिक चर्चाओं और बातचीत, बहुत सारी बातचीत से उभर कर आया। यह हमें जगह कैसे देगा? यह हमारी राजनीति को कैसे आगे बढ़ाएगा? इसकी क्या सीमाएं हो सकती हैं? हम स्पष्ट हैं कि हमें ऐसा कोई अनुदान देने वाला नहीं चाहिए जो हमारी चर्चाओं, हमारे काम के मुद्दों को निर्धारित करे, या हमारे लिए हमारा एजेंडा निर्धारित करे। हम जानते हैं कि स्वायत्त समूहों में काम पूरा करने का हमेशा दबाव बना रहता है, तो हम कोशिश करते हैं कि यह हमारे समूह पर कोई नकारात्मक प्रभाव न डाले। हम एक ऐसी जगह बनाना चाहते हैं जहां कोई किसी के बारे में कोई पूर्वधारणा न बनाए, क्योंकि हम किसी विशिष्ट पहचान के आधार पर साथ नहीं आए हैं। हम अलग-अलग पृष्ठभूमि से आए हैं, और एक-दूसरे से सीखने का प्रयास कर रहे हैं। महत्वपूर्ण उद्देश्य यह है कि एक ऐसी जगह बने जहां हम सब बिना हिचक जो चाहें कह सकें।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/18.jpg",
+            "alt": {
+              "en": "Article498 — image 18",
+              "hi": "लेख 498 — चित्र 18"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/19.jpg",
+            "alt": {
+              "en": "Article498 — image 19",
+              "hi": "लेख 498 — चित्र 19"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -911,6 +1240,34 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/20.jpg",
+            "alt": {
+              "en": "Article498 — image 20",
+              "hi": "लेख 498 — चित्र 20"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          },
+          {
+            "type": "image",
+            "url": "/21.jpg",
+            "alt": {
+              "en": "Article498 — image 21",
+              "hi": "लेख 498 — चित्र 21"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -969,6 +1326,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/22.jpg",
+            "alt": {
+              "en": "Article498 — image 22",
+              "hi": "लेख 498 — चित्र 22"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "अंजली देशपांडे, नारीवादी कार्यकर्ता और पत्रकार ने पूछा कि क्या 35-37 वर्षों बाद, स्वायत्त महिला समूह अभी भी खुद को एक दबाव बनाने वाले समूह के रूप में देखते हैं या उनके दृष्टिकोण में कुछ बदलाव आया है। उन्होंने ध्यान दिलाया कि जहां स्वायत्त महिला समूहों का छोटा आधार होता है, वहां पार्टी - आधारित संस्थाओं का काफी विस्तार हुआ है।"
@@ -995,6 +1369,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/23.jpg",
+            "alt": {
+              "en": "Article498 — image 23",
+              "hi": "लेख 498 — चित्र 23"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -1025,10 +1416,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/24.jpg",
+            "alt": {
+              "en": "Article498 — image 24",
+              "hi": "लेख 498 — चित्र 24"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "सुंदरी ने भी पहुंच और अंतखंडीयता के मुद्दे पर जवाब देते हुआ कहा कि हालांकि वे एक ज़मीनी स्तर की संस्था हैं, वे 'जन संगठनों और आंदोलनों के साथ जुड़ाव बनाने का प्रयास करते हैं जो कि अपने-अपने संदर्भों में राजकीय दमन का विरोध कर रहे हैं। हमारी क्षमताएं सीमित हैं, और हम पूरा समय संस्था को नहीं दे सकते क्योंकि हमें अपने पेट भी भरने हैं। पहले हमारे संघर्षों को"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/25.jpg",
+            "alt": {
+              "en": "Article498 — image 25",
+              "hi": "लेख 498 — चित्र 25"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1041,6 +1466,23 @@
         "content": {
           "hi": "अगले सत्र और उसमें हुई चर्चाओं में स्वायत्तता की ज़रूरत और उसे बनाए रखने की संभावनाओं पर ज़ोर दिया गया और चर्चा हुई कि इस प्रकार की राजनीति की सीमाओं को पार करने, उसके आधार का विस्तार करने और अन्य संघर्षों से जुड़े रहने के क्या तरीके हो सकते हैं। इस सत्र में उठाए गए कई सवालों पर स्वायत्त संगठनों की संभावनाएं/असंभावनाओं वाले अगले सत्र में विस्तृत चर्चा हुई।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/26.jpg",
+            "alt": {
+              "en": "Article498 — image 26",
+              "hi": "लेख 498 — चित्र 26"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1062,6 +1504,23 @@
           "hi": "जैसे कि हमें उम्मीद थी, सभी लोग एक साथ बातें कर रहे थे। कोई इधर उछल रहा था, कोई उधर नाच रहा था - पूरा हॉल उल्लास से भरा हुआ था, जैसा कि हमेशा होता है जब आप कई सालों बाद अपने साथी कार्यकर्ताओं से मिलते हैं।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/27.jpg",
+            "alt": {
+              "en": "Article498 — image 27",
+              "hi": "लेख 498 — चित्र 27"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1129,387 +1588,6 @@
         "content": {
           "hi": "image 3, 4 : पुराने दोस्तों के मिलन के कुछ पल के दृश्य"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article498 — image 1",
-              "hi": "लेख 498 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article498 — image 2",
-              "hi": "लेख 498 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article498 — image 3",
-              "hi": "लेख 498 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article498 — image 4",
-              "hi": "लेख 498 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article498 — image 5",
-              "hi": "लेख 498 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article498 — image 6",
-              "hi": "लेख 498 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article498 — image 7",
-              "hi": "लेख 498 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article498 — image 8",
-              "hi": "लेख 498 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article498 — image 9",
-              "hi": "लेख 498 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/10.jpg",
-            "alt": {
-              "en": "Article498 — image 10",
-              "hi": "लेख 498 — चित्र 10"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/11.jpg",
-            "alt": {
-              "en": "Article498 — image 11",
-              "hi": "लेख 498 — चित्र 11"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/12.jpg",
-            "alt": {
-              "en": "Article498 — image 12",
-              "hi": "लेख 498 — चित्र 12"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/13.jpg",
-            "alt": {
-              "en": "Article498 — image 13",
-              "hi": "लेख 498 — चित्र 13"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/14.jpg",
-            "alt": {
-              "en": "Article498 — image 14",
-              "hi": "लेख 498 — चित्र 14"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/15.jpg",
-            "alt": {
-              "en": "Article498 — image 15",
-              "hi": "लेख 498 — चित्र 15"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/16.jpg",
-            "alt": {
-              "en": "Article498 — image 16",
-              "hi": "लेख 498 — चित्र 16"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/17.jpg",
-            "alt": {
-              "en": "Article498 — image 17",
-              "hi": "लेख 498 — चित्र 17"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/18.jpg",
-            "alt": {
-              "en": "Article498 — image 18",
-              "hi": "लेख 498 — चित्र 18"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/19.jpg",
-            "alt": {
-              "en": "Article498 — image 19",
-              "hi": "लेख 498 — चित्र 19"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/20.jpg",
-            "alt": {
-              "en": "Article498 — image 20",
-              "hi": "लेख 498 — चित्र 20"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/21.jpg",
-            "alt": {
-              "en": "Article498 — image 21",
-              "hi": "लेख 498 — चित्र 21"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/22.jpg",
-            "alt": {
-              "en": "Article498 — image 22",
-              "hi": "लेख 498 — चित्र 22"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/23.jpg",
-            "alt": {
-              "en": "Article498 — image 23",
-              "hi": "लेख 498 — चित्र 23"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/24.jpg",
-            "alt": {
-              "en": "Article498 — image 24",
-              "hi": "लेख 498 — चित्र 24"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/25.jpg",
-            "alt": {
-              "en": "Article498 — image 25",
-              "hi": "लेख 498 — चित्र 25"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/26.jpg",
-            "alt": {
-              "en": "Article498 — image 26",
-              "hi": "लेख 498 — चित्र 26"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/27.jpg",
-            "alt": {
-              "en": "Article498 — image 27",
-              "hi": "लेख 498 — चित्र 27"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article349 — image 1",
+            "hi": "लेख 349 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The incident has created a great deal of outrage and discussion on the casteist nature of educational institutions, with demands for the ABVP and the University of Hyderabad administration to be held accountable for their actions. We have seen protests by Dalit students, faculty and even civil servants, as well as allies across a range of movements. In the meantime, as we saw in Delhi and other places, there has been vicious backlash against protestors - showing simply that pointing out the collusion of university administrations with right wing governments and actors clearly constitutes a threat to the powers that be. Bharatiya Janata Party (BJP) officials were quick to take a stand, clearly aligning themselves with the ABVP activists and seeking to discredit Rohith's claims of caste discrimination - one of their strategies being that of questioning his caste identity. Harassment of Dalit students and faculty continues at the University of Hyderabad, and one of the primary targets appears also to be Rohith's mother, who has been vocally demanding an explanation for the death of her son."
@@ -29,6 +46,23 @@
       "content": {
         "en": "The concerted targeting of Rohith's mother, Radhika Vemula, lays bare the insidious connections between casteism and patriarchy - a Dalit woman who grew up in a Vaddera family and married a Vaddera man raised her children as a single parent through the large part of their lives. The statements of BJP officials like Sushma Swaraj, Smriti Irani as well as the local Vaddera association which try to make the claim that Rohith was not a Dalit because his father came from a non-Dalit community are troubling on a number of grounds. The first, of course, is the deeply patriarchal assumption that Radhika's children inherit only their father's caste identity, despite the fact that he was absent through most of their lives and that Rohith identified himself as a Dalit, being raised in a Dalit home and neighbourhood. This shows, as a statement by feminist activists put it, a complete disregard for Rohith's \"lived experience, his social identity and his membership of Ambedkar Students' Association\". A staunch Ambedkarite deeply involved in Dalit student politics, Rohith spoke out against caste discrimination and right wing attitudes in his University - an aspect of his struggles he chose to express even in his death, as he ended his suicide note with 'Jai Bheem'. The focus on refuting his caste identity, then, is clearly intended as a vicious form of misdirection, to discredit his work as a Dalit activist, besides showing a blatantly patriarchal and casteist obsession with his paternal bloodline. The concerted attacks on Radhika Vemula, moreover, involve attacks on her character, and the fact that she was abandoned by her husband and lived and raised her children alone. The fact that Radhika was abandoned, mistreated and faced discrimination because of both her caste and her gender has been wilfully disregarded by her accusers."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article349 — image 2",
+            "hi": "लेख 349 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -48,34 +82,6 @@
         "en": "Saheli and a large number of women's organisations have consistently opposed the demand for death penalty for rape. The demand for the death penalty has been repeatedly raised both at the level of civil society and by the state functionaries and even autonomous organisations like the National Commission for Women. This demand is erroneously based on the presumption that the tougher the punishment the lesser the crime - a presumption which is not borne by facts. A related issue that has come up in public discussions is on lowering the age of juvenile offenders. Both the demands gained a lot of societal and state support after 16th December 2012 brutal gang rape where one of the rapists was a juvenile and the victim subsequently died. Since then, women's organisations have been arguing against the death penalty and a statement to this effect was released in December 2012 by more than 1000 individuals and organisations. (See Saheli Newsletter January-August 2013). Once again in October 2015, we came to know that the Delhi Government was planning to constitute a group of ministers headed by Deputy Chief Minister Manish Sisodia to explore the feasibility of introducing death penalty for the rape of minors as well as lowering the age of juvenile offenders from 18 to 16 years. Women organisations decided to write to the Chief minister of Delhi demanding the immediate withdrawal of the proposal and holding consultations with women's and child rights groups. Below is the memorandum sent to the Chief Minister of Delhi:"
       },
       "class": "fs-italic"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article349 — image 1",
-            "hi": "लेख 349 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article349 — image 2",
-            "hi": "लेख 349 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -99,6 +105,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article349 — image 1",
+              "hi": "लेख 349 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "प्रस्तुत घटना ने शिक्षा संस्थानों के जातिवादी स्वरूप को लेकर जबरदस्त गुस्सा और बहस को जन्म दिया है, और यह मांग भी उठी है कि अपनी कार्रवाइयों के लिए अखिल भारतीय विद्यार्थी परिषद और हैदराबाद विश्वविद्यालय को जिम्मेदार ठहराया जाए। हम लोगों ने दलित छात्रों, फैकल्टी सदस्यों, यहां तक कि सिविल अधिकारियों द्वारा, तथा विभिन्न आन्दोलनों से जुड़े लोगों द्वारा इस मसले पर विरोध में जुड़ते देखा है। इस दौरान, जैसा कि हम लोगों ने दिल्ली और अन्य स्थानों पर देखा, प्रदर्शनकारियों एवं विरोध प्रगट करने वालों के खिलाफ तीखी प्रतिक्रिया सामने आयी है; जो महज इसी बात को उजागर करता है कि किस तरह विश्वविद्यालय प्रशासनों की दक्षिणपंथी सरकारों के साथ की सांठगांठ बनी हुई है और किस तरह ऐसी आवाज़े हुकमतों के लिए चुनौती बन कर उभरी है। भारतीय जनता पार्टी के नेताओं ने इस मसले पर अपना रूख अपनाने में देरी नहीं की है और वह स्पष्टत: अखिल भारतीय विद्यार्थी परिषद के लोगों के साथ खड़े हुए हैं और उन्होंने जातिगत भेदभाव के रोहिथ के दावों को बदनाम करने की कोशिश की है, जिसमें उनकी एक रणनीति यह रही है कि उसकी जाति पहचान को प्रश्नांकित किया जाए। हैदराबाद यूनिवर्सिटी में दलित छात्रों और संकाय सदस्यों का उत्पीड़न जारी है और आज के वक्त में ऐसे उत्पीड़नकारियों के निशाने पर रोहिथ की मां भी है, जिसने जोरदार तरीके से अपने बेटे की मौत के लिए जिम्मेदार तत्वों को चिन्हित करने की मांग की है।"
@@ -111,26 +134,9 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "कई स्तरों पर समस्याग्रस्त हैं। सबसे पहला मुद्दा है यह पितृसत्तात्मक धारणा कि राधिका के बच्चे महज अपनी पिता की जातिगत पहचान के वारिस हैं, और यह इस हकीकत के बावजूद कि वह उनकी जिन्दगी के अधिकतर दौर में उनका पिता पूरी तरह अनुपस्थित रहा और रोहिथ, जो दलित घर एवं बस्ती में पला था, अपने आप को दलित के तौर पर ही पेश करता था। रोहिथ की पहचान को बदलने की यह कोशिशें, जैसा कि एक नारीवादी एक्टिविस्ट ने लिखा \"वह रोहिथ के अपने जिए अनुभव, उसकी सामाजिक पहचान और अम्बेडकर स्टुडेंट्स एसोसिएशन' की उसकी सदस्यता' आदि को पूरी तरह खारिज करती हैं। एक कट्टर अम्बेडकरवादी, जो दलित छात्र राजनीति से गहरे से जुड़ा था, रोहिथ विश्वविद्यालय के जातिगत भेदभाव और दक्षिणपंथी रूख को लेकर लगातार मुखर रहता था। अपने संघर्षो के इस पहलू को उसने अपने मौत के समय भी स्पष्ट किया था जब अपनी सुसाइड नोट का अन्त उसने 'जय भीम' के साथ किया था। उसकी जातिगत पहचान को नकारने पर यह अत्यधिक जोर देंगें, जिसका मकसद दरअसल दलित एक्टिविस्ट के तौर पर उसके कार्य को बदनाम करने के अलावा और कुछ नहीं दिखता। अपनी पैतृक विरासत से उसे जबरदस्ती जोड़ने के प्रयास वाकई में सत्ताधारी तबके के पितृसत्तात्मक और जातिगत रूख को ही बेपर्द करते हैं। राधिका वेमुला पर संगठित हमले में खासकर उसके चरित्र को प्रश्नांकित करने, और यह कि उसे अपने पति द्वारा परित्यक्त किया गया था, और उसने अपने बच्चों को खुद पाला; इन्हीं बातों को उभारा जा रहा है। उस पर आरोप लगाने वाले इस हकीकत से रूबरू नहीं होना चाहते कि राधिका को परित्यक्त किया गया था, उसके साथ दुर्व्यवहार होता था और अपनी जाति तथा जेंडर दोनों ही वजहों से उसे भेदभाव झेलना पड़ा था। रोहिथ वेमुला की दुखद मौत ने फिर एक बार देश के शिक्षा संस्थानों की दारूण स्थितियों को रेखांकित किया है। इसके अलावा मामले को रफा दफा करने और रोहिथ की मां तथा उसके साथियों के संघर्ष को बदनाम करने के विश्वविद्यालय प्रशासन और सरकारी अधिकारियों की कोशिशें भी अब उल्टा दांव साबित हो रही हैं, जबकि अधिकाधिक लोग सड़कों पर उतर रहे हैं और एक संभावनाशील युवा की असम्वेदनशील संस्थान के हाथों हुई मौत पर अपना गुस्सा प्रगट कर रहे है और हुक्मरानों से जवाब मांग रहे हैं। इस घटनाक्रम को हमें शिक्षा संस्थानों में मौजूदा दक्षिणपंथी सरकार के बढ़ते प्रभाव और प्रतिक्रियावादी ताकतों को उनके द्वारा दिए जा रहे समर्थन के सन्दर्भ में भी देखना होगा, जो आज भी रोहिथ और राधिका वेमुला जैसी प्रतिरोध की आवाज़ों को कुचलने के प्रयास में लगे हैं। यह लाजिम है कि जब हम रोहिथ और उसके जैसे कई सम्भावनासम्पन्नों के असमय गुजर जाने पर शोक प्रगट कर रहे हों, हमें जाति और पितृसत्ता के खिलाफ अपना संघर्ष जारी रखना चाहिए। जाति, साम्प्रदायिकता और पितृसत्ता के खातमे के लिए प्रतिबद्व दलित, नारीवादी, सेक्युलर, छात्र और ऐसे तमाम आन्दोलनों के बीच गठजोड़ बनाने और एकजुटता कायम करना आज वक्त की मांग है।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article349 — image 1",
-              "hi": "लेख 349 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/2.jpg",
@@ -143,6 +149,12 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "कई स्तरों पर समस्याग्रस्त हैं। सबसे पहला मुद्दा है यह पितृसत्तात्मक धारणा कि राधिका के बच्चे महज अपनी पिता की जातिगत पहचान के वारिस हैं, और यह इस हकीकत के बावजूद कि वह उनकी जिन्दगी के अधिकतर दौर में उनका पिता पूरी तरह अनुपस्थित रहा और रोहिथ, जो दलित घर एवं बस्ती में पला था, अपने आप को दलित के तौर पर ही पेश करता था। रोहिथ की पहचान को बदलने की यह कोशिशें, जैसा कि एक नारीवादी एक्टिविस्ट ने लिखा \"वह रोहिथ के अपने जिए अनुभव, उसकी सामाजिक पहचान और अम्बेडकर स्टुडेंट्स एसोसिएशन' की उसकी सदस्यता' आदि को पूरी तरह खारिज करती हैं। एक कट्टर अम्बेडकरवादी, जो दलित छात्र राजनीति से गहरे से जुड़ा था, रोहिथ विश्वविद्यालय के जातिगत भेदभाव और दक्षिणपंथी रूख को लेकर लगातार मुखर रहता था। अपने संघर्षो के इस पहलू को उसने अपने मौत के समय भी स्पष्ट किया था जब अपनी सुसाइड नोट का अन्त उसने 'जय भीम' के साथ किया था। उसकी जातिगत पहचान को नकारने पर यह अत्यधिक जोर देंगें, जिसका मकसद दरअसल दलित एक्टिविस्ट के तौर पर उसके कार्य को बदनाम करने के अलावा और कुछ नहीं दिखता। अपनी पैतृक विरासत से उसे जबरदस्ती जोड़ने के प्रयास वाकई में सत्ताधारी तबके के पितृसत्तात्मक और जातिगत रूख को ही बेपर्द करते हैं। राधिका वेमुला पर संगठित हमले में खासकर उसके चरित्र को प्रश्नांकित करने, और यह कि उसे अपने पति द्वारा परित्यक्त किया गया था, और उसने अपने बच्चों को खुद पाला; इन्हीं बातों को उभारा जा रहा है। उस पर आरोप लगाने वाले इस हकीकत से रूबरू नहीं होना चाहते कि राधिका को परित्यक्त किया गया था, उसके साथ दुर्व्यवहार होता था और अपनी जाति तथा जेंडर दोनों ही वजहों से उसे भेदभाव झेलना पड़ा था। रोहिथ वेमुला की दुखद मौत ने फिर एक बार देश के शिक्षा संस्थानों की दारूण स्थितियों को रेखांकित किया है। इसके अलावा मामले को रफा दफा करने और रोहिथ की मां तथा उसके साथियों के संघर्ष को बदनाम करने के विश्वविद्यालय प्रशासन और सरकारी अधिकारियों की कोशिशें भी अब उल्टा दांव साबित हो रही हैं, जबकि अधिकाधिक लोग सड़कों पर उतर रहे हैं और एक संभावनाशील युवा की असम्वेदनशील संस्थान के हाथों हुई मौत पर अपना गुस्सा प्रगट कर रहे है और हुक्मरानों से जवाब मांग रहे हैं। इस घटनाक्रम को हमें शिक्षा संस्थानों में मौजूदा दक्षिणपंथी सरकार के बढ़ते प्रभाव और प्रतिक्रियावादी ताकतों को उनके द्वारा दिए जा रहे समर्थन के सन्दर्भ में भी देखना होगा, जो आज भी रोहिथ और राधिका वेमुला जैसी प्रतिरोध की आवाज़ों को कुचलने के प्रयास में लगे हैं। यह लाजिम है कि जब हम रोहिथ और उसके जैसे कई सम्भावनासम्पन्नों के असमय गुजर जाने पर शोक प्रगट कर रहे हों, हमें जाति और पितृसत्ता के खिलाफ अपना संघर्ष जारी रखना चाहिए। जाति, साम्प्रदायिकता और पितृसत्ता के खातमे के लिए प्रतिबद्व दलित, नारीवादी, सेक्युलर, छात्र और ऐसे तमाम आन्दोलनों के बीच गठजोड़ बनाने और एकजुटता कायम करना आज वक्त की मांग है।"
+        }
       }
     ]
   }

@@ -1,0 +1,80 @@
+[
+  {
+    "sourceId": "1efLZ44eWszGQR7qCwFxYk_lzSf7qcWoK",
+    "status": "Access denied in Saheli and Swapnil",
+    "affectedVersions": [
+      "Article35:hi",
+      "Article239:hi",
+      "Article241:hi",
+      "Article290:hi",
+      "Article296:hi"
+    ]
+  },
+  {
+    "sourceId": "1pGp79PcVVoS_K8oDvXyb14FOxNZJr7Xq",
+    "status": "Access denied in Saheli and Swapnil",
+    "affectedVersions": [
+      "Article150:hi"
+    ]
+  },
+  {
+    "sourceId": "12s_BAzoqUTwAk9PZguRXgQV6kJmG3sc6",
+    "status": "Access denied in Saheli and Swapnil",
+    "affectedVersions": [
+      "Article232:hi",
+      "Article260:hi"
+    ]
+  },
+  {
+    "sourceId": "14ivNtuJl1ITFXoPGiRELNyynmE09GhSr",
+    "status": "Access denied in Saheli and Swapnil",
+    "affectedVersions": [
+      "Article14:en",
+      "Article14:hi",
+      "Article79:en",
+      "Article79:hi",
+      "Article455:en",
+      "Article455:hi",
+      "Article456:en",
+      "Article456:hi",
+      "Article457:en",
+      "Article457:hi",
+      "Article458:en",
+      "Article458:hi",
+      "Article459:en",
+      "Article459:hi",
+      "Article460:en",
+      "Article460:hi",
+      "Article461:en",
+      "Article461:hi",
+      "Article462:en",
+      "Article462:hi",
+      "Article463:en",
+      "Article463:hi",
+      "Article464:en",
+      "Article464:hi",
+      "Article465:en",
+      "Article465:hi",
+      "Article466:en",
+      "Article466:hi",
+      "Article467:en",
+      "Article467:hi",
+      "Article468:en",
+      "Article468:hi",
+      "Article469:en",
+      "Article469:hi",
+      "Article470:en",
+      "Article470:hi",
+      "Article471:en",
+      "Article471:hi",
+      "Article515:en",
+      "Article515:hi",
+      "Article516:en",
+      "Article516:hi",
+      "Article517:en",
+      "Article517:hi",
+      "Article518:en",
+      "Article518:hi"
+    ]
+  }
+]

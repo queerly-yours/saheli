@@ -19,9 +19,26 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article500 — image 1",
+            "hi": "लेख 500 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
-        "en": "Both Sahelis elaborated further that, ‘Our positions on custodial violence, torture, extra judicial killings; on draconian laws like AFSPA (Armed Forces Special Powers Act) and UAPA (Unlawful Activities Prevention Act); and our strong condemnations of the death penalty as judicial murder also reflect some crucial aspects of this critique of the State power. In our journey of 35 years we have seen different challenges with regard to the nature of the state but in today’s regime, through attacks on churches, lynching of Muslims and Dalits in the name of the cow protection, the suicide-protest of Rohith Vemula, the attack on Soni Sori and the hounding of journalists and activists from JNU (Jawaharlal Nehru University, New Delhi) to Chhattisgarh; through the killings of RTI (Right to Information Act) activists, of rationalists like Narendra Dabholkar, the torture and rape of Kokila, a hijra in Bangalore by the police and through the merciless killing of hundreds in Kashmir in the weeks preceding the meeting , we have witnessed the silence, indifference and oftentimes, the complicity of the State agencies."
+        "en": "Both Sahelis elaborated further that, ‘Our positions on custodial violence, torture, extra judicial killings; on draconian laws like AFSPA (Armed Forces Special Powers Act) and UAPA (Unlawful Activities Prevention Act); and our strong condemnations of the death penalty as judicial murder also reflect some crucial aspects of this critique of the State power. In our journey of 35 years we have seen different challenges with regard to the nature of the state but in today’s regime, through attacks on churches, lynching of Muslims and Dalits in the name of the cow protection, the suicide-protest of Rohith Vemula, the attack on Soni Sori and the hounding of journalists and activists from JNU (Jawaharlal Nehru University, New Delhi) to Chhattisgarh; through the killings of RTI (Right to Information Act) activists, of rationalists like Narendra Dabholkar, the torture and rape of Kokila, a hijra in Bangalore by the police and through the merciless killing of hundreds in Kashmir in the weeks preceding the meeting, we have witnessed the silence, indifference and oftentimes, the complicity of the State agencies."
       }
     },
     {
@@ -35,6 +52,23 @@
       "content": {
         "en": "‘At the time of this dialogue, there has been a great deal of concern about how the State has been crushing the political work of NGOs/ movements either by putting severe controls over their funding or by systematically harassing and maligning them. While this demanded urgent attention, we also felt that it was crucial to look at other aspects of our complex relationship/s with an often oppressive State – sometimes confrontational, while at other times involving different kinds of negotiations and dialogues. In this session, we hope to focus on different strategies and perspectives when engaging with the State on matters of governance and accountability, impunity of state agencies especially in conflict regions; suppression of autonomous voices that question the nexus of the State with economic and social centres of power and the State’s complicity in the oppression of already marginalised communities."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article500 — image 2",
+            "hi": "लेख 500 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -81,6 +115,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article500 — image 3",
+            "hi": "लेख 500 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "On the other hand, Bittu said, ‘the network of transgender boys like me has not been very strong. This is because similar to the traditions in a patriarchal society, hijra families too give freedom to hijras assuming that they are boys, conversely the same families do not give freedom to transgender boys because they are assumed to be girls. This also creates a distance, dysphoria for transmen in relation to their own bodies and they continue to face"
@@ -110,6 +161,23 @@
       "content": {
         "en": "Bittu spoke about the different ways in which trans* persons experience their bodies, what dysphoria does to their minds, and the pain and turbulence they go through. He pointed out that since 1990s, due to the emergence of the funded LGBT (Lesbian, Gay, Bisexual, Transgender) NGOs, the movement has not remained autonomous. Some groups have held on to their autonomy, but time and again it is the funded NGOs who have the loudest voice. This funded activism is part of the reason why people think this issue is a foreign one. He further said, ‘there is a need to raise a voice against NGO structures whose nature is such that funding would come only when there are oppressed people with you. For example, hijras and other transpersons get a pittance for distribution of condoms. They also do begging or sex work but if NGOs did not have these oppressed people, then how can NGOs make proposals and take funds in their name? Many hijras and trans* persons work in NGOs – they are very sincere but somewhere working in that environment damages their self respect. People who have the capacity and craft to pull in more money are very successful in NGOs, but others who work with sincerity feel they are not doing justice to the work. Rachana from THITS who was going to speak today on this panel, and who couldn’t make it, is one of those people."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article500 — image 4",
+            "hi": "लेख 500 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -147,6 +215,23 @@
       "content": {
         "en": "‘We were a mass organisation but today, we have been divided by NGOs – for now they have been successful, but we will be strong again.’ He pointed out that the Modi government has got an unacceptable Transgender Bill which criminalises begging and other traditional occupations of trans persons, even though the Bill asserts there should not be any discrimination against transgender people but carries no penalty for discriminating.’ This, Bittu said, ‘is classic double speak’."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article500 — image 5",
+            "hi": "लेख 500 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -223,6 +308,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article500 — image 6",
+            "hi": "लेख 500 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Speaking of the work of MKSS (Mazdoor Kisan Shakti Sanghatan) he said that its connection with the Right to Information (RTI) movement is very important to establish. ‘It was for the first time that poor people defined the right to information. People who could not read papers, knew how information can be a tool of exploitation in the hands of the State, and how their lives are governed by the paper (kaagaz) and pen (kalam).’ He recalled Mohan-ji, an old timer with MKSS who may have been illiterate and unschooled, but he had the wisdom of someone who knows deeply what it means to be exploited. For many, this sense of struggle came out of the earlier years of MKSS – and it’s important to remember that MKSS, set up on 1 May 1990, is unregistered and has remained autonomous of money from government institutions or funding agencies, and works mostly among local people - in fact, it is their energy and strength that continues to drive the group. Then Nikhil recited a powerful couplet that Mohanji wrote in 1989:"
@@ -253,6 +355,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article500 — image 7",
+            "hi": "लेख 500 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "‘We feel that the NGO sector itself is a dilemma. NCPRI has also not taken funds nor is it registered, but the challenge is that while the NGO sector has brought to the fore and created a discourse on a lot of issues faced by marginalised peoples, the question remains, how well this has been done? Yet we must acknowledge that many NGOs, people’s organisations, people’s movements, individuals, citizens’ groups and journalists have also joined the NCPRI campaign. That is how the struggle became a nation-wide one. But we had to take care that all people could join with ease and no one had a feeling of inferiority just because they are from a peoples’ movement, or a sense of superiority because they had institutional funding."
@@ -269,6 +388,23 @@
       "content": {
         "en": "‘When I used to talk to people pursuing radical politics, they said, “Overthrow the State and then we will come to power. When we come to power it will bring paradise.” That paradise did not come and we knew it was a dream and it was not going to come true. With RTI also, we have to continue fighting with the State but there is a difference. Even if we have to put an application every day, we taste small victories every other day. That provides not only the strength but also the satisfaction of getting power from the State in our own hands, to an extent. The State is not our enemy, but we do need to empower ourselves by taking over parts of it. Asking questions, demanding answers, making dialogue, whether it’s about natural resources, ration, Dalit rights, MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Scheme), pension, we have to ask questions and demand answers.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article500 — image 8",
+            "hi": "लेख 500 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -316,6 +452,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article500 — image 9",
+            "hi": "लेख 500 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "It is worth recalling that our meeting was being held barely 6 weeks after the killing of Burhan Wani in Kashmir on 8 July 2016 by security forces. A period of heightened turbulence in the state, that saw a massive outpouring of grief, mounting protests, and violent efforts at silencing by the state. Kashmir was placed under 53 consecutive days of curfew which was only completely lifted on 31 August 2016. In fact until the last minute, we couldn’t be certain that Parveena Ahangar of APDP would in fact, be able to join our meeting, but she did – which isn’t surprising because we all know she has lived, worked, and struggled for justice against all odds."
@@ -332,6 +485,23 @@
       "content": {
         "en": "She described life under the curfew in what has been classified as the world’s most militarized zone. ‘We are not allowed to move from one locality to another, not allowed to move out of our homes. What can we do in the face of such brutality? We are not even allowed say our namaaz and instead compelled to say Jai Mata Di! If we do not comply, we are threatened and beaten. There is a constant atmosphere of mourning in our homes. Hospitals are full of injured people with highly inadequate medical staff and facilities. We try ‘"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article500 — image 10",
+            "hi": "लेख 500 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "pullQuote",
@@ -372,6 +542,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/11.jpg",
+          "alt": {
+            "en": "Article500 — image 11",
+            "hi": "लेख 500 — चित्र 11"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Uma gave Parveena a few moments to gather herself. She recollected the first time she met Parveena in Kashmir in 2000, when she had gone, not as a tourist, but to assess the situation of human rights violations. It was supposed to be peace time and there was ceasefire. But there had been many human rights violations. When we reached there and were near Lal Chowk in Srinagar to get some transport, a boy came up to us and asked if we were tourists. ‘All we ask for is a life of dignity and honesty.’"
@@ -388,6 +575,23 @@
       "content": {
         "en": "‘These are all issues about the right to information, and the right to challenge impunity. Parveena had earlier said she only needs a reply. We are only asking where their children have vanished. She went to so many authorities, even went to Omar Abdullah. She was told that they should take compensation and close the case. What is essential to understand is that APDP and Parveena are questioning the lack of accountability of the state. Parveena doesn’t have a formal degree of any kind, but has been on the streets of the Kashmir, demanding answers to her questions put to the state and getting no reply from the state. Their letters asking for sanction to prosecute officers responsible for killings or disappearances of young boys also never got any reply. That is the forced, coercive situation of a reign of terror. And we are all implicated in it because we haven’t done enough to lift AFSPA, and we haven’t done enough to answer the questions Parveena has been asking. So the question for us is, what we can and should do. These people are struggling and are trying to find ways out of their problems, but the bigger question of our participation in their struggle remains unanswered, unresolved. Even though we have engaged with the state for so many years, we have not challenged it enough, but we must.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/12.jpg",
+          "alt": {
+            "en": "Article500 — image 12",
+            "hi": "लेख 500 — चित्र 12"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -414,6 +618,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/13.jpg",
+          "alt": {
+            "en": "Article500 — image 13",
+            "hi": "लेख 500 — चित्र 13"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "‘On behalf of APDP, RTIs were filed in the Ministry of Home Affairs (MoHA) and in the Ministry of Defence (MoD). (This is because Army comes under the MoD and all other paramilitary forces come under MoHA). There were four questions: One, how many cases had come requesting sanction for prosecution of any army personnel between 1989–2011; Two, in how many cases was the sanction granted? Three, how many cases are pending? Four, how many have been rejected? MoHA never replied to these RTIs. MoD replied that 44 applications for sanction for prosecution had been received, 33 had been rejected. Pending considerations till 2011 were 11. Which means, that the MoD by its own admission, has never granted sanction for prosecution in any case.’"
@@ -430,6 +651,23 @@
       "content": {
         "en": "Another friend in the gathering said that she was feeling very emotional at this point by hearing how the State is perpetuating the violence and the way it is growing. The violence of the State is also about militarising the state as well as taking away the resources – these two go together. The violence of technology we cannot deny, but we don’t critique that enough in the feminist movement. She said she was shocked when the news came that three women have become fighter pilots! But should they be there, should they drop bombs? She wanted to respond to that but was afraid to say what women would say. She further said, ‘When we watch TV from South India, we are flabbergasted. Because national TV is all about what the north thinks, breathes, goes through. This whole issue of binaries, we need to challenge it at every level. We in the women’s movement need to bring the discussion back to development"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/14.jpg",
+          "alt": {
+            "en": "Article500 — image 14",
+            "hi": "लेख 500 — चित्र 14"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -460,6 +698,23 @@
       "content": {
         "en": "Nikhil added that the situation in Kashmir is very serious and complex, but it can’t be that we do nothing. The conundrum of democratically elected states governing with the gun in regions like Chhattisgarh, Andhra Pradesh, Manipur and Kashmir raise important issues: First, if a state wants the legitimacy of a democracy, then they must adhere to democratic norms. We have to raise the issue that ‘if you call yourself democratic then why and how do you explain any of this’. We will have to diligently use the space of constitutional democracy. So when Parveena is asking us to come to Kashmir and engage with Kashmir, we have to go.’ ‘Secondly, we should never forget that whosoever has the gun in his/her hands holds a dangerous power. We asked our friends in Kashmir how they can use RTI in a militarised State. Their reply was that irrespective of who the ruling party is, we have to challenge and question the nature of State power. We need to dismantle that power, break it up into little, little things.’"
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/15.jpg",
+          "alt": {
+            "en": "Article500 — image 15",
+            "hi": "लेख 500 — चित्र 15"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -508,219 +763,6 @@
       "content": {
         "en": "A night to remember!"
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article500 — image 1",
-            "hi": "लेख 500 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article500 — image 2",
-            "hi": "लेख 500 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article500 — image 3",
-            "hi": "लेख 500 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article500 — image 4",
-            "hi": "लेख 500 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article500 — image 5",
-            "hi": "लेख 500 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article500 — image 6",
-            "hi": "लेख 500 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article500 — image 7",
-            "hi": "लेख 500 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article500 — image 8",
-            "hi": "लेख 500 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article500 — image 9",
-            "hi": "लेख 500 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/10.jpg",
-          "alt": {
-            "en": "Article500 — image 10",
-            "hi": "लेख 500 — चित्र 10"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/11.jpg",
-          "alt": {
-            "en": "Article500 — image 11",
-            "hi": "लेख 500 — चित्र 11"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/12.jpg",
-          "alt": {
-            "en": "Article500 — image 12",
-            "hi": "लेख 500 — चित्र 12"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/13.jpg",
-          "alt": {
-            "en": "Article500 — image 13",
-            "hi": "लेख 500 — चित्र 13"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/14.jpg",
-          "alt": {
-            "en": "Article500 — image 14",
-            "hi": "लेख 500 — चित्र 14"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/15.jpg",
-          "alt": {
-            "en": "Article500 — image 15",
-            "hi": "लेख 500 — चित्र 15"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -734,7 +776,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "हम सब चर्चाओं में गहराई से जुड़े हुए थे, लेकिन साथ ही, हम सब समय के बारे में भी चिंतित थे ! आखिर दिन खत्म होने को आ रहा था, और अभी एक पूरा सत्र होना बाकी था। और हमारा दिल खासकर सहेली की विनीता बाल के लिए पसीज रहा था, जिन्होंने हमें समयबद्ध रखने की ज़िम्मेदारी ली थी। लेकिन जैसे वो याद करती हैं, 'मैं' कोशिश कर रही थी', और 'बुरी तरह से फेल हो रही थी’।"
+          "hi": "हम सब चर्चाओं में गहराई से जुड़े हुए थे, लेकिन साथ ही, हम सब समय के बारे में भी चिंतित थे! आखिर दिन खत्म होने को आ रहा था, और अभी एक पूरा सत्र होना बाकी था। और हमारा दिल खासकर सहेली की विनीता बाल के लिए पसीज रहा था, जिन्होंने हमें समयबद्ध रखने की ज़िम्मेदारी ली थी। लेकिन जैसे वो याद करती हैं, 'मैं' कोशिश कर रही थी', और 'बुरी तरह से फेल हो रही थी’।"
         },
         "class": "fw-bold fs-italic"
       },
@@ -756,6 +798,23 @@
         "content": {
           "hi": "दोनों ने बात आगे बढ़ाते हुए कहा कि, 'हिरासत में बलात्कार, अत्याचार, न्यायेतर हत्याओं; आफसपा और यू. ए. पी. ए. जैसे कानूनों पर हमारा दृष्टिकोण; और मृत्यु दंड पर हमारी कड़ी निंदा जिसे हम न्यायिक हत्या मानते हैं-यह सब राजकीय सत्ता की हमारी आलोचना के महत्वपूर्ण पहलू हैं। 35 वर्षों के हमारे सफ़र में हमने सरकार की प्रवृत्ति के संबंध में विभिन्न चुनौतियां देखी हैं लेकिन आज के शासन में, चर्च पर हमले, गौ-रक्षा के नाम पर मुस्लिम और दलितों की हत्याओं, रोहित वेमुला के आत्महत्या - प्रतिरोध, सोनी सोरी पर हमले और पत्रकारों तथा जवाहरलाल नेहरू विश्वविद्यालय के कार्यकर्ताओं के कदम उखाड़ने से लेकर छत्तीसगढ़ तक; सूचना के अधिकार कार्यकर्ताओं, नरेंद्र दभोलकर जैसे तर्कवादियों की हत्याओं, बैंगलुरु के एक हिजड़े कोकिला को पुलिस द्वारा प्रताड़ित किए जाने"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article500 — image 1",
+              "hi": "लेख 500 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -780,6 +839,23 @@
         "content": {
           "hi": "इसके अतिरिक्त, यह बात करना बहुत ज़रूरी है कि वर्तमान राजनीतिक माहौल स्वायत्त संगठनीकरण को कैसे प्रभावित कर रहा है, और हम उम्मीद करते हैं कि यह चर्चा विरोध की हमारी रणनीतियों को और समृद्ध बनाने में मदद करेगी।' आज बात करने वाले लोगों में शामिल हैं ऐसे समूह जो सरकार के साथ विभिन्न तरीकों से काम करते हैं: संघर्ष के क्षेत्रों और सैन्यीकृत इलाकों में वे दिन-प्रतिदिन पुलिस और सैन्य बलों के साथ मुठभेड़ के माध्यम से सरकारी तंत्र का सामना करते हैं। अन्य संदर्भों में, वे राजकीय संस्थानों से जवाबदारी सुनिश्चित करने के प्रति गहराई से काम कर रहे हैं। और कुछ अन्य स्थितियों में, अपराध को अपराध माने जाने, किसी ट्रांस* व्यक्ति के साथ हुई हिंसा की प्राथमिकी रिपोर्ट दर्ज करवाना ही एक कठिन काम हो सकता है।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article500 — image 2",
+              "hi": "लेख 500 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -883,6 +959,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article500 — image 3",
+              "hi": "लेख 500 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "बात आगे बढ़ाते हुए बिट्टू ने कहा, 'मेरी आर्थिक स्थिति ठीक है और इसके कारण मुझे अपनी पहचान को समझने में मदद मिली। मैं इस सुविधा का उपयोग समूह में अपना श्रम देकर करता हूं। क्योंकि हमारा समूह स्वायत्त है, इसका मतलब है कि समूह में कुछ ऐसे लोग भी हैं जिनका वेतन दूसरों से बेहतर होगा और इसलिए उनके वेतन को स्वायत्त जगहों पर उपयोग करने की ज़रूरत है, नहीं तो यह जगहें उच्च वर्ग के लिए सीमित रह जाएंगी। अगर हम एक जनांदोलन या कामकाजी लोगों का समूह खड़ा करना चाहते हैं, तो उसमें ऐसे लोग भी होने चाहिए जो बिना शिकायत किए या बिना नियंत्रण अपने हाथ में लिए, हर महीने अपने वेतन का एक हिस्सा समूह को दें। हमारी यह नीति है कि जो लोग काम करते हैं, वो समूह में योगदान करेंगे। हमें सहयोग देने वाले लोगों को हम मना नहीं कर रहे थे-न ही हम लोगों को गैर-सरकारी संस्थाओं में काम करने से रोक रहे थे। हम सब के साथ काम करते हैं, पर गैर-सरकारी संस्थाओं के साथ नहीं - इसमें समस्या भी आई क्योंकि सीमाएं धुंधली पड़ गईं - कौन अपनी संस्था की ओर से बोल रहा है और कौन व्यक्तिगत रूप से। लेकिन मोटे तौर पर, यह तरीका हमारे लिए काम कर रहा है’।"
@@ -906,6 +999,23 @@
         "content": {
           "hi": "लेकिन समय-समय पर गैर-सरकारी संस्थाओं की ही आवाज़ सबसे ऊंची आवाज़ बन जाती है। यह वित्तपोषित सक्रियता एक कारण है कि लोगों को लगता है कि यह एक विदेशी मुद्दा है। इसके आगे उन्होंने कहा, 'ऐसी गैर-सरकारी संस्थाओं के खिलाफ आवाज़ उठाना ज़रूरी है, जिनका स्वरूप ऐसा है कि उन्हें अनुदान तभी मिलेगा जब उनके साथ शोषित लोग हों। उदाहरण के लिए, हिजड़ा और अन्य ट्रांस* व्यक्तियों को कोंडोम बांटने के लिए बहुत ही कम पैसा मिलता है। वे भीख भी मांगते हैं और यौनकर्म भी करते हैं, लेकिन अगर गैर-सरकारी संस्थाओं के साथ ये शोषित लोग नहीं होंगे, तो संस्थाएं प्रस्ताव कैसे बनाएंगी और उन्हें उनके नाम पर पैसा कैसे मिलेगा? कई हिजड़ा और ट्रांस* लोग गैर-सरकारी संस्थाओं में काम करते हैं - वे बहुत ईमानदार हैं लेकिन कभी-कभी ऐसे माहौल में काम करने से उनके आत्म-सम्मान को ठेस पहुंचती है। जिन लोगों के पास ज़्यादा पैसा लाने की क्षमता और कौशल होता है वे गैर-सरकारी संस्थाओं में बहुत सफल रहते हैं, लेकिन अन्य लोग जो ईमानदारी से काम करते हैं उन्हें लगता है कि वे अपने काम के साथ न्याय नहीं कर रहे। आज इस पैनल में रचना को बोलना था, वो भी ऐसी ही एक व्यक्ति हैं।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article500 — image 4",
+              "hi": "लेख 500 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -937,6 +1047,23 @@
         "content": {
           "hi": "'हम एक व्यापक स्तर की संस्था थे, लेकिन हमें गैर-सरकारी संस्थाओं ने बांट दिया - अभी के लिए वो सफल हो गए हैं, लेकिन हम फिर से मजबूत बन कर उभरेंगे।' उन्होंने ध्यान दिलाया कि मोदी सरकार ने एक अस्वीकार्य ट्रांसजेन्डर विधेयक लाया है जो ट्रांस* लोगों द्वारा भीख मांगने और उनके अन्य पारंपरिक व्यवसायों को अपराधिकृत बनाता है, हालांकि इसमें यह भी कहा गया है कि ट्रांसजेन्डर लोगों के खिलाफ कोई भेदभाव नहीं होना चाहिए, लेकिन भेदभाव करने के लिए कोई सजा का प्रावधान नहीं दिया गया है।' बिट्टू ने कहा, 'यह एक तरह से दोहरी - बात करने का तरीका है'।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article500 — image 5",
+              "hi": "लेख 500 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -991,6 +1118,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article500 — image 6",
+              "hi": "लेख 500 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "pullQuote",
         "layout": "left",
         "content": {
@@ -1040,6 +1184,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article500 — image 7",
+              "hi": "लेख 500 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "pullQuote",
         "layout": "left",
         "content": {
@@ -1086,6 +1247,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article500 — image 8",
+              "hi": "लेख 500 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1167,6 +1345,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article500 — image 9",
+              "hi": "लेख 500 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraphCombo",
         "class": "",
         "content": {
@@ -1216,7 +1411,7 @@
               "type": "paragraph",
               "class": "",
               "content": {
-                "hi": "उन्होंने बताया कि जिस क्षेत्र को दुनिया का सबसे ज़्यादा सैन्यीकृत क्षेत्र माना जाता है, वहां उन्हें किन स्थितियों में जीवन व्यतीत करना पड़ता है। 'हमें एक इलाके से दूसरे इलाके में जाने की इजाज़त नहीं है, अपने घरों से बाहर निकालने की इजाज़त नहीं है। ऐसी बर्बरता के सामने हम क्या कर सकते हैं? हमें नमाज़ तक कहने की इजाज़त नहीं है, और हमें जय माता दी कहने के लिए मजबूर किया जाता है ! अगर हम नहीं मानते, तो हमें धमकाया और पीटा जाता है। हमारे घरों में हमेशा शोक का माहौल छाया रहता है। अस्पताल घायल लोगों से भरे हुए हैं और वहां पर्याप्त स्टाफ या सुविधाएं भी नहीं हैं। हम घायलों के लिए खाना, सब्जियां, चावल और यहां तक कि दवाइयां भी इकट्ठी करने की कोशिश करते हैं।' ("
+                "hi": "उन्होंने बताया कि जिस क्षेत्र को दुनिया का सबसे ज़्यादा सैन्यीकृत क्षेत्र माना जाता है, वहां उन्हें किन स्थितियों में जीवन व्यतीत करना पड़ता है। 'हमें एक इलाके से दूसरे इलाके में जाने की इजाज़त नहीं है, अपने घरों से बाहर निकालने की इजाज़त नहीं है। ऐसी बर्बरता के सामने हम क्या कर सकते हैं? हमें नमाज़ तक कहने की इजाज़त नहीं है, और हमें जय माता दी कहने के लिए मजबूर किया जाता है! अगर हम नहीं मानते, तो हमें धमकाया और पीटा जाता है। हमारे घरों में हमेशा शोक का माहौल छाया रहता है। अस्पताल घायल लोगों से भरे हुए हैं और वहां पर्याप्त स्टाफ या सुविधाएं भी नहीं हैं। हम घायलों के लिए खाना, सब्जियां, चावल और यहां तक कि दवाइयां भी इकट्ठी करने की कोशिश करते हैं।' ("
               }
             },
             {
@@ -1235,6 +1430,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/10.jpg",
+            "alt": {
+              "en": "Article500 — image 10",
+              "hi": "लेख 500 — चित्र 10"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "pullQuote",
@@ -1278,6 +1490,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/11.jpg",
+            "alt": {
+              "en": "Article500 — image 11",
+              "hi": "लेख 500 — चित्र 11"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "उमा ने परवीना को संभलने के लिए कुछ समय दिया। उन्होंने याद करते हुए बताया कि वे परवीना से पहली बार वर्ष 2000 में कश्मीर में मिली थीं, जब वे पर्यटक की तरह नहीं, बल्कि वहां पर हो रहे मानव अधिकार उल्लंघनों की स्थिति की जांच करने गई थीं। वह शांति और युद्धविराम का समय था। लेकिन वहां कई मानव अधिकार उल्लंघन हुए थे। जब हम वहां पहुंचे और श्रीनगर के लाल चौक में सवारी का इंतजार कर रहे थे, तो एक लड़का हमारे पास आया और उसने पूछा कि क्या हम पर्यटक हैं। हमने कहा 'नहीं'। तो उसने पूछा क्या हम मानव अधिकार कार्यकर्ता हैं। यही कश्मीर की सच्चाई है कि कोई भी बाहर का व्यक्ति या तो पर्यटक होता है या मानव अधिकार अन्वेषक। घाटी में कई वर्षों से राजकीय सत्ता इसी प्रकार चली आ रही है और 1990 के बाद से यह और ज़्यादा तीव्र ही हुई है। राजकीय सत्ता जो किसी भी सवाल के प्रति कोई जवाबदारी नहीं रखती। ए.पी.डी.पी. हर माह सरकार को अपने पतियों और बेटों के बारे में सवाल लिखता है, लेकिन सरकार की ओर से कोई जवाब नहीं मिलता।'"
@@ -1304,6 +1533,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/12.jpg",
+            "alt": {
+              "en": "Article500 — image 12",
+              "hi": "लेख 500 — चित्र 12"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -1391,6 +1637,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/13.jpg",
+            "alt": {
+              "en": "Article500 — image 13",
+              "hi": "लेख 500 — चित्र 13"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "ए.पी.डी.पी. की ओर से गृह मंत्रालय और रक्षा मंत्रालय में आर.टी.आई. दर्ज की गईं। (ऐसा इसलिए क्योंकि सेना रक्षा मंत्रालय के अंतर्गत आती है और बाकी सब अर्ध सैन्य बल गृह मंत्रालय के अंतर्गत )। चार सवाल थे: पहला, कि 1989-2011 के बीच सेना के जवानों के खिलाफ मुकदमों की मंजूरी के लिए कितने आवेदन प्राप्त हुए हैं; दूसरा, कितने मामलों में मंजूरी दी गई? तीसरा, कितने मामले विचाराधीन हैं? चौथा, कितने मामलों को निरस्त कर दिया गया है?"
@@ -1435,6 +1698,23 @@
         "content": {
           "hi": "उमा ने याद करते हुए कहा कि 1970 और 1980 के दशकों में, हम आपातकाल से बाहर निकले ही थे और समझ सकते थे कि राजकीय सत्ता किस प्रकार दमनकारी हो सकती है। उन्होंने कहा, 'उसके बाद से इतने सारे आंदोलनों की शुरुआत हुई, लेकिन हमें इतने सारे अलग-अलग आंदोलनों की क्या ज़रूरत है? स्वायत्त आंदोलन के अंतर्गत पी.यू.सी.एल., दलित अधिकार, महिला आंदोलन हैं और ऐसा नहीं है कि उनके बीच साझी समझ नहीं है। लेकिन हम यह भी तय करते हैं कि हम किस प्रकार के संगठन में जाएंगे।'"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/14.jpg",
+            "alt": {
+              "en": "Article500 — image 14",
+              "hi": "लेख 500 — चित्र 14"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1516,6 +1796,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/15.jpg",
+            "alt": {
+              "en": "Article500 — image 15",
+              "hi": "लेख 500 — चित्र 15"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "उमा ने कहा कि 'इसके लिए पहला कदम है कि हम आफसपा को रद्द करने की मांग करें। हमें उस अभियान को और व्यापक बनाना होगा। आफसपा के कारण जीवन का कोई अधिकार नहीं है। ऐसे माहौल में हम जानकारी का अधिकार कैसे मांगें?' दर्शकों में से एक और मित्र ने पूछा कि नारीवादी आत्म-निर्धारण के अहम सवाल को संबोधित करने से क्यों कतराते हैं, जो कि कश्मीर में इस राजनीतिक चुनौती का प्रमुख मुद्दा है। उमा ने स्वीकार करते हुए कहा, 'नारीवादियों को राष्ट्रीय राजकीय सत्ता के सवाल का सामना करने में बहुत ज़्यादा समय लगा। हम आत्म-निर्धारण की बात नहीं कर सकते। हम इस सवाल को नज़रंदाज़ नहीं कर सकते कि क्या जो लोग आपके साथ नहीं रहना चाहते उन्हें रोकने का आपको कोई अधिकार है?'"
@@ -1586,7 +1883,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "उस दिन शाम को, पुराने ज़माने की ही तरह नारीवादी एकजुटता की एक अनौपचारिक शाम में हम कुछ 50 लोग सहेली के ऑफिस में इकट्ठे हुए। साथ में गुज़ारे उस समय की यादें एक भंवर के समान हैं - गाने गाना, नाचना, पागलपन, काम की बातें, मज़ेदार बातें, बहनचारे की बातें, बिरयानी खाना, कहानियां याद करना, बांटना... गुजराती, तमिल और मराठी के गाने सीखना और गाना ! और हां, दिन भर में जो कुछ हुआ उसे अपने अंदर समाना।"
+          "hi": "उस दिन शाम को, पुराने ज़माने की ही तरह नारीवादी एकजुटता की एक अनौपचारिक शाम में हम कुछ 50 लोग सहेली के ऑफिस में इकट्ठे हुए। साथ में गुज़ारे उस समय की यादें एक भंवर के समान हैं - गाने गाना, नाचना, पागलपन, काम की बातें, मज़ेदार बातें, बहनचारे की बातें, बिरयानी खाना, कहानियां याद करना, बांटना... गुजराती, तमिल और मराठी के गाने सीखना और गाना! और हां, दिन भर में जो कुछ हुआ उसे अपने अंदर समाना।"
         }
       },
       {
@@ -1616,219 +1913,6 @@
           "hi": "Page 59 :हमेशा याद रहेगी वो रात!"
         },
         "class": "fs-italic"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article500 — image 1",
-              "hi": "लेख 500 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article500 — image 2",
-              "hi": "लेख 500 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article500 — image 3",
-              "hi": "लेख 500 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article500 — image 4",
-              "hi": "लेख 500 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article500 — image 5",
-              "hi": "लेख 500 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article500 — image 6",
-              "hi": "लेख 500 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article500 — image 7",
-              "hi": "लेख 500 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article500 — image 8",
-              "hi": "लेख 500 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article500 — image 9",
-              "hi": "लेख 500 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/10.jpg",
-            "alt": {
-              "en": "Article500 — image 10",
-              "hi": "लेख 500 — चित्र 10"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/11.jpg",
-            "alt": {
-              "en": "Article500 — image 11",
-              "hi": "लेख 500 — चित्र 11"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/12.jpg",
-            "alt": {
-              "en": "Article500 — image 12",
-              "hi": "लेख 500 — चित्र 12"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/13.jpg",
-            "alt": {
-              "en": "Article500 — image 13",
-              "hi": "लेख 500 — चित्र 13"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/14.jpg",
-            "alt": {
-              "en": "Article500 — image 14",
-              "hi": "लेख 500 — चित्र 14"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/15.jpg",
-            "alt": {
-              "en": "Article500 — image 15",
-              "hi": "लेख 500 — चित्र 15"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

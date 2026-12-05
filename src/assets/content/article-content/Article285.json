@@ -19,6 +19,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article285 — image 1",
+            "hi": "लेख 285 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "Instead of linking up the issue of discriminatory personal laws with community/minority identity, it needs to be seen in the context of the tremendous amount of work women do and the paltry rights they have in return. There is also need to look into the individual as well as collective struggles of women where inheritance, share in property, rights over the parental home, maintenance and control over common property resources have been the main areas of contest."
@@ -37,6 +54,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article285 — image 2",
+            "hi": "लेख 285 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "At the same time, all those years of hard labour within the house deprives women of any confidence or self esteem to even hope to begin a dignified life independently. The drudgery of housework leaves little scope to prepare for so-called ‘productive’ jobs, while that same unpaid labour is taken for granted by the family and society."
@@ -53,6 +87,23 @@
       "content": {
         "en": "Patriarchal power in the family stems from direct control over economic resources, where property goes down the male lineage. Over the centuries, every religion and society has kept the system entrenched through personal laws. In earlier times, women were hunted out of their villages as witches in order to prevent them from claiming their land rights - a practice is not yet dead. A modern day manifestation of the same patriarchal control is the abortion of female foetuses in hundreds, since daughters are viewed as a burden, and cost a fortune to be married off. The newly wed bride is burnt for unmet dowry demands and the man often remarries for a second dowry."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article285 — image 3",
+            "hi": "लेख 285 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -88,51 +139,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article285 — image 1",
-            "hi": "लेख 285 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article285 — image 2",
-            "hi": "लेख 285 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article285 — image 3",
-            "hi": "लेख 285 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -150,6 +156,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article285 — image 1",
+              "hi": "लेख 285 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "यह बहुत जरूरी है कि भेदभाव पर आधारित इन पारिवारिक कानूनों के विषय को अल्पसंख्यकों की साम्प्रदायिक पहचान के  मुद्दे से अलग रखा जाए और इसे औरतों द्वारा किए जाने वाले श्रम से जोड़ा जाए। यह भी जानना और समझना जरूरी है कि औरतों के बहुत से व्यक्तिगत और सामूहिक संघर्ष उत्तराधिकार, सम्पत्ति में हिस्से, पिता के घर में अधिकार, मुआवजे इत्यादि से जुड़े रहे है। यदि कोई औरत, चाहे वह किसी भी धर्म की हो, वर्षो घर के काम, पति, बच्चों और परिवार की देखभाल में गुजारने के बाद किन्ही भी कारणों से अलग रहना चाहती है तो वह पारिवारिक सम्पत्ति से अपने अधिकार से कुछ अधिक नहीं पा सकती। विकासशील और अत्यन्त पिछड़ी अर्थव्यवस्थाओं में औरतों पर काम का बोझा बहुत अधिक होता है क्योंकि रोजमर्रा की जरूरतों को पूरा करने के लिए केवल घर की पूरी जिम्मेवारी के साथ उन्हें अनेकों आर्थिक क्रियाओं मे ही लगना नहीं पड़ता बल्कि इन अर्थव्यवस्थाओं में लकड़ी, ईंधन, पानी, बिजली, जैसी न्यूनतम सुविधाओं के अभाव में औरतों को कड़ी मेहनत करनी पड़ती है। इस सबके बावजूद औरतों को सम्पत्ति और संसाधनों पर बराबर के अधिकार न मिलना उनके श्रम का अवमूल्यन है।"
@@ -162,10 +185,44 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article285 — image 2",
+              "hi": "लेख 285 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "जब तक औरतें अपने अधिकारों की मांग नहीं करती तब तक तो वे एक आदर्श पत्नी और बेटी की छवि में पूरी उतरती है।  लेकिन जैसे ही वे इस से बाहर निकल कर अपने हकों के लिए आवाज उठाती है, उनके रास्ते में सैंकड़ों रूकावटें पैदा की जाती है। उत्तराधिकार या गुजारे भत्ते के लिए दावा करने पर औरतें और अकेली पड़ जाती है और अपने हकों को पाने के लिए उन्हें लम्बी मुकदमेबाजी से गुजरना पड़ता है। न्यायालयों में पहुँच कर औरतों को पता चलता है कि उनके धार्मिक कानून उन्हें बहुत ही कम अधिकार देते हैं। जैसे कि सभी धार्मिक कानूनों में गुजारे भत्ते के नाम औरतों को बहुत ही थोड़ी सी राशि मिलती है। इसी प्रकार अगर वे तलाक की परिस्थिति में बच्चों को अपने साथ रखना चाहती है तो कानून उसका आधार उनके द्वारा की जाने वाली देख-भाल और पालन-पोषण न होकर उसकी बच्चों को पालने की योग्यता और उसका नैतिक चरित्र के सवाल महत्वपूर्ण हो जाते हैं। वैवाहिक सम्पत्ति, जिसको बनाने में पति-पत्नी दोनों का योगदान होता है, उसमें औरतों को कोई भी कानूनी हक प्राप्त नहीं है। इस प्रकार कोई भी कानून, चाहे किसी भी धर्म के हो, औरतों को पुरूषों पर निर्भर गृहिणी के रूप में ही देखते हैं, जो, अगर उस पर लगाई गई सीमाओं का विरोध करे तो उसे उसकी जगह दिखाना जरूरी है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article285 — image 3",
+              "hi": "लेख 285 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -199,51 +256,6 @@
             "content": {
               "hi": "इस का अर्थ यह नहीं है कि कानूनी समानता औरतों को उनकी शोषणकारी परिस्थितियों से छुटकारा दिला देगी। फिर भी ऐसे कानून जो औरतों को बराबरी के अधिकार देते है जिसके - माध्यम से समानता के उद्देश्य को प्राप्त किया जा सकता है।"
             }
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article285 — image 1",
-              "hi": "लेख 285 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article285 — image 2",
-              "hi": "लेख 285 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article285 — image 3",
-              "hi": "लेख 285 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
           }
         ]
       }

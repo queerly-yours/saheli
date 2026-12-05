@@ -37,6 +37,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article290 — image 1",
+            "hi": "लेख 290 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "WHY ARE WE SO ANGRY?"
@@ -83,23 +100,6 @@
       "content": {
         "en": "Such schemes are not just ill-conceived and biased, they are positively damaging for women. Such rhetoric is more dangerous in today's context of increasing violence against women, in the backdrop of increasing caste and religious tensions. The need of the hour, is for a serious and renewed commitment to the implementation of law and justice to ensure the safety of women."
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article290 — image 1",
-            "hi": "लेख 290 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -139,6 +139,23 @@
         "content": {
           "hi": "इसके अतिरिक्त, यदि महिला अपराधी के खिलाफ मुकदमा दायर करे तो अदालत के फैसले तक जीआईसी के मुआवज़ा देने की संभावना नहीं है। मामला वर्षों तक ऊँची अदालतों में जा सकता है और तब तक कंपनी भुगतान से इनकार करती रहेगी। इसलिए जीआईसी से आर्थिक मुआवज़ा पाने की थोड़ी भी इच्छा होने पर पीड़िता मुकदमा दर्ज कराने से बचेगी और अपराधी को सज़ा नहीं होगी। इस प्रकार बीमा योजना की घोषणा वास्तव में यह धारणा बना सकती है कि बलात्कारी को परिणामों की कम चिंता करनी चाहिए।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article290 — image 1",
+              "hi": "लेख 290 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -187,23 +204,6 @@
         "content": {
           "hi": "ऐसी योजनाएँ केवल गलत सोच और पक्षपात पर आधारित नहीं हैं; वे महिलाओं के लिए सीधे नुकसानदेह हैं। बढ़ते जातिगत और धार्मिक तनावों की पृष्ठभूमि में महिलाओं के खिलाफ बढ़ती हिंसा के आज के संदर्भ में ऐसी बयानबाज़ी अधिक खतरनाक है। समय की माँग महिलाओं की सुरक्षा सुनिश्चित करने के लिए कानून और न्याय लागू करने की गंभीर और नई प्रतिबद्धता है।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article290 — image 1",
-              "hi": "लेख 290 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

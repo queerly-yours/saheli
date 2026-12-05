@@ -22,6 +22,34 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article163 — image 3",
+            "hi": "लेख 163 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article163 — newsletter illustration 4",
+            "hi": "लेख 163 — पत्रिका का चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "This multitude of interests, differing work inputs, the identity of members, informal power differences and the question of foreign funds brought things to a head. We had lengthy review meetings. It was clear that members who had opted to work outside, were seeing Saheli as limited in some ways, while the others wanted the organization itself to evolve a larger perspective. There was no consensus and we had to take majority decisions. It was clear that now Saheli needed some cohesiveness, commonality of purpose and ideology, to move ahead. We made some decisions about the structure:",
@@ -58,6 +86,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article163 — newsletter illustration 5",
+            "hi": "लेख 163 — पत्रिका का चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "The impact of these decisions was somewhat paralysing at first but in two years time we have forged ahead as a much clearer organization. Working as a collective is still laborious but we have been able to stick to some values throughout.",
@@ -85,51 +130,6 @@
         "hi": "",
         "class": ""
       }
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article163 — image 3",
-            "hi": "लेख 163 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article163 — newsletter illustration 4",
-            "hi": "लेख 163 — पत्रिका का चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article163 — newsletter illustration 5",
-            "hi": "लेख 163 — पत्रिका का चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -158,6 +158,23 @@
         "content": {
           "hi": "काम करने की पद्धति हमारे लिए स्पष्ट थी और साथ ही यह भी स्पष्ट था कि हम सहेली की एक लम्बी योजना बनने व राजनैतिक विचार तथा विभिन्न मुद्दों पर एक मत होने का इंतजार नहीं करेंगे। काम के दौरान अपने अनुभव से ये बातें स्पष्ट होती रहेंगी। शुरुआत में हमारे बीच एक ही सहमति थी - वह यह कि हम एक सहारा देने वाले ग्रुप के रूप में काम करेंगे। इसलिए दो साल तक हमने सहेली का पंजीकरण भी नहीं कराया। इसी तरह जब हमने दिल्ली में स्वतंत्र नारी आंदोलन की आवाज गुल होते देखी तो हमने अपने कार्य को एक परिप्रेक्ष्य के साथ जोड़े रखने के लिए आंदोलनों में भागीदारी शुरू की। वैसे शुरू से ही हम सबको स्पष्ट था कि सहेली संकटग्रस्त महिलाओं की मदद से अपने काम शुरू कर रही है पर यह उसके काम की सीमा नहीं है, न ही हम सदस्याएँ व्यक्तिगत रूप से इस काम तक सीमित रहना चाहती थीं। इसलिए पहले से ही हम अपनी समझ लोगों के बीच पहुँचाने के लिए स्कूल, कालिज, बस्ती इत्यादि में जाते रहे। विभिन्न विषयों पर चर्चा के ग्रुप सहेली में शुरू हुए। पर एक सुप्रीम कोर्ट के केस से हमें अचानक बहुत ख्याति मिली, पर यह हमारे एक ही स्वरूप - संकटग्रस्त महिलाओं की मदद - को विख्यात कर गई। और इससे पहले कि सहेली की पूरी व्याख्या हो पाती व हमारे दूसरे अंग विकसित हो पाते, हमारे पास बड़ी संख्या में औरतें मदद के लिए आने लगीं। इसके परिणाम स्वरूप हम काम में लिप्त हो गए। हमारे पास अब इतना समय नहीं था कि हम अपने संगठन का विकास सुचारु रूप से कर पाते। सहेली के इस सीमित रूप से लोगों को असंतुष्टि भी हुई क्योंकि हम सब दूसरे पहलुओं पर काम करने के लिए उत्सुक थे जैसे चेतना विकास, गलत कानूनों का विरोध इत्यादि। अच्छा तो यही रहता कि हम सब पहलुओं में संतुलन बनाए रखते हुए सहेली को विकसित कर पाते - क्योंकि इससे सदस्या विशेष व संगठन दोनों की ही जरूरतें पूरी हो जातीं। पर संगठन को विकसित करने के बदले कुछ सदस्याओं ने अन्य संगठनों के माध्यम से दूसरे पहलुओं पर काम करना शुरु कर दिया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article163 — image 1",
+              "hi": "लेख 163 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -207,6 +224,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article163 — image 2",
+              "hi": "लेख 163 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "पर आज हम दावे के साथ कह सकते हैं कि हमारे सब भय गलत निकले। दो साल से हमने अपनी समझ में एका करने का प्रयत्न किया है व आज सहेली का दृष्टिकोण काफी मामलों में बहुत स्पष्ट है। उन दिनों हम संगठनात्मक ढील के कारण एक ऐसे प्रोजेक्ट में फँस गए थे जो हमें संस्थागत पैसों पर अवलम्बित कर सकता था, अब हम उससे अलग होने में सफल हो गए हैं। आज सहेली की कौन सदस्या है व कौन सहेली में कितनी शक्ति लगा रही है यह स्पष्ट है। कई लोग अभियान विशेष से भर जुड़े रहना चाहते हैं।"
@@ -253,34 +287,6 @@
         "content": {
           "hi": "हमारी यही कोशिश रहेगी कि बड़ी संख्या में जागरूक पुरुष हमारे काम से हमारी संस्था से जुड़े।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article163 — image 1",
-              "hi": "लेख 163 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article163 — image 2",
-              "hi": "लेख 163 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }

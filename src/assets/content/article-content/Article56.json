@@ -48,6 +48,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article56 — image 1",
+            "hi": "लेख 56 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -96,6 +113,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/2.jpg",
+          "alt": {
+            "en": "Article56 — image 2",
+            "hi": "लेख 56 — चित्र 2"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -184,6 +218,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/3.jpg",
+          "alt": {
+            "en": "Article56 — image 3",
+            "hi": "लेख 56 — चित्र 3"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -234,6 +285,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/4.jpg",
+          "alt": {
+            "en": "Article56 — image 4",
+            "hi": "लेख 56 — चित्र 4"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": {
         "en": "However, it is apparent that the violence on the young girls of Badaun and the public display of their bodies was intended to intimidate the lower castes and keep them under threat of further violence. Tragically, this incident has been followed by two more of a similar nature in other parts of Uttar Pradesh. In the latest development, the enquiry of the Badaun case has been handed over to the CBI after a directive by the UP High Court. The CBI has sought exhumation of the bodies for a fresh post mortem, and described the earlier one as ‘suspicious,’ raising questions on the investigations by the UP Police. However, all these administrative delays and setbacks have had a lasting impact on the case. With the arrival of the monsoons, the bodies have been submerged and hence can no longer be exhumed. With that, the possibility of justice in Badaun recedes even further."
@@ -256,6 +324,23 @@
       "content": {
         "en": "The brazenness with which Asaram eluded arrest, the alacrity with which Tejpal manipulated stories in the media while still in jail are just some examples. In the Badaun case, the investigation was actively sabotaged by the police and bureaucracy that tried to place the blame within the community. For instance, on 7 June, 2014 the DGP of Badaun told reporters that they could not rule out the possibility of ‘honour killings’, and insinuated that one of the girls ‘may not have been raped’ and that the violence could have been linked to a property dispute, thus trying to change the narrative away from caste based violence. These statements were in stark contrast to the medical reports confirming rape of both the girls, and these speculations were later found to be baseless. This pattern of denial of the role of caste domination and terming it a crime within the community has been consistently seen in the Haryana cases of rape and murder of Dalit girls."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article56 — image 5",
+            "hi": "लेख 56 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -321,6 +406,23 @@
       "content": {
         "en": "Several of the cases of sexual violence in Haryana also seem to suggest that upward mobility of lower caste communities is generating social anxiety among the dominant communities, which then asserts their power through violence on Dalit and backward caste women and girls. These are patterns of violence we have seen only too starkly in many other incidents of caste violence, like in Khairlanji."
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article56 — image 6",
+            "hi": "लेख 56 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -402,6 +504,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/7.jpg",
+          "alt": {
+            "en": "Article56 — image 7",
+            "hi": "लेख 56 — चित्र 7"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -531,6 +650,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/8.jpg",
+          "alt": {
+            "en": "Article56 — image 8",
+            "hi": "लेख 56 — चित्र 8"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -642,6 +778,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/9.jpg",
+          "alt": {
+            "en": "Article56 — image 9",
+            "hi": "लेख 56 — चित्र 9"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "subHeading",
@@ -794,6 +947,23 @@
           }
         ]
       }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/10.jpg",
+          "alt": {
+            "en": "Article56 — image 10",
+            "hi": "लेख 56 — चित्र 10"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraphCombo",
@@ -989,7 +1159,7 @@
         {
           "type": "subHeading",
           "content": {
-            "en": "Speak ! The Truth is Still Alive: Land, Caste and Sexual Violence on Dalit Girls & Women in Haryana 2014"
+            "en": "Speak! The Truth is Still Alive: Land, Caste and Sexual Violence on Dalit Girls & Women in Haryana 2014"
           }
         },
         {
@@ -1135,146 +1305,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article56 — image 1",
-            "hi": "लेख 56 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/2.jpg",
-          "alt": {
-            "en": "Article56 — image 2",
-            "hi": "लेख 56 — चित्र 2"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/3.jpg",
-          "alt": {
-            "en": "Article56 — image 3",
-            "hi": "लेख 56 — चित्र 3"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/4.jpg",
-          "alt": {
-            "en": "Article56 — image 4",
-            "hi": "लेख 56 — चित्र 4"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article56 — image 5",
-            "hi": "लेख 56 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article56 — image 6",
-            "hi": "लेख 56 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/7.jpg",
-          "alt": {
-            "en": "Article56 — image 7",
-            "hi": "लेख 56 — चित्र 7"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/8.jpg",
-          "alt": {
-            "en": "Article56 — image 8",
-            "hi": "लेख 56 — चित्र 8"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images",
-      "content": [
-        {
-          "type": "image",
-          "url": "/9.jpg",
-          "alt": {
-            "en": "Article56 — image 9",
-            "hi": "लेख 56 — चित्र 9"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/10.jpg",
-          "alt": {
-            "en": "Article56 — image 10",
-            "hi": "लेख 56 — चित्र 10"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -1282,7 +1312,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "पहले के कई अंकों की तरह यह सहेली न्यूज़लैटर भी अपनी निर्धारित तिथि से दूर है। दरअसल, बहुत ही दूर ! लेकिन जब भी इस अंक को निकलना था, यह तय था कि हम महिलाओं द्वारा यौन हिंसा के बढ़ते खतरे का सामना किए जाने, बर्बर अपराधों में बढ़त और उनके दोहराए जाने, अपराध करने वालों द्वारा अपनी शक्ति का उपयोग/दुरुपयोग, उनको माफ करने वालों और जिनका दायित्व है उन अपराधों को रोकना तथा उत्तरजीवियों (सर्वाइवर्स) को न्याय के लिए मदद करना, के बारे में काफी विस्तार से लिखेंगे। दिसम्बर 2012 में, दिल्ली में एक युवा छात्रा के सामूहिक बलात्कार एवं हत्या के बाद जन आक्रोश और महिला संगठनों द्वारा दबाव के कारण यूपीए सरकार ने न्यायमूर्ति वर्मा समिति की स्थापना की। इस समिति को महिलाओं पर यौन हिंसा के मुद्दे पर फिर से विचार करने, निवारण तंत्रों एवं महिलाओं की सुरक्षा के लिए प्रावधान बनाने के लिए सिफारिशें देने का काम सौंपा गया (सहेली न्यूज़लैटर के जनवरी-अगस्त 2013 के अंक में इन प्रक्रियाओं का विस्तृत वर्णन दिया गया है)। इसके नतीजे में यौन उत्पीड़न से संबंधित आपराधिक कानूनों में संशोधन किया गया और अब यह आपराधिक कानून संशोधन अधिनियम (सीएलए), 2013 के नाम से जाना जाता है।"
+          "hi": "पहले के कई अंकों की तरह यह सहेली न्यूज़लैटर भी अपनी निर्धारित तिथि से दूर है। दरअसल, बहुत ही दूर! लेकिन जब भी इस अंक को निकलना था, यह तय था कि हम महिलाओं द्वारा यौन हिंसा के बढ़ते खतरे का सामना किए जाने, बर्बर अपराधों में बढ़त और उनके दोहराए जाने, अपराध करने वालों द्वारा अपनी शक्ति का उपयोग/दुरुपयोग, उनको माफ करने वालों और जिनका दायित्व है उन अपराधों को रोकना तथा उत्तरजीवियों (सर्वाइवर्स) को न्याय के लिए मदद करना, के बारे में काफी विस्तार से लिखेंगे। दिसम्बर 2012 में, दिल्ली में एक युवा छात्रा के सामूहिक बलात्कार एवं हत्या के बाद जन आक्रोश और महिला संगठनों द्वारा दबाव के कारण यूपीए सरकार ने न्यायमूर्ति वर्मा समिति की स्थापना की। इस समिति को महिलाओं पर यौन हिंसा के मुद्दे पर फिर से विचार करने, निवारण तंत्रों एवं महिलाओं की सुरक्षा के लिए प्रावधान बनाने के लिए सिफारिशें देने का काम सौंपा गया (सहेली न्यूज़लैटर के जनवरी-अगस्त 2013 के अंक में इन प्रक्रियाओं का विस्तृत वर्णन दिया गया है)। इसके नतीजे में यौन उत्पीड़न से संबंधित आपराधिक कानूनों में संशोधन किया गया और अब यह आपराधिक कानून संशोधन अधिनियम (सीएलए), 2013 के नाम से जाना जाता है।"
         }
       },
       {
@@ -1324,6 +1354,23 @@
         "content": {
           "hi": "अपने खिलाफ इतने गंभीर आरोप लगाए जाने के बावजूद, आसाराम ने गिरफ्तारी से बचने के लिए खुद को एक अन्य आश्रम (इन्दौर) में बंद कर लिया, जबकि बाहर उसके 'भक्त',  पत्रकारों और पुलिस से भिड़ गए। अंत में वह जोधपुर पुलिस द्वारा गिरफ्तार कर लिया गया। और अपराध से पहले आसाराम के पास उस लड़की को ले जाने वाले उसके अंगरक्षक तथा जोधपुर छात्रावास की वार्डन, दोनों ने अपने आप को पुलिस के हवाले कर दिया। इस समय आसाराम और चार अन्यों के खिलाफ मामलों की प्रक्रिया जोधपुर के जिला एवं सत्र न्यायालयों में चल रही है। मामले से संबंधित हाल ही की सबसे परेशान करने वाली खबर है कि अभियोजन पक्ष के एक प्रमुख गवाह अमृत प्रजापति, जो आसाराम के एक पूर्व सहयोगी व आयुर्वेद चिकित्सक थे, की मई 2014 को राजकोट में दो अज्ञात हमलावरों द्वारा उनपर हमला करने के बाद अहमदाबाद में मृत्यु हो गई है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article56 — image 1",
+              "hi": "लेख 56 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraphCombo",
@@ -1376,6 +1423,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/2.jpg",
+            "alt": {
+              "en": "Article56 — image 2",
+              "hi": "लेख 56 — चित्र 2"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "तेजपाल को गोवा में गिरफ्तार किया गया और भारतीय दण्ड संहिता की धाराओं 34, 376 एवं 376 (2) के तहत उसपर यौन उत्पीड़न व बलात्कार का मामला दर्ज किया गया। और पांच महीने बाद वह जमानत पर रिहा हो गया। लेकिन कार्यालय के भीतर उचित प्रतिक्रिया की कमी, कार्यस्थल पर यौन उत्पीड़न पर विशाखा दिशा निर्देशों के अनुसार शिकायत समिति के गठन की विफलता (दरअसल ऐसी समिति के अभाव) ने पूरे देश के मीडिया घरानों में फैले गहरे भ्रष्टाचार का पर्दाफाश किया। आखिरकार, द हिन्दू जैसे मीडिया के दफ़तरों ने निवारण और रोकथाम के लिए शिकायत समितियां गठित की। इस महिला सहित छः पत्रकारों और संपादकों ने तहलका से इस्तीफा दे दिया।"
@@ -1402,6 +1466,23 @@
             }
           ]
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/3.jpg",
+            "alt": {
+              "en": "Article56 — image 3",
+              "hi": "लेख 56 — चित्र 3"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1462,7 +1543,7 @@
                 {
                   "type": "text",
                   "class": "",
-                  "text": "सीएलए वैवाहिक बलात्कार को अपराध नहीं मानता क्योंकि ऐसी शिकायतों को शादी की संस्था के लिए खतरा माना जाता है ! शादीशुदा महिलाओं में से केवल उन्हीं को कानून के तहत रक्षा मिलती है जो अदालती फरमान या किसी अन्य कारण से अलग रहती हैं।"
+                  "text": "सीएलए वैवाहिक बलात्कार को अपराध नहीं मानता क्योंकि ऐसी शिकायतों को शादी की संस्था के लिए खतरा माना जाता है! शादीशुदा महिलाओं में से केवल उन्हीं को कानून के तहत रक्षा मिलती है जो अदालती फरमान या किसी अन्य कारण से अलग रहती हैं।"
                 },
                 {
                   "type": "text",
@@ -1565,6 +1646,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/4.jpg",
+            "alt": {
+              "en": "Article56 — image 4",
+              "hi": "लेख 56 — चित्र 4"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "भगाणा मामले में गांव के सरपंच के रिश्तेदारों की सामूहिक बलात्कार में भागीदारी स्पष्ट थी जब सरपंच ने उत्तरजीवियों के परिवार को उनके ठिकाने के बारे में सूचना होने का संकेत दिया। यह केवल उसे अपराध में सहयोगी ही नहीं ठहराता, बल्कि नतीजे से डरे बिना उत्तरजीवियों को धमकाना, उसकी भागीदारी बढ़ा देता है। फिर भी उस पर किसी भी तरह का आरोप नहीं लगाया गया।"
@@ -1601,6 +1699,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/5.jpg",
+            "alt": {
+              "en": "Article56 — image 5",
+              "hi": "लेख 56 — चित्र 5"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "हरियाणा में यौन हिंसा के कई मामले भी यही संकेत देते नज़र आते हैं कि निचली जाति के समुदायों की ऊपर की ओर गतिशीलता प्रभुत्वशाली समुदायों में सामाजिक चिंता पैदा कर रही है जो फिर दलित और पिछड़ी जाति की महिलाओं एवं लड़कियों पर हिंसा के माध्यम से अपनी शक्ति/सत्ता का अधिकार जताता है। ये हिंसा के नमूने हैं जिन्हें हम जाति हिंसा के कई अन्य मामलों में स्पष्ट रूप से देख चुके हैं, जैसे कि खैरलांजी में।"
@@ -1629,6 +1744,23 @@
         "content": {
           "hi": "ऊपर चर्चित किए मामलों में मीडिया की भूमिका अलग-अलग रही - कुछ मामलों में पूरी तरह से खामोश रहना और कुछ को बहुत अधिक सनसनीखेज़ बनाना - जिसकी जांच करने की ज़रूरत है। बदायूं जैसे 'उत्तेजक' अपराधों के अपवाद के अलावा जाति आधारित हिंसा के पीड़ितों की आवाज़ सुनना लगभग असंभव होती है, चाहे वे गांवों में हों या कस्बों में या फिर दिल्ली में जन्तर मन्तर में हाल ही के मामलों में यह भी देखा गया है कि हमलों के बारे में कुछ ज़्यादा ही विवरण दिया जाता है, नाटकीय व सजीव ढंग से उनकी नकल बना कर बार-बार प्रदर्शित किया जाता है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/6.jpg",
+            "alt": {
+              "en": "Article56 — image 6",
+              "hi": "लेख 56 — चित्र 6"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -1785,6 +1917,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/7.jpg",
+            "alt": {
+              "en": "Article56 — image 7",
+              "hi": "लेख 56 — चित्र 7"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "subHeading",
         "content": {
           "hi": "यौन हिंसा और राजनीतिक तंत्रः अलग-अलग राजनैतिक दल, पितृसत्ता के नाम पर एकजुट"
@@ -1821,6 +1970,23 @@
         }
       },
       {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/8.jpg",
+            "alt": {
+              "en": "Article56 — image 8",
+              "hi": "लेख 56 — चित्र 8"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "फिर छत्तीसगढ़ राज्य महिला आयोग की अध्यक्ष, विभा राव कहती हैं, “महिलाएं अपने शरीर का प्रदर्शन करती हैं और विभिन्न अश्लील कार्य करती हैं। महिलाएं अनजान हैं कि (उनके कार्य) किस तरह के संदेश पैदा करते हैं।\" वहीं सीबीआई के निदेशक रंजीत सिन्हा ने, खेलों में सट्टेबाज़ी को वैध करने के लिए मामला पेश करते हुए तर्क दिया, \"अगर आप बलात्कार रोक नहीं सकते, उसका आनंद लें।\""
@@ -1843,6 +2009,23 @@
         "content": {
           "hi": "एनएचआरसी ने सरकार को कारण बताओ नोटिस जारी किया और जांच के बाद कहा कि \"अफ्रीकी महिलाओं को गलत तरीके से रोका गया और उनकी किसी भी गलती के बिना उनको अपमानित किया गया क्योंकि उनके कब्ज़े में कोई नशीले पदार्थ नहीं पाए गए थे। गंभीर परिणामों की धमकी के साथ उन्हें नस्लवादी छींटाकशी, हमले, अपमान, दुर्व्यवहार तथा छेड़छाड़ का पात्र बनाया गया।\" हालांकि खिरकी और दिल्ली शहर के कई अन्य इलाकों में अफ्रीकी निवासियों के खिलाफ ध्रुवीकरण हो गया, फिर भी खिरकी में कम से कम “ अन्तरराष्ट्रीय खिरकी महोत्सव\" के ज़रिये अपनी विविधता की पुनःस्थापित करने का प्रयास किया गया। इस महोत्सव का आयोजन खिरकी एक्सटेंशन के विभिन्न नृजातीय समूहों, नाइजीरिया, युगांडा, आइवरी कोस्ट और मणिपुर एवं केरल से आए निवासियो ने किया, जिसमें स्थानीय लोगों को शामिल करने के लिए संगीत, नृत्य खाने का भी प्रबंध किया गया।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/9.jpg",
+            "alt": {
+              "en": "Article56 — image 9",
+              "hi": "लेख 56 — चित्र 9"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -1887,144 +2070,9 @@
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "महिला एवं बाल विकास मंत्रालय को एक संयुक्त जवाब में, सिटिजन्स कलेक्टिव अगेन्स्ट सेक्शुअल असॉल्ट (सीसीएसए-जिसका सहेली भी एक हिस्सा है) ने तर्क दिया कि “हिंसा को एक ढांचागत मुद्दे के रूप में समझना और संबोधित करना चाहिए जिसकी जड़ें सामाजिक संस्थाओं में गहरी जमी हुई हैं, ना कि केवल इस तरह कि कमज़ोर व्यक्तियों और समुदायों को अपने जीवनकाल में इसका सामना करना पड़ सकता है। लिंग आधारित हिंसा (महिलाओं के खिलाफ हिंसा के मुकाबले में) अधिक समावेशी है और सभी व्यक्तियों के खिलाफ हिंसा को संबोधित करती है, जिसमें महिलाएं, युवा लड़कियां एव लड़के और विपरीतलिंगी (ट्रान्सजेंडर) भी शामिल हैं। ओएससीसी को अलग इकाइयों के रूप में देखने के बजाय उन्हें सार्वजनिक अस्पतालों, सार्वजनिक स्वास्थ्य केंद्रों (पीएचसी) या शैक्षिक संस्थानों का हिस्सा होना चाहिए। साहित्य बताता है कि महिलाएं और लड़कियां एक नये केंद्र से मदद लेने के बजाय, किसी स्वास्थ्य कार्यकर्ता से मदद के लिए संपर्क करेंगी। (यह) महत्वपूर्ण है कि निर्भया केंद्रों के कामकाज की समीक्षा करने के लिए एक निष्पक्ष निगरानी समिति स्थापित करनी चाहिए।\""
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "जाहिर है कि कोई आसान समाधान नहीं हैं। हिंसा की प्रकृति, अपराधों की बर्बरता, संवेदनहीनता और स्त्री जाति के प्रति द्वेष जो हम आजकल देख रहे हैं, उसकी कोई मिसाल नहीं मिलती और विभिन्न स्तरों पर हस्तक्षेप की ज़रूरत है। लेकिन हम हाथ पर हाथ धरे बैठे नहीं रह सकते। अपने खुद के लिए और भविष्य की महिलाओं के लिए हमारे संघर्ष जारी रहेंगे।"
-        }
-      },
-      {
         "type": "imageCombo",
-        "class": "newsletter-images",
+        "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article56 — image 1",
-              "hi": "लेख 56 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/2.jpg",
-            "alt": {
-              "en": "Article56 — image 2",
-              "hi": "लेख 56 — चित्र 2"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/3.jpg",
-            "alt": {
-              "en": "Article56 — image 3",
-              "hi": "लेख 56 — चित्र 3"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/4.jpg",
-            "alt": {
-              "en": "Article56 — image 4",
-              "hi": "लेख 56 — चित्र 4"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/5.jpg",
-            "alt": {
-              "en": "Article56 — image 5",
-              "hi": "लेख 56 — चित्र 5"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/6.jpg",
-            "alt": {
-              "en": "Article56 — image 6",
-              "hi": "लेख 56 — चित्र 6"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/7.jpg",
-            "alt": {
-              "en": "Article56 — image 7",
-              "hi": "लेख 56 — चित्र 7"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
-          {
-            "type": "image",
-            "url": "/8.jpg",
-            "alt": {
-              "en": "Article56 — image 8",
-              "hi": "लेख 56 — चित्र 8"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images",
-        "content": [
-          {
-            "type": "image",
-            "url": "/9.jpg",
-            "alt": {
-              "en": "Article56 — image 9",
-              "hi": "लेख 56 — चित्र 9"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          },
           {
             "type": "image",
             "url": "/10.jpg",
@@ -2037,6 +2085,18 @@
             "creditType": "text"
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिला एवं बाल विकास मंत्रालय को एक संयुक्त जवाब में, सिटिजन्स कलेक्टिव अगेन्स्ट सेक्शुअल असॉल्ट (सीसीएसए-जिसका सहेली भी एक हिस्सा है) ने तर्क दिया कि “हिंसा को एक ढांचागत मुद्दे के रूप में समझना और संबोधित करना चाहिए जिसकी जड़ें सामाजिक संस्थाओं में गहरी जमी हुई हैं, ना कि केवल इस तरह कि कमज़ोर व्यक्तियों और समुदायों को अपने जीवनकाल में इसका सामना करना पड़ सकता है। लिंग आधारित हिंसा (महिलाओं के खिलाफ हिंसा के मुकाबले में) अधिक समावेशी है और सभी व्यक्तियों के खिलाफ हिंसा को संबोधित करती है, जिसमें महिलाएं, युवा लड़कियां एव लड़के और विपरीतलिंगी (ट्रान्सजेंडर) भी शामिल हैं। ओएससीसी को अलग इकाइयों के रूप में देखने के बजाय उन्हें सार्वजनिक अस्पतालों, सार्वजनिक स्वास्थ्य केंद्रों (पीएचसी) या शैक्षिक संस्थानों का हिस्सा होना चाहिए। साहित्य बताता है कि महिलाएं और लड़कियां एक नये केंद्र से मदद लेने के बजाय, किसी स्वास्थ्य कार्यकर्ता से मदद के लिए संपर्क करेंगी। (यह) महत्वपूर्ण है कि निर्भया केंद्रों के कामकाज की समीक्षा करने के लिए एक निष्पक्ष निगरानी समिति स्थापित करनी चाहिए।\""
+        }
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "जाहिर है कि कोई आसान समाधान नहीं हैं। हिंसा की प्रकृति, अपराधों की बर्बरता, संवेदनहीनता और स्त्री जाति के प्रति द्वेष जो हम आजकल देख रहे हैं, उसकी कोई मिसाल नहीं मिलती और विभिन्न स्तरों पर हस्तक्षेप की ज़रूरत है। लेकिन हम हाथ पर हाथ धरे बैठे नहीं रह सकते। अपने खुद के लिए और भविष्य की महिलाओं के लिए हमारे संघर्ष जारी रहेंगे।"
+        }
       }
     ]
   }

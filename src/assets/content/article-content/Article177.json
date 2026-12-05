@@ -7,6 +7,23 @@
       }
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "Article177 — image 1",
+            "hi": "लेख 177 — चित्र 1"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "subHeading",
       "content": {
         "en": "Press Release"
@@ -86,23 +103,6 @@
       },
       "start": 1,
       "markerType": "decimal"
-    },
-    {
-      "type": "imageCombo",
-      "class": "newsletter-images newsletter-single",
-      "content": [
-        {
-          "type": "image",
-          "url": "/1.jpg",
-          "alt": {
-            "en": "Article177 — image 1",
-            "hi": "लेख 177 — चित्र 1"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
     }
   ],
   "sectionsByLanguage": {
@@ -131,6 +131,23 @@
         "content": {
           "hi": "सांप्रदायिक हिंसा के खिलाफ कानून बनाने की माँग हमारे देश में बार-बार हुई नृशंस साम्प्रदायिक हिंसा से उठी है जिसमें औरतों के साथ बढ़ती हुई संख्या में अपराध हुए हैं पर सामुदायिक अपराधों को कभी दण्डित नहीं किया गया है।"
         }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single editorial-figure",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "Article177 — image 1",
+              "hi": "लेख 177 — चित्र 1"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
       },
       {
         "type": "paragraph",
@@ -197,23 +214,6 @@
           "hi": "विधेयक अपने मौजूदा स्वरुप में पारित हो जाता है तो यह मात्र न्याय दिलाने में असमर्थ ही नहीं रहेगा वरन उन लोगों से हाथ और मजबूत करेगा जो साम्प्रदयिक हिंसा आयोजित करते हैं व उसमे शामिल होते हैं। ऊपर से यौन अपराधों पर यह विधेयक अब भी खामोश है।"
         },
         "layout": "left"
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article177 — image 1",
-              "hi": "लेख 177 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       }
     ]
   }
