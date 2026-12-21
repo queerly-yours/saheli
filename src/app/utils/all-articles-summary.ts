@@ -9091,8 +9091,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9112,8 +9112,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [
       "7"
@@ -9135,8 +9135,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan – Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [
       "6",
@@ -9159,8 +9159,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2013 – Aug 2014",
-      "hi": "न्यूज़लेटर सितंबर 2013 - अगस्त 2014"
+      "en": "Newsletter Sep 2013–Aug 2014",
+      "hi": "न्यूज़लेटर सितंबर 2013–अगस्त 2014"
     },
     "categoryIdList": [
       "5"
@@ -9206,8 +9206,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9272,8 +9272,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2010",
-      "hi": "न्यूज़लेटर मई - अगस्त 2010"
+      "en": "Newsletter May–Aug 2010",
+      "hi": "न्यूज़लेटर मई–अगस्त 2010"
     },
     "categoryIdList": [
       "5"
@@ -9295,8 +9295,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [
       "5"
@@ -9318,8 +9318,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2003",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2003"
+      "en": "Newsletter Jan–Apr 2003",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9361,8 +9361,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9382,8 +9382,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष \n1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष \n1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9403,8 +9403,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2009",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2009"
+      "en": "Newsletter Jan–Apr 2009",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2009"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9449,8 +9449,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [
       "7"
@@ -9472,8 +9472,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [
       "7"
@@ -9496,8 +9496,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2013 – Aug 2014",
-      "hi": "न्यूज़लेटर सितंबर 2013 - अगस्त 2014"
+      "en": "Newsletter Sep 2013–Aug 2014",
+      "hi": "न्यूज़लेटर सितंबर 2013–अगस्त 2014"
     },
     "categoryIdList": [
       "7"
@@ -9520,8 +9520,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 - Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9541,8 +9541,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9563,8 +9563,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [
       "5"
@@ -9586,8 +9586,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9607,8 +9607,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2002",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2002"
+      "en": "Newsletter Jan–Apr 2002",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9624,13 +9624,13 @@ export const articlesSummary: articleList[] = [
       "hi": "परिचय"
     },
     "subtitle": {
-      "en": "SAHELI 1981 - 2006",
-      "hi": "सहेली 1981 - 2006"
+      "en": "SAHELI 1981–2006",
+      "hi": "सहेली 1981–2006"
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "सहेली 1981 - 2006"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "सहेली 1981–2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9650,8 +9650,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2009",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2009"
+      "en": "Newsletter Jan–Apr 2009",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2009"
     },
     "categoryIdList": [
       "7"
@@ -9674,8 +9674,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9687,7 +9687,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article28",
     "title": {
-      "en": "Anti - Sati Signature Campaign",
+      "en": "Anti-Sati Signature Campaign",
       "hi": "सती विरोधी हस्ताक्षर अभियान"
     },
     "subtitle": {
@@ -9717,8 +9717,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 – Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [
       "7"
@@ -9741,8 +9741,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9755,7 +9755,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article31",
     "title": {
       "en": "ARMED FORCES (SPECIAL POWERS) ACT",
-      "hi": "साथ - साथ सफ़र में"
+      "hi": "साथ-साथ सफ़र में"
     },
     "subtitle": {
       "en": "THE STRUGGLE CONTINUES",
@@ -9763,8 +9763,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [
       "7"
@@ -9787,8 +9787,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2009",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2009"
+      "en": "Newsletter Jan–Apr 2009",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2009"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9809,8 +9809,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9874,8 +9874,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9908,7 +9908,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article38",
     "title": {
-      "en": "BEDSHEETS FOR THE ‘COVER - UP BUREAU OF INDIA’ - THE CBI",
+      "en": "BEDSHEETS FOR THE ‘COVER-UP BUREAU OF INDIA’ - THE CBI",
       "hi": "सी. बी. आई. को मुँह छिपाने के लिए चादरों का उपहार"
     },
     "subtitle": {
@@ -9917,8 +9917,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [
       "7"
@@ -9941,8 +9941,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2006",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2006"
+      "en": "Newsletter Jan–Apr 2006",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -9962,8 +9962,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2004",
-      "hi": "न्यूज़लेटर मई - अगस्त 2004"
+      "en": "Newsletter May–Aug 2004",
+      "hi": "न्यूज़लेटर मई–अगस्त 2004"
     },
     "categoryIdList": [
       "7"
@@ -9985,8 +9985,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2002",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2002"
+      "en": "Newsletter Jan–Apr 2002",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10007,8 +10007,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10029,7 +10029,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10066,12 +10066,12 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "A report on the first two national level meetings",
-      "hi": "पहले दो राष्ट्र - स्तरीय बैठकों का लेखा - जोखा"
+      "hi": "पहले दो राष्ट्र-स्तरीय बैठकों का लेखा-जोखा"
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 – Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [
       "7"
@@ -10095,7 +10095,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [
       "7"
@@ -10118,8 +10118,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2002",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2002"
+      "en": "Newsletter Sep–Dec 2002",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10139,8 +10139,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10200,7 +10200,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article51",
     "title": {
       "en": "CASE OF SEXUAL HARASSMENT IN AN NGO",
-      "hi": "एक गैर सरकारी संसथान में योन - उत्पीड़न का मामला"
+      "hi": "एक गैर सरकारी संसथान में योन-उत्पीड़न का मामला"
     },
     "subtitle": {
       "en": "No Negotiation On Women’s Right To A Safe Workplace",
@@ -10220,7 +10220,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article52",
     "title": {
-      "en": "Caste - ing the Vote",
+      "en": "Caste-ing the Vote",
       "hi": "जाति आधारित राजनीति"
     },
     "subtitle": {
@@ -10229,8 +10229,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [
       "6",
@@ -10264,7 +10264,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article54",
     "title": {
       "en": "CELEBRATING AMONG A ‘FORUM’ OF FRIENDS AND FELLOW FEMINISTS",
-      "hi": "साथ - साथ सफ़र में"
+      "hi": "साथ-साथ सफ़र में"
     },
     "subtitle": {
       "en": "",
@@ -10272,8 +10272,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10294,8 +10294,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 - Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10315,8 +10315,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2013 – Aug 2014",
-      "hi": "न्यूज़लेटर सितंबर 2013 - अगस्त 2014"
+      "en": "Newsletter Sep 2013–Aug 2014",
+      "hi": "न्यूज़लेटर सितंबर 2013–अगस्त 2014"
     },
     "categoryIdList": [
       "6"
@@ -10360,8 +10360,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2003",
-      "hi": "न्यूज़लेटर मई - अगस्त 2003"
+      "en": "Newsletter May–Aug 2003",
+      "hi": "न्यूज़लेटर मई–अगस्त 2003"
     },
     "categoryIdList": [
       "6"
@@ -10383,8 +10383,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2006",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2006"
+      "en": "Newsletter Jan–Apr 2006",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10405,7 +10405,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "1988"
     },
     "categoryIdList": [],
@@ -10471,8 +10471,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10493,8 +10493,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10530,13 +10530,13 @@ export const articlesSummary: articleList[] = [
       "hi": "समकालीन हरियाणा में अंतर्जातीय सम्बन्ध"
     },
     "subtitle": {
-      "en": "INTER - CASTE RELATIONSHIPS IN CONTEMPORARY HARYANA",
+      "en": "INTER-CASTE RELATIONSHIPS IN CONTEMPORARY HARYANA",
       "hi": "एक आम सभा"
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2003",
-      "hi": "न्यूज़लेटर मई - अगस्त 2003"
+      "en": "Newsletter May–Aug 2003",
+      "hi": "न्यूज़लेटर मई–अगस्त 2003"
     },
     "categoryIdList": [
       "6"
@@ -10558,8 +10558,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2010",
-      "hi": "न्यूज़लेटर मई - अगस्त 2010"
+      "en": "Newsletter May–Aug 2010",
+      "hi": "न्यूज़लेटर मई–अगस्त 2010"
     },
     "categoryIdList": [
       "6"
@@ -10581,8 +10581,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2004",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2004"
+      "en": "Newsletter Jan–Apr 2004",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2004"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10603,8 +10603,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [
       "5",
@@ -10627,8 +10627,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2002",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2002"
+      "en": "Newsletter Sep–Dec 2002",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2002"
     },
     "categoryIdList": [
       "7",
@@ -10643,7 +10643,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article71",
     "title": {
-      "en": "DECLARATION OF COMILLA – FINNRAGE - UBINIG CONFERENCE ON HEALTH",
+      "en": "DECLARATION OF COMILLA – FINNRAGE-UBINIG CONFERENCE ON HEALTH",
       "hi": "कोमिल्ला घोषणा :"
     },
     "subtitle": {
@@ -10695,8 +10695,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [
       "5"
@@ -10716,8 +10716,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 – Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [
       "7"
@@ -10740,8 +10740,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [
       "5"
@@ -10761,8 +10761,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [
       "5"
@@ -10782,8 +10782,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [
       "7"
@@ -10797,7 +10797,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article78",
     "title": {
       "en": "Women’s Movement and Our Troubled Relationship with Prostitution",
-      "hi": "वेश्या - वृति और महिला आन्दोलन"
+      "hi": "वेश्या-वृति और महिला आन्दोलन"
     },
     "subtitle": {
       "en": "A Dialogue on Saheli Day",
@@ -10805,8 +10805,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2004",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2004"
+      "en": "Newsletter Sep–Dec 2004",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2004"
     },
     "categoryIdList": [
       "9",
@@ -10829,8 +10829,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2004",
-      "hi": "न्यूज़लेटर मई - अगस्त  2004"
+      "en": "Newsletter May–Aug 2004",
+      "hi": "न्यूज़लेटर मई–अगस्त  2004"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10841,7 +10841,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article81",
     "title": {
-      "en": "E - ACTIVISM",
+      "en": "E-ACTIVISM",
       "hi": "ई - सक्रियतावाद"
     },
     "subtitle": {
@@ -10850,8 +10850,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10872,7 +10872,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10911,12 +10911,12 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "A Pre Election Citizen’s Campaign",
-      "hi": "चुनाव - पूर्व नागरिकों द्वारा अभियान"
+      "hi": "चुनाव-पूर्व नागरिकों द्वारा अभियान"
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2013 - Aug 2014",
-      "hi": "न्यूज़लेटर सितंबर 2013 - अगस्त 2014"
+      "en": "Newsletter Sep 2013–Aug 2014",
+      "hi": "न्यूज़लेटर सितंबर 2013–अगस्त 2014"
     },
     "categoryIdList": [
       "9"
@@ -10960,8 +10960,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -10982,7 +10982,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "1988"
     },
     "categoryIdList": [],
@@ -11045,12 +11045,12 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "QUESTIONS THAT REFUSE TO REST IN PEACE",
-      "hi": "बार - बार उठते सवाल"
+      "hi": "बार-बार उठते सवाल"
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 - Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [
       "9"
@@ -11097,8 +11097,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11119,8 +11119,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 - Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [
       "9"
@@ -11135,8 +11135,8 @@ export const articlesSummary: articleList[] = [
       "hi": "भारत में महिला आन्दोलनों पर पांचवा राष्ट्रीय सम्मेलन :"
     },
     "subtitle": {
-      "en": "TIRUPATI 23 - 26 January, 1994",
-      "hi": "तिरुपति, 23 - 26 जनवरी 1994."
+      "en": "TIRUPATI 23–26 January, 1994",
+      "hi": "तिरुपति, 23–26 जनवरी 1994."
     },
     "decade": "1990s",
     "publishedDate": {
@@ -11161,8 +11161,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11182,8 +11182,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11225,8 +11225,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2010",
-      "hi": "न्यूज़लेटर मई - अगस्त 2010"
+      "en": "Newsletter May–Aug 2010",
+      "hi": "न्यूज़लेटर मई–अगस्त 2010"
     },
     "categoryIdList": [
       "7"
@@ -11248,8 +11248,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11269,8 +11269,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2004",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2004"
+      "en": "Newsletter Sep–Dec 2004",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2004"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11311,8 +11311,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "9 अगस्त 1981 - 9 अगस्त 2006"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "9 अगस्त 1981–9 अगस्त 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11332,7 +11332,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "1988 सहेली"
     },
     "categoryIdList": [],
@@ -11353,8 +11353,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2013 – Aug 2014",
-      "hi": "न्यूज़लेटर सितंबर 2013 - अगस्त 2014"
+      "en": "Newsletter Sep 2013–Aug 2014",
+      "hi": "न्यूज़लेटर सितंबर 2013–अगस्त 2014"
     },
     "categoryIdList": [
       "9",
@@ -11366,7 +11366,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article105",
     "title": {
-      "en": "GOVERNMENT APATHY RE - VISITED",
+      "en": "GOVERNMENT APATHY RE-VISITED",
       "hi": "सरकारी बेरहमी से एकबार फिर रूबरू"
     },
     "subtitle": {
@@ -11375,8 +11375,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11397,8 +11397,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2005",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2005"
+      "en": "Newsletter Jan–Apr 2005",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2005"
     },
     "categoryIdList": [
       "7"
@@ -11421,8 +11421,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11444,8 +11444,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [
       "7"
@@ -11468,8 +11468,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "9 अगस्त 1981 - 9 अगस्त 2006"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "9 अगस्त 1981–9 अगस्त 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11481,7 +11481,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article110",
     "title": {
       "en": "HAZARDOUS CONTRACEPTIVES",
-      "hi": "गर्भ - निरोधक शोध"
+      "hi": "गर्भ-निरोधक शोध"
     },
     "subtitle": {
       "en": "Targetting the womman of the world",
@@ -11490,7 +11490,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "In Solidarity Souvenir 1995",
-      "hi": "सहेली 1981 - 1995 \nनारी मुक्ति की ओर"
+      "hi": "सहेली 1981–1995 \nनारी मुक्ति की ओर"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11536,8 +11536,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2005",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2005"
+      "en": "Newsletter Jan–Apr 2005",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11558,8 +11558,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11601,8 +11601,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2003",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2002"
+      "en": "Newsletter Sep–Dec 2003",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2002"
     },
     "categoryIdList": [
       "7"
@@ -11650,8 +11650,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2003",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2003"
+      "en": "Newsletter Jan–Apr 2003",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11684,8 +11684,8 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article119",
     "title": {
-      "en": "INTERESTING DEBATES ON INTERSEX - NESS",
-      "hi": "अंतर्लिंगी - पन  पर रोचक चर्चा"
+      "en": "INTERESTING DEBATES ON INTERSEX-NESS",
+      "hi": "अंतर्लिंगी-पन  पर रोचक चर्चा"
     },
     "subtitle": {
       "en": "A joint statement",
@@ -11693,8 +11693,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 - Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [
       "5",
@@ -11738,8 +11738,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [
       "7"
@@ -11763,8 +11763,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2003",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2003"
+      "en": "Newsletter Jan–Apr 2003",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11784,8 +11784,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2009",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2009"
+      "en": "Newsletter Jan–Apr 2009",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2009"
     },
     "categoryIdList": [
       "6",
@@ -11808,8 +11808,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [
       "5"
@@ -11831,8 +11831,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11845,7 +11845,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article126",
     "title": {
       "en": "LAW AGAINST SEX DETERMINATION",
-      "hi": "लिंग - जांच नियंत्रण कानून"
+      "hi": "लिंग-जांच नियंत्रण कानून"
     },
     "subtitle": {
       "en": "Another Paper Tiger",
@@ -11854,7 +11854,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "In Solidarity Souvenir 1995",
-      "hi": "सहेली 1981 - 1995 \nनारी मुक्ति की ओर"
+      "hi": "सहेली 1981–1995 \nनारी मुक्ति की ओर"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11867,7 +11867,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article127",
     "title": {
       "en": "LAW ON SEX DETERMINATION: AMENDMENTS & DEVELOPMENTS",
-      "hi": "लिंग - जांच पद्धतियां सम्बन्धी विधेयक  में  संशोधन"
+      "hi": "लिंग-जांच पद्धतियां सम्बन्धी विधेयक  में  संशोधन"
     },
     "subtitle": {
       "en": "More teeth to the PNDT Act: Favourable changes on the Anvil",
@@ -11875,8 +11875,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11919,8 +11919,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11941,8 +11941,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2002",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2002"
+      "en": "Newsletter Jan–Apr 2002",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -11963,7 +11963,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "सहेली  1988"
     },
     "categoryIdList": [],
@@ -11984,7 +11984,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "सहेली  1988"
     },
     "categoryIdList": [],
@@ -12019,7 +12019,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article134",
     "title": {
       "en": "MANY MEANS TO MAKE DISSENT UNLAWFUL",
-      "hi": "विरोध को गैर - कानूनी करार देने के अनेको तरीकें"
+      "hi": "विरोध को गैर-कानूनी करार देने के अनेको तरीकें"
     },
     "subtitle": {
       "en": "Unlawful Activities (Prevention) Amendment Act, 2008 and National Investigation Agency Bill, 2008",
@@ -12027,8 +12027,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2009",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2009"
+      "en": "Newsletter Jan–Apr 2009",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2009"
     },
     "categoryIdList": [
       "7"
@@ -12042,7 +12042,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article135",
     "title": {
-      "en": "DALIT WOMEN’S MOVEMENT AND RIGHT - WING MOBILISATION?",
+      "en": "DALIT WOMEN’S MOVEMENT AND RIGHT-WING MOBILISATION?",
       "hi": "दलित महिला आंदोलन और दक्षिणपंथी लामबंदी"
     },
     "subtitle": {
@@ -12051,8 +12051,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2002",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2002"
+      "en": "Newsletter Sep–Dec 2002",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2002"
     },
     "categoryIdList": [
       "6"
@@ -12074,8 +12074,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [
       "7"
@@ -12098,8 +12098,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12120,8 +12120,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12142,8 +12142,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 – Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [
       "7"
@@ -12166,8 +12166,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 - Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12179,7 +12179,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article141",
     "title": {
       "en": "Dealing with sexual harassment: Misplaced Morality",
-      "hi": "नैतिकता में उलझा यौन - उत्पीड़न का मामला"
+      "hi": "नैतिकता में उलझा यौन-उत्पीड़न का मामला"
     },
     "subtitle": {
       "en": "A Saheli Critique of the Complaints Committee, Report and Action Taken by Chintan, Delhi",
@@ -12187,8 +12187,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12208,8 +12208,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2009",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2009"
+      "en": "Newsletter Jan–Apr 2009",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2009"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12230,8 +12230,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2002",
-      "hi": "न्यूज़लेटर  मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर  मई–अगस्त 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12273,8 +12273,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [
       "6"
@@ -12294,8 +12294,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [
       "7"
@@ -12354,7 +12354,7 @@ export const articlesSummary: articleList[] = [
       "hi": "राष्ट्रीय सम्मेलन: भारत में स्वायत्त महिला आंदोलन के लिए दृष्टिकोण"
     },
     "subtitle": {
-      "en": "Perspectives for an Autonomous Women’s Movement in India. December 23 - 26th, 1985, Bombay",
+      "en": "Perspectives for an Autonomous Women’s Movement in India. December 23–26, 1985, Bombay",
       "hi": ""
     },
     "decade": "1980s",
@@ -12380,8 +12380,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2013 - Aug 2014",
-      "hi": "न्यूज़लेटर सितंबर 2013 - अगस्त 2014"
+      "en": "Newsletter Sep 2013–Aug 2014",
+      "hi": "न्यूज़लेटर सितंबर 2013–अगस्त 2014"
     },
     "categoryIdList": [
       "9"
@@ -12422,8 +12422,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2005",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2005"
+      "en": "Newsletter Jan–Apr 2005",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12487,8 +12487,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12509,8 +12509,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [
       "9"
@@ -12530,8 +12530,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "9 अगस्त 1981 - 9 अगस्त 2006"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "9 अगस्त 1981–9 अगस्त 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12551,7 +12551,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
+      "en": "25 Years’ Souvenir 1981–2006",
       "hi": ""
     },
     "categoryIdList": [],
@@ -12594,8 +12594,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2003",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2003"
+      "en": "Newsletter Sep–Dec 2003",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12610,7 +12610,7 @@ export const articlesSummary: articleList[] = [
       "hi": "सहेली में खुली बैठकें"
     },
     "subtitle": {
-      "en": "OPENING UP NEW ISSUES, RE - OPENING OLD DEBATES",
+      "en": "OPENING UP NEW ISSUES, RE-OPENING OLD DEBATES",
       "hi": "नयी मुददों पर रौशनी बहसों पर पुनर्विचार"
     },
     "decade": "2000s",
@@ -12637,8 +12637,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2010",
-      "hi": "न्यूज़लेटर मई - अगस्त 2010"
+      "en": "Newsletter May–Aug 2010",
+      "hi": "न्यूज़लेटर मई–अगस्त 2010"
     },
     "categoryIdList": [
       "5"
@@ -12660,7 +12660,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "सहेली  1988"
     },
     "categoryIdList": [],
@@ -12681,8 +12681,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [
       "6"
@@ -12702,8 +12702,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2005",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2005"
+      "en": "Newsletter Jan–Apr 2005",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2005"
     },
     "categoryIdList": [
       "6"
@@ -12725,7 +12725,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": ""
     },
     "categoryIdList": [],
@@ -12767,8 +12767,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "9 अगस्त 1981 - 9 अगस्त 2006"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "9 अगस्त 1981–9 अगस्त 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12830,8 +12830,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "9 अगस्त 1981 - 9 अगस्त 2006"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "9 अगस्त 1981–9 अगस्त 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12852,7 +12852,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "सहेली 1988"
     },
     "categoryIdList": [
@@ -12896,8 +12896,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2004",
-      "hi": "न्यूज़लेटर मई - अगस्त 2004"
+      "en": "Newsletter May–Aug 2004",
+      "hi": "न्यूज़लेटर मई–अगस्त 2004"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12918,7 +12918,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "In Solidarity Souvenir 1995",
-      "hi": "सहेली 1981 - 1995"
+      "hi": "सहेली 1981–1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12938,8 +12938,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2002",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2002"
+      "en": "Newsletter Sep–Dec 2002",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12962,8 +12962,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 – Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -12984,8 +12984,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2002",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2002"
+      "en": "Newsletter Jan–Apr 2002",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13006,7 +13006,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "सहेली 1988"
     },
     "categoryIdList": [
@@ -13020,7 +13020,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article180",
     "title": {
-      "en": "PROTEST AGAINST ICMR - SUPPORTED UNETHICAL MEDICAL RESEARCH",
+      "en": "PROTEST AGAINST ICMR-SUPPORTED UNETHICAL MEDICAL RESEARCH",
       "hi": "आइ. सी. एम्. आर् के समर्थन से चल रहे अनैतिक शोध के खिलाफ अभियान"
     },
     "subtitle": {
@@ -13051,8 +13051,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13072,8 +13072,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13114,8 +13114,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13136,8 +13136,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2004",
-      "hi": "न्यूज़लेटर मई - अगस्त 2004"
+      "en": "Newsletter May–Aug 2004",
+      "hi": "न्यूज़लेटर मई–अगस्त 2004"
     },
     "categoryIdList": [
       "7"
@@ -13159,8 +13159,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [
       "7"
@@ -13173,17 +13173,17 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article187",
     "title": {
-      "en": "RE - CREATING THE MAHUAL",
+      "en": "RE-CREATING THE MAHUAL",
       "hi": "फिर चले ‘माहौल’ बदलने"
     },
     "subtitle": {
       "en": "Saheli Play on Sexual Harassment",
-      "hi": "यौन - उत्पीड़न पर सहेली नाटक"
+      "hi": "यौन-उत्पीड़न पर सहेली नाटक"
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2005",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2005"
+      "en": "Newsletter Sep–Dec 2005",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13204,7 +13204,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "सहेली 1988"
     },
     "categoryIdList": [],
@@ -13247,8 +13247,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [
       "6"
@@ -13268,8 +13268,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2013 - Aug 2014",
-      "hi": "न्यूज़लेटर सितंबर 2013 - अगस्त 2014"
+      "en": "Newsletter Sep 2013–Aug 2014",
+      "hi": "न्यूज़लेटर सितंबर 2013–अगस्त 2014"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13289,8 +13289,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13310,8 +13310,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2003",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2003"
+      "en": "Newsletter Sep–Dec 2003",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2003"
     },
     "categoryIdList": [
       "5"
@@ -13328,8 +13328,8 @@ export const articlesSummary: articleList[] = [
       "hi": "एक ऐतिहासिक घटना की रिपोर्ट"
     },
     "subtitle": {
-      "en": "Net - En case comes to a close on 24 August 2000",
-      "hi": "नेट - एन मामला 24 अगस्त 2000 को समाप्त"
+      "en": "Net-En case comes to a close on 24 August 2000",
+      "hi": "नेट-एन मामला 24 अगस्त 2000 को समाप्त"
     },
     "decade": "2000s",
     "publishedDate": {
@@ -13375,8 +13375,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [
       "6"
@@ -13424,8 +13424,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2003",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2003"
+      "en": "Newsletter Jan–Apr 2003",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13445,8 +13445,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 - Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [
       "5"
@@ -13487,8 +13487,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13509,8 +13509,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [
       "6",
@@ -13579,7 +13579,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": "सहेली 1988"
     },
     "categoryIdList": [],
@@ -13639,7 +13639,7 @@ export const articlesSummary: articleList[] = [
       "hi": "7वां नारी मुक्ति संघर्ष सम्मलेन"
     },
     "subtitle": {
-      "en": "Session on Caste - Based Identities: Co - ordinated by Saheli, Sama and Cadam",
+      "en": "Session on Caste-Based Identities: Co-ordinated by Saheli, Sama and Cadam",
       "hi": "जाति आधारित पहचान सत्र - सहेली, समा और कदम द्वारा संचालित"
     },
     "decade": "2000s",
@@ -13668,7 +13668,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13689,8 +13689,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2003",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2003"
+      "en": "Newsletter Jan–Apr 2003",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13754,8 +13754,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13797,8 +13797,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2010",
-      "hi": "न्यूज़लेटर मई - अगस्त 2010"
+      "en": "Newsletter May–Aug 2010",
+      "hi": "न्यूज़लेटर मई–अगस्त 2010"
     },
     "categoryIdList": [
       "7"
@@ -13841,8 +13841,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 - Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [
       "7"
@@ -13860,13 +13860,13 @@ export const articlesSummary: articleList[] = [
       "hi": "फिर उठी पुराने सवालों पर बहस"
     },
     "subtitle": {
-      "en": "THE LAW COMMISSION AND SUPREME COURT RE - IGNITE THE UNIFORM CIVIL CODE DEBATE",
+      "en": "THE LAW COMMISSION AND SUPREME COURT RE-IGNITE THE UNIFORM CIVIL CODE DEBATE",
       "hi": "विधि आयोग और सर्वोच्च न्यायालय के द्वारा समान नागरिक संहिता पर फिर से बहस शुरु"
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13878,17 +13878,17 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article219",
     "title": {
-      "en": "STATEMENT AGAINST RE - INSTATEMENT OF POLICE OFFICERS ACCUSED IN THE SHOPIAN CASE",
+      "en": "STATEMENT AGAINST RE-INSTATEMENT OF POLICE OFFICERS ACCUSED IN THE SHOPIAN CASE",
       "hi": "शोपियाँ मामला"
     },
     "subtitle": {
-      "en": "STATEMENT AGAINST RE - INSTATEMENT OF ACCUSED POLICE OFFICERS",
+      "en": "STATEMENT AGAINST RE-INSTATEMENT OF ACCUSED POLICE OFFICERS",
       "hi": "दोषी पुलिस अधिकारियों की बहाली के खिलाफ वक्तव्य"
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [
       "7"
@@ -13910,8 +13910,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [
       "7"
@@ -13934,8 +13934,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2004",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2004"
+      "en": "Newsletter Jan–Apr 2004",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2004"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13955,8 +13955,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2003",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2003"
+      "en": "Newsletter Sep–Dec 2003",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -13971,7 +13971,7 @@ export const articlesSummary: articleList[] = [
       "hi": "दिल्ली की भयावह हिंसा का दोष महिलाओं और एनपीआर – सीएए – एनआरसी के सभी शांतिपूर्ण प्रदर्शनकारियों पर मढ़ने की शर्मनाक कोशिश बंद करो"
     },
     "subtitle": {
-      "en": "STATEMENT AGAINST PINNING THE BLAME FOR THE TERRIBLE VIOLENCE IN DELHI ON WOMEN AND ALL THE PEACEFUL PROTESTORS AGAINST NPR - CAA - NRC",
+      "en": "STATEMENT AGAINST PINNING THE BLAME FOR THE TERRIBLE VIOLENCE IN DELHI ON WOMEN AND ALL THE PEACEFUL PROTESTORS AGAINST NPR-CAA-NRC",
       "hi": ""
     },
     "decade": "2020s",
@@ -13999,8 +13999,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2003",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2003"
+      "en": "Newsletter Jan–Apr 2003",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14015,7 +14015,7 @@ export const articlesSummary: articleList[] = [
       "hi": "गर्भ निरोधक टीकों के विरुद्ध अभियान"
     },
     "subtitle": {
-      "en": "The Campaign Against Anti - Fertility Vaccines",
+      "en": "The Campaign Against Anti-Fertility Vaccines",
       "hi": ""
     },
     "decade": "1990s",
@@ -14041,8 +14041,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2004",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2004"
+      "en": "Newsletter Sep–Dec 2004",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2004"
     },
     "categoryIdList": [
       "9"
@@ -14062,8 +14062,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2004",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2004"
+      "en": "Newsletter Jan–Apr 2004",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2004"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14075,7 +14075,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article228",
     "title": {
       "en": "THE “CASEWORK” DEBATE in Saheli",
-      "hi": "सहेली में ‘केस - वर्क’ पर बहस"
+      "hi": "सहेली में ‘केस-वर्क’ पर बहस"
     },
     "subtitle": {
       "en": "",
@@ -14084,7 +14084,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "In Solidarity Souvenir 1995",
-      "hi": "सहेली 1981 - 1995 \nनारी मुक्ति की ओर"
+      "hi": "सहेली 1981–1995 \nनारी मुक्ति की ओर"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14146,8 +14146,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14167,8 +14167,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2006",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2006"
+      "en": "Newsletter Jan–Apr 2006",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14223,7 +14223,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article235",
     "title": {
-      "en": "THE CASE AGAINST NET - EN",
+      "en": "THE CASE AGAINST NET-EN",
       "hi": "नेट एन विरोधी अभियान"
     },
     "subtitle": {
@@ -14232,8 +14232,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
-      "hi": "स्मारिका 1981 - 1988"
+      "en": "7th Anniversary Souvenir 1981–1988",
+      "hi": "स्मारिका 1981–1988"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14275,8 +14275,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
-      "hi": "स्मारिका 1981 - 1988"
+      "en": "7th Anniversary Souvenir 1981–1988",
+      "hi": "स्मारिका 1981–1988"
     },
     "categoryIdList": [
       "9"
@@ -14308,8 +14308,8 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article239",
     "title": {
-      "en": "THE INDO - PAK HOSTILITIES",
-      "hi": "भारत - पाक शत्रुता: नागरिक युद्ध के खिलाफ बोलते हैं"
+      "en": "THE INDO-PAK HOSTILITIES",
+      "hi": "भारत-पाक शत्रुता: नागरिक युद्ध के खिलाफ बोलते हैं"
     },
     "subtitle": {
       "en": "Citizens speak out against the war",
@@ -14382,8 +14382,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 – Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14426,8 +14426,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14449,7 +14449,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "In Solidarity Souvenir 1995",
-      "hi": "सहेली \n1981 - 1995 \nनारी मुक्ति की ओर"
+      "hi": "सहेली \n1981–1995 \nनारी मुक्ति की ओर"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14470,7 +14470,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "7th Anniversary Souvenir 1981 - 1988",
+      "en": "7th Anniversary Souvenir 1981–1988",
       "hi": ""
     },
     "categoryIdList": [
@@ -14535,7 +14535,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1980s",
     "publishedDate": {
       "en": "Newsletter May 1988",
-      "hi": "न्यूज़लेटर मई - दिसम्बर 1988"
+      "hi": "न्यूज़लेटर मई–दिसम्बर 1988"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14555,8 +14555,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2003",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2003"
+      "en": "Newsletter Sep–Dec 2003",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14576,8 +14576,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2003",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2003"
+      "en": "Newsletter Sep–Dec 2003",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14592,13 +14592,13 @@ export const articlesSummary: articleList[] = [
       "hi": "लिंग की कसौटी पर"
     },
     "subtitle": {
-      "en": "RE - SEARCHING RESEARCH",
+      "en": "RE-SEARCHING RESEARCH",
       "hi": "शोध का पुनः शोध"
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2003",
-      "hi": "न्यूज़लेटर मई - अगस्त 2003"
+      "en": "Newsletter May–Aug 2003",
+      "hi": "न्यूज़लेटर मई–अगस्त 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14640,8 +14640,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2004",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2004"
+      "en": "Newsletter Jan–Apr 2004",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2004"
     },
     "categoryIdList": [
       "9"
@@ -14661,8 +14661,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2002",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2002"
+      "en": "Newsletter Jan–Apr 2002",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14748,8 +14748,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Mar – Aug 2018",
-      "hi": "न्यूज़लेटर मार्च - अगस्त 2018"
+      "en": "Newsletter Mar–Aug 2018",
+      "hi": "न्यूज़लेटर मार्च–अगस्त 2018"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14770,8 +14770,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2006",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2006"
+      "en": "Newsletter Jan–Apr 2006",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2006"
     },
     "categoryIdList": [
       "7"
@@ -14793,8 +14793,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2002",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2002"
+      "en": "Newsletter Jan–Apr 2002",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14810,12 +14810,12 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "A Report on the First Two National Level Meetings",
-      "hi": "पहले दो राष्ट्र - स्तरीय बैठकों का लेखा - जोखा"
+      "hi": "पहले दो राष्ट्र-स्तरीय बैठकों का लेखा-जोखा"
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 – Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [
       "7"
@@ -14837,8 +14837,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan – Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [
       "7"
@@ -14886,8 +14886,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2010",
-      "hi": "न्यूज़लेटर मई - अगस्त 2010"
+      "en": "Newsletter May–Aug 2010",
+      "hi": "न्यूज़लेटर मई–अगस्त 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14908,7 +14908,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [
       "7"
@@ -14951,8 +14951,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "9 अगस्त 1981 - 9 अगस्त 2006"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "9 अगस्त 1981–9 अगस्त 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -14978,8 +14978,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2004",
-      "hi": "न्यूज़लेटर मई - अगस्त 2004"
+      "en": "Newsletter May–Aug 2004",
+      "hi": "न्यूज़लेटर मई–अगस्त 2004"
     },
     "categoryIdList": [
       "5"
@@ -15022,8 +15022,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "25 Years’ Souvenir 1981 - 2006",
-      "hi": "9 अगस्त 1981 - 9 अगस्त 2006"
+      "en": "25 Years’ Souvenir 1981–2006",
+      "hi": "9 अगस्त 1981–9 अगस्त 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15038,13 +15038,13 @@ export const articlesSummary: articleList[] = [
       "hi": "महिला संगठनो के विरोध के बावजूद"
     },
     "subtitle": {
-      "en": "But the givernment attempts to introduce Depo - Provera again",
+      "en": "But the givernment attempts to introduce Depo-Provera again",
       "hi": "सरकार की डेपो प्रोवेरा को परिवार कल्याण कार्यक्रम में शामिल करने की तैयारी"
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep - Dec 2010",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2010"
+      "en": "Newsletter Sep–Dec 2010",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15059,13 +15059,13 @@ export const articlesSummary: articleList[] = [
       "hi": "वेनलीडो कार्यशालाओं से चिट्ठियां"
     },
     "subtitle": {
-      "en": "Dear Sahelis...Wenlido - ed women speaks",
+      "en": "Dear Sahelis...Wenlido-ed women speaks",
       "hi": "प्रिय सहेलियों, वेनलीडो महिलाओं की आवाज़"
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15085,7 +15085,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
+      "en": "First Four Years Souvenir 1981–1985",
       "hi": ""
     },
     "categoryIdList": [],
@@ -15106,8 +15106,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2011 - Apr 2012",
-      "hi": "न्यूज़लेटर सितंबर 2011 - अप्रैल 2012"
+      "en": "Newsletter Sep 2011–Apr 2012",
+      "hi": "न्यूज़लेटर सितंबर 2011–अप्रैल 2012"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15124,12 +15124,12 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "The Delhi High Court on Slum Demolitions and Relocation",
-      "hi": "झुग्गी - झोपड़ी वासियों और उन्हें पुनः बसाने के मुद्दे पर दिल्ली हाई कोर्ट के आदेश"
+      "hi": "झुग्गी-झोपड़ी वासियों और उन्हें पुनः बसाने के मुद्दे पर दिल्ली हाई कोर्ट के आदेश"
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May – Aug 2003",
-      "hi": "न्यूज़लेटर मई - अगस्त 2003"
+      "en": "Newsletter May–Aug 2003",
+      "hi": "न्यूज़लेटर मई–अगस्त 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15201,8 +15201,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 - Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15260,7 +15260,7 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "",
-      "hi": "धर्म - निरपेक्ष राज्य की असलियत"
+      "hi": "धर्म-निरपेक्ष राज्य की असलियत"
     },
     "decade": "1980s",
     "publishedDate": {
@@ -15308,8 +15308,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2002",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2002"
+      "en": "Newsletter Jan–Apr 2002",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15325,7 +15325,7 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "Beyond The Majority - Minority Debate",
-      "hi": "अल्पसंख्यक - बहुसंखयक विवाद से आगे"
+      "hi": "अल्पसंख्यक-बहुसंखयक विवाद से आगे"
     },
     "decade": "1990s",
     "publishedDate": {
@@ -15351,8 +15351,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [
       "6",
@@ -15398,7 +15398,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "In Solidarity Souvenir 1995",
-      "hi": "सहेली \n1981 - 1995 \nनारी मुक्ति की ओर"
+      "hi": "सहेली \n1981–1995 \nनारी मुक्ति की ओर"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15461,8 +15461,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [
       "7"
@@ -15484,8 +15484,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [
       "5"
@@ -15507,8 +15507,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2006",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2006"
+      "en": "Newsletter Jan–Apr 2006",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2006"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15519,7 +15519,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article294",
     "title": {
-      "en": "WOMEN’S GROUPS OPPOSE BAN ON DANCE - BARS",
+      "en": "WOMEN’S GROUPS OPPOSE BAN ON DANCE-BARS",
       "hi": "महिला संगठन  डांस बार पर लगाए निषेध के खिलाफ"
     },
     "subtitle": {
@@ -15528,8 +15528,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2005",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2005"
+      "en": "Newsletter Jan–Apr 2005",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2005"
     },
     "categoryIdList": [
       "5",
@@ -15543,7 +15543,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article295",
     "title": {
-      "en": "WOMEN’S GROUPS SEEK GENDER JUSTICE FOR TRANS AND GENDER NON - CONFORMING PERSONS",
+      "en": "WOMEN’S GROUPS SEEK GENDER JUSTICE FOR TRANS AND GENDER NON-CONFORMING PERSONS",
       "hi": "महिला संगठनों की ट्रांस और जेन्डर अननुरूप लोगों के लिए न्याय की माँग"
     },
     "subtitle": {
@@ -15598,8 +15598,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2002",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2002"
+      "en": "Newsletter Jan–Apr 2002",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15620,8 +15620,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2013 - Aug 2014",
-      "hi": "न्यूज़लेटर सितंबर 2013 - अगस्त 2014"
+      "en": "Newsletter Sep 2013–Aug 2014",
+      "hi": "न्यूज़लेटर सितंबर 2013–अगस्त 2014"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -15633,12 +15633,12 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article299",
     "title": {
-      "en": "Movements Against CAA - NRC - NPR",
-      "hi": "सीएए - एनआरसी - एनपीआर के खिलाफ आंदोलन"
+      "en": "Movements Against CAA-NRC-NPR",
+      "hi": "सीएए-एनआरसी-एनपीआर के खिलाफ आंदोलन"
     },
     "subtitle": {
       "en": "We, the People of India, having solemnly resolved to constitute India into a Sovereign, Socialist, Secular, Democratic Republic",
-      "hi": "हम भारत के लोग, भारत को एक सम्पूर्ण प्रभुत्व - संपन्न, समाजवादी, पंथनिरपेक्ष, लोकतंत्रात्मक गणराज्य बनाने के लिए संकल्प करते हैं।"
+      "hi": "हम भारत के लोग, भारत को एक सम्पूर्ण प्रभुत्व-संपन्न, समाजवादी, पंथनिरपेक्ष, लोकतंत्रात्मक गणराज्य बनाने के लिए संकल्प करते हैं।"
     },
     "decade": "2020s",
     "publishedDate": {
@@ -15772,8 +15772,8 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article305",
     "title": {
-      "en": "The COVID - 19 Pandemic",
-      "hi": "COVID - 19 महामारी से कुछ सबक"
+      "en": "The COVID-19 Pandemic",
+      "hi": "COVID-19 महामारी से कुछ सबक"
     },
     "subtitle": {
       "en": "Lessons to learn",
@@ -15836,7 +15836,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article308",
     "title": {
       "en": "Lock Ups During the Lockdown",
-      "hi": "लॉकडाउन में लॉक - अप"
+      "hi": "लॉकडाउन में लॉक-अप"
     },
     "subtitle": {
       "en": "",
@@ -15967,7 +15967,7 @@ export const articlesSummary: articleList[] = [
       "hi": "आखिर उत्तरजीवियों को कितना और करना होगा?"
     },
     "subtitle": {
-      "en": "Feminist Groups and Individuals Stand in Solidarity with #metoo - in - the - media & Film Industires",
+      "en": "Feminist Groups and Individuals Stand in Solidarity with #metoo-in-the-media & Film Industires",
       "hi": "मीडिया और फिल्म उद्योग में “मीटू” के प्रति एकजुटता प्रदर्शित करते हुए नारीवादी समूहों और व्यक्तियों का वक्तव्य -"
     },
     "decade": "2010s",
@@ -16100,7 +16100,7 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "The Law Commission goes in one direction and the government in the other",
-      "hi": "कानून आयोग और सरकार अलग - अलग दिशाओं में"
+      "hi": "कानून आयोग और सरकार अलग-अलग दिशाओं में"
     },
     "decade": "2010s",
     "publishedDate": {
@@ -16189,8 +16189,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Mar – Aug 2018",
-      "hi": "न्यूज़लेटर मार्च - अगस्त 2018"
+      "en": "Newsletter Mar–Aug 2018",
+      "hi": "न्यूज़लेटर मार्च–अगस्त 2018"
     },
     "categoryIdList": [
       "5"
@@ -16210,8 +16210,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Mar – Aug 2018",
-      "hi": "न्यूज़लेटर मार्च - अगस्त 2018"
+      "en": "Newsletter Mar–Aug 2018",
+      "hi": "न्यूज़लेटर मार्च–अगस्त 2018"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16231,8 +16231,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Mar – Aug 2018",
-      "hi": "न्यूज़लेटर मार्च - अगस्त 2018"
+      "en": "Newsletter Mar–Aug 2018",
+      "hi": "न्यूज़लेटर मार्च–अगस्त 2018"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16252,8 +16252,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Mar – Aug 2018",
-      "hi": "न्यूज़लेटर मार्च - अगस्त 2018"
+      "en": "Newsletter Mar–Aug 2018",
+      "hi": "न्यूज़लेटर मार्च–अगस्त 2018"
     },
     "categoryIdList": [
       "5"
@@ -16275,8 +16275,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Mar – Aug 2018",
-      "hi": "न्यूज़लेटर मार्च - अगस्त 2018"
+      "en": "Newsletter Mar–Aug 2018",
+      "hi": "न्यूज़लेटर मार्च–अगस्त 2018"
     },
     "categoryIdList": [
       "9"
@@ -16299,8 +16299,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [
       "7"
@@ -16322,8 +16322,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16343,8 +16343,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16365,8 +16365,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16386,8 +16386,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16407,8 +16407,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [
       "7"
@@ -16431,8 +16431,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [
       "5"
@@ -16455,8 +16455,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16476,8 +16476,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [
       "6"
@@ -16500,8 +16500,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [
       "6"
@@ -16524,8 +16524,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16545,8 +16545,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16566,8 +16566,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16588,8 +16588,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Apr 2016 – Jul 2017",
-      "hi": "न्यूज़लेटर अप्रैल 2016 - जुलाई 2017"
+      "en": "Newsletter Apr 2016–Jul 2017",
+      "hi": "न्यूज़लेटर अप्रैल 2016–जुलाई 2017"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16609,8 +16609,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16631,8 +16631,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16652,8 +16652,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16674,8 +16674,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16695,8 +16695,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -16716,8 +16716,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "7"
@@ -16740,8 +16740,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "7"
@@ -16763,8 +16763,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "6",
@@ -16785,8 +16785,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "9"
@@ -16809,8 +16809,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "7"
@@ -16833,8 +16833,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "6"
@@ -16856,8 +16856,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "5",
@@ -16878,8 +16878,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "5"
@@ -16901,8 +16901,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "5"
@@ -16925,8 +16925,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "7"
@@ -16946,8 +16946,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep  2015 – Mar 2016",
-      "hi": "न्यूज़लेटर सितंबर 2015 - मार्च 2016"
+      "en": "Newsletter Sep  2015–Mar 2016",
+      "hi": "न्यूज़लेटर सितंबर 2015–मार्च 2016"
     },
     "categoryIdList": [
       "7"
@@ -16961,7 +16961,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article359",
     "title": {
       "en": "Between the Spectale and the Studied Silences of the State",
-      "hi": "तमाशे और राज्य की सोची - विचारी चुप्पी के घेरे में"
+      "hi": "तमाशे और राज्य की सोची-विचारी चुप्पी के घेरे में"
     },
     "subtitle": {
       "en": "The Systematic Silencing of the People",
@@ -16969,8 +16969,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "categoryIdList": [
       "7"
@@ -16993,8 +16993,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "categoryIdList": [
       "7",
@@ -17015,8 +17015,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "categoryIdList": [
       "5"
@@ -17040,8 +17040,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "categoryIdList": [
       "9"
@@ -17056,8 +17056,8 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article363",
     "title": {
-      "en": "A Personal Account of the Anti - Sikh Carnage of 1984",
-      "hi": "1984 के सिक्ख - विरोधी नरसंहार का एक व्यक्तिगत वर्णन"
+      "en": "A Personal Account of the Anti-Sikh Carnage of 1984",
+      "hi": "1984 के सिक्ख-विरोधी नरसंहार का एक व्यक्तिगत वर्णन"
     },
     "subtitle": {
       "en": "Uma Chakravarti",
@@ -17065,8 +17065,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "categoryIdList": [
       "7"
@@ -17089,8 +17089,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "categoryIdList": [
       "7"
@@ -17112,8 +17112,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17134,8 +17134,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17156,8 +17156,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [
       "9"
@@ -17179,8 +17179,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17200,8 +17200,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [
       "7"
@@ -17223,8 +17223,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [
       "7",
@@ -17247,8 +17247,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17269,8 +17269,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [
       "6"
@@ -17294,8 +17294,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [
       "7"
@@ -17318,8 +17318,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17330,8 +17330,8 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article375",
     "title": {
-      "en": "Cherishing memories of Lotika Sarkar 1923 - 2013",
-      "hi": "लोतिका सरकार की यादों को संजोते हुए\n1923 - 2013"
+      "en": "Cherishing memories of Lotika Sarkar 1923–2013",
+      "hi": "लोतिका सरकार की यादों को संजोते हुए\n1923–2013"
     },
     "subtitle": {
       "en": "",
@@ -17339,8 +17339,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2013",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2013"
+      "en": "Newsletter Jan–Aug 2013",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2013"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17360,8 +17360,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter July - Dec 2012",
-      "hi": "न्यूज़लेटर जुलाई - दिसंबर 2012"
+      "en": "Newsletter July–Dec 2012",
+      "hi": "न्यूज़लेटर जुलाई–दिसंबर 2012"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17376,13 +17376,13 @@ export const articlesSummary: articleList[] = [
       "hi": "महिलाएं, टकराव और शांति की राजनीति"
     },
     "subtitle": {
-      "en": "Some reflections on our campaigns and non - campaigns",
+      "en": "Some reflections on our campaigns and non-campaigns",
       "hi": "अभियान करने या न करने के फैसलों पर कुछ विचार"
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter July - Dec 2012",
-      "hi": "न्यूज़लेटर जुलाई - दिसंबर 2012"
+      "en": "Newsletter July–Dec 2012",
+      "hi": "न्यूज़लेटर जुलाई–दिसंबर 2012"
     },
     "categoryIdList": [
       "7"
@@ -17405,8 +17405,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter July - Dec 2012",
-      "hi": "न्यूज़लेटर जुलाई - दिसंबर 2012"
+      "en": "Newsletter July–Dec 2012",
+      "hi": "न्यूज़लेटर जुलाई–दिसंबर 2012"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17427,8 +17427,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter July - Dec 2012",
-      "hi": "न्यूज़लेटर जुलाई - दिसंबर 2012"
+      "en": "Newsletter July–Dec 2012",
+      "hi": "न्यूज़लेटर जुलाई–दिसंबर 2012"
     },
     "categoryIdList": [
       "7"
@@ -17451,8 +17451,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter July - Dec 2012",
-      "hi": "न्यूज़लेटर जुलाई - दिसंबर 2012"
+      "en": "Newsletter July–Dec 2012",
+      "hi": "न्यूज़लेटर जुलाई–दिसंबर 2012"
     },
     "categoryIdList": [
       "6"
@@ -17476,8 +17476,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter July - Dec 2012",
-      "hi": "न्यूज़लेटर जुलाई - दिसंबर 2012"
+      "en": "Newsletter July–Dec 2012",
+      "hi": "न्यूज़लेटर जुलाई–दिसंबर 2012"
     },
     "categoryIdList": [
       "9"
@@ -17499,8 +17499,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter July - Dec 2012",
-      "hi": "न्यूज़लेटर जुलाई - दिसंबर 2012"
+      "en": "Newsletter July–Dec 2012",
+      "hi": "न्यूज़लेटर जुलाई–दिसंबर 2012"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17521,8 +17521,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter July - Dec 2012",
-      "hi": "न्यूज़लेटर जुलाई - दिसंबर 2012"
+      "en": "Newsletter July–Dec 2012",
+      "hi": "न्यूज़लेटर जुलाई–दिसंबर 2012"
     },
     "categoryIdList": [
       "7"
@@ -17545,8 +17545,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17568,8 +17568,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [
       "7"
@@ -17591,8 +17591,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Jan - Aug 2011",
-      "hi": "न्यूज़लेटर जनवरी - अगस्त 2011"
+      "en": "Newsletter Jan–Aug 2011",
+      "hi": "न्यूज़लेटर जनवरी–अगस्त 2011"
     },
     "categoryIdList": [
       "9"
@@ -17603,8 +17603,8 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article387",
     "title": {
-      "en": "Remember Elizabeth 1936 - 2010",
-      "hi": "एलिजाबेथ की याद में 1936 - 2010"
+      "en": "Remember Elizabeth 1936–2010",
+      "hi": "एलिजाबेथ की याद में 1936–2010"
     },
     "subtitle": {
       "en": "",
@@ -17612,8 +17612,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 - Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17633,8 +17633,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 - Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17654,8 +17654,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 - Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2011"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2011"
     },
     "categoryIdList": [
       "7"
@@ -17677,8 +17677,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2010s",
     "publishedDate": {
-      "en": "Newsletter Sep 2009 - Apr 2010",
-      "hi": "न्यूज़लेटर सितंबर 2009 - अप्रैल 2010"
+      "en": "Newsletter Sep 2009–Apr 2010",
+      "hi": "न्यूज़लेटर सितंबर 2009–अप्रैल 2010"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17698,8 +17698,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [
       "7"
@@ -17722,8 +17722,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17743,8 +17743,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2008",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2008"
+      "en": "Newsletter Sep–Dec 2008",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17764,8 +17764,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17786,8 +17786,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17808,8 +17808,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [
       "5"
@@ -17829,8 +17829,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17850,8 +17850,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17873,8 +17873,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17894,8 +17894,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2007",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2007"
+      "en": "Newsletter Jan–Apr 2007",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2007"
     },
     "categoryIdList": [
       "7"
@@ -17917,8 +17917,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2006",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2006"
+      "en": "Newsletter Jan–Apr 2006",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2006"
     },
     "categoryIdList": [
       "5"
@@ -17940,8 +17940,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2005",
-      "hi": "न्यूज़लेटर मई - अगस्त 2005"
+      "en": "Newsletter May–Aug 2005",
+      "hi": "न्यूज़लेटर मई–अगस्त 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17961,8 +17961,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2005",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2005"
+      "en": "Newsletter Jan–Apr 2005",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -17974,7 +17974,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article404",
     "title": {
       "en": "Male God takes over women’s Day!",
-      "hi": "महिला दिवस पर नर - देवता हावी !!"
+      "hi": "महिला दिवस पर नर-देवता हावी !!"
     },
     "subtitle": {
       "en": "",
@@ -17982,8 +17982,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan - Apr 2005",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2005"
+      "en": "Newsletter Jan–Apr 2005",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2005"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18003,8 +18003,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2004",
-      "hi": "न्यूज़लेटर मई - अगस्त 2004"
+      "en": "Newsletter May–Aug 2004",
+      "hi": "न्यूज़लेटर मई–अगस्त 2004"
     },
     "categoryIdList": [
       "4"
@@ -18026,8 +18026,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2004",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2004"
+      "en": "Newsletter Jan–Apr 2004",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2004"
     },
     "categoryIdList": [
       "9",
@@ -18050,8 +18050,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2003",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2003"
+      "en": "Newsletter Jan–Apr 2003",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18071,8 +18071,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newletter May - Aug 2003",
-      "hi": "न्यूज़लेटर मई - अगस्त 2003"
+      "en": "Newletter May–Aug 2003",
+      "hi": "न्यूज़लेटर मई–अगस्त 2003"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18092,8 +18092,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newletter May - Aug 2003",
-      "hi": "न्यूज़लेटर मई - अगस्त 2003"
+      "en": "Newletter May–Aug 2003",
+      "hi": "न्यूज़लेटर मई–अगस्त 2003"
     },
     "categoryIdList": [
       "9"
@@ -18113,8 +18113,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newletter May - Aug 2003",
-      "hi": "न्यूज़लेटर मई - अगस्त 2003"
+      "en": "Newletter May–Aug 2003",
+      "hi": "न्यूज़लेटर मई–अगस्त 2003"
     },
     "categoryIdList": [
       "6"
@@ -18136,8 +18136,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [
       "9"
@@ -18157,8 +18157,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter May - Aug 2002",
-      "hi": "न्यूज़लेटर मई - अगस्त 2002"
+      "en": "Newsletter May–Aug 2002",
+      "hi": "न्यूज़लेटर मई–अगस्त 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18179,8 +18179,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2002",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2002"
+      "en": "Newsletter Sep–Dec 2002",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2002"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18201,8 +18201,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Sep – Dec 2002",
-      "hi": "न्यूज़लेटर सितंबर - दिसंबर 2002"
+      "en": "Newsletter Sep–Dec 2002",
+      "hi": "न्यूज़लेटर सितंबर–दिसंबर 2002"
     },
     "categoryIdList": [
       "9"
@@ -18299,7 +18299,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article421",
     "title": {
-      "en": "Anti - Fertility Vaccines",
+      "en": "Anti-Fertility Vaccines",
       "hi": "विश्व स्वास्थ्य संगठन को गर्भरोधी “टीके” के खिलाफ अपना मत भेजिए"
     },
     "subtitle": {
@@ -18352,7 +18352,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18373,7 +18373,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18394,7 +18394,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18415,7 +18415,7 @@ export const articlesSummary: articleList[] = [
     "decade": "1990s",
     "publishedDate": {
       "en": "Newsletter Jan 1995",
-      "hi": "न्यूज़लेटर जनवरी - जून 1995"
+      "hi": "न्यूज़लेटर जनवरी–जून 1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -18657,7 +18657,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article438",
     "title": {
-      "en": "Anti - Obscenity Campaign",
+      "en": "Anti-Obscenity Campaign",
       "hi": "अश्लीलता विरोधी अभियान"
     },
     "subtitle": {
@@ -18954,7 +18954,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article452",
     "title": {
-      "en": "WOMEN’S GROUPS SEEK GENDER JUSTICE FOR TRANS AND GENDER NON - CONFORMING PERSONS",
+      "en": "WOMEN’S GROUPS SEEK GENDER JUSTICE FOR TRANS AND GENDER NON-CONFORMING PERSONS",
       "hi": "महिला संगठनों की ट्रांस और जेन्डर अननुरूप लोगों के लिए न्याय की माँग"
     },
     "subtitle": {
@@ -18986,8 +18986,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "2000s",
     "publishedDate": {
-      "en": "Newsletter Jan – Apr 2008",
-      "hi": "न्यूज़लेटर जनवरी - अप्रैल 2008"
+      "en": "Newsletter Jan–Apr 2008",
+      "hi": "न्यूज़लेटर जनवरी–अप्रैल 2008"
     },
     "categoryIdList": [
       "5",
@@ -19010,7 +19010,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
+      "en": "First Four Years Souvenir 1981–1985",
       "hi": ""
     },
     "categoryIdList": [],
@@ -19031,8 +19031,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19052,8 +19052,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19073,8 +19073,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19094,8 +19094,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19115,8 +19115,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19136,8 +19136,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19158,8 +19158,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19179,8 +19179,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19201,8 +19201,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19224,8 +19224,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "First Four Years Souvenir 1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "First Four Years Souvenir 1981–1985"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19245,8 +19245,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 - 1995"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19266,8 +19266,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 - 1995"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19287,8 +19287,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 - 1995"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19308,7 +19308,7 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
+      "en": "First Four Years Souvenir 1981–1985",
       "hi": ""
     },
     "categoryIdList": [],
@@ -19329,8 +19329,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 - 1995"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19350,8 +19350,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 - 1995"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19371,8 +19371,8 @@ export const articlesSummary: articleList[] = [
     },
     "decade": "1980s",
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 - 1995"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1995"
     },
     "categoryIdList": [],
     "subCategoryIdList": [
@@ -19503,8 +19503,8 @@ export const articlesSummary: articleList[] = [
       "hi": ""
     },
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष \n1981 - 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष \n1981–1985"
     },
     "decade": "1980s",
     "categoryIdList": [
@@ -19526,8 +19526,8 @@ export const articlesSummary: articleList[] = [
       "hi": "याकूब मेमन और राज्य का कुटिल न्याय"
     },
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "decade": "2010s",
     "categoryIdList": [
@@ -19547,8 +19547,8 @@ export const articlesSummary: articleList[] = [
       "hi": ""
     },
     "publishedDate": {
-      "en": "Newsletter Sep 2014 - Aug 2015",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "en": "Newsletter Sep 2014–Aug 2015",
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "decade": "2010s",
     "categoryIdList": [
@@ -19576,7 +19576,7 @@ export const articlesSummary: articleList[] = [
     },
     "publishedDate": {
       "en": "",
-      "hi": "न्यूज़लेटर सितंबर 2014 - अगस्त 2015"
+      "hi": "न्यूज़लेटर सितंबर 2014–अगस्त 2015"
     },
     "decade": "",
     "categoryIdList": [
@@ -19662,7 +19662,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article478",
     "isArticle": true,
     "title": {
-      "en": "THE CASE AGAINST NET - EN",
+      "en": "THE CASE AGAINST NET-EN",
       "hi": "नेट एन विरोधी अभियान"
     },
     "subtitle": {
@@ -19869,15 +19869,15 @@ export const articlesSummary: articleList[] = [
     "id": "Article490",
     "isArticle": true,
     "title": {
-      "en": "OTHER ACTIVITIES THROUGH 1994 - 1995",
-      "hi": "1994 - 1995 के दौरान अन्य गतिविधियां"
+      "en": "OTHER ACTIVITIES THROUGH 1994–1995",
+      "hi": "1994–1995 के दौरान अन्य गतिविधियां"
     },
     "subtitle": {
       "en": "",
       "hi": ""
     },
     "publishedDate": {
-      "en": "In Solidarity Souvenir 1981 - 1995",
+      "en": "In Solidarity Souvenir 1981–1995",
       "hi": "1995 souvenir"
     },
     "decade": "1990s",
@@ -19900,7 +19900,7 @@ export const articlesSummary: articleList[] = [
       "hi": ""
     },
     "publishedDate": {
-      "en": "In Solidarity Souvenir 1981 - 1995",
+      "en": "In Solidarity Souvenir 1981–1995",
       "hi": "1995 souvenir"
     },
     "decade": "1990s",
@@ -19920,7 +19920,7 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "",
-      "hi": "1981 - 2004"
+      "hi": "1981–2004"
     },
     "publishedDate": {
       "en": "Booklet 2004",
@@ -20228,7 +20228,7 @@ export const articlesSummary: articleList[] = [
       "hi": "दिल्ली की भयावह हिंसा का दोष महिलाओं और एनपीआर – सीएए – एनआरसी के सभी शांतिपूर्ण प्रदर्शनकारियों पर मढ़ने की शर्मनाक कोशिश बंद करो"
     },
     "subtitle": {
-      "en": "STATEMENT AGAINST PINNING THE BLAME FOR THE TERRIBLE VIOLENCE IN DELHI ON WOMEN AND ALL THE PEACEFUL PROTESTORS AGAINST NPR - CAA - NRC",
+      "en": "STATEMENT AGAINST PINNING THE BLAME FOR THE TERRIBLE VIOLENCE IN DELHI ON WOMEN AND ALL THE PEACEFUL PROTESTORS AGAINST NPR-CAA-NRC",
       "hi": ""
     },
     "publishedDate": {
@@ -20281,8 +20281,8 @@ export const articlesSummary: articleList[] = [
       "hi": ""
     },
     "publishedDate": {
-      "en": "Newsletter May - Aug 2009",
-      "hi": "न्यूज़लेटर मई - अगस्त 2009"
+      "en": "Newsletter May–Aug 2009",
+      "hi": "न्यूज़लेटर मई–अगस्त 2009"
     },
     "decade": "2000s",
     "categoryIdList": [
@@ -20304,8 +20304,8 @@ export const articlesSummary: articleList[] = [
       "hi": ""
     },
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 – 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1985"
     },
     "decade": "1980s",
     "categoryIdList": [
@@ -20327,8 +20327,8 @@ export const articlesSummary: articleList[] = [
       "hi": ""
     },
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 – 1985"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1985"
     },
     "decade": "1980s",
     "categoryIdList": [
@@ -20350,8 +20350,8 @@ export const articlesSummary: articleList[] = [
       "hi": ""
     },
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 - 1995"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1995"
     },
     "decade": "1980s",
     "categoryIdList": [
@@ -20373,8 +20373,8 @@ export const articlesSummary: articleList[] = [
       "hi": ""
     },
     "publishedDate": {
-      "en": "First Four Years Souvenir 1981 - 1985",
-      "hi": "सहेली के पहले चार वर्ष 1981 - 1995"
+      "en": "First Four Years Souvenir 1981–1985",
+      "hi": "सहेली के पहले चार वर्ष 1981–1995"
     },
     "decade": "1980s",
     "categoryIdList": [
