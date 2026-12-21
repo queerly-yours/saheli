@@ -198,97 +198,113 @@
       "type": "paragraph",
       "content": {
         "en": "Saheli Women’s Resource Centre, New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Forum Against Oppression Of Women, Mumbai"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "HAQ: Centre For Child Rights, New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "National Alliance of People’s Movements"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "LABIA - A Queer Feminist LBT Collective, Mumbai"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "All India Progressive Women’s Association"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Women And Transgender Organisations, Individuals Joint Action Committee, Hyderabad"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Feminists In Resistance (FIR), Kolkata"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Tarshi, New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Anhad, New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Gamana Mahila Samuha, Bangalore"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "The Feminist Collective, Sonipat"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Caring Citizens’ Collective, Hyderabad"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "City Makers Mission International"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Nirantar, New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Shakti Shalini, New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "subHeading",
@@ -411,7 +427,8 @@
         "type": "paragraph",
         "content": {
           "hi": "सहेली विमेन्स रिसोर्स सेंटर, नई दिल्ली; फ़ोरम अगेंस्ट ऑप्रेशन ऑफ विमेन, मुंबई; हक़: सेंटर फ़ॉर चाइल्ड राइट्स, नई दिल्ली; नेशनल अलायंस ऑफ पीपल्स मूवमेंट्स; लाबिया — ए क्वीयर फ़ेमिनिस्ट एलबीटी कलेक्टिव, मुंबई; अखिल भारतीय प्रगतिशील महिला एसोसिएशन; विमेन एंड ट्रांसजेंडर ऑर्गेनाइज़ेशन्स, इंडिविजुअल्स जॉइंट एक्शन कमेटी, हैदराबाद; फ़ेमिनिस्ट्स इन रेज़िस्टेंस (एफ़आईआर), कोलकाता; तारशी, नई दिल्ली; अनहद, नई दिल्ली; गमना महिला समूह, बंगलौर; द फ़ेमिनिस्ट कलेक्टिव, सोनीपत; केयरिंग सिटिज़न्स कलेक्टिव, हैदराबाद; सिटी मेकर्स मिशन इंटरनेशनल; निरंतर, नई दिल्ली; शक्ति शालिनी, नई दिल्ली।"
-        }
+        },
+        "class": "editorial-signatory"
       }
     ]
   }

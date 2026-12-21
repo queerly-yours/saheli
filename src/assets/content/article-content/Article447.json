@@ -156,10 +156,12 @@
         {
           "type": "paragraph",
           "content": {
-            "en": "Vibhuti Patel"
-          }
+            "en": "- Vibhuti Patel"
+          },
+          "class": "poem-credit"
         }
-      ]
+      ],
+      "variant": "poem"
     }
   ],
   "sectionsByLanguage": {

@@ -86,25 +86,29 @@
       "type": "paragraph",
       "content": {
         "en": "Sd/ -"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Saheli, Delhi."
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Endorsed by:"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Voices against 377, CREA, Partners in Law and Development, Nirantar, Sama, Kriti, Naz Foundation, The Other Media, Janwadi Mahila Samiti, TARSHI, AIPWA, FDI, Action India, Delhi; Vikalp Women’s Group, Sahiyar Stree Sanghatan, Baroda; Women’s Centre, Mumbai; Sujata Madhok, Vrinda Grover; Lata Singh; Vandana Prasad; Anomita Goswami; Asha Kachru; Amit Sengupta; Dr Neshat Quaiser; Padmini"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
@@ -290,25 +294,29 @@
         "type": "paragraph",
         "content": {
           "hi": "हस्ताक्षरित"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "सहेली"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "समर्थित द्वारा -"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "वोसिस अगेन्स्ट 377, क्रिया, पार्टनर्स इन लॉ, निरंतर समा, कति, नाज फाउनडेशन, द अदर मीडिया, जनवादी महिला समिति, तारशी, एपवा, एफडीआई एक्शन इंडिया, दिल्ली, सहियार स्त्री संगठन, बड़ोदा, विमेन्स सेंटर, मुम्बई, सुजाता मधोक, वृंदा ग्रोवर, लता सिंह, वंदना प्रसाद, अनोमिता गोस्वामी, आशा कचरू, अमित सेनगुप्ता, डाक्टर नेशत कैसर पदमिनी ।"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "subHeading",

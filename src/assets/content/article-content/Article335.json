@@ -303,7 +303,8 @@
       "type": "paragraph",
       "content": {
         "en": "* Other signatories were individuals such as Laxmi Murthy, Prabha Nagaraja, Vrinda Grover, Farah Naqvi, Shohini Ghosh, Geeta Seshu, Anjali Gopalan, Vani Subramanian, Sarojini N. B., Pramada Menon, Deepa Venkatchalam, Amita Pitre, Meena Saraswathi Seshu, Japleen Pasricha, Madhu Bhushan, Ritambhara Mehta, Rituparna Borah, Suneeta Dhar, Prabhleen Tuteja, Dr. Mira Savara, Veena Poonacha, Sarojini, Vinita Sahasranaman, Manak Matiyani, S. Jana, Kalyani Menon Sen, Feroz Ahmad, Neelanjana Mukhia, Shampa Sengupta, Javid Syed, Johanna Lokhande. And organisations such as SANGRAM, Sangli, Saheli Women’s Resource Centre, Feminism in India, Nazariya: A Queer Feminist Resource Group, CREA, TARSHI, YP Foundation, LABIA - A Queer Feminist LBT Collective, Mumbai, Forum Against Oppression of Women, Bombay, HWVO Kashmir"
-      }
+      },
+      "class": "editorial-signatory"
     }
   ],
   "sectionsByLanguage": {
@@ -612,7 +613,7 @@
       },
       {
         "type": "paragraphCombo",
-        "class": "",
+        "class": "editorial-signatory",
         "content": {
           "hi": [
             {

@@ -35,6 +35,7 @@ export class ArticleComponent implements OnChanges {
 
   articleImageUrl(path: string | undefined): string {
     if (!path) return '';
+    if (path.startsWith('/assets/article-images/')) return path;
     if (/^https?:\/\//i.test(path)) return path;
     return `${this.imageURL}${this.articleId}/${path.replace(/^\/+/, '')}`;
   }

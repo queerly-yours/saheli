@@ -7,27 +7,14 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "Aath March ka hai Ye Nara, Sal ka her din ho hamara."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "(On March 8th this is what we say, Each day of the year should be our day)."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Nari Shakti Zindabad!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "(Long live women’s power)"
+        "en": [
+          "Aath March ka hai Ye Nara, Sal ka her din ho hamara.",
+          "(On March 8th this is what we say, Each day of the year should be our day).",
+          "Nari Shakti Zindabad!",
+          "(Long live women’s power)"
+        ]
       }
     },
     {
@@ -49,15 +36,13 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "Tod Tod ke Bandhano ko dekho Bahane aati lzein, Ayengi Zulm Mitayengi, wo ra naya zamana Iayengi"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "(Women are arriving breaking the chains of bondage. They will stop this exploitation and create a new world.)"
+        "en": [
+          "Tod Tod ke Bandhano ko dekho Bahane aati lzein,",
+          "Ayengi Zulm Mitayengi, wo ra naya zamana Iayengi",
+          "(Women are arriving breaking the chains of bondage. They will stop this exploitation and create a new world.)"
+        ]
       }
     },
     {
@@ -94,21 +79,13 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "आठ मार्च का है ये नारा, साल का हर दिन हो हमारा।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "(8 मार्च को हम यही कहते हैं, साल का हर दिन हमारा दिन होना चाहिए)।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "नारी शक्ति ज़िंदाबाद!"
+          "hi": [
+            "आठ मार्च का है ये नारा, साल का हर दिन हो हमारा।",
+            "(8 मार्च को हम यही कहते हैं, साल का हर दिन हमारा दिन होना चाहिए)।",
+            "नारी शक्ति ज़िंदाबाद!"
+          ]
         }
       },
       {
@@ -130,9 +107,12 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "तोड़-तोड़ के बंधनों को, देखो बहनें आती हैं,\nआएँगी, ज़ुल्म मिटाएँगी, वो नया ज़माना लाएँगी।"
+          "hi": [
+            "तोड़-तोड़ के बंधनों को, देखो बहनें आती हैं,",
+            "आएँगी, ज़ुल्म मिटाएँगी, वो नया ज़माना लाएँगी।"
+          ]
         }
       },
       {

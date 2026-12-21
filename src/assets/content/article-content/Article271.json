@@ -8,40 +8,40 @@
       }
     },
     {
-      "type": "poetryAuthor",
-      "class": "mb-5",
+      "type": "paragraph",
+      "class": "fs-italic mb-5",
       "content": {
         "en": "“Should we use the word ‘celebration’?”",
         "hi": ""
       }
     },
     {
-      "type": "poetryAuthor",
-      "class": "mb-5",
+      "type": "paragraph",
+      "class": "fs-italic mb-5",
       "content": {
         "en": "“What do we have to celebrate when women are still being subjected to so much violence and injustice?”",
         "hi": ""
       }
     },
     {
-      "type": "poetryAuthor",
-      "class": "mb-5",
+      "type": "paragraph",
+      "class": "fs-italic mb-5",
       "content": {
         "en": "“Have we really been able to make any difference?”",
         "hi": ""
       }
     },
     {
-      "type": "poetryAuthor",
-      "class": "mb-5",
+      "type": "paragraph",
+      "class": "fs-italic mb-5",
       "content": {
         "en": "“Of course, we have lots to celebrate!”",
         "hi": ""
       }
     },
     {
-      "type": "poetryAuthor",
-      "class": "mb-5",
+      "type": "paragraph",
+      "class": "fs-italic mb-5",
       "content": {
         "en": "“Surviving 25 years is no joke!”",
         "hi": ""

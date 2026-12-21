@@ -45,7 +45,9 @@ for path in sorted((ROOT / 'src/assets/content/article-content').glob('Article*.
         total = sum(weights)
         # Never separate a heading from its following paragraph or split a list/box.
         breaks = [i for i in range(1, len(sections))
-                  if sections[i-1]['type'] in ('paragraph', 'paragraphCombo', 'list', 'customYellowBox', 'poetry')]
+                  if sections[i-1]['type'] in ('paragraph', 'paragraphCombo', 'list', 'customYellowBox', 'poetry', 'poetryAuthor')
+                  and sections[i]['type'] != 'poetryAuthor'
+                  and 'editorial-signatory' not in sections[i].get('class', '')]
         target = min(breaks, key=lambda i: abs(sum(weights[:i]) - total * .45)) if breaks else 0
         sections.insert(target, image)
         assert [s for i, s in enumerate(sections) if i != target] == before[:-1]

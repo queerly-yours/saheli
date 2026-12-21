@@ -166,7 +166,6 @@
       "columns": [
         {
           "type": "text",
-          "italic": false,
           "content": [
             "Pa-pa-paparampara, pa-pa-paparampara",
             "Yahan kiski kya kadr hai, meri jaan sabko khabar hai",
@@ -183,7 +182,8 @@
             "So don’t risk it, know your caste",
             "Hey, don’t risk it; know your caste...",
             "Because everybody knows, who dominates whom..."
-          ]
+          ],
+          "translationNoteIndex": 8
         },
         {
           "type": "imageGrid",
@@ -350,51 +350,18 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "प-प-प-परंपरा, प-प-प-परंपरा"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "यहां किसकी क्या कद्र है, मेरी जां सबको खबर है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बच न सका कोई आए कितने"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "लंबे इसके, हाथ हैं इतने......"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "खतरा ना ले यार, जात समझ ले"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हे, खतरा ना ले यार, जात समझ ले"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "यहां कौन किस पे हावी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मेरी जां सबको खबर है!"
+          "hi": [
+            "प-प-प-परंपरा, प-प-प-परंपरा",
+            "यहां किसकी क्या कद्र है, मेरी जां सबको खबर है",
+            "बच न सका कोई आए कितने",
+            "लंबे इसके, हाथ हैं इतने......",
+            "खतरा ना ले यार, जात समझ ले",
+            "हे, खतरा ना ले यार, जात समझ ले",
+            "यहां कौन किस पे हावी है",
+            "मेरी जां सबको खबर है!"
+          ]
         }
       },
       {

@@ -75,7 +75,8 @@
       "type": "paragraph",
       "content": {
         "en": "In solidarity,"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "subHeading",
@@ -167,13 +168,15 @@
         "type": "paragraph",
         "content": {
           "hi": "समर्थन में"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "सहेली समूह"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "customYellowBox",

@@ -22,16 +22,16 @@
       }
     },
     {
-      "type": "poetryAuthor",
-      "class": "mb-5",
+      "type": "paragraph",
+      "class": "fs-italic mb-5",
       "content": {
         "en": "“I can’t express over e-mail”",
         "hi": ""
       }
     },
     {
-      "type": "poetryAuthor",
-      "class": "mb-5",
+      "type": "paragraph",
+      "class": "fs-italic mb-5",
       "content": {
         "en": "“It’s not possible for everyone to access e-mail”",
         "hi": ""

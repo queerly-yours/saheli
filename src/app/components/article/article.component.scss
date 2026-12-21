@@ -138,14 +138,33 @@ a:active {
   font-weight: 600;
 }
 
-.article-poetry {
-  margin: 5px;
-}
+$verse-leading: 1.8;
 
 .editorial-verse {
-  margin: 24px 0;
+  margin-block: 24px;
   font-style: italic;
-  .article-poetry { margin: 0; line-height: 1.8; white-space: pre-wrap; }
+  line-height: $verse-leading;
+  overflow-wrap: anywhere;
+
+  .article-poetry { white-space: pre-wrap; }
+  .stanza-gap { height: .9em; }
+  .verse-note { margin-block: .6em; font-style: normal; }
+  &:has(+ .verse-credit) { margin-bottom: 0; }
+}
+
+.verse-credit, .custom-yellow-box.newsletter-poem > .poem-credit {
+  font-style: normal;
+  text-align: left;
+  line-height: $verse-leading;
+  margin-bottom: 1em;
+}
+
+.article-container[lang='hi'] :is(.editorial-verse, .verse-credit) { font-size: 18px; }
+
+.article-container .editorial-signatory:not(.article-list),
+.article-list.editorial-signatory > li {
+  margin-block: 0;
+  line-height: $verse-leading !important;
 }
 
 .article-container .article-subheading {
@@ -172,9 +191,6 @@ a:active {
   line-height: 1.55;
 }
 
-.article-poetry-author {
-  font-style: italic;
-}
 
 .triangle {
   display: inline-block;
@@ -467,28 +483,26 @@ a:active {
 
 .custom-yellow-box.newsletter-poem {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   column-gap: 24px;
   padding: 20px;
   margin-block: 24px;
-  // border-top: 3px double #555;
   grid-auto-rows: min-content;
   align-content: start;
 
-  > .article-paragraph, > .article-subheading { grid-column: 1; margin: 0 0 5px; color: inherit; }
-  > .article-paragraph { font-style: italic; line-height: 1.45; }
+  &:has(> .image-combo) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  > .article-paragraph, > .article-subheading { grid-column: 1; margin: 0; color: inherit; }
+  > .article-paragraph:not(.poem-credit) { font-style: italic; }
+  > .article-paragraph { line-height: $verse-leading !important; }
   > .article-subheading { font-size: 18px; margin-bottom: 12px; }
   > .image-combo { grid-column: 2; grid-row: 1 / span var(--poem-rows, 17); margin: 0; align-self: start; }
-  > .poem-credit { font-style: normal; text-align: right; margin-top: 10px; }
   > .box-label { font-size: 13px; font-style: normal; margin-bottom: 8px; }
-
-  &[lang='hi'] > .article-paragraph { line-height: 1.7; }
 }
 
 @media (max-width: 640px) {
   .image-combo .image-row { flex-direction: column; }
   .image-combo .image-combo-item { width: 100%; }
-  .custom-yellow-box.newsletter-poem {
+  .custom-yellow-box.newsletter-poem:has(> .image-combo) {
     grid-template-columns: minmax(0, 1fr);
     > .image-combo { grid-column: 1; grid-row: auto; margin-top: 16px; }
   }
@@ -649,10 +663,6 @@ a:active {
 
   .title {
     font-weight: 500;
-  }
-
-  .poem {
-    line-height: 1.8;
   }
 }
 

@@ -216,31 +216,15 @@
       "class": "fs-italic"
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "इस खुले झूठ को, जेहन की लूट को, मैं नहीं मानती, मैं नहीं जानती!"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "……………….."
+        "en": [
+          "इस खुले झूठ को, जेहन की लूट को, मैं नहीं मानती, मैं नहीं जानती!",
+          "………………..",
+          "तोड़ तोड़ के बंधनो को देखो बहने आती हैं!",
+          "आएंगी ज़ुल्म मिटाएंगी, वो तो नया ज़माना लाएंगी!"
+        ]
       }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "तोड़ तोड़ के बंधनो को देखो बहने आती हैं!"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "आएंगी ज़ुल्म मिटाएंगी, वो तो नया ज़माना लाएंगी!"
-      },
-      "class": "fs-italic"
     },
     {
       "type": "subHeading",
@@ -250,7 +234,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {
@@ -279,7 +263,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {
@@ -301,7 +285,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {
@@ -330,7 +314,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {
@@ -352,7 +336,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {
@@ -381,7 +365,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {
@@ -403,7 +387,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {
@@ -432,7 +416,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {
@@ -454,7 +438,7 @@
     },
     {
       "type": "paragraphCombo",
-      "class": "",
+      "class": "editorial-signatory",
       "content": {
         "en": [
           {

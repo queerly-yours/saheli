@@ -142,25 +142,29 @@
       "type": "paragraph",
       "content": {
         "en": "Sarojini NB (Sama)"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Laxmi Murthy (Saheli)"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Brinda Karat (AIDWA)"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Amit Sengupta (Delhi Science Forum)"
-      }
+      },
+      "class": "editorial-signatory"
     }
   ],
   "sectionsByLanguage": {
@@ -300,25 +304,29 @@
         "type": "paragraph",
         "content": {
           "hi": "सरोजिनी एन.बी. — समा"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "लक्ष्मी मूर्ति — सहेली"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "बृंदा करात — एडवा"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "अमित सेनगुप्ता — दिल्ली साइंस फ़ोरम"
-        }
+        },
+        "class": "editorial-signatory"
       }
     ]
   }

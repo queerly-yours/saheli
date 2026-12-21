@@ -23,28 +23,13 @@
           "I have two children",
           "Another is coming",
           "Next summer. Will you hate him, as you hate me?"
-        ],
-        "hi": [
-          ""
         ]
       }
     },
     {
       "type": "poetryAuthor",
       "content": {
-        "en": "- Hafiz Ahmed, Miya poet, Assam",
-        "hi": "",
-        "popover": [
-          {
-            "type": "text",
-            "text": "Read more about"
-          },
-          {
-            "type": "link",
-            "text": "Miya poetry",
-            "url": "https://caravanmagazine.in/communities/assam-against-itself-miya-poets-asserting-identity-intimidation-fir"
-          }
-        ]
+        "en": "- Hafiz Ahmed, Miya poet, Assam"
       }
     },
     {
@@ -1850,37 +1835,19 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "लिखो, लिखो कि"
+          "hi": [
+            "लिखो, लिखो कि",
+            "मैं एक मिया हूँ, NRC में मेरा सीरियल नंबर 200543 है",
+            "मेरे दो बच्चे हैं",
+            "एक और आ रहा है",
+            "अगली गर्मियों में। क्या तुम उससे नफ़रत करोगे, जैसे तुम मुझसे नफ़रत करते हो?"
+          ]
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "मैं एक मिया हूँ, NRC में मेरा सीरियल नंबर 200543 है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मेरे दो बच्चे हैं"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "एक और आ रहा है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अगली गर्मियों में। क्या तुम उससे नफ़रत करोगे, जैसे तुम मुझसे नफ़रत करते हो?"
-        }
-      },
-      {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
           "hi": "- हफ़ीज़ अहमद, मिंया कवि, असम1"
         }

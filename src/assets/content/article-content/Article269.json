@@ -89,7 +89,8 @@
       "type": "paragraph",
       "content": {
         "en": "[Voices Against 377: Amnesty International India, Talking about Reproductive and Sexual Health Issues (TARSHI), Creating Resources for Empowerment and Action (CREA), PRISM – A Sexuality Rights Advocacy Group, Nirantar -- Resource Centre for Gender and Education, Sama – Resource Centre for Women and Health, Jagori – Women’s Training and Documentation Resource Centre, Partners for Law in Development (PLD), Saheli Women’s Resource Centre, Anjuman JNU Queer Students Collective, Nigah Media Collective, Haq Centre for Child Rights, Breakthrough – Media and Human Rights organisation.]"
-      }
+      },
+      "class": "editorial-signatory"
     }
   ],
   "sectionsByLanguage": {
@@ -171,7 +172,7 @@
         "content": {
           "hi": "वॉएसिस अगेन्स्ट 377, अमनेस्टी इंटनेशनल इंडिया, टाकिंग अबाइट रप्रोडक्टिव एंड सेक्सुअल इशूस (तारशी) क्रिएटिंग रिसोर्सिस फॉर एंपावरमेंट एंड एक्शन (सी.आर.ई.ए.), प्रिज्म - यौनिकता अधिकार हिमायती समूह,  निरंतर, लैंगिकता और शिक्षा के लिए स्त्रोत केन्द्र, सभा -- महिला और स्वास्थ्य के लिए स्त्रोत केन्द्र, जागोरी महिला प्रशिक्षण और दस्तावेज स्त्रोत केन्द्र, पार्टनर्स फॉर लॉ इन डिवेलपमेंट (पी.एल.डी.), सहेली - महिला स्त्रोत केन्द्र, अंजुमन, जे.एन.यू. क्वीर स्टूडेंट्स कलेक्टिव, निगाह, मीडिया कलेक्टिव, हक - बच्चो के अधिकारों के लिए केन्द्र, ब्रेक थ्रू - मीडिया और मानव अधिकार संगठन।"
         },
-        "class": "fs-italic"
+        "class": "editorial-signatory"
       }
     ]
   }

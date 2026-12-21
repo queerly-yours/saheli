@@ -61,9 +61,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Maya"
+        "en": "- Maya"
       }
     },
     {
@@ -73,9 +73,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Aziza."
+        "en": "- Aziza."
       }
     },
     {
@@ -85,9 +85,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Amrita"
+        "en": "- Amrita"
       }
     },
     {
@@ -103,9 +103,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Gouri"
+        "en": "- Gouri"
       }
     },
     {
@@ -121,9 +121,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Rukmini"
+        "en": "- Rukmini"
       }
     },
     {
@@ -133,9 +133,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Satyarani"
+        "en": "- Satyarani"
       }
     },
     {
@@ -151,9 +151,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Savita"
+        "en": "- Savita"
       }
     },
     {
@@ -163,9 +163,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Davindar"
+        "en": "- Davindar"
       }
     },
     {
@@ -175,9 +175,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Bharati"
+        "en": "- Bharati"
       }
     },
     {
@@ -187,9 +187,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Kalpna"
+        "en": "- Kalpna"
       }
     },
     {
@@ -199,9 +199,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Sharada"
+        "en": "- Sharada"
       }
     }
   ],
@@ -272,11 +272,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "माया"
-        },
-        "class": "fs-italic"
+          "hi": "- माया"
+        }
       },
       {
         "type": "paragraph",
@@ -286,11 +285,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "अज़ीज़ा"
-        },
-        "class": "fs-italic"
+          "hi": "- अज़ीज़ा"
+        }
       },
       {
         "type": "paragraph",
@@ -300,11 +298,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "अमृता"
-        },
-        "class": "fs-italic"
+          "hi": "- अमृता"
+        }
       },
       {
         "type": "paragraph",
@@ -321,11 +318,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "गौरी"
-        },
-        "class": "fs-italic"
+          "hi": "- गौरी"
+        }
       },
       {
         "type": "paragraph",
@@ -342,11 +338,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "रुक्मिणी"
-        },
-        "class": "fs-italic"
+          "hi": "- रुक्मिणी"
+        }
       },
       {
         "type": "paragraph",
@@ -356,11 +351,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "सत्यरानी"
-        },
-        "class": "fs-italic"
+          "hi": "- सत्यरानी"
+        }
       },
       {
         "type": "paragraph",
@@ -377,11 +371,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "सविता"
-        },
-        "class": "fs-italic"
+          "hi": "- सविता"
+        }
       },
       {
         "type": "paragraph",
@@ -391,11 +384,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "दविंदर"
-        },
-        "class": "fs-italic"
+          "hi": "- दविंदर"
+        }
       },
       {
         "type": "paragraph",
@@ -405,11 +397,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "भारती"
-        },
-        "class": "fs-italic"
+          "hi": "- भारती"
+        }
       },
       {
         "type": "paragraph",
@@ -419,11 +410,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "कल्पना"
-        },
-        "class": "fs-italic"
+          "hi": "- कल्पना"
+        }
       },
       {
         "type": "paragraph",
@@ -433,11 +423,10 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "शारदा"
-        },
-        "class": "fs-italic"
+          "hi": "- शारदा"
+        }
       }
     ]
   }

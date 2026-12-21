@@ -200,7 +200,8 @@
       "type": "paragraph",
       "content": {
         "en": "Signed on behalf of: Saheli, Stree Adhikar Sangathan, People’s Union for Democratic Rights, Kashipur Solidarity Group, Jagori, Nirantar Centre for Gender Education, INSIGHT Foundation, Chengara Solidarity."
-      }
+      },
+      "class": "editorial-signatory"
     }
   ],
   "sectionsByLanguage": {
@@ -389,7 +390,7 @@
         "content": {
           "hi": "हस्ताक्षरित द्वारा सहेली, स्त्री अधिकार संगठन, पीपल्स यूनियन फार डैमोक्रेटिक राइट्स, काशीपुर सौलिडैरिटि ग्रुप, जागोरी, निरंतर, सैन्टर फार जेंडर एण्ड ऐजुकेशन, इनसाइट फाउन्डेशन, चंगरा सौलिडेरिटि ।"
         },
-        "class": "fs-italic"
+        "class": "editorial-signatory"
       }
     ]
   }

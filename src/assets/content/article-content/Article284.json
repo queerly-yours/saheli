@@ -203,7 +203,8 @@
       "type": "paragraph",
       "content": {
         "en": "Ankur, Action India, Caleri, Forum Against Sexual Harassment (D.U.), Jagori, Kali for Women, Saheli, Sangini, Stree Adhikar Sangathan"
-      }
+      },
+      "class": "editorial-signatory"
     }
   ],
   "sectionsByLanguage": {
@@ -448,46 +449,24 @@
         }
       },
       {
-        "type": "subHeading",
+        "type": "poetry",
         "content": {
-          "hi": "हम आवाज़ उठाते हैं"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "युद्ध, आतंक और शोषण के खिलाफ"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "हम आवाज़ उठाते हैं"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "शान्ति, स्वतंत्रता और समानता के लिए"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "औरत होने के नाते पूरी दुनिया"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "हमारा देश है"
+          "hi": [
+            "हम आवाज़ उठाते हैं",
+            "युद्ध, आतंक और शोषण के खिलाफ",
+            "हम आवाज़ उठाते हैं",
+            "शान्ति, स्वतंत्रता और समानता के लिए",
+            "औरत होने के नाते पूरी दुनिया",
+            "हमारा देश है"
+          ]
         }
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "एक्शन इंडिया, अंकुर, कलेरी (समलैंगिकों के अधिकारों के लिये संस्था), फाश (यौनिक शोषण के खिलाफ अभियान दिल्ली विश्वविद्यालय), जागोरी, काली फॉर वूमेन संगिनी, सहेली, स्त्री अधिकार संगठन"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",

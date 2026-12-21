@@ -1,46 +1,45 @@
 {
   "sections": [
     {
-      "type": "quote",
-      "content": {
-        "en": "Bol, ki lab aazad hain tere",
-        "hi": ""
-      }
-    },
-    {
-      "type": "quote",
-      "content": {
-        "en": "Bol, zaban ab tak teri hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "quote",
-      "content": {
-        "en": "Tera sutwan jism hai tera",
-        "hi": ""
-      }
-    },
-    {
-      "type": "quote",
-      "content": {
-        "en": "Bol, ki jaan ab tak teri hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "quote",
-      "content": {
-        "en": "Faiz Ahmed Faiz",
-        "hi": ""
-      }
-    },
-    {
       "type": "paragraph",
       "content": {
         "en": "On 2nd July 2010, the Delhi Queer Pride Committee organised an event to mark the 1st anniversary of the Delhi High Court judgement that decriminalised homosexuality by reading down Sec 377 of the Indian Penal Code. This judgement was truly a watershed because ‘reading down’ Sec 377 meant that the Act no longer applied to adult consensual same sex relationships.",
         "hi": ""
       }
+    },
+    {
+      "type": "poetry",
+      "content": {
+        "en": [
+          "Bol, ki lab aazad hain tere",
+          "Bol, zaban ab tak teri hai",
+          "Tera sutwan jism hai tera",
+          "Bol, ki jaan ab tak teri hai"
+        ]
+      }
+    },
+    {
+      "type": "poetryAuthor",
+      "content": {
+        "en": "- Faiz Ahmed Faiz"
+      }
+    },
+    {
+      "type": "imageCombo",
+      "class": "newsletter-images newsletter-single",
+      "content": [
+        {
+          "type": "image",
+          "url": "/1.jpg",
+          "alt": {
+            "en": "A demonstrator holds an Aao Jashn Manayen placard",
+            "hi": "आओ जश्न मनाएँ की तख्ती लिए एक प्रदर्शनकारी"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -57,108 +56,35 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "Mashaalein le kar chalna, ki ab tak raat baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Garaj kar har kadam rakhna, ki ab tak raat baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna, ki ab tak raat baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Garaj kar har kadam rakhna, ki ab tak raat baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna…",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna, ki bhedbhav baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Garaj kar har kadam rakhna, ki bhedbhav baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna…",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna, ki homophobia baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Garaj kar har kadam rakhna, ki homophobia baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna…",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna, ki nafrat-hinsa baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Garaj kar har kadam rakhna, ki nafrat-hinsa baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna…",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna, police ki dashat baaki hai",
-        "hi": ""
+        "en": [
+          "Mashaalein le kar chalna, ki ab tak raat baaki hai",
+          "Garaj kar har kadam rakhna, ki ab tak raat baaki hai",
+          "Mashaalein le kar chalna, ki ab tak raat baaki hai",
+          "Garaj kar har kadam rakhna, ki ab tak raat baaki hai",
+          "Mashaalein le kar chalna…",
+          "",
+          "Mashaalein le kar chalna, ki bhedbhav baaki hai",
+          "Garaj kar har kadam rakhna, ki bhedbhav baaki hai",
+          "Mashaalein le kar chalna…",
+          "",
+          "Mashaalein le kar chalna, ki homophobia baaki hai",
+          "Garaj kar har kadam rakhna, ki homophobia baaki hai",
+          "Mashaalein le kar chalna…",
+          "",
+          "Mashaalein le kar chalna, ki nafrat-hinsa baaki hai",
+          "Garaj kar har kadam rakhna, ki nafrat-hinsa baaki hai",
+          "Mashaalein le kar chalna…",
+          "",
+          "Mashaalein le kar chalna, police ki dashat baaki hai",
+          "Garaj kar har kadam rakhna, police ki dashat baaki hai",
+          "Mashaalein le kar chalna…",
+          "",
+          "Mashaalein le kar chalna, ki pitrasatta baaki hai",
+          "Garaj kar har kadam rakhna, ki pitrasatta baaki hai",
+          "Mashaalein le kar chalna…"
+        ]
       }
     },
     {
@@ -167,51 +93,17 @@
       "content": [
         {
           "type": "image",
-          "url": "/1.jpg",
+          "url": "/assets/article-images/Article9/2.jpg",
           "alt": {
-            "en": "Article9 — image 1",
-            "hi": "लेख 9 — चित्र 1"
+            "en": "Two singers performing with a guitar",
+            "hi": "गिटार के साथ गाती दो गायिकाएँ"
           },
           "credit": "",
           "creditUrl": "",
-          "creditType": "text"
+          "creditType": "text",
+          "displayWidth": 401
         }
       ]
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Garaj kar har kadam rakhna, police ki dashat baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna…",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna, ki pitrasatta baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Garaj kar har kadam rakhna, ki pitrasatta baaki hai",
-        "hi": ""
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Mashaalein le kar chalna…",
-        "hi": ""
-      }
     },
     {
       "type": "customYellowBox",
@@ -309,6 +201,40 @@
         }
       },
       {
+        "type": "poetry",
+        "content": {
+          "hi": [
+            "बोल, कि लब आज़ाद है तेरे",
+            "बोल, जुबान अब तक तेरी है",
+            "तेरा सुतवन जिस्म है तेरा",
+            "बोल, कि जान अब तक तेरी है"
+          ]
+        }
+      },
+      {
+        "type": "poetryAuthor",
+        "content": {
+          "hi": "- फैज़ अहमद फैज़"
+        }
+      },
+      {
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/1.jpg",
+            "alt": {
+              "en": "A demonstrator holds an Aao Jashn Manayen placard",
+              "hi": "आओ जश्न मनाएँ की तख्ती लिए एक प्रदर्शनकारी"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
         "content": {
           "hi": "इस एक साल ने काफी उतार चढ़ाव देखे, जिसमें मुख्य सवाल था कि “क्या कुछ बदला है?” और इसका जवाब हर हालत में “हां” है, चाहे उसके साथ सफाई भी पेश क्यों न करनी पड़ती हो। यह स्पष्ट रूप से कहना मुश्किल है कि आखिर क्या बदला है, और इसी अदृश्य जीत की खुशी मनाने के लिए हम सब जंतर मंतर पर एकत्रित हुए थे। एल. जी. बी. टी. समुदाय के लोग, उनके सहयोगी तथा दोस्त सतरंगी झंडे लहराते हुए जुलाई की इस गर्म और उमस भरी दोपहर में उल्लास भर रहे थे। नारे, भाषण, गीत, लोगों का झूमना, कविताएं पढ़ना और अपनी निजी कहानियां लोगों के साथ बांटना - यह सभी हमारे खुशियों में रंग भर रहा था।"
@@ -327,136 +253,54 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "मशालें ले कर चलना, कि अब तक रात बाकी हैं"
+          "hi": [
+            "मशालें ले कर चलना, कि अब तक रात बाकी हैं",
+            "गरज कर हर कदम रखना, कि अब तक रात बाकी है",
+            "मशाले ले कर चलना, कि अब तक रात बाकी है",
+            "गरज कर हर कदम रखना, कि अब तक रात बाकी है",
+            "मशालें ले कर चलना...",
+            "",
+            "मशालें ले कर चलना, कि भेदभाव बाकी है",
+            "गरज कर हर कदम रखना, कि भेदभाव बाकी है",
+            "मशालें ले कर चलना...",
+            "",
+            "मशालें ले कर चलना, कि होमोफोबिया बाकी है",
+            "गरज कर हर कदम रखना, कि होमोफोबिया बाकी है",
+            "मशालें ले कर चलना...",
+            "",
+            "मशालें ले कर चलना, कि नफरत हिंसा बाकी है",
+            "गरज कर हर कदम रखना, कि नफरत हिंसा बाकी है",
+            "मशालें ले कर चलना...",
+            "",
+            "मशालें ले कर चलना, पुलिस की दहशत बाकी है",
+            "गरज कर हर कदम रखना, पुलिस की दहशत बाकी है",
+            "मशालें ले कर चलना...",
+            "",
+            "मशालें ले कर चलना, कि पितृसत्ता बाकी है",
+            "गरज कर हर कदम रखना, कि पितृसत्ता बाकी हैं",
+            "मशालें ले कर चलना..."
+          ]
         }
       },
       {
-        "type": "paragraph",
-        "content": {
-          "hi": "गरज कर हर कदम रखना, कि अब तक रात बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशाले ले कर चलना, कि अब तक रात बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "गरज कर हर कदम रखना, कि अब तक रात बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशालें ले कर चलना..."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशालें ले कर चलना, कि भेदभाव बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "गरज कर हर कदम रखना, कि भेदभाव बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशालें ले कर चलना..."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशालें ले कर चलना, कि होमोफोबिया बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "गरज कर हर कदम रखना, कि होमोफोबिया बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशालें ले कर चलना..."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशालें ले कर चलना, कि नफरत हिंसा बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "गरज कर हर कदम रखना, कि नफरत हिंसा बाकी है मशालें ले कर चलना..."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशालें ले कर चलना, पुलिस की दहशत बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "गरज कर हर कदम रखना, पुलिस की दहशत बाकी है मशालें ले कर चलना..."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मशालें ले कर चलना, कि पितृसत्ता बाकी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "गरज कर हर कदम रखना, कि पितृसत्ता बाकी हैं मशालें ले कर चलना..."
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बोल, कि लब आज़ाद है तेरे"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बोल, जुबान अब तक तेरी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "तेरा सुतवन जिस्म है तेरा"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बोल, कि जान अब तक तेरी है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "फैज़ अहमद फैज़"
-        }
+        "type": "imageCombo",
+        "class": "newsletter-images newsletter-single",
+        "content": [
+          {
+            "type": "image",
+            "url": "/assets/article-images/Article9/2.jpg",
+            "alt": {
+              "en": "Two singers performing with a guitar",
+              "hi": "गिटार के साथ गाती दो गायिकाएँ"
+            },
+            "credit": "",
+            "creditUrl": "",
+            "creditType": "text",
+            "displayWidth": 401
+          }
+        ]
       },
       {
         "type": "subHeading",
@@ -475,23 +319,6 @@
         "content": {
           "hi": "एक साल पहले, 2 जुलाई 2009 को दिल्ली उच्च न्यायालय ने एक ऐतिहासिक फैसला सुनाया जिसके अंतर्गत निजी रूप से दो सहमत वयस्कों के बीच समलैंगिक यौन संबंधों को गैर-आपराधिक घोषित कर दिया गया। इस फैसले के माध्यम से 19वीं शताब्दी से चले आ रहे अंग्रेजों के कानून, भारतीय दंड संहिता की धारा 377, के समलैंगिक व्यक्तियों पर होने वाले प्रभावों को कम कर दिया गया। इस कानून के अंतर्गत समलैंगिक यौन संबंधों को अप्राकृतिक मानते हुए उसे एक आपराधिक कृत्य माना जाता था। इस कानून के कारण भारत में लाखों लोगों को स्कूल, कालेज, काम की जगह, घरों या सार्वजनिक स्थलों पर शोषण का शिकार होना पड़ता था.. जिसके साथ उन्हें उत्पीडन तथा धमकियों भी झेलनी पड़ती थीं, वॉ भी सिर्फ इसलिए कि वे अपने ही लिंग के व्यक्ति से प्रेम करते थे। यह कानून, समाज में मौजूद समलैंगिकता के विरुद्ध मानसिकताओं के साथ मिलकर, जबरदस्ती शादी कर दिए जाने, आत्महत्या तथा समलैंगिक महिलाओं, द्विलिंगी, समलैंगिक पुरुषों तथा लिंगातर लोगों के खिलाफ हिंसा का कारण बन गया था।"
         }
-      },
-      {
-        "type": "imageCombo",
-        "class": "newsletter-images newsletter-single editorial-figure",
-        "content": [
-          {
-            "type": "image",
-            "url": "/1.jpg",
-            "alt": {
-              "en": "Article9 — image 1",
-              "hi": "लेख 9 — चित्र 1"
-            },
-            "credit": "",
-            "creditUrl": "",
-            "creditType": "text"
-          }
-        ]
       },
       {
         "type": "paragraph",

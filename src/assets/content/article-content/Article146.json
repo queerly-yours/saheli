@@ -723,13 +723,15 @@
         "type": "paragraph",
         "content": {
           "hi": "हस्ता"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "सहेली की सदस्याएँ, रंजना पाढ़ी, उर्वशी भूटालिया, वृंदा ग्रोवर, अंजली देशपांडे, उमा चक्रवर्ती"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "subHeading",

@@ -1,27 +1,14 @@
 {
   "sections": [
     {
-      "type": "subHeading",
+      "type": "poetry",
       "content": {
-        "en": "I am not alone,"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "I am the footstep of millions"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "I am not silent,"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "I am the rage of half the world"
+        "en": [
+          "I am not alone,",
+          "I am the footstep of millions",
+          "I am not silent,",
+          "I am the rage of half the world"
+        ]
       }
     },
     {
@@ -139,11 +126,15 @@
   "sectionsByLanguage": {
     "hi": [
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "मैं एक नहीं, करोड़ों पदचाप हूँ, मैं मूक नहीं, आधी दुनिया का आक्रोश हूँ!"
-        },
-        "class": "fw-bold fs-italic"
+          "hi": [
+            "मैं एक नहीं,",
+            "करोड़ों पदचाप हूँ,",
+            "मैं मूक नहीं,",
+            "आधी दुनिया का आक्रोश हूँ!"
+          ]
+        }
       },
       {
         "type": "paragraph",

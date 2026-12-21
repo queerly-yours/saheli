@@ -5,7 +5,7 @@
         <div class="image-row">
         @for (item of row; track $index) {
         <div class="image-combo-item" [style.flex-grow]="item.imageAspectRatio || 1">
-            <img [src]="imageURL + articleId + item.url" [alt]="item.alt[currentLang]" [class]="item.class"
+            <img [src]="articleImageUrl(item.url)" [alt]="item.alt[currentLang]" [class]="item.class"
                 [style.width.px]="row.length === 1 ? item.displayWidth ?? null : null"
                 (load)="setImageAspectRatio(item, $event)" />
             @if(item.creditType === elements.TEXT){
@@ -201,16 +201,16 @@
 
     <!--- POETRY --->
     @case (elements.POETRY) {
-    <div [ngClass]="section.class" [attr.lang]="currentLang">
+    <div class="editorial-verse" [ngClass]="section.class" [attr.lang]="currentLang">
         @for(item of section.content[currentLang]; track $index) {
-        <div class="article-poetry"><span [innerHTML]="item | articleLinks"></span></div>
+        <div class="article-poetry" [class.stanza-gap]="!item"><span [innerHTML]="item | articleLinks"></span></div>
         }
     </div>
     }
 
     @case (elements.POEMDOCUMENT) {
 
-    <div class="poem-container">
+    <div class="poem-container editorial-verse">
 
         <!-- <h2 class="poem-title"><span [innerHTML]="section.title | articleLinks"></span></h2> -->
 
@@ -247,8 +247,8 @@
     }
 
     @case (elements.POETRYAUTHOR) {
-    <div [ngClass]="section.content.popover ? 'flex-display': ''">
-        <div [class]="'article-poetry-author' + ' ' + section.class"><span [innerHTML]="section.content[currentLang] | articleLinks"></span></div>
+    <div class="verse-credit" [ngClass]="section.content.popover ? 'flex-display': ''">
+        <div class="article-poetry-author"><span [innerHTML]="section.content[currentLang] | articleLinks"></span></div>
         @if (section.content.popover) {
         <sup class="triangle" [appPopover]="dynamicPopover" [popoverData]="section.content.popover"></sup>
         }
@@ -320,10 +320,12 @@
                 <span [innerHTML]="section.columns[0].title | articleLinks"></span>
             </u>
 
-            <div class="poem" [ngClass]="section.columns[0].italic ? 'fs-italic' : ''">
+            <div class="editorial-verse">
 
                 @for (line of section.columns[0].content; track $index) {
-                <span><span [innerHTML]="line | articleLinks"></span></span><br>
+                <div [class.verse-note]="$index === section.columns[0].translationNoteIndex">
+                    <span [innerHTML]="line | articleLinks"></span>
+                </div>
                 }
 
             </div>

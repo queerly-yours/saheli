@@ -7,195 +7,42 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "The brawny khan"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The bosomy khan"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The thinking khan"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The aging khan..."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Bachchan, Shah Rukh, Aamir, Salman"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Akshay, Sanjay, Ranbir, Imraan..."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "We’re kings of the TV, front rows and balcony…"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Could we owe our success to one, common genie?"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Me, the Punjabi munda"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Me, the D.U. dude"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Me, the cool playboy"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Me, in the savvy suit."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "‘Good’ sons, ‘good’ dads"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "‘good’ hubbies, good ‘lads’"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "We flex our six packs together, or pose in androgyny…"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Yet we do, oh yes we do, have a common genie."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Our styles are oh-so ‘different’"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "We endorse ‘different’ brands"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Have totally ‘different’ sets of friends"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Belong in ‘different’ camps"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "We star, we sing and now even produce"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Just the kinds of films we like, we do what we choose"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "But with a resemblance most uncanny,"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "our formula for success comes from a particular genie!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The market is tough"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Big bucks are at stake"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "So the dialogues we write"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The songs that we make"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Are thick with innuendo, not particularly brainy"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "With ‘ma-ki-aankhs’, ‘beep-beeps’, ‘bose d ks’ and ‘khasmanu-khani’"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "That all owe their greatness to one nefarious, old genie:"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "You guessed it right, the one that’s called, ‘misogyny’!"
+        "en": [
+          "The brawny khan",
+          "The bosomy khan",
+          "The thinking khan",
+          "The aging khan...",
+          "Bachchan, Shah Rukh, Aamir, Salman",
+          "Akshay, Sanjay, Ranbir, Imraan...",
+          "We’re kings of the TV, front rows and balcony…",
+          "Could we owe our success to one, common genie?",
+          "Me, the Punjabi munda",
+          "Me, the D.U. dude",
+          "Me, the cool playboy",
+          "Me, in the savvy suit.",
+          "‘Good’ sons, ‘good’ dads",
+          "‘good’ hubbies, good ‘lads’",
+          "We flex our six packs together, or pose in androgyny…",
+          "Yet we do, oh yes we do, have a common genie.",
+          "Our styles are oh-so ‘different’",
+          "We endorse ‘different’ brands",
+          "Have totally ‘different’ sets of friends",
+          "Belong in ‘different’ camps",
+          "We star, we sing and now even produce",
+          "Just the kinds of films we like, we do what we choose",
+          "But with a resemblance most uncanny,",
+          "our formula for success comes from a particular genie!",
+          "The market is tough",
+          "Big bucks are at stake",
+          "So the dialogues we write",
+          "The songs that we make",
+          "Are thick with innuendo, not particularly brainy",
+          "With ‘ma-ki-aankhs’, ‘beep-beeps’, ‘bose d ks’ and ‘khasmanu-khani’",
+          "That all owe their greatness to one nefarious, old genie:",
+          "You guessed it right, the one that’s called, ‘misogyny’!"
+        ]
       }
     },
     {
@@ -281,195 +128,42 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "गठीला बदन हो"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "या चौड़ा हो सीना"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "ढलती उम्र हो"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "या संजीदगी से जीना"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हो खान हम शाहरुख, आमिर या सलमान"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हो बच्चन, अक्षय, संजय, रणबीर, इमरान"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हम राजा हैं, टीवी सिनेमा में हमारा ही बोलबाला"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "क्या हो सकता है, हमारी सफलता का हो एक ही फॉर्मूला?"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कभी मैं पंजाबी मुंडा"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कभी मैं कॉलेज का गुंडा"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कभी लड़कियों को रिझाने वाला"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कभी सूट-बूट में ऑफिस जाने वाला"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "‘अच्छा’ पति, ‘अच्छा’ पिता"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "‘अच्छा’ इंसान, ‘अच्छा’ बेटा"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कभी बनाए ‘सिक्स पैक्स’, कभी आशिकी, कभी मर्दानगी"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "हां है, फिर भी है, हम सबका एक ही फॉर्मूला"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "‘अलग’ - ‘अलग’ है मेरा-तुम्हारा ढंग"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मैं बेचता हूँ कोला, तुम बेचते हो रंग"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "‘अलग’ दोस्तों की ‘अलग’ है दुनिया"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "फिर खेमा भी तो अपना ‘अलग’ - ‘अलग’ है भैइया"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "ऐक्टर थे, गायक बने, अब तो बन गए निर्माता"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "पंसदीदा हैं फिल्में, अब करें वही जो मन को भाता"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "फिर लगता क्यूं, एक ही रंग है हम सबने घोला"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "हर ‘हिट’ के पीछे कौन सा है ये फॉर्मूला"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "ज़ालिम है बाज़ार"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "है ये करोड़ों का व्यापार"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "तो डाली डायलॉग में गाली"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "गानो की भी बजा डाली"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "‘बोस डी के’, ‘बीप बीप’, ‘मां की आंख’ और ‘खस्मा-नू-खानी’"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अश्लीलता नहीं, दोहरे मतलबों से भरी हर फिल्मी कहानी तो"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "समझ गए ना आप, कैसे खोला हमने जीत का ताला"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "महिलाओं को नीचा दिखाना ही, है हम सबका फॉर्मूला"
+          "hi": [
+            "गठीला बदन हो",
+            "या चौड़ा हो सीना",
+            "ढलती उम्र हो",
+            "या संजीदगी से जीना",
+            "हो खान हम शाहरुख, आमिर या सलमान",
+            "हो बच्चन, अक्षय, संजय, रणबीर, इमरान",
+            "हम राजा हैं, टीवी सिनेमा में हमारा ही बोलबाला",
+            "क्या हो सकता है, हमारी सफलता का हो एक ही फॉर्मूला?",
+            "कभी मैं पंजाबी मुंडा",
+            "कभी मैं कॉलेज का गुंडा",
+            "कभी लड़कियों को रिझाने वाला",
+            "कभी सूट-बूट में ऑफिस जाने वाला",
+            "‘अच्छा’ पति, ‘अच्छा’ पिता",
+            "‘अच्छा’ इंसान, ‘अच्छा’ बेटा",
+            "कभी बनाए ‘सिक्स पैक्स’, कभी आशिकी, कभी मर्दानगी",
+            "हां है, फिर भी है, हम सबका एक ही फॉर्मूला",
+            "‘अलग’ - ‘अलग’ है मेरा-तुम्हारा ढंग",
+            "मैं बेचता हूँ कोला, तुम बेचते हो रंग",
+            "‘अलग’ दोस्तों की ‘अलग’ है दुनिया",
+            "फिर खेमा भी तो अपना ‘अलग’ - ‘अलग’ है भैइया",
+            "ऐक्टर थे, गायक बने, अब तो बन गए निर्माता",
+            "पंसदीदा हैं फिल्में, अब करें वही जो मन को भाता",
+            "फिर लगता क्यूं, एक ही रंग है हम सबने घोला",
+            "हर ‘हिट’ के पीछे कौन सा है ये फॉर्मूला",
+            "ज़ालिम है बाज़ार",
+            "है ये करोड़ों का व्यापार",
+            "तो डाली डायलॉग में गाली",
+            "गानो की भी बजा डाली",
+            "‘बोस डी के’, ‘बीप बीप’, ‘मां की आंख’ और ‘खस्मा-नू-खानी’",
+            "अश्लीलता नहीं, दोहरे मतलबों से भरी हर फिल्मी कहानी तो",
+            "समझ गए ना आप, कैसे खोला हमने जीत का ताला",
+            "महिलाओं को नीचा दिखाना ही, है हम सबका फॉर्मूला"
+          ]
         }
       },
       {

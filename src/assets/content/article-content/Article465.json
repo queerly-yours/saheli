@@ -19,33 +19,15 @@
       }
     },
     {
-      "type": "subHeading",
+      "type": "poetry",
       "content": {
-        "en": "“life oh life"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "You have tightened up the shackles all round me and they hurt,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Unknowingly alas I have signed my own bondage."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Your body is not your own nor your mind -"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "You have signed your bondage and violence goes with it”."
+        "en": [
+          "“life oh life",
+          "You have tightened up the shackles all round me and they hurt,",
+          "Unknowingly alas I have signed my own bondage.",
+          "Your body is not your own nor your mind -",
+          "You have signed your bondage and violence goes with it”."
+        ]
       }
     },
     {

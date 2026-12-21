@@ -146,31 +146,18 @@
       ]
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "Mrityudand sahi nahin"
+        "en": [
+          "Mrityudand sahi nahin",
+          "phaansi koi hal nahin",
+          "Pitrusatta dhokha hai",
+          "dhakka maro mauka hai"
+        ]
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "phaansi koi hal nahin"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Pitrusatta dhokha hai"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "dhakka maro mauka hai"
-      }
-    },
-    {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
         "en": "- Slogan from a protest in Bombay"
       }
@@ -1437,37 +1424,20 @@
         ]
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "मृत्युदंड सही नहीं"
-        },
-        "class": "fs-italic"
+          "hi": [
+            "मृत्युदंड सही नहीं",
+            "फाँसी कोई हल नहीं",
+            "पितृसत्ता धोखा है",
+            "धक्का मारो मौका है"
+          ]
+        }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "फाँसी कोई हल नहीं"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "पितृसत्ता धोखा है"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "धक्का मारो मौका है"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "(मुंबई में हुए प्रदर्शनों में इस्तेमाल हुआ एक नारा)"
+          "hi": "- (मुंबई में हुए प्रदर्शनों में इस्तेमाल हुआ एक नारा)"
         }
       },
       {

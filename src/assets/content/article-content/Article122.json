@@ -77,261 +77,53 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "So much to do,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Many dreams we’ve seen."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Less hands we are,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "and legs? even less!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "But grey matter we have,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "And ideas galore..."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Why not call friends and supporters,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "and open some doors?"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Fears and apprehensions too,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "But POTENTIAL stands out"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Let’s multiply our numbers,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "and try settling some scores."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Yes, many scores to settle,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "with patriarchy, communalism and oppression."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Many voices to be raised,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "For peace, equality and optimism."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "With emails and calls, we took the plunge,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Reaching out to women of all kinds -"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Friends and allies"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Critics and supporters alike!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "And then they came,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "What a gathering it was,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "A balm for the soul to see a full house."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "’Cause a tough contest it was,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Saheli Annual Meeting Vs. Lazy Sunday Afternoon!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Some old, some new."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Some seasoned, some fresh."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Some vocal, some quiet..."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "But the ideas came in plenty."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Things for Saheli to do,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Things to do with Saheli..."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "I’ll set up the library."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The media is my target."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Some one’s got to clean the office!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Pick up the phone and say... “Hello, Saheli.”"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Hot chai and namkeens did all of us good,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Talk of feeding feminist leanings"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Discussions, workshops and more..."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "A roomful of energy, a million dreams."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Invigorating"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Enthusing"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "And making it Official:"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Friends of Saheli"
+        "en": [
+          "So much to do,",
+          "Many dreams we’ve seen.",
+          "Less hands we are,",
+          "and legs? even less!",
+          "But grey matter we have,",
+          "And ideas galore...",
+          "Why not call friends and supporters,",
+          "and open some doors?",
+          "Fears and apprehensions too,",
+          "But POTENTIAL stands out",
+          "Let’s multiply our numbers,",
+          "and try settling some scores.",
+          "Yes, many scores to settle,",
+          "with patriarchy, communalism and oppression.",
+          "Many voices to be raised,",
+          "For peace, equality and optimism.",
+          "With emails and calls, we took the plunge,",
+          "Reaching out to women of all kinds -",
+          "Friends and allies",
+          "Critics and supporters alike!",
+          "And then they came,",
+          "What a gathering it was,",
+          "A balm for the soul to see a full house.",
+          "’Cause a tough contest it was,",
+          "Saheli Annual Meeting Vs. Lazy Sunday Afternoon!",
+          "Some old, some new.",
+          "Some seasoned, some fresh.",
+          "Some vocal, some quiet...",
+          "But the ideas came in plenty.",
+          "Things for Saheli to do,",
+          "Things to do with Saheli...",
+          "I’ll set up the library.",
+          "The media is my target.",
+          "Some one’s got to clean the office!",
+          "Pick up the phone and say... “Hello, Saheli.”",
+          "Hot chai and namkeens did all of us good,",
+          "Talk of feeding feminist leanings",
+          "Discussions, workshops and more...",
+          "A roomful of energy, a million dreams.",
+          "Invigorating",
+          "Enthusing",
+          "And making it Official:",
+          "Friends of Saheli"
+        ]
       }
     }
   ],
@@ -396,189 +188,41 @@
         }
       },
       {
-        "type": "subHeading",
+        "type": "poetry",
         "content": {
-          "hi": "सोचा कितना कुछ करना है,"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "उन सपनों का"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "मगर"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "कितने कम हैं हम हमसफर,"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "फिर सोचा"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "जोश तो कम नहीं"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "न ही इरादे"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "तो क्यों न खोलें कुछ दरवाज़े"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "और पुकारे दोस्तों - मददगारों को"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "डर, झिझक के आगे खड़े थे"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "उम्मीद और विश्वास"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "मिलकर करने के लिए संघर्ष"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "संघर्ष - पितृसत्ता के खिलाफ"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "संघर्ष - साम्प्रदायिकता के खिलाफ"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "मिलकर आवाज़ उठाने"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "शान्ति के लिए"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "बराबरी के लिए"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "नई उम्मीदों के लिए"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "और फिर आवाज़ दी हमने"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "उन दोस्तों, साथियों, आलोचकों, समर्थकों को"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "साथ की थी उम्मीद जिनसे"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "पुरानी, नई, मंझी हुई"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "और कुछ ताज़गी लिए वे आई"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "सशक्त वक्ता, सशक्त श्रोता"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "हुई विचारों की बौछार"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "‘सहेली को क्या करना’"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "‘सहेली के लिए क्या करना है’"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "उस रविवार, दोपहर की गर्मी में"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "लाखों सपनों और जोश के बीच"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "औपचारिक जन्म लिया"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "सहेली की सहेलियों ने ।"
+          "hi": [
+            "सोचा कितना कुछ करना है,",
+            "उन सपनों का",
+            "मगर",
+            "कितने कम हैं हम हमसफर,",
+            "फिर सोचा",
+            "जोश तो कम नहीं",
+            "न ही इरादे",
+            "तो क्यों न खोलें कुछ दरवाज़े",
+            "और पुकारे दोस्तों - मददगारों को",
+            "डर, झिझक के आगे खड़े थे",
+            "उम्मीद और विश्वास",
+            "मिलकर करने के लिए संघर्ष",
+            "संघर्ष - पितृसत्ता के खिलाफ",
+            "संघर्ष - साम्प्रदायिकता के खिलाफ",
+            "मिलकर आवाज़ उठाने",
+            "शान्ति के लिए",
+            "बराबरी के लिए",
+            "नई उम्मीदों के लिए",
+            "और फिर आवाज़ दी हमने",
+            "उन दोस्तों, साथियों, आलोचकों, समर्थकों को",
+            "साथ की थी उम्मीद जिनसे",
+            "पुरानी, नई, मंझी हुई",
+            "और कुछ ताज़गी लिए वे आई",
+            "सशक्त वक्ता, सशक्त श्रोता",
+            "हुई विचारों की बौछार",
+            "‘सहेली को क्या करना’",
+            "‘सहेली के लिए क्या करना है’",
+            "उस रविवार, दोपहर की गर्मी में",
+            "लाखों सपनों और जोश के बीच",
+            "औपचारिक जन्म लिया",
+            "सहेली की सहेलियों ने ।"
+          ]
         }
       }
     ]

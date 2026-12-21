@@ -232,273 +232,60 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "A father’s hat"
+        "en": [
+          "A father’s hat",
+          "is not of cloth.",
+          "It is made from",
+          "the fabric of his",
+          "daughter’s body.",
+          "It goes, wherever she goes.",
+          "The hat has a bearing",
+          "only on the daughter.",
+          "The son owes nothing to it.",
+          "From within or from outside,",
+          "filth from the son",
+          "does not soil the father’s hat.",
+          "The smallest stir",
+          "by the daughter",
+          "can tarnish the hat.",
+          "So every father says,",
+          "“Protect the honour",
+          "of the hat, my girl.",
+          "Do not compete",
+          "with your brother. ”",
+          "He carries the name",
+          "of the family,",
+          "always evergreen.",
+          "She must not be heard.",
+          "A daughter’s grace",
+          "lies in her silence.",
+          "Hats don’t tatter.",
+          "Daughters perish.",
+          "Because",
+          "a thousand daughters",
+          "are not enough",
+          "to save the honour of the hat.",
+          "As long as this chain",
+          "remains unbroken",
+          "the generations rest.....",
+          "in peace.",
+          "She is the keeper",
+          "of honour. Yet she is",
+          "never family.",
+          "Daughters protect",
+          "the honour of the hat.",
+          "While the sons",
+          "wear the hat",
+          "as the crown."
+        ]
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "is not of cloth."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "It is made from"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "the fabric of his"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "daughter’s body."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "It goes, wherever she goes."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The hat has a bearing"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "only on the daughter."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The son owes nothing to it."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "From within or from outside,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "filth from the son"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "does not soil the father’s hat."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "The smallest stir"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "by the daughter"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "can tarnish the hat."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "So every father says,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "“Protect the honour"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "of the hat, my girl."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Do not compete"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "with your brother. ”"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "He carries the name"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "of the family,"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "always evergreen."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "She must not be heard."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "A daughter’s grace"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "lies in her silence."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Hats don’t tatter."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Daughters perish."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Because"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "a thousand daughters"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "are not enough"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "to save the honour of the hat."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "As long as this chain"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "remains unbroken"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "the generations rest....."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "in peace."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "She is the keeper"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "of honour. Yet she is"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "never family."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Daughters protect"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "the honour of the hat."
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "While the sons"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "wear the hat"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "as the crown."
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Translated from the original poem, Baap ki Topi by Moradabad-based teacher and poet, Shanti Yadav in Dalit Nirvachit Kavitaein. Published by Itihaasbodh Prakashan, 2006."
+        "en": "- Translated from the original poem, Baap ki Topi by Moradabad-based teacher and poet, Shanti Yadav in Dalit Nirvachit Kavitaein. Published by Itihaasbodh Prakashan, 2006."
       }
     }
   ],
@@ -624,279 +411,61 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "subHeading",
         "content": {
           "hi": "बाप की टोपी"
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "बाप की टोपी,"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कपड़े की नहीं होती"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बेटी के जिस्म की"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बनी होती है,"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "जहाँ जहाँ बेटी जाती है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बाप की टोपी"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "साथ जाती है ।"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "टोपी का सम्बंध"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मात्र बेटी से है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बेटे को उससे"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कोई सहानुभूती नहीं ।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अन्दर से"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "पुत्र चाहे कितना ही"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "काला होकर आता है,"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "टोपी की सफेदी"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "पर कोई"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अन्तर नहीं आता है ।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "वोह तो बेटी है,"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कि तिनका हिला नहीं"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "टोपी पहले"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मैली हो जाती है।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "तभी हर बाप"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अपनी बेटी से"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कहता है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बेटी - टोपी की लाज रखना"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "भाई की होढ मत करना ।"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "वह तो वंश वेल है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अमर बेल की तरह"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इसी में इसकी शोभा है ।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बेटियां बेजुबान रहें"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इसी में चरित्रवान हैं।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "टोपी कभी नहीं फटती है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "बेटियां मिटती है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "क्योंकि टोपी की सुरक्षा को"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "हजारों बेटियाँ"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "कम पड़ती हैं।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "प्रहारियाँ टोपी की"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "लाज रखती है ।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "फिर भी वे"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "परायी कही"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "जाती है ।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "रखती है बेटिया"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "टोपी की लाज"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "पहनते है बेटे"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "टोपी का ताज ।"
+          "hi": [
+            "बाप की टोपी,",
+            "कपड़े की नहीं होती",
+            "बेटी के जिस्म की",
+            "बनी होती है,",
+            "जहाँ जहाँ बेटी जाती है",
+            "बाप की टोपी",
+            "साथ जाती है ।",
+            "टोपी का सम्बंध",
+            "मात्र बेटी से है",
+            "बेटे को उससे",
+            "कोई सहानुभूती नहीं ।",
+            "अन्दर से",
+            "पुत्र चाहे कितना ही",
+            "काला होकर आता है,",
+            "टोपी की सफेदी",
+            "पर कोई",
+            "अन्तर नहीं आता है ।",
+            "वोह तो बेटी है,",
+            "कि तिनका हिला नहीं",
+            "टोपी पहले",
+            "मैली हो जाती है।",
+            "तभी हर बाप",
+            "अपनी बेटी से",
+            "कहता है",
+            "बेटी - टोपी की लाज रखना",
+            "भाई की होढ मत करना ।",
+            "वह तो वंश वेल है",
+            "अमर बेल की तरह",
+            "इसी में इसकी शोभा है ।",
+            "बेटियां बेजुबान रहें",
+            "इसी में चरित्रवान हैं।",
+            "टोपी कभी नहीं फटती है",
+            "बेटियां मिटती है",
+            "क्योंकि टोपी की सुरक्षा को",
+            "हजारों बेटियाँ",
+            "कम पड़ती हैं।",
+            "प्रहारियाँ टोपी की",
+            "लाज रखती है ।",
+            "फिर भी वे",
+            "परायी कही",
+            "जाती है ।",
+            "रखती है बेटिया",
+            "टोपी की लाज",
+            "पहनते है बेटे",
+            "टोपी का ताज ।"
+          ]
         }
       }
     ]

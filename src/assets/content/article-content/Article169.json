@@ -83,6 +83,12 @@
       }
     },
     {
+      "type": "poetryAuthor",
+      "content": {
+        "en": "- Sadhna"
+      }
+    },
+    {
       "type": "imageCombo",
       "class": "newsletter-images newsletter-single editorial-figure",
       "content": [
@@ -102,17 +108,11 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "- Sadhna"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
         "en": "I joined Saheli very recently and feel that I have not been able to give it as much time as I would like to... A strong commitment to a radical feminist politics made me join Saheli and I would like to act out these commitments. I feel that we need to organise ourselves more and take individual responsibility more seriously. as also, to constantly rethink and debate the agenda of Saheli. I would like to be a part of this struggle."
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
         "en": "- Ira"
       }
@@ -124,7 +124,7 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
         "en": "- Alpana"
       }
@@ -165,33 +165,25 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "In cysterhood, Lakshmi"
+        "en": "- In cysterhood, Lakshmi"
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "I am not one; I am the footsteps of millions."
+        "en": [
+          "I am not one; I am the footsteps of millions.",
+          "I am not silent;",
+          "I am the anger of half the world!"
+        ]
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "I am not silent;"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "I am the anger of half the world!"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Rajni"
+        "en": "- Rajni"
       }
     },
     {
@@ -201,7 +193,7 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
         "en": "- Chitra"
       }
@@ -283,9 +275,9 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Sarvesh"
+        "en": "- Sarvesh"
       }
     },
     {
@@ -298,6 +290,12 @@
       "type": "paragraph",
       "content": {
         "en": "Wherever I see myself today is largely due to Saheli. At the same time, maybe as an absolute opposite, the style of being ‘constantly in a mess’ leaves me very cross at times and very despondent. By and large, Saheli is a mass of contradictions and I do believe we need to identify our bottomline."
+      }
+    },
+    {
+      "type": "poetryAuthor",
+      "content": {
+        "en": "- Elizabeth"
       }
     },
     {
@@ -320,19 +318,13 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Elizabeth"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
         "en": "I don’t know what keeps me going in Saheli, since I don’t - feel as good as I used to. I miss interaction with women. I also miss the get - togethers and addas which I always felt was a part of Saheli."
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Ashima"
+        "en": "- Ashima"
       }
     },
     {
@@ -342,15 +334,17 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "If you are alive, believe in the victory of life…"
+        "en": [
+          "If you are alive, believe in the victory of life…"
+        ]
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
-        "en": "Vrinda"
+        "en": "- Vrinda"
       }
     },
     {
@@ -360,19 +354,16 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "Enough of tossing slogans into the sky;"
+        "en": [
+          "Enough of tossing slogans into the sky;",
+          "This is a struggle — put your strength into it!"
+        ]
       }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "This is a struggle — put your strength into it!"
-      }
-    },
-    {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
         "en": "- Ranjana"
       }
@@ -381,6 +372,12 @@
       "type": "paragraph",
       "content": {
         "en": "I have been a part of Saheli for just about a year or so. My desire to be associated with a women’s group dragged me to Saheli. Like a household full of opinionated people, Saheli members are always keen on discussion. Somebody as new to the group like me is also asked to join the club and opine! Temperatures shoot up if some of the members refrain from commenting on a hotly debated issue. Discussions, quite often, reach a stage where the question of democracy versus majority opinion has to be tackled for arriving at a decision. But the absence of a strict hierarchy, an atmosphere which encourages discussion are high points of the group, in my opinion. Too much of a discussion and absence of authoritarianism can be counterproductive at times for achieving concrete goals, but bringing about a social change is such a slow process anyway that I do not mind working slowly and peacefully towards it."
+      }
+    },
+    {
+      "type": "poetryAuthor",
+      "content": {
+        "en": "- Vineeta"
       }
     },
     {
@@ -403,12 +400,6 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "- Vineeta"
-      }
-    },
-    {
-      "type": "paragraph",
-      "content": {
         "en": "After years of a marginal relationship with Saheli, I finally came to be a part of the group when I was over 26... by most standards, a late age to join up with such a group and the movement. But, as I’ve discovered, not too late to grow, become a stronger person and learn a host of things from political awareness to patience ~ as I have done over the last few years!"
       }
     },
@@ -419,7 +410,7 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
         "en": "- Vani"
       }
@@ -427,13 +418,19 @@
     {
       "type": "paragraph",
       "content": {
-        "en": "Lata I feel I can express myself vis-à-vis women’s issues maximum in Saheli. As an activist, I can"
+        "en": "I feel I can express myself vis-à-vis women’s issues maximum in Saheli. As an activist, I can"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "en": "identify my politics through Saheli. The organisation does not cramp me in any way - I have always felt accepted here from day one. Therefore, the limitations of Saheli seem secondary to me."
+      }
+    },
+    {
+      "type": "poetryAuthor",
+      "content": {
+        "en": "- Lata"
       }
     }
   ],
@@ -499,6 +496,12 @@
         }
       },
       {
+        "type": "poetryAuthor",
+        "content": {
+          "hi": "- साधना"
+        }
+      },
+      {
         "type": "imageCombo",
         "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
@@ -518,19 +521,13 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "साधना"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
           "hi": "मेरी काफी इच्छा थी कि नारी आंदोलन में शरीक होऊं और सहेली ने मुझे इसका मौका दिया। मैं इसे, संस्थागत अनुदानों से स्वतंत्र राजनीति और लचीली सांगठनिक बनावट के लिए पसंद करती हूं।"
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "अल्पना"
+          "hi": "- अल्पना"
         }
       },
       {
@@ -563,6 +560,12 @@
         }
       },
       {
+        "type": "poetryAuthor",
+        "content": {
+          "hi": "- लक्ष्मी"
+        }
+      },
+      {
         "type": "imageCombo",
         "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
@@ -582,48 +585,25 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "लक्ष्मी"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
           "hi": "सहेली में आकर मैंने जनतंत्र के बारे में बहुत कुछ सीखा है। समूह के साथ काम करना अहंकार पर अंकुश लगाता है।"
         },
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "तू जिन्दा है तो"
-        },
-        "class": "fs-italic"
+          "hi": [
+            "तू जिन्दा है तो",
+            "जिन्दगी की जीत पर यकीन कर",
+            "अगर कहीं है स्वर्ग तो",
+            "उतार ला जमीन पर...."
+          ]
+        }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "जिन्दगी की जीत पर यकीन कर"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अगर कहीं है स्वर्ग तो"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "उतार ला जमीन पर...."
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "वृंदा"
+          "hi": "- वृंदा"
         }
       },
       {
@@ -633,9 +613,9 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "सर्वेश"
+          "hi": "- सर्वेश"
         }
       },
       {
@@ -680,6 +660,12 @@
         }
       },
       {
+        "type": "poetryAuthor",
+        "content": {
+          "hi": "- डॉली"
+        }
+      },
+      {
         "type": "imageCombo",
         "class": "newsletter-images newsletter-single editorial-figure",
         "content": [
@@ -699,19 +685,13 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "डॉली"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
           "hi": "आज मैं जहां पहुंची हूं उसका श्रेय सहेली को जाता है। पर साथ ही साथ हर वक्त दिक्कत में घिरे रहने की परिपाटी पर मुझे गुस्सा भी आता है और उदासी भी। सहेली मूलतः अंतर्विरोधों का घर है और मुझे लगता है कि हमें अपनी हदें अब तय कर लेनी चाहिए।"
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "एलिज़ाबेथ"
+          "hi": "- एलिज़ाबेथ"
         }
       },
       {
@@ -720,6 +700,12 @@
           "hi": "मैं सहेली से उस समय जुड़ी थी जब हम मिलकर इसकी रचना कर रहे थे और शायद तब ही अलग होंऊगीं जब मैं अथवा सहेली रहे ही नहीं। आकर जो मैंने सीखा वह मेरे लिए एक अनोखा अनुभव रहा हिंदी में लेखन करने से लेकर मंच पर खड़े होकर भाषण देने तक। गाने स्टूडियो में टेप करने से लेकर ड्राइंग बनाने तक। शुरू किया इंजीनियर होने से पर १० साल में आयुर्विज्ञान संबंधी शोध करने ही न लगी बल्कि खुद अब डायफ्राम के प्रचलन में लगी हूं। दोस्तियां हुई अपने से २० वर्ष बड़ी औरतों से लेकर १७ वर्ष छोटी औरतों तक। खत्म हुए मेरे शिक्षा के पूर्वाग्रह जहां हम मान लेते थे कि रणनीति हमारे जैसे अफसर ही तय करेंगे बाकि तो हुक्म मानने के सिवा कुछ कर ही नहीं सकते थे। हां सहेली आकर मैंनें सभा में बोलना ही नहीं, दरी बिछाना भी सीखा है। पर जब मुझे अपने पर नहीं सहेली पर लिखना हो तो मेरी कलम रूक जाती है सहेली तो मेरी सांस में है कभी गर्मी का अंत दिखाती पुरवाई तो कभी धूल का अंधड़!... बहुत बड़ा तो हम कुछ हासिल नहीं कर पाते पर छोटी-छोटी प्रशंसा अवश्य हमें कोशिश करते रहने का दम देती है। हमने चुना है एक कठिन रास्ता... सामूहिक निर्णय प्रक्रिया अपनाने का, कभी-कभी इससे नई ताकत मिलती है पर कभी-कभी हम मनमानी भी करते हैं। कभी-कभी खूब जोर-शोर से काम होता है और अपनी एकता का जबरदस्त अहसास होता है तो कभी-कभी ‘सहेली’ शब्द से ही विश्वास उठने लगता है। सहेली ने कभी स्पष्ट अपना कोई मेनिफेस्टो नहीं बनाया पर फिर भी हम सब यह जानते हैं कि हममें अपनी बात कहने का भरपूर साहस है, भले ही उसे कोई माने या न माने, भले ही बात समतावादी नागरिक संहिता की ही रही हो अथवा जनसंख्या नियंत्रण के विरोध की; हममें कंजूसी है अपने संगठन के पैसे खर्चने की; व हम सबका काम करने का तरीका है अस्त-व्यस्त सा। शायद यही पहचान है सहेली की।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "poetryAuthor",
+        "content": {
+          "hi": "- कल्पना"
+        }
       },
       {
         "type": "imageCombo",
@@ -739,63 +725,24 @@
         ]
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "कल्पना"
+          "hi": [
+            "मेरा दुख,",
+            "दुख  नही आशाओं का तूफान है",
+            "मेरे आसूँ",
+            "आसूँ नहीं",
+            "अंगार है सीने में जंग का पैगाम है।",
+            "मैं एक नहीं, करोड़ों पदचाप हूँ",
+            "में मूक नहीं",
+            "आधी दुनिया का आक्रोश हूँ।"
+          ]
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "मेरा दुख,"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "दुख  नही आशाओं का तूफान है"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मेरे आसूँ"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "आसूँ नहीं"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "अंगार है सीने में जंग का पैगाम है।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "मैं एक नहीं, करोड़ों पदचाप हूँ"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "में मूक नहीं"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "आधी दुनिया का आक्रोश हूँ।"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "रजनी"
+          "hi": "- रजनी"
         }
       },
       {
@@ -805,9 +752,9 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "नन्ही सहेलियाँ"
+          "hi": "- नन्ही सहेलियाँ"
         }
       },
       {
@@ -818,9 +765,9 @@
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "चित्रा"
+          "hi": "- चित्रा"
         }
       },
       {
@@ -829,6 +776,12 @@
           "hi": "मैं लगभग एक साल पहले ही सहेली में शामिल हुई हूं। किसी नारी संगठन के साथ जुड़ने की मेरी चाहत मुझे सहेली तक खींच लाई। बेबाक व निश्चित राय रखने वाले लोगों की तरह सहेली के सदस्य हमेशा बहस के लिए आतुर रहते हैं। मेरी जैसी समूह में नई-नई शामिल हुई सदस्या को भी इस बहस में शरीक होने और अपनी राय रखने के लिए कहा गया! अगर कोई सदस्या गर्मा-गर्म बहस के मुद्दे पर अपनी राय देने से गुरेज करती है तो माहौल और गर्म हो उठता है। अक्सर बहस ऐसी स्थिति में पहुंच जाती है कि किसी निर्णय पर पहुंचने के लिए सर्वसम्मति के खिलाफ बहुमत की राय के उपाय का सहारा लेना पड़ता है। लेकिन मेरी राय में ऊंच-नीच की गैरहाजिरी, बहस को प्रोत्साहित करने वाला माहौल इस संगठन के अच्छे पहलू हैं। जरूरत से ज्यादा बहस, और अंकुश का अभाव कभी-कभी लक्ष्यों की प्राप्ति के मार्ग में बाधक बन जाता है, लेकिन सामाजिक परिवर्तन यूं भी एक धीमी प्रक्रिया है और मुझे इस उद्देश्य के लिए धीमी रफ्तार और शांतिपूर्वक काम करने से कोई ऐतराज नहीं है।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "poetryAuthor",
+        "content": {
+          "hi": "- विनीता"
+        }
       },
       {
         "type": "imageCombo",
@@ -850,20 +803,14 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "विनीता"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
           "hi": "मैं नहीं जानती कि कौन सी शक्ति मुझे सहेली तक खींच लाती है, क्योंकि अब यहां पहले सी बात नहीं रही। मुझे दूसरी औरतों से मिल पाने की कमी खटकती है व साथ ही सहेली के अभिन्न अंग, वह गपबाजी और जमघट भी कहीं पीछे छूट गए हैं।"
         },
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "आशिमा"
+          "hi": "- आशिमा"
         }
       },
       {
@@ -872,6 +819,12 @@
           "hi": "मैं सहेली में हाल ही में आई हूं और मुझे लगता है कि मैंने यहां उतना समय नहीं दिया है जितना मैं देना चाहती हूं......मेरी नारीवादी राजनीति ने मुझे सहेली में आने के लिए प्रेरित किया, और मैं अपनी इस सोच पर अमल करना चाहती हूं। मुझे लगता है कि हमें ज्यादा संगठित रूप से काम करना चाहिए व वैयक्तिक रूप से अपनी जिम्मेदारी गम्भीरता से निभानी चाहिए। साथ ही सहेली के काम पर निरंतर चर्चा चलानी चाहिए। मैं इस कोशिश में जुड़ी रहूंगी।"
         },
         "class": "fs-italic"
+      },
+      {
+        "type": "poetryAuthor",
+        "content": {
+          "hi": "- इरा"
+        }
       },
       {
         "type": "imageCombo",
@@ -893,34 +846,23 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "इरा"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
           "hi": "सहेली हमेशा ही अपनी विचारधारा के प्रति वचनबद्ध रही है और अपनी राजनैतिक समझ के साथ बिना कोई समझौता किए, अपने काम द्वारा नारी आन्दोलन में जारी है। सत्ता, अकादमियों, अर्न्तराष्ट्रीय बैठकों व अन्य संस्थाओं द्वारा औरतों की मुद्दों की खरीद-फरोख्त के चलते, सहेली का यह लम्बा सफर काफी चुनौती भरा रहा है। संस्थागत नारीवाद ने एक संगठित नारी मुक्ति आन्दोलन के उद्देश्यों को धुँधला किया है। आज वक्त की माँग है कि सहेली व स्वायत्त नारी मुक्ति आन्दोलन अपनी राजनीति को और अधिक पैना करते हुए, समाज में चल रही अन्य जनवादी आन्दोलनों के साथ मिलकर संघर्ष का साझा मोर्चा खोले।"
         },
         "class": "fs-italic"
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "‘बस कीजिए आकाश में नारे उछालना,"
-        },
-        "class": "fs-italic"
+          "hi": [
+            "‘बस कीजिए आकाश में नारे उछालना,",
+            "यह जंग है इस जंग में ताकत लगाइए!’"
+          ]
+        }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "यह जंग है इस जंग में ताकत लगाइए!’"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "रंजना"
+          "hi": "- रंजना"
         }
       },
       {
@@ -936,9 +878,9 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "वाणी"
+          "hi": "- वाणी"
         }
       },
       {
@@ -948,9 +890,9 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "लता"
+          "hi": "- लता"
         }
       },
       {

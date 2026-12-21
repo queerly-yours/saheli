@@ -153,7 +153,7 @@
     {
       "type": "list",
       "style": "number",
-      "class": "",
+      "class": "editorial-signatory",
       "items": {
         "en": [
           {
@@ -248,7 +248,7 @@
     {
       "type": "list",
       "style": "number",
-      "class": "",
+      "class": "editorial-signatory",
       "items": {
         "en": [
           {
@@ -1528,7 +1528,7 @@
       {
         "type": "list",
         "style": "number",
-        "class": "",
+        "class": "editorial-signatory",
         "items": {
           "hi": [
             {
@@ -1623,7 +1623,7 @@
       {
         "type": "list",
         "style": "number",
-        "class": "",
+        "class": "editorial-signatory",
         "items": {
           "hi": [
             {

@@ -220,56 +220,56 @@
       "content": {
         "en": "Aawaz-e-Niswan (Mumbai), Akshara (Mumbai)"
       },
-      "class": "fs-italic"
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Anweshi Women’s Counselling Centre (Kerala), Exploration (Mumbai)"
       },
-      "class": "fs-italic"
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Forum Against Oppression of Women (Mumbai), Jagori (New Delhi)"
       },
-      "class": "fs-italic"
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Lesbians and Bisexuals in Action (Mumbai), Maati (Munsiari), RAHI (New Delhi)"
       },
-      "class": "fs-italic"
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Saheli Women’s Resource Centre (New Delhi), Sama (New Delhi)"
       },
-      "class": "fs-italic"
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "SANGRAM (Sangli), Stree Adhikar Sangathan (New Delhi), Swayam (Kolkata)"
       },
-      "class": "fs-italic"
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Tamil Nadu Women’s Collective (Chennai), Vacha (Mumbai), VAMP (Sangli)"
       },
-      "class": "fs-italic"
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Vimochana (Bangalore) and Women’s Centre (Mumbai)"
       },
-      "class": "fs-italic"
+      "class": "editorial-signatory"
     }
   ],
   "sectionsByLanguage": {
@@ -504,7 +504,8 @@
         "type": "paragraph",
         "content": {
           "hi": "आवाज़-ए-निशान, मुम्बई / अक्षर, मुम्बई, अन्वेषी, वीमेन्स काउंसलिंग सेंटर, केरल / एक्सप्लोरेशन, मुम्बई फोरम अगेन्स्ट ओप्रेशन ऑफ वीमेन, मुम्बई / जागोरी, नई दिल्ली लेस्बियन्स एंड बाइसेक्शुअल्स इन एक्शन, मुम्बई / भाटी, मुंसियारी राही, नई दिल्ली / स्वयम, कोलकाता / सहेली नारी संसाधन केंद्र, नई दिल्ली तमिलनाडु वीमेन्स कलेक्टिव, चेन्नई वाचा, मुम्बई / वैम्प, सांगली / विमोचना, बंगलूर / वीमेन्स सेंटर, मुम्बई"
-        }
+        },
+        "class": "editorial-signatory"
       }
     ]
   }

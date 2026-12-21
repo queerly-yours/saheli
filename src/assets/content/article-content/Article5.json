@@ -2517,7 +2517,8 @@
         ]
       },
       "start": 1,
-      "markerType": "decimal"
+      "markerType": "decimal",
+      "class": "editorial-signatory"
     },
     {
       "type": "subHeading",
@@ -4571,7 +4572,8 @@
         ]
       },
       "start": 1,
-      "markerType": "decimal"
+      "markerType": "decimal",
+      "class": "editorial-signatory"
     },
     {
       "type": "subHeading",
@@ -5547,7 +5549,8 @@
         ]
       },
       "start": 1,
-      "markerType": "decimal"
+      "markerType": "decimal",
+      "class": "editorial-signatory"
     }
   ],
   "sectionsByLanguage": {
@@ -7020,7 +7023,8 @@
           ]
         },
         "start": 1,
-        "markerType": "decimal"
+        "markerType": "decimal",
+        "class": "editorial-signatory"
       },
       {
         "type": "subHeading",
@@ -8147,7 +8151,8 @@
           ]
         },
         "start": 1,
-        "markerType": "decimal"
+        "markerType": "decimal",
+        "class": "editorial-signatory"
       },
       {
         "type": "subHeading",
@@ -8686,7 +8691,8 @@
           ]
         },
         "start": 1,
-        "markerType": "decimal"
+        "markerType": "decimal",
+        "class": "editorial-signatory"
       }
     ]
   }

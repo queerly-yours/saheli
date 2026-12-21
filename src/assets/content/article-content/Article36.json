@@ -137,17 +137,13 @@
           "Iska faisla! Iska faisla karenge nahin aap",
           "Dhire dhire aai hamein chetna, haa ji",
           "Dhire dhire aai hamein chetna, haa ji"
-        ],
-        "hi": [
-          ""
         ]
       }
     },
     {
       "type": "poetryAuthor",
       "content": {
-        "en": "(from a song of the autonomous women’s movement)",
-        "hi": ""
+        "en": "- (from a song of the autonomous women’s movement)"
       }
     },
     {
@@ -356,40 +352,21 @@
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetry",
         "content": {
-          "hi": "कौन साथी कौन दुश्मन है, हाँ जी"
+          "hi": [
+            "कौन साथी कौन दुश्मन है, हाँ जी",
+            "कौन साथी कौन दुश्मन है, हाँ जी",
+            "इसका फ़ैसला! इसका फ़ैसला करेंगे नहीं आप",
+            "धीरे धीरे आई हमें चेतना, हाँ जी",
+            "धीरे धीरे आई हमें चेतना, हाँ जी"
+          ]
         }
       },
       {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
-          "hi": "कौन साथी कौन दुश्मन है, हाँ जी"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "इसका फ़ैसला! इसका फ़ैसला करेंगे नहीं आप"
-        },
-        "class": "fs-italic"
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "धीरे धीरे आई हमें चेतना, हाँ जी"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "धीरे धीरे आई हमें चेतना, हाँ जी"
-        }
-      },
-      {
-        "type": "paragraph",
-        "content": {
-          "hi": "(स्वायत्त महिला आंदोलन के एक गीत से)"
+          "hi": "- (स्वायत्त महिला आंदोलन के एक गीत से)"
         }
       },
       {

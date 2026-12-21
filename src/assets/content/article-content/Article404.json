@@ -96,39 +96,16 @@
       ]
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "HUM BHARAT KI NARI HAIN, PHOOL NAHI CHINGARI HAIN..."
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "BUT SORRY, 8 MARCH PAR SHIVRATRI HAI!"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "PATRIARCHY DOWN DOWN! SHIVRATRI CAN’T GET 8 MARCH DOWN!"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "WE WILL FIGHT WE WILL WIN! EVEN IF WOMEN’S DAY IS SHIV KA DIN!"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "MEN vs WOMEN. VIOLENCE vs SAFETY. THAT’S THE FIGHT. SHIVRATRI vs WOMEN’S DAY IS JUST NOT RIGHT"
-      },
-      "class": "fs-italic"
+        "en": [
+          "HUM BHARAT KI NARI HAIN, PHOOL NAHI CHINGARI HAIN...",
+          "BUT SORRY, 8 MARCH PAR SHIVRATRI HAI!",
+          "PATRIARCHY DOWN DOWN! SHIVRATRI CAN’T GET 8 MARCH DOWN!",
+          "WE WILL FIGHT WE WILL WIN! EVEN IF WOMEN’S DAY IS SHIV KA DIN!",
+          "MEN vs WOMEN. VIOLENCE vs SAFETY. THAT’S THE FIGHT. SHIVRATRI vs WOMEN’S DAY IS JUST NOT RIGHT"
+        ]
+      }
     },
     {
       "type": "paragraphCombo",
@@ -202,6 +179,34 @@
       ]
     },
     {
+      "type": "imageCombo",
+      "class": "newsletter-images editorial-figure",
+      "content": [
+        {
+          "type": "image",
+          "url": "/5.jpg",
+          "alt": {
+            "en": "Article404 — image 5",
+            "hi": "लेख 404 — चित्र 5"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        },
+        {
+          "type": "image",
+          "url": "/6.jpg",
+          "alt": {
+            "en": "Article404 — image 6",
+            "hi": "लेख 404 — चित्र 6"
+          },
+          "credit": "",
+          "creditUrl": "",
+          "creditType": "text"
+        }
+      ]
+    },
+    {
       "type": "paragraphCombo",
       "class": "",
       "content": {
@@ -231,55 +236,14 @@
       }
     },
     {
-      "type": "imageCombo",
-      "class": "newsletter-images editorial-figure",
-      "content": [
-        {
-          "type": "image",
-          "url": "/5.jpg",
-          "alt": {
-            "en": "Article404 — image 5",
-            "hi": "लेख 404 — चित्र 5"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        },
-        {
-          "type": "image",
-          "url": "/6.jpg",
-          "alt": {
-            "en": "Article404 — image 6",
-            "hi": "लेख 404 — चित्र 6"
-          },
-          "credit": "",
-          "creditUrl": "",
-          "creditType": "text"
-        }
-      ]
-    },
-    {
-      "type": "subHeading",
+      "type": "poetry",
       "content": {
-        "en": "Baar Baar Din Yeh Aaye"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Baar Baar Dil Yeh Gaye"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Tum Aayo Har Saal"
-      }
-    },
-    {
-      "type": "subHeading",
-      "content": {
-        "en": "Par Shivratri Na Ho Yaar!"
+        "en": [
+          "Baar Baar Din Yeh Aaye",
+          "Baar Baar Dil Yeh Gaye",
+          "Tum Aayo Har Saal",
+          "Par Shivratri Na Ho Yaar!"
+        ]
       }
     },
     {
@@ -312,7 +276,8 @@
               "hi": "पर क्षमा करना, ८ मार्च पर शिवरात्रि है।"
             }
           }
-        ]
+        ],
+        "variant": "poem"
       },
       {
         "type": "customYellowBox",
@@ -329,7 +294,8 @@
               "hi": "शिव की वजह से महिला दिवस नही रुक पाया!"
             }
           }
-        ]
+        ],
+        "variant": "poem"
       },
       {
         "type": "customYellowBox",
@@ -346,7 +312,8 @@
               "hi": "शिवरात्रि 8 मार्च पर हावी नहीं होगी!"
             }
           }
-        ]
+        ],
+        "variant": "poem"
       },
       {
         "type": "customYellowBox",
@@ -375,7 +342,8 @@
               "hi": "यह नहीं सही"
             }
           }
-        ]
+        ],
+        "variant": "poem"
       },
       {
         "type": "paragraph",
@@ -395,22 +363,35 @@
           {
             "type": "paragraph",
             "content": {
-              "hi": "बार बार दिन यह आए बार बार दिल यह गाए"
+              "hi": "बार बार दिन यह आए"
             }
           },
           {
             "type": "paragraph",
             "content": {
-              "hi": "तुम आओ हर साल पर शिवरात्रि न हो यार!"
+              "hi": "बार बार दिल यह गाए"
             }
           },
           {
             "type": "paragraph",
             "content": {
-              "hi": "महिला दिवस की शुभ कामनाएं।"
+              "hi": "तुम आओ हर साल"
+            }
+          },
+          {
+            "type": "paragraph",
+            "content": {
+              "hi": "पर शिवरात्रि न हो यार!"
             }
           }
-        ]
+        ],
+        "variant": "poem"
+      },
+      {
+        "type": "paragraph",
+        "content": {
+          "hi": "महिला दिवस की शुभ कामनाएं।"
+        }
       },
       {
         "type": "imageCombo",

@@ -422,55 +422,64 @@
       "type": "paragraph",
       "content": {
         "en": "Thank you,"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Chayanika Shah. LABIA - A Queer Feminist LBT Collective, Mumbai"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Minakshi Sanyal. Sappho for Equality, Kolkata"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Maya Sharma. Sabrang, Vadodara"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Rituparna Borah. Nazariya – Queer Feminist Resource Group, New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Rumi Harish. Alternative Law Forum, Bengaluru"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Deepti Sharma, New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Jaya Sharma. New Delhi"
-      }
+      },
+      "class": "editorial-signatory"
     },
     {
       "type": "paragraph",
       "content": {
         "en": "Anindya Hajra. Pratyay Gender Trust, Kolkata"
-      }
+      },
+      "class": "editorial-signatory"
     }
   ],
   "sectionsByLanguage": {
@@ -815,55 +824,64 @@
         "type": "paragraph",
         "content": {
           "hi": "धन्यवाद।"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "चयनिका शाह — लाबिया, क्वीयर नारीवादी एलबीटी सामूहिक, मुंबई"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "मीनाक्षी सान्याल — सैफ़ो फ़ॉर इक्वैलिटी, कोलकाता"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "माया शर्मा — सबरंग, वडोदरा"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "ऋतुपर्णा बोरा — नज़रिया, क्वीयर नारीवादी संसाधन समूह, नई दिल्ली"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "रूमी हरीश — अल्टरनेटिव लॉ फ़ोरम, बेंगलुरु"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "दीप्ति शर्मा — नई दिल्ली"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "जया शर्मा — नई दिल्ली"
-        }
+        },
+        "class": "editorial-signatory"
       },
       {
         "type": "paragraph",
         "content": {
           "hi": "अनिंद्य हाजरा — प्रत्यय जेंडर ट्रस्ट, कोलकाता"
-        }
+        },
+        "class": "editorial-signatory"
       }
     ]
   }

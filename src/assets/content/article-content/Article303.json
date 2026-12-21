@@ -686,49 +686,20 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "poetry",
       "content": {
-        "en": "When the ibex rubs itself against the rocks, who collects"
-      },
-      "class": "fs-italic"
+        "en": [
+          "When the ibex rubs itself against the rocks, who collects",
+          "its fallen fleece from the slopes?",
+          "O Weaver whose seams perfectly vanished, who weighs the",
+          "hairs on the jeweller’s balance?",
+          "They make a desolation, and call it peace.",
+          "Who is the guardian tonight of the Gates of Paradise?"
+        ]
+      }
     },
     {
-      "type": "paragraph",
-      "content": {
-        "en": "its fallen fleece from the slopes?"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "O Weaver whose seams perfectly vanished, who weighs the"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "hairs on the jeweller’s balance?"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "They make a desolation, and call it peace."
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
-      "content": {
-        "en": "Who is the guardian tonight of the Gates of Paradise?"
-      },
-      "class": "fs-italic"
-    },
-    {
-      "type": "paragraph",
+      "type": "poetryAuthor",
       "content": {
         "en": "- Excerpt from ‘Farewell’ by Agha Shahid Ali"
       }
@@ -1530,43 +1501,20 @@
         }
       },
       {
-        "type": "subHeading",
+        "type": "poetry",
         "content": {
-          "hi": "जब आइबेक्स (बड़ी जंगली बकरा) खुद को चट्टानों से रगड़ता है,"
+          "hi": [
+            "जब आइबेक्स (बड़ी जंगली बकरा) खुद को चट्टानों से रगड़ता है,",
+            "तो कौन है जो पहाड़ियों से गिरते उसके रेशों/उन को इकट्ठा करता है?",
+            "ओ बुनकर, जिसका सिया पूरी तरह से छिप जाता है,",
+            "कौन है जो जौहरी के तराजू पर उन रेशों को तुलवाता है?",
+            "वे सब कुछ बर्बाद करते है और इसे शांति कहते हैं।",
+            "कौन है जो आज रात जन्नत के दरवाजों का पहरेदार है?"
+          ]
         }
       },
       {
-        "type": "subHeading",
-        "content": {
-          "hi": "तो कौन है जो पहाड़ियों से गिरते उसके रेशों/उन को इकट्ठा करता है?"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "ओ बुनकर, जिसका सिया पूरी तरह से छिप जाता है,"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "कौन है जो जौहरी के तराजू पर उन रेशों को तुलवाता है?"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "वे सब कुछ बर्बाद करते है और इसे शांति कहते हैं।"
-        }
-      },
-      {
-        "type": "subHeading",
-        "content": {
-          "hi": "कौन है जो आज रात जन्नत के दरवाजों का पहरेदार है?"
-        }
-      },
-      {
-        "type": "paragraph",
+        "type": "poetryAuthor",
         "content": {
           "hi": "- आग़ा शाहिद अली की कविता ‘फेयरवेल’ का एक अंश (हिंदी अनुवादित)"
         }

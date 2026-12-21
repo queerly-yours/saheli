@@ -38,19 +38,20 @@
       }
     },
     {
-      "type": "poetryAuthor",
-      "class": "mb-5",
+      "type": "paragraph",
+      "class": "fs-italic mb-5",
       "content": {
         "en": "“Can we please speak to the Director of Saheli?”",
         "hi": ""
       }
     },
     {
-      "type": "poetryAuthor",
+      "type": "paragraph",
       "content": {
         "en": "“Who is the head of Saheli?”",
         "hi": ""
-      }
+      },
+      "class": "fs-italic"
     },
     {
       "type": "paragraph",

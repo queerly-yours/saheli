@@ -174,10 +174,12 @@
         {
           "type": "paragraph",
           "content": {
-            "en": "A Filipino Woman"
-          }
+            "en": "- A Filipino Woman"
+          },
+          "class": "poem-credit"
         }
-      ]
+      ],
+      "variant": "poem"
     }
   ],
   "sectionsByLanguage": {
