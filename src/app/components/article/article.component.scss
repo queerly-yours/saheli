@@ -154,7 +154,7 @@ a:active {
 }
 
 .article-container[lang='hi'] {
-  .article-subheading { font-size: 20px; line-height: 1.55; }
+  .article-subheading { font-size: 21px; line-height: 1.55; }
   .quote-text { font-size: clamp(21px, 2.8vw, 26px); line-height: 1.6; font-weight: 400; }
 }
 
@@ -168,7 +168,7 @@ a:active {
   font-size: 18px;
 }
 :host .article-container[lang='hi'] .custom-yellow-box .article-subheading {
-  font-size: 20px;
+  font-size: 21px;
   line-height: 1.55;
 }
 

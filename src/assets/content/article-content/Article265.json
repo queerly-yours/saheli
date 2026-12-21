@@ -45,7 +45,7 @@
           {
             "type": "text",
             "class": "",
-            "text": "These vaccines have been approved for age groups in which no testing has been done in India. Gardasil has been approved in India for use among 9 - 26 year olds, but it was tested only among 9 - 15 year olds. Cervarix has been approved in India for use among 10 - 45 year olds, but it was tested only among 18 - 35 year old.",
+            "text": "These vaccines have been approved for age groups in which no testing has been done in India. Gardasil has been approved in India for use among 9–26 year olds, but it was tested only among 9–15 year olds. Cervarix has been approved in India for use among 10–45 year olds, but it was tested only among 18–35 year old.",
             "value": 1
           },
           {
@@ -77,7 +77,7 @@
           {
             "type": "text",
             "class": "",
-            "text": "A large multicentric trial involving 20,000 girls aged 10 - 18 years (Trial of Two Versus Three Doses of Human Papillomavirus (HPV) Vaccine in India) is to begin soon. This has been labelled as a Phase IV trial and is of 5 years duration.",
+            "text": "A large multicentric trial involving 20,000 girls aged 10–18 years (Trial of Two Versus Three Doses of Human Papillomavirus (HPV) Vaccine in India) is to begin soon. This has been labelled as a Phase IV trial and is of 5 years duration.",
             "value": 4
           }
         ]
@@ -492,7 +492,7 @@
             {
               "type": "text",
               "class": "",
-              "text": "इन टीकों को जिन आयु समूहों के लिए अनुमति दी गई है उनके एक बड़े घटक पर भारत में कोई शोध नहीं हुई है। गार्डासिल को 9 - 26 वर्ष तक की लड़कियों को लगाने का लाइसेंस है पर शोध सिर्फ 9 - 15 वर्ष की बालिकाओं पर ही हुई है। सर्वेरिक्स को 10 से 45 वर्ष की आयु के लिए मंजूरी है पर शोध मात्र 18 - 35 आयु वर्ग पर की गई है।",
+              "text": "इन टीकों को जिन आयु समूहों के लिए अनुमति दी गई है उनके एक बड़े घटक पर भारत में कोई शोध नहीं हुई है। गार्डासिल को 9–26 वर्ष तक की लड़कियों को लगाने का लाइसेंस है पर शोध सिर्फ 9–15 वर्ष की बालिकाओं पर ही हुई है। सर्वेरिक्स को 10 से 45 वर्ष की आयु के लिए मंजूरी है पर शोध मात्र 18–35 आयु वर्ग पर की गई है।",
               "value": 1
             },
             {
@@ -510,7 +510,7 @@
             {
               "type": "text",
               "class": "",
-              "text": "10 - 18 वर्ष आयु की 20,000 लड़कियों पर एक नया अध्ययन अभी शुरू करने की योजना है जिसे अनेक अस्पतालों में किया जाएगा और यह देखा जाएगा कि दो बार टीकाकरण करने व आज तयशुदा तीन बार टीकाकरण करने के बीच क्या अंतर है। इसे चौथे चरण की शोध कहा गया है।",
+              "text": "10–18 वर्ष आयु की 20,000 लड़कियों पर एक नया अध्ययन अभी शुरू करने की योजना है जिसे अनेक अस्पतालों में किया जाएगा और यह देखा जाएगा कि दो बार टीकाकरण करने व आज तयशुदा तीन बार टीकाकरण करने के बीच क्या अंतर है। इसे चौथे चरण की शोध कहा गया है।",
               "value": 4
             }
           ]

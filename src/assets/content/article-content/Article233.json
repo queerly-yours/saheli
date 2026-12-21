@@ -153,7 +153,7 @@
           {
             "type": "text",
             "class": "",
-            "text": "Was something inserted inside the vagina? Was another similar insertion carried out after 6 - 8      weeks?. Yes/no",
+            "text": "Was something inserted inside the vagina? Was another similar insertion carried out after 6–8      weeks?. Yes/no",
             "value": 6
           },
           {
@@ -207,7 +207,7 @@
           {
             "type": "text",
             "class": "",
-            "text": "Were you told to come back to change Cu-T alter 3 - 5 years? yes/no",
+            "text": "Were you told to come back to change Cu-T alter 3–5 years? yes/no",
             "value": 4
           },
           {
@@ -384,7 +384,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "और क्या यह निवेश 6 - 8 सप्ताह बाद दोहराया गया था? ---------------------- हां/नही"
+          "hi": "और क्या यह निवेश 6–8 सप्ताह बाद दोहराया गया था? ---------------------- हां/नही"
         }
       },
       {
@@ -426,7 +426,7 @@
       {
         "type": "paragraph",
         "content": {
-          "hi": "४ - क्या आपको बताया गया कि कापर-टी बदलवाने के लिए ३ - ५ वर्षो के बाद आना? ---- हां/नही"
+          "hi": "४ - क्या आपको बताया गया कि कापर-टी बदलवाने के लिए ३–५ वर्षो के बाद आना? ---- हां/नही"
         }
       },
       {
