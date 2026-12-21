@@ -15,7 +15,7 @@
       cursor: pointer;
 
       &:hover {
-        text-decoration: underline;
+        color: #a05289;
       }
     }
 
@@ -69,7 +69,7 @@
     }
 
     &:hover .result-title {
-      text-decoration: underline;
+      color: #a05289;
     }
   }
 

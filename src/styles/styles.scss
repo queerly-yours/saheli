@@ -362,14 +362,27 @@ body option {
     width: 100%;
   }
 }
-/* Links inserted into article text use the same treatment in both languages. */
-.article-content-link {
-  color: #62308a;
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
-  overflow-wrap: anywhere;
+a {
+  text-decoration: none;
 }
-.article-content-link:focus-visible {
+
+/* Global scope also covers links inserted through article HTML. */
+app-article a,
+app-lightbox a,
+app-article .lightbox {
+  color: #c866ab;
+  text-decoration: none;
+  font-weight: 400;
+  transition: all 0.2s ease;
+  overflow-wrap: anywhere;
+
+  &:hover {
+    text-decoration: underline dashed;
+    text-underline-offset: 0.15em;
+  }
+}
+
+a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }

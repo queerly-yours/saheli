@@ -91,7 +91,7 @@
             }
 
             &.title-hi {
-                font-size: 42px;
+                font-size: 45px;
                 margin-top: 5px;
                 line-height: 1.4;
             }
@@ -110,7 +110,7 @@
             }
 
             &.subtitle-hi {
-                font-size: 22px;
+                font-size: 24px;
                 padding: 10px 0;
             }
         }
@@ -130,6 +130,7 @@
             &.dates-hi {
                 font-size: 18px;
                 font-weight: 600;
+                letter-spacing: 1px;
             }
         }
 
@@ -210,7 +211,7 @@
     transform: translateY(-2px);
 
     .publication-card-title {
-        text-decoration: underline;
+        color: #a05289;
     }
 }
 
@@ -259,7 +260,7 @@
     cursor: pointer;
 
     .archive-title {
-        text-decoration: underline;
+        color: #a05289;
     }
 }
 
@@ -286,7 +287,7 @@
 }
 
 .see-more:hover {
-    text-decoration: underline;
+    color: #a05289;
     cursor: pointer;
 }
 
@@ -463,7 +464,7 @@
                 }
 
                 &.subtitle-hi {
-                    font-size: 22px;
+                    font-size: 24px;
                     line-height: 1.5;
                 }
             }

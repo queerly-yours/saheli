@@ -25,7 +25,7 @@ export class CapitalizePipe implements PipeTransform {
         this.allupperCase.includes(word.toUpperCase()) ? transformedValues.push(word.toUpperCase()) : transformedValues.push(this.capitalizeValue(word));
       } else {
         if (this.allupperCase.includes(word.toUpperCase())) transformedValues.push(word.toUpperCase());
-        else if (this.allLowerCase.includes(word.toLowerCase())) {
+        else if (this.allLowerCase.includes(word.toLowerCase().replace(/’/g, "'"))) {
           if (!this.sentenceEndPunctuations.includes(splittedValue[index - 1].charAt(splittedValue[index - 1].length - 1)))
             transformedValues.push(word.toLowerCase());
           else transformedValues.push(this.capitalizeValue(word));
