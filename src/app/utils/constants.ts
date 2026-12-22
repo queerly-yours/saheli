@@ -5,6 +5,9 @@ export type Lang = 'en' | 'hi';
 export const contentElement = {
     PARAGRAPH: 'paragraph',
     SUBHEADING: 'subHeading',
+    SLOGAN: 'slogan',
+    FOOTNOTE: 'footnote',
+    CITATIONS: 'citations',
     IMAGETEXT: 'imageText',
     HEADING: 'heading',
     QUOTE: 'quote',

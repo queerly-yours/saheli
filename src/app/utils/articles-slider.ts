@@ -13,7 +13,7 @@ export const cardDetailsList: cardDetails[] = [
     {
         id: "Article13",
         title: "BURNT BUT NOT OUT",
-        subtitle: "A FIRE DEVASTATES THE SAHELI OFFICE...",
+        subtitle: "A FIRE DEVASTATES THE SAHELI OFFICE",
         date: "2011",
         category: "ABOUT US",
         image: '../../../../assets/home/articles-slider/22.png'

@@ -233,7 +233,7 @@ export const articlesSummary_old: articleList[] = [
     isArticle: true,
     id: 'Article13',
     title: {
-      en: 'A FIRE DEVASTATES THE SAHELI OFFICE...',
+      en: 'A FIRE DEVASTATES THE SAHELI OFFICE',
       hi: 'सहेली दफ़्तर पर आग का कहर',
     },
     subtitle: {
@@ -9309,8 +9309,8 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article11",
     "title": {
-      "en": "8 MARCH:",
-      "hi": "8 मार्च:"
+      "en": "8 MARCH",
+      "hi": "8 मार्च"
     },
     "subtitle": {
       "en": "RALLYING TOGETHER AGAINST COMMUNALISM, VIOLENCE AND WAR",
@@ -9352,7 +9352,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article13",
     "title": {
-      "en": "A FIRE DEVASTATES THE SAHELI OFFICE...",
+      "en": "A FIRE DEVASTATES THE SAHELI OFFICE",
       "hi": "सहेली दफ़्तर पर आग का कहर"
     },
     "subtitle": {
@@ -9487,7 +9487,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article19",
     "title": {
-      "en": "AFSPA DOWN DOWN !",
+      "en": "AFSPA DOWN DOWN!",
       "hi": "एएफएसपीए रद्द करो!"
     },
     "subtitle": {
@@ -9822,7 +9822,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article34",
     "title": {
       "en": "REPORT FROM MANIPUR",
-      "hi": "मणिपुर से रिपोर्ट:"
+      "hi": "मणिपुर से रिपोर्ट"
     },
     "subtitle": {
       "en": "Atrocities by Assam Rifles",
@@ -10154,7 +10154,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article49",
     "title": {
       "en": "CAMPAIGN UPDATE",
-      "hi": "अभियान / ताजा स्थिति:"
+      "hi": "अभियान / ताजा स्थिति"
     },
     "subtitle": {
       "en": "QUINACRINE STERILISATION",
@@ -10505,7 +10505,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article65",
     "title": {
-      "en": "CONFERENCES OF WOMEN’S MOVEMENTS:",
+      "en": "CONFERENCES OF WOMEN’S MOVEMENTS",
       "hi": "महिला आंदोलन का सम्मेलन"
     },
     "subtitle": {
@@ -10644,7 +10644,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article71",
     "title": {
       "en": "DECLARATION OF COMILLA – FINNRAGE-UBINIG CONFERENCE ON HEALTH",
-      "hi": "कोमिल्ला घोषणा :"
+      "hi": "कोमिल्ला घोषणा"
     },
     "subtitle": {
       "en": "",
@@ -10753,7 +10753,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article76",
     "title": {
       "en": "DELHI STEPS OUT IN PRIDE AGAIN!",
-      "hi": "दिल्ली में फिर क्वियर परेड !"
+      "hi": "दिल्ली में फिर क्वियर परेड!"
     },
     "subtitle": {
       "en": "",
@@ -10863,7 +10863,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article82",
     "title": {
       "en": "EGALITARIAN CIVIL CODE",
-      "hi": "समान नागरिक संहिता:"
+      "hi": "समान नागरिक संहिता"
     },
     "subtitle": {
       "en": "An Issue of Gender Justice",
@@ -11041,7 +11041,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article90",
     "title": {
       "en": "FAMILY AND MARRIAGE",
-      "hi": "परिवार और शादी:"
+      "hi": "परिवार और शादी"
     },
     "subtitle": {
       "en": "QUESTIONS THAT REFUSE TO REST IN PEACE",
@@ -11068,7 +11068,7 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "AT WHO’S COST?",
-      "hi": ": कौन शिकार"
+      "hi": "कौन शिकार"
     },
     "decade": "1980s",
     "publishedDate": {
@@ -11089,7 +11089,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article92",
     "title": {
       "en": "FAMILY, COMMUNITY AND THE STATE",
-      "hi": "परिवार, समुदाय और राज्य:"
+      "hi": "परिवार, समुदाय और राज्य"
     },
     "subtitle": {
       "en": "FEMINIST DIALOGUES ON WOMEN’S RIGHTS",
@@ -11132,7 +11132,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article94",
     "title": {
       "en": "FIFTH NATIONAL CONFERENCE OF WOMEN’S MOVEMENTS IN INDIA",
-      "hi": "भारत में महिला आन्दोलनों पर पांचवा राष्ट्रीय सम्मेलन :"
+      "hi": "भारत में महिला आन्दोलनों पर पांचवा राष्ट्रीय सम्मेलन"
     },
     "subtitle": {
       "en": "TIRUPATI 23–26 January, 1994",
@@ -12350,7 +12350,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article149",
     "title": {
-      "en": "NATIONAL CONFERENCE, BOMBAY 1985:",
+      "en": "NATIONAL CONFERENCE, BOMBAY 1985",
       "hi": "राष्ट्रीय सम्मेलन: भारत में स्वायत्त महिला आंदोलन के लिए दृष्टिकोण"
     },
     "subtitle": {
@@ -13416,7 +13416,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article198",
     "title": {
       "en": "RETHINKING ELECTORAL ‘NORMALCY’",
-      "hi": "स्थिति सामान्य और नियंत्रण में हैं !"
+      "hi": "स्थिति सामान्य और नियंत्रण में हैं!"
     },
     "subtitle": {
       "en": "A Saheli Account of Godhra during the IIJ.",
@@ -14011,7 +14011,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article225",
     "title": {
-      "en": "TARGETTING THE SCIENTIFIC COMMUNITY:",
+      "en": "TARGETTING THE SCIENTIFIC COMMUNITY",
       "hi": "गर्भ निरोधक टीकों के विरुद्ध अभियान"
     },
     "subtitle": {
@@ -16917,7 +16917,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article357",
     "title": {
       "en": "Nothing Miniscule About Our Pride",
-      "hi": "हम अति लघु अल्पसंख्यक नहीं हैं !"
+      "hi": "हम अति लघु अल्पसंख्यक नहीं हैं!"
     },
     "subtitle": {
       "en": "Making History With Section 377 in the Supreme Court",
@@ -17007,7 +17007,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article361",
     "title": {
       "en": "NHRC and NCW Let the People Down Again!",
-      "hi": "एनएचआरसी और एनसीडब्ल्यू ने लोगों को फिर किया निराश !"
+      "hi": "एनएचआरसी और एनसीडब्ल्यू ने लोगों को फिर किया निराश!"
     },
     "subtitle": {
       "en": "The Case of Soni Sori and other Women Prisoners in Chhattisgarh",
@@ -17352,7 +17352,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article376",
     "title": {
       "en": "ONE MORE YEAR TO SISTERHOODWINKING PATRIARCHY!",
-      "hi": "पितृसत्ता को चुनौती का एक और वर्ष !"
+      "hi": "पितृसत्ता को चुनौती का एक और वर्ष!"
     },
     "subtitle": {
       "en": "Not just women’s day, it was women’s month, 2012!",
@@ -17513,7 +17513,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article383",
     "title": {
       "en": "SONI SORI",
-      "hi": "सोनी सोरी,"
+      "hi": "सोनी सोरी"
     },
     "subtitle": {
       "en": "THE SAGA OF MALTREATMENT GOES ON",
@@ -17995,7 +17995,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article405",
     "title": {
       "en": "Why I am feeling uneasy?",
-      "hi": "मुझे परेशानी क्यों हो रही है ?"
+      "hi": "मुझे परेशानी क्यों हो रही है?"
     },
     "subtitle": {
       "en": "Sex Determination in Ambala\nA Bystander’s View",
@@ -18427,7 +18427,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article427",
     "title": {
       "en": "New Economic Policy",
-      "hi": "नई आर्थिक नीति :"
+      "hi": "नई आर्थिक नीति"
     },
     "subtitle": {
       "en": "Concern for Movement",
@@ -18448,7 +18448,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article428",
     "title": {
       "en": "Kamlesh’s Case",
-      "hi": "कमलेश का मामला –"
+      "hi": "कमलेश का मामला"
     },
     "subtitle": {
       "en": "An Update",
@@ -18490,7 +18490,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article430",
     "title": {
       "en": "Strength in Numbers!",
-      "hi": "संख्या की ताकत !"
+      "hi": "संख्या की ताकत!"
     },
     "subtitle": {
       "en": "",
@@ -18532,7 +18532,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article432",
     "title": {
       "en": "59th Amendment Bill",
-      "hi": "59वाँ संविधान संशोधन विधेयक:"
+      "hi": "59वाँ संविधान संशोधन विधेयक"
     },
     "subtitle": {
       "en": "Is Emergency Round the Corner?",
@@ -18557,7 +18557,7 @@ export const articlesSummary: articleList[] = [
     },
     "subtitle": {
       "en": "National Conference on Film Certification",
-      "hi": "- बम्बई में फिल्म प्रमाणीकरण पर एक सम्मेलन"
+      "hi": "बम्बई में फिल्म प्रमाणीकरण पर एक सम्मेलन"
     },
     "decade": "1980s",
     "publishedDate": {
@@ -18616,7 +18616,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article436",
     "title": {
       "en": "Health and the Urban Poor",
-      "hi": "महिला व स्वास्थ्य -"
+      "hi": "महिला व स्वास्थ्य"
     },
     "subtitle": {
       "en": "",
@@ -18637,7 +18637,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article437",
     "title": {
       "en": "Delhi University Teachers’s Strike",
-      "hi": "दिल्ली विश्वविद्यालय के अध्यापकों की हड़ताल -"
+      "hi": "दिल्ली विश्वविद्यालय के अध्यापकों की हड़ताल"
     },
     "subtitle": {
       "en": "A Report",
@@ -18721,7 +18721,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article441",
     "title": {
       "en": "March 8th",
-      "hi": "अन्तर्राष्ट्रीय महिला दिवस -"
+      "hi": "अन्तर्राष्ट्रीय महिला दिवस"
     },
     "subtitle": {
       "en": "An Open Letter to the Minister",
@@ -18871,7 +18871,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article448",
     "title": {
       "en": "Women & Law",
-      "hi": "औरत और कानून:"
+      "hi": "औरत और कानून"
     },
     "subtitle": {
       "en": "The Equal Remuneration Act 1976",
@@ -18892,7 +18892,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article449",
     "title": {
       "en": "My Story: Sakina",
-      "hi": "मेरी कहानी:"
+      "hi": "मेरी कहानी"
     },
     "subtitle": {
       "en": "",
@@ -18913,7 +18913,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article450",
     "title": {
       "en": "Women & Health",
-      "hi": "औरत और स्वास्थ्य:"
+      "hi": "औरत और स्वास्थ्य"
     },
     "subtitle": {
       "en": "Community Health Workers in Urban Slums",
@@ -19128,7 +19128,7 @@ export const articlesSummary: articleList[] = [
     "id": "Article460",
     "title": {
       "en": "DEAR MRS GANDHI",
-      "hi": "प्रिय श्रीमती गांधी,"
+      "hi": "प्रिय श्रीमती गांधी"
     },
     "subtitle": {
       "en": "A letter",
@@ -20181,7 +20181,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "title": {
       "en": "59th amendment bill - is emergency round the corner?",
-      "hi": "59वाँ संविधान संशोधन विधेयक:"
+      "hi": "59वाँ संविधान संशोधन विधेयक"
     },
     "subtitle": {
       "en": "",

@@ -79,6 +79,22 @@
     }
     }
 
+    @case (elements.CITATIONS) {
+    <app-article-citations [items]="section.items" [lang]="currentLang" />
+    }
+
+    @case (elements.SLOGAN) {
+    <div class="article-slogan" [class.fs-18]="currentLang === 'hi'">
+        @for (line of section.content[currentLang]; track $index) {
+        <div [innerHTML]="line | articleLinks"></div>
+        }
+    </div>
+    }
+
+    @case (elements.FOOTNOTE) {
+    <footer class="article-footnote" role="note" [innerHTML]="section.content[currentLang] | articleLinks"></footer>
+    }
+
     @case (elements.PARAGRAPHCOMBO) {
     <div class="paragraph-combo" [ngClass]="section.class">
         @for (item of section.content[currentLang]; track $index) {

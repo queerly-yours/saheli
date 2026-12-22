@@ -8,10 +8,11 @@ import { LightboxComponent } from '../shared/lightbox/lightbox.component';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { ArticleLinksPipe } from '../../utils/article-links.pipe';
 import { CapitalizePipe } from '../../services/pipes/capitalize/capitalize.pipe';
+import { ArticleCitationsComponent } from './article-citations.component';
 
 @Component({
   selector: 'app-article',
-  imports: [NgClass, NgTemplateOutlet, PopoverDirective, LightboxComponent, ArticleLinksPipe, CapitalizePipe],
+  imports: [NgClass, NgTemplateOutlet, PopoverDirective, LightboxComponent, ArticleLinksPipe, CapitalizePipe, ArticleCitationsComponent],
   templateUrl: './article.component.html',
   styleUrl: './article.component.scss'
 })

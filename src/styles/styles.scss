@@ -366,6 +366,11 @@ a {
   text-decoration: none;
 }
 
+app-article .image-combo.article13-expanded {
+  width: 72%;
+  max-width: 72%;
+}
+
 /* Global scope also covers links inserted through article HTML. */
 app-article a,
 app-lightbox a,
