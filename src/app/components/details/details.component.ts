@@ -36,7 +36,7 @@ export class DetailsComponent {
   readonly editorialPilotHeaders: Record<string, { title: string; subtitle: string }> = {
     Article6: { title: "10th International Women’s Health Meet (IWHM), Delhi", subtitle: 'Sharing thoughts and experiences' },
     Article12: { title: '81st Amendment Bill', subtitle: 'Reserving opinion' },
-    Article42: { title: 'Breaking silences. Talking issues. Singing perspectives…', subtitle: 'Evolving new languages of resistance.' },
+    Article42: { title: 'Breaking silences. Talking issues. Singing perspectives', subtitle: 'Evolving new languages of resistance' },
     Article471: { title: 'The weapon', subtitle: '' },
   };
 
