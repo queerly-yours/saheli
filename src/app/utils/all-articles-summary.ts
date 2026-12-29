@@ -480,7 +480,7 @@ export const articlesSummary_old: articleList[] = [
     isArticle: true,
     id: 'Article26',
     title: {
-      en: 'ANOTHER ACTIVIST TARGETTED BY THE STATE',
+      en: 'ANOTHER ACTIVIST TARGETED BY THE STATE',
       hi: '',
     },
     subtitle: {
@@ -6118,7 +6118,7 @@ export const articlesSummary_old: articleList[] = [
     isArticle: true,
     id: 'Article321',
     title: {
-      en: 'Goveranance by Ordinance!',
+      en: 'Governance by Ordinance!',
       hi: '',
     },
     subtitle: {
@@ -6802,7 +6802,7 @@ export const articlesSummary_old: articleList[] = [
     isArticle: true,
     id: 'Article357',
     title: {
-      en: 'Between the Spectale and the Studied Silences of the State',
+      en: 'Between the Spectacle and the Studied Silences of the State',
       hi: '',
     },
     subtitle: {
@@ -9641,7 +9641,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article26",
     "title": {
-      "en": "ANOTHER ACTIVIST TARGETTED BY THE STATE",
+      "en": "ANOTHER ACTIVIST TARGETED BY THE STATE",
       "hi": "राजसत्ता के निशाने पर राजनैतिक कार्यकर्ता"
     },
     "subtitle": {
@@ -16117,7 +16117,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article321",
     "title": {
-      "en": "Goveranance by Ordinance!",
+      "en": "Governance by Ordinance!",
       "hi": "अध्यादेश द्वारा शासन"
     },
     "subtitle": {
@@ -16960,7 +16960,7 @@ export const articlesSummary: articleList[] = [
     "isArticle": true,
     "id": "Article359",
     "title": {
-      "en": "Between the Spectale and the Studied Silences of the State",
+      "en": "Between the Spectacle and the Studied Silences of the State",
       "hi": "तमाशे और राज्य की सोची-विचारी चुप्पी के घेरे में"
     },
     "subtitle": {
